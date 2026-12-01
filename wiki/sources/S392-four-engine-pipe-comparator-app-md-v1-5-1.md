@@ -8,7 +8,7 @@ published: 2026-11-21
 ingested: 2026-12-01
 tags: [apps, hec-ras, icm, swmm5, swmm6, pressurization]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of the app Four-Engine Pipe Comparator, version 1.5.1. It replaces [S378](S378-four-engine-pipe-comparator-app-md.md) (version 1.5.0) as the current source for the app. Raw file: [raw/apps/four-engine-pipe-comparator-v1.5.1.md](../../raw/apps/four-engine-pipe-comparator-v1.5.1.md).
 

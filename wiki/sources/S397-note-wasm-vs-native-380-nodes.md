@@ -8,7 +8,7 @@ published: 2026-11-30
 ingested: 2026-12-01
 tags: [wasm, verification, swmm5, math-library]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note comparing a WebAssembly build of EPA SWMM 5.2.4 with a native build of the same source on four models. Raw file: [raw/notes/wasm-vs-native-swmm524-380-nodes-2026-11-30.md](../../raw/notes/wasm-vs-native-swmm524-380-nodes-2026-11-30.md).
 

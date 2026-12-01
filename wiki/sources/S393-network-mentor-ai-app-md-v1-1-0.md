@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-12-01
 tags: [apps, teaching, onboarding, swmm5, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that Network Mentor AI now ships, version 1.1.0 of 19 November 2026: a studio for writing guided tours of six drainage programs on replicas that share one SWMM model. It replaces [S349](S349-network-mentor-ai-summary.md), which Claude wrote from the published page because version 1.0.0 shipped no summary. Raw file: [raw/apps/network-mentor-ai.md](../../raw/apps/network-mentor-ai.md).
 

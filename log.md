@@ -1132,3 +1132,7 @@ Bob read S394 (SWMM & ICM Knowledge Library, artifact v87). `reviewed:` set from
 ## [2026-12-01] review | S396 read
 
 Bob read S396 (five findings in Caleb Buahin's OpenSWMM workbench). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] review | Remaining pages marked read
+
+Bob asked that the rest be marked read. The 6 source pages still at `reviewed: no` (S392, S393, S395, S397, S399, S400) are set to 12/1/2026, and the 6 pages carrying `changed_after_review:` from the S400 ingest and the Continuity is not validation split have that line removed and `reviewed:` set to 12/1/2026. Only front matter changed. No page now says `reviewed: no` or carries `changed_after_review:`.

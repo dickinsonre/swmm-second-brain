@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S65, S318, S380, S400]
 tags: [verification, method, continuity]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence, and the last paragraph, headed Added 1 December 2026, from the S400 ingest (Fluid DNA Flow), which Bob has not read."
 ---
 Cases outside SWMM: rainfall patterns, EPANET, a flood raster and a lattice-Boltzmann solver. Part of [Continuity is not validation](continuity-is-not-validation.md).
 

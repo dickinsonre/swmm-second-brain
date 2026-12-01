@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, verification, continuity, rdii, swmm5]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of Bob's app Quiet Failure, version 1.1.0 of 1 December 2026: eight SWMM models of one synthetic sanitary system, five wrong on purpose, and what the report file fails to notice. Version 1.0.0 (7 November 2026) shipped no summary; this is the first. Raw file: [raw/apps/quiet-failure-v1.1.0.md](../../raw/apps/quiet-failure-v1.1.0.md).
 

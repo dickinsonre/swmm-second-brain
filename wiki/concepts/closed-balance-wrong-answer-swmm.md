@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S04, S67, S75, S81, S196, S300, S399, S398]
 tags: [verification, method, continuity]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence. The heading of the 1 December paragraph lost the word fifth. Everything else is as Bob read it."
 ---
 Cases from the SWMM findings register and from runs of SWMM engines in which the mass balance closed and the answer was wrong. Part of [Continuity is not validation](continuity-is-not-validation.md).
 

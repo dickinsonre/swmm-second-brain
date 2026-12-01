@@ -8,7 +8,7 @@ published: 2026-11-21
 ingested: 2026-12-01
 tags: [apps, cfd, lattice-boltzmann, verification, replit, engine-chat]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of Bob's app Fluid DNA Flow, version 2.0.1 of 21 November 2026: a single-file 2D lattice-Boltzmann wind tunnel that measures drag, lift and shedding frequency on an obstacle. It rebuilds his Replit app FluidDnaFlow (React, Express, Drizzle). Artifact: https://claude.ai/artifact/AGKtLdRtUMBBSWGk4yr4um; Netlify: "deploy URL not recorded"; repository: none. Raw file: [raw/apps/fluid-dna-flow-v2.0.1.md](../../raw/apps/fluid-dna-flow-v2.0.1.md).
 

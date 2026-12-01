@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S04, S60, S05, S59, S62, S273, S295]
 tags: [verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split, after Bob's review that day): the cases moved word for word to three new pages (Closed balance, wrong answer: SWMM cases; Closed balance, wrong answer: other models; The continuity error as a measurement). New here: the paragraph pointing to them. Everything else is as Bob read it."
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 
