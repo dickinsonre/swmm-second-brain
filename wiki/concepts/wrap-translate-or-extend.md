@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S70, S72, S195, S196, S201]
 tags: [swmm5, swmm6, translation, method]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end linking three engine pages (S195, S196, S201)"
+reviewed: 12/1/2026
 ---
 Three roads for getting SWMM into another language or making it compute something new, as Bob's [SWMM Engine What If (app)](../entities/swmm-engine-what-if.md) sets them out [S70](../sources/S70-swmm-engine-what-if-app-md.md).
 
