@@ -913,3 +913,7 @@ Bob read the 16 November addition to Orifices (SWMM 4 against SWMM 5 orifices, S
 ## [2026-12-01] review | Topsoil Recovery Check reread
 
 Bob read the 17 November addition to Topsoil Recovery Check (version 2026-11-17 of the summary, S203). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Two-layer soil infiltration reread
+
+Bob read the 17 November addition to Two-layer soil infiltration (SOIL2): stock EPA 5.2.4 reads a SOIL2 line as a second SOIL line (S203). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
