@@ -2,7 +2,7 @@
 title: What the AI raised that Bob did not have in mind
 type: concept
 updated: 2026-12-01
-sources: [S398, S203, S194, S75, S273, S192]
+sources: [S398, S203, S194, S75, S273, S192, S399]
 tags: [ai, verification, apps, findings]
 reviewed: no
 ---
@@ -14,12 +14,12 @@ A piece Bob pasted on 29 November 2026 closed with a question for anyone who bui
 |---|---|---|---|
 | 1 | With no SOIL2 line, a bio-retention drain makes 232.848 in of drain flow from 20.550 in of rain (defect D2), in 5.2.4 and the perched engine alike | [S203](../sources/S203-topsoil-recovery-check-v2026-11-17.md) | yes |
 | 2 | EPA 5.2.4 reads a SOIL2 line as a second SOIL line with no error or warning; `match()` accepts any word that starts with a keyword (`lid.c` line 397) | [S203](../sources/S203-topsoil-recovery-check-v2026-11-17.md) | yes |
-| 3 | Halving the RDII improved the continuity error | no source in `raw/` yet | no |
+| 3 | Halving the RDII improved the continuity error: -0.052 % to -0.027 % | [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md) | no |
 | 4 | Engine agreement as the null result; Claude's wording split robustness from accuracy | [S273](../sources/S273-agreement-is-the-null-summary.md), [S398](../sources/S398-note-ai-findings-new-to-bob.md) | yes |
 | 5 | SWMM 4.4 Transport reads a storage unit's capacity from QO1 instead of QO2; on one deck the fix takes continuity from 56.180 % to 0.003 % | [S194](../sources/S194-swmm4-twin-engines-summary.md) | yes |
 | 6 | The St. Venant Rosetta Stone's EPA 5.2.4 is commit 07c371f, not the v5.2.4 tag | [S75](../sources/S75-st-venant-rosetta-stone-app-md.md), Q50 | yes |
 
-**Why 3 was not news.** In Bob's words: "for rdii just menas the inflow was changed so that makes sense" [S398](../sources/S398-note-ai-findings-new-to-bob.md). Halving the RDII changes what flows in, so a different continuity error is expected; it says nothing on its own about which run is right.
+**Why 3 was not news.** In Bob's words: "for rdii just menas the inflow was changed so that makes sense" [S398](../sources/S398-note-ai-findings-new-to-bob.md). Halving the RDII changes what flows in, so a different continuity error is expected; it says nothing on its own about which run is right. The app's summary agrees that the report's volume table shows the RDII falling from 5.016 to 2.508 ac-ft, and that nothing flags it [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md).
 
 **How the five came about.** Each turned up while building or checking something else: a two-layer soil test (1 and 2) [S203](../sources/S203-topsoil-recovery-check-v2026-11-17.md), an app that measures engine agreement (4) [S273](../sources/S273-agreement-is-the-null-summary.md), SWMM 4 run in the browser (5) [S194](../sources/S194-swmm4-twin-engines-summary.md), and a check of this wiki's sources against the EPA repository with `git ls-remote` (6), recorded on Q50. Claude's own account: the engine produced the number, Bob's testing rules said where to look, and the AI noticed the number was wrong and traced it to a line of code. That account is an AI-written passage [S398](../sources/S398-note-ai-findings-new-to-bob.md). Most of these findings carry `unconfirmed` or a page's own status, not a rerun by Bob.
 

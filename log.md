@@ -996,3 +996,12 @@ Counts: 398 of 644 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. R
 
 Bob, reviewing, found the Added 18 November 2026 paragraph unclear. Checked against S270's raw file, three of its statements were not in the source: a recommendation of a correctly rounded library such as CORE-MATH (the source names CORE-MATH only in its credits); "languages that call the platform C library (Rust, Python, Ruby, PHP, Fortran, C# on Linux) matched glibc exactly", which recast a number-formatting result as a math result and named Ruby, whose formatting the source shows differing from C; and the reason devices move most ("a last-bit difference flips a switch one step earlier"). The paragraph is now five bullets that state only what S270 measures, a line linking S397, and the reason under "Not in the sources". No other page repeats the three statements. The error was made at the S268 to S299 ingest of 18 November.
 
+## [2026-12-01] ingest | S399: Quiet Failure v1.1.0
+
+Bob had the app rebuilt in its 7 November chat to the current rules and uploaded its first technical summary, raw/apps/quiet-failure-v1.1.0.md, to main. Merged main (Bob's reviews of 1 December and this upload) into the ingest branches first. Kept every reviewed date Bob set; six pages that the branches had changed after his review now carry changed_after_review (apps-from-pages-papers-ai-and-films, agreement-is-the-null, four-engine-pipe-comparator, network-mentor-ai, swmm5-to-swmm6-extran-upgrader, walk-the-mesh), and Matching glibc math in a translation, reread by Bob before the lint rewrite, carries one for the rewrite.
+
+New pages: S399; entities/quiet-failure. Changed: continuity-is-not-validation (reviewed; Added 1 December 2026 paragraph), ai-raised-findings (finding 3 now has its source), S398 (one sentence).
+
+Checked at ingest: 10, 15, 1 and 7 of 17 conduits are 58.82, 88.24, 5.88 and 41.18 percent; 5.016 / 2 = 2.508 ac-ft; 2,880 report periods in 10 days at 5 minutes. The summary says every figure was rerun on 1 December and matched the 7 November build. No contradiction: Bob's reading of the RDII case (S398) and the app's (S399) agree that the inflow changed and the volume table shows it.
+
+Counts: 399 of 645 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.

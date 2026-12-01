@@ -1,11 +1,11 @@
 ---
 title: Continuity is not validation
 type: concept
-updated: 2026-11-19
-sources: [S01, S04, S05, S20, S59, S60, S62, S65, S67, S75, S81, S194, S196, S199, S201, S282, S287, S275, S273, S295, S301, S300, S328, S318, S380]
+updated: 2026-12-01
+sources: [S01, S04, S05, S20, S59, S60, S62, S65, S67, S75, S81, S194, S196, S199, S201, S282, S287, S275, S273, S295, S301, S300, S328, S318, S380, S399, S398]
 tags: [verification, method]
 reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on four more cases (S194, S196, S199, S201); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S282, S287, S275, S273, S295); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S301, S300, S328, S318); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S380)"
+changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on four more cases (S194, S196, S199, S201); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S282, S287, S275, S273, S295); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S301, S300, S328, S318); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S380); 2026-12-01 (S399 ingest): a paragraph added at the end, headed Added 1 December 2026 (S399, S398)"
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right. Five cases from the sources:
 
@@ -52,3 +52,5 @@ See also [Verification against printed runs](verification-against-printed-runs.m
 - In WNTR Toolkit, EPANET 2.2's tanks are off by 119%, 122% and 53% of their working volume while the run completes [S318](../sources/S318-wntr-toolkit-summary.md).
 
 **Added 19 November 2026.** One more case, outside SWMM. The [Flood Pipeline Audit Bench](../entities/flood-audit-bench.md) re-ran an open-source flood model on a clipped raster: 92.223 % of its stored volume ended in nodata voids, and the reported peak depth was 97.5 ft against 15.1 ft, while the paragraph summary says its continuity error stayed at zero [S380](../sources/S380-flood-audit-bench-app-md.md).
+
+**Added 1 December 2026: a fifth case, built to measure it.** [Quiet Failure (app)](../entities/quiet-failure.md) ran one correct model and five faulty ones on EPA SWMM 5.2.4. All six reported continuity errors between -0.027 and -0.062 percent with no warnings, while up to 88.24 percent of conduits moved past a tenth of their own peak [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md). Halving the RDII gave the error closest to zero, -0.027 percent against the correct -0.052 [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md). Bob's reading: the inflow changed, so the change in the error makes sense [S398](../sources/S398-note-ai-findings-new-to-bob.md). The app adds that the report's volume table does show the change, from 5.016 to 2.508 ac-ft, though nothing flags it [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md).

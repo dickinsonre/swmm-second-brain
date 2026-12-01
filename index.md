@@ -267,6 +267,7 @@ Apps
 - [The Narrow Band (app)](wiki/entities/narrow-band.md): GEV against MEVD on synthetic rain with a known answer; the narrower MEVD band held the truth in 28.8 % of records.
 - [Hard Meters, Soft Models (app)](wiki/entities/hard-meters-soft-models.md): PyBME's network Bayesian Maximum Entropy in the browser: meters as hard data, a model as soft data; 116 parity checks.
 - [Non-Prismatic Channel Lab (app)](wiki/entities/non-prismatic-channel-lab.md): A shaped channel in 5.2.4 against a standard-step solution; prismatic links show 44 % of a constriction's rise, losses bring 92 %.
+- [Quiet Failure (app)](wiki/entities/quiet-failure.md): eight SWMM models, five wrong on purpose; every one reports a clean continuity error, and halving the RDII looks best.
 - [Quasi-2D Mesh Maker for SWMM5 (app)](wiki/entities/quasi-2d-mesh-maker.md): A PCSWMM-style quasi-2D overland mesh written as a SWMM5 .inp; its half-width links store exactly the cell area.
 - [Walk the Mesh (app)](wiki/entities/walk-the-mesh.md): A surge walk inside a SWMM quasi-2D mesh; the obvious mesh stores twice the water and waves arrive 1.414 times too late.
 - [ICM 2D Table Atlas (app)](wiki/entities/icm-2d-table-atlas.md): The 21 hw_2d tables of ICM field by field from a Ruby schema dump beside Autodesk's help; 6,823 fields parsed twice.
@@ -723,6 +724,7 @@ App summaries
 - [S396](wiki/sources/S396-note-openswmm-workbench-findings.md) (2026-11-30): note, five findings in Caleb Buahin's OpenSWMM workbench at commit 3d00869.
 - [S397](wiki/sources/S397-note-wasm-vs-native-380-nodes.md) (2026-11-30): note, a browser build of EPA SWMM 5.2.4 against the native build on four models; one differs.
 - [S398](wiki/sources/S398-note-ai-findings-new-to-bob.md) (2026-12-01): note, Bob's answer on which findings the AI raised were new to him: five of six.
+- [S399](wiki/sources/S399-quiet-failure-app-md-v1-1-0.md) (2026-12-01): Quiet Failure v1.1.0, app .md; its first summary, with every figure rerun.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
