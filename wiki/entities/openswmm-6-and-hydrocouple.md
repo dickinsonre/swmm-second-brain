@@ -2,14 +2,15 @@
 title: OpenSWMM 6 and HydroCouple
 type: entity
 updated: 2026-12-01
-sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396]
+sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401]
 tags: [swmm6, engine, hydrocouple]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401)"
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 
 **What the ingested sources say, which is not much yet**
-- It is one of four lines moving forward from SWMM 5, with SWMM5+ at CIMM, EPA's 5.2 line and the vendor engines; the four share no common test models [S22](../sources/S22-li-ten-problems.md).
+- It is one of four lines moving forward from SWMM 5, with SWMM5+ at CIMM, EPA's 5.2 line and the vendor engines; the four share no common test models [S22](../sources/S22-li-ten-problems.md). **Added 1 December 2026 (S401):** Bob answers that sentence: "no, we use test models going back to swmm 3 or extran 3" [S401](../sources/S401-note-q20-common-test-models.md) (Q20, settled by him).
 - Bob: "SWMM6 has really good testing procedures - aided by AI tools", and SWMM6 on the HydroCouple GitHub has at least 2,000 models [S22](../sources/S22-li-ten-problems.md).
 - The HydroCouple GitHub organization is the fixed 100 of the [App complexity index (HydroCouple = 100)](../concepts/app-complexity-index.md): 6,607,205 code tokens across 43 repositories at baseline HC-2026-11-10-h. Its default branches had 1,019 commits by 13 people in the 12 months to 1 November 2026 [S02](../sources/S02-complexity-meter-app-md.md).
 - openswmm.engine scores 90.1 and openswmm.gui 89.1 on the same scale [S02](../sources/S02-complexity-meter-app-md.md).

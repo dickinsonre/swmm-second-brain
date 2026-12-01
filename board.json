@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 8,
+  "should": 27,
   "nice": 7,
-  "unsorted": 119,
-  "done": 1,
-  "ranked": 136,
-  "waiting_bob": 53,
-  "stale": 41,
+  "unsorted": 114,
+  "done": 2,
+  "ranked": 150,
+  "waiting_bob": 66,
+  "stale": 33,
   "by_kind": {
-   "task": 6,
-   "question": 118,
-   "review": 7,
+   "task": 7,
+   "question": 111,
+   "review": 27,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 400,
+   "ingested": 407,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -55,7 +55,7 @@
     "wiki/open-questions.md",
     "tasks/README.md"
    ],
-   "body": "Done when each open question that names Bob has a list. Say \"Q45 critical\" or \"Q22 nice\" and the agent writes a task file carrying that question, so the board files it under that list instead of Not sorted.",
+   "body": "Done when each open question that names Bob has a list. Say \"Q45 critical\" or \"Q22 nice\" and the agent writes a task file carrying that question, so the board files it under that list instead of Not sorted.\n\n2026-12-01: Claude sent the ten oldest stale questions. Bob answered rather than sorted: Q18, Q20, Q22, Q38 and Q40 settled (S401 to S406); Q06 settled for 1974, 1977 and 1978, with 1980 still open; Q26 and Q28 to be rerun (tasks T0008 and T0009, S407). \"q36 is okay for now\" is held: Q36 was not in the ten, and Bob was asked whether he meant Q34 or Q26. Q34 and Q49 not yet answered.",
    "idle": 0,
    "stale": false,
    "score": 340
@@ -84,21 +84,21 @@
    "id": "T0003",
    "kind": "task",
    "title": "Split the four wiki pages that have grown past 600 words",
-   "list": "should",
+   "list": "done",
    "area": "Wiki",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "agent",
    "question": "Q59",
-   "done": "",
+   "done": "2026-12-01",
    "links": [
     "tasks/T0003-split-long-pages.md",
     "wiki/open-questions.md"
    ],
-   "body": "Page rule 10. The agent splits them; Bob reads the new pages.\n\n2026-12-01: Continuity is not validation split at Bob's word into a hub and three case pages, each under 600 words (log, \"Split Continuity is not validation\"). Three of Q59's four remain, all longer now: Dynamic wave routing (1,447 words), SWMM version history (1,276), Robert (Bob) Dickinson (1,429).",
+   "body": "Page rule 10. The agent splits them; Bob reads the new pages.\n\n2026-12-01: Continuity is not validation split at Bob's word into a hub and three case pages, each under 600 words (log, \"Split Continuity is not validation\"). Three of Q59's four remain, all longer now: Dynamic wave routing (1,447 words), SWMM version history (1,276), Robert (Bob) Dickinson (1,429).\n\n2026-12-01: the other three split at Bob's word (\"yes\"): Dynamic wave routing, SWMM version history and Robert (Bob) Dickinson, each into a page under 600 words and three more. Q59 ticked. Done.",
    "idle": 0,
    "stale": false,
-   "score": 200
+   "score": 0
   },
   {
    "id": "T0004",
@@ -184,6 +184,50 @@
    "score": 90
   },
   {
+   "id": "T0008",
+   "kind": "task",
+   "title": "Run the 38 models left out of the SWMM5 gate set on the SWMM5 translations",
+   "list": "unsorted",
+   "area": "Engines",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "agent",
+   "question": "Q26",
+   "done": "",
+   "links": [
+    "tasks/T0008-rerun-38-left-out-gate-models.md",
+    "wiki/open-questions.md",
+    "wiki/entities/swmm5-language-ports.md",
+    "raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md"
+   ],
+   "body": "Done when the 38 models an early 12-second timing survey left out of the SWMM5 gate set have been run on the translations, with each result counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"q26 and q28 redo\" (S407).",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
+   "id": "T0009",
+   "kind": "task",
+   "title": "Run the SWMM5 Python port on the 15 of its 29 slow models it has not run",
+   "list": "unsorted",
+   "area": "Engines",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "agent",
+   "question": "Q28",
+   "done": "",
+   "links": [
+    "tasks/T0009-run-python-port-other-15.md",
+    "wiki/open-questions.md",
+    "wiki/entities/swmm5-language-ports.md",
+    "raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md"
+   ],
+   "body": "Done when swmm5-python has run its other 15 slow models through the gate, each counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"Run Python's other 15? yes\" and \"q26 and q28 redo\" (S407).",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
    "id": "Q01",
    "kind": "question",
    "title": "Q01: When did SWMM 5 get the Preissmann slot?",
@@ -224,15 +268,15 @@
    "list": "unsorted",
    "area": "Open questions: Sources that disagree",
    "added": "2026-11-14",
-   "updated": "2026-11-15",
+   "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "Bob's start dates. S21: \"inside this story since 1980\" and \"working with EPA SWMM since 1978\". S07: went to Florida in 1973, on SWMM itself since 1978. S19: punch cards from 1977 to 1980; an undergraduate at Black Hall in 1974. The anniversary counts in S11 were updated in 2013, 2018 and 2023 and do not share one base year. One dated list from Bob would replace all of these. Added 2026-11-14 from S55: \"In 1974, I ran my first SWMM model on punch cards\", listed there under SWMM 2, which S21 dates to 1975. Extended 15 November 2026: his LinkedIn headline reads \"SWMM since the 1977\" S90. Extended again the same day from his post S94: he \"started working on SWMM when I was 22\". With \"2030, when I will be 75\" S89, age 22 falls between 1976 and 1978. That fits the 1977 and 1978 dates above and does not fit 1974 or 1980 as the start of work on SWMM itself.",
-   "idle": 16,
-   "stale": true,
-   "score": 106
+   "body": "Bob's start dates. S21: \"inside this story since 1980\" and \"working with EPA SWMM since 1978\". S07: went to Florida in 1973, on SWMM itself since 1978. S19: punch cards from 1977 to 1980; an undergraduate at Black Hall in 1974. The anniversary counts in S11 were updated in 2013, 2018 and 2023 and do not share one base year. One dated list from Bob would replace all of these. Added 2026-11-14 from S55: \"In 1974, I ran my first SWMM model on punch cards\", listed there under SWMM 2, which S21 dates to 1975. Extended 15 November 2026: his LinkedIn headline reads \"SWMM since the 1977\" S90. Extended again the same day from his post S94: he \"started working on SWMM when I was 22\". With \"2030, when I will be 75\" S89, age 22 falls between 1976 and 1978. That fits the 1977 and 1978 dates above and does not fit 1974 or 1980 as the start of work on SWMM itself. Added 2026-12-01 from Bob (S403): \"1974 was a class, 1977 i used punch cards to run swmm\" and \"i was a paid grad student in 1978 to manage swmm 2.5\". That settles 1974 (a class, not a run), 1977 and 1978; Bob to say what \"since 1980\" in S21 dates.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
   },
   {
    "id": "Q08",
@@ -286,23 +330,6 @@
    "score": 65
   },
   {
-   "id": "Q20",
-   "kind": "question",
-   "title": "Q20: S22 says the four lines moving forward from SWMM 5 share no common test models.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S22 says the four lines moving forward from SWMM 5 share no common test models. The SWMM6 translations are gated on 480 models drawn from 1729-SWMM5-Models-2030, \"the one the SWMM5 ports were checked on\" S23, and swmm6-rust's census/ compares OpenSWMM 6 with EPA SWMM 5.2.4 on a corpus of SWMM5 models S29. Not a contradiction of fact (the gates compare each translation with its own original, not one line with another), but S22 may need a date or a note. Bob to say.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
-  },
-  {
    "id": "Q24",
    "kind": "question",
    "title": "Q24: The one printf case the runtimes miss is %#g of 999999.75 in S43 and S44, and %#g of 999999.5 in S45, S46, S47, S48, S49, S50, S52 and S53.",
@@ -352,23 +379,6 @@
    "idle": 15,
    "stale": true,
    "score": 105
-  },
-  {
-   "id": "Q40",
-   "kind": "question",
-   "title": "Q40: S63 says \"The model is never the problem.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S63 says \"The model is never the problem. SWMM 5 solves the Saint Venant equations correctly\"; the numerical methods \"are stable\". The findings register and the Topsoil Recovery Check record engine defects in SWMM 5.2.4 (S04, S59), and dynamic wave instability tops the forum list (S10). S63 is a February 2026 essay and reads as AI-drafted; the register and S59 are test runs. Bob to say whether the sentence still stands as written.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
   },
   {
    "id": "Q41",
@@ -1323,23 +1333,6 @@
    "score": 50
   },
   {
-   "id": "Q18",
-   "kind": "question",
-   "title": "Q18: The 14 faults found in the 1971 SWMM 1 listing S01 have no findings-register IDs.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The 14 faults found in the 1971 SWMM 1 listing S01 have no findings-register IDs. The seed's next free number is F-0015 S04. Bob to say whether they get numbers. Added 2026-11-15: the summary for version 3.13 lists the same faults, 15 entries with one called \"a method, not a fault\" S73; still no IDs.",
-   "idle": 16,
-   "stale": true,
-   "score": 106
-  },
-  {
    "id": "Q30",
    "kind": "question",
    "title": "Q30: The two-layer infiltration code.",
@@ -1374,23 +1367,6 @@
    "score": 67
   },
   {
-   "id": "Q22",
-   "kind": "question",
-   "title": "Q22: The SWMM6 Python port ran 413 of the 480 corpus models and stopped \"by choice\" S28, while the Hy port, at about Python's speed, ran all 480 S34.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The SWMM6 Python port ran 413 of the 480 corpus models and stopped \"by choice\" S28, while the Hy port, at about Python's speed, ran all 480 S34. Bob to decide whether the other 67 get run.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
-  },
-  {
    "id": "Q23",
    "kind": "question",
    "title": "Q23: The swmm6-csharp and swmm6-fortran READMEs do not say how those ports reach glibc's math S23 S27; the other ports do.",
@@ -1408,23 +1384,6 @@
    "score": 67
   },
   {
-   "id": "Q26",
-   "kind": "question",
-   "title": "Q26: 38 of the 518 distinct models in the six gate folders were left out of the SWMM5 gate set by an early 12-second timing survey \"whose records were…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "38 of the 518 distinct models in the six gate folders were left out of the SWMM5 gate set by an early 12-second timing survey \"whose records were not kept\"; re-timed, 13 of them ran past 30 s S41. Bob to decide whether the fast ports should run them.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
-  },
-  {
    "id": "Q27",
    "kind": "question",
    "title": "Q27: The SWMM5 ports' speeds were measured three ways (interleaved CPU benchmarks for six ports and Kotlin, the gate's clock, ratios to another port's…",
@@ -1440,23 +1399,6 @@
    "idle": 17,
    "stale": false,
    "score": 67
-  },
-  {
-   "id": "Q28",
-   "kind": "question",
-   "title": "Q28: The SWMM5 Python port ran a 14-model sample of its 29 slow models S38; the Hy port, built on the same translation, ran all 480 S52.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The SWMM5 Python port ran a 14-model sample of its 29 slow models S38; the Hy port, built on the same translation, ran all 480 S52. Bob to decide whether Python's other 15 get run.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
   },
   {
    "id": "Q33",
@@ -1491,23 +1433,6 @@
    "idle": 17,
    "stale": true,
    "score": 107
-  },
-  {
-   "id": "Q38",
-   "kind": "question",
-   "title": "Q38: Review grades with no reviewer on record: 76/100 (C) and A-/A (about 90/100) for the Cost Allocation Explorer S61; 83/100, 85/100 and 80/100 for…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Review grades with no reviewer on record: 76/100 (C) and A-/A (about 90/100) for the Cost Allocation Explorer S61; 83/100, 85/100 and 80/100 for Rules for Responsible Modeling S62. Both summaries say the project cannot tell whether a person or an AI gave them. Bob to say which tool or person, so the grades can be cited or dropped. Added later on 2026-11-14: also B- from a \"method fidelity review\" of the World Rainfall Pattern Painter on 2026-11-02, reviewer and tool not recorded S65. Added 2026-11-15: three outside reviews of Under Load graded 70, 83 and 84 of 100, reviewer not named S77. By contrast the reviews of the SWMM 1 Engine S73, the Fractal generator S78 and the Rosetta Stone S75 are named as ChatGPT.",
-   "idle": 16,
-   "stale": true,
-   "score": 106
   },
   {
    "id": "Q39",
@@ -2190,86 +2115,358 @@
    "score": 50
   },
   {
-   "id": "R:closed-balance-wrong-answer-other-models",
+   "id": "R:calibration-validation-uncertainty",
    "kind": "review",
-   "title": "Read what changed on \"Closed balance, wrong answer: other models\"",
+   "title": "Read what changed on \"Calibration, validation and uncertainty\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
-    "wiki/concepts/closed-balance-wrong-answer-other-models.md"
+    "wiki/concepts/calibration-validation-uncertainty.md"
    ],
-   "body": "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence, and the last paragraph, headed Added 1 December 2026, from the S400 ingest (Fluid DNA Flow), which Bob has not read.",
+   "body": "2026-12-01 (S406 ingest): a sentence added to Where this meets the rest of the wiki, headed Added 1 December 2026 (S406)",
    "idle": 0,
    "stale": false,
    "score": 240
   },
   {
-   "id": "R:closed-balance-wrong-answer-swmm",
+   "id": "R:dynamic-wave-measured",
    "kind": "review",
-   "title": "Read what changed on \"Closed balance, wrong answer: SWMM cases\"",
+   "title": "Read what changed on \"Dynamic wave in SWMM 5.2.4, measured\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
-    "wiki/concepts/closed-balance-wrong-answer-swmm.md"
+    "wiki/concepts/dynamic-wave-measured.md"
    ],
-   "body": "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence. The heading of the 1 December paragraph lost the word fifth. Everything else is as Bob read it.",
+   "body": "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph keeps its Residual Walk half and lost its opening, Two apps test the iteration; its closing sentence, Both summaries Claude wrote from the pages (Q108), became Claude wrote its summary from the page (Q108). The 18 November paragraph keeps its GRAVITY sentence and lost its opening sentence. Everything else is as Bob read it.",
    "idle": 0,
    "stale": false,
    "score": 240
   },
   {
-   "id": "R:continuity-error-as-a-measurement",
+   "id": "R:dynamic-wave-other-schemes",
    "kind": "review",
-   "title": "Read what changed on \"The continuity error as a measurement\"",
+   "title": "Read what changed on \"Other schemes inside SWMM 5's dynamic wave\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
-    "wiki/concepts/continuity-error-as-a-measurement.md"
+    "wiki/concepts/dynamic-wave-other-schemes.md"
    ],
-   "body": "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence. The fourth case now names the study (the St. Venant Solver Rosetta Stone) where it said the same study. Everything else is as Bob read it.",
+   "body": "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. Its paragraphs are halves of three on the old page: the RASPIPE bullet of 17 November, the Implicit Box half of the other 17 November paragraph (without its opening, Two apps test the iteration, and with Claude wrote its summary from the page (Q108) for the shared closing sentence), and the Flow Solver Forge sentence of 18 November without its opening sentence. The 19 November paragraph moved whole. Everything else is as Bob read it.",
    "idle": 0,
    "stale": false,
    "score": 240
   },
   {
-   "id": "R:continuity-is-not-validation",
+   "id": "R:dynamic-wave-routing",
    "kind": "review",
-   "title": "Read what changed on \"Continuity is not validation\"",
+   "title": "Read what changed on \"Dynamic wave routing\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
-    "wiki/concepts/continuity-is-not-validation.md"
+    "wiki/concepts/dynamic-wave-routing.md"
    ],
-   "body": "2026-12-01 (split, after Bob's review that day): the cases moved word for word to three new pages (Closed balance, wrong answer: SWMM cases; Closed balance, wrong answer: other models; The continuity error as a measurement). New here: the paragraph pointing to them. Everything else is as Bob read it.",
+   "body": "2026-12-01 (split): the stability devices, the measurements and the other schemes moved word for word to three new pages. New here: the paragraph pointing to them. The Compared with ICM line now follows Settled. Everything else is as Bob read it.",
    "idle": 0,
    "stale": false,
    "score": 240
   },
   {
-   "id": "R:socratic-engine-chat",
+   "id": "R:dynamic-wave-stability-devices",
    "kind": "review",
-   "title": "Read what changed on \"Socratic Engine Chat (app)\"",
+   "title": "Read what changed on \"Dynamic wave stability: devices, defaults and planned fixes\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
    "updated": "2026-12-01",
    "waiting_on": "bob",
    "links": [
-    "wiki/entities/socratic-engine-chat.md"
+    "wiki/concepts/dynamic-wave-stability-devices.md"
    ],
-   "body": "2026-12-01 (S400 ingest): a paragraph added before the See line, headed Added 1 December 2026 (S400)",
+   "body": "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph lost its opening, Two more sources on the solver, and its second bullet (RASPIPE, now on Other schemes inside SWMM 5's dynamic wave). Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:findings-register",
+   "kind": "review",
+   "title": "Read what changed on \"The SWMM findings register\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/findings-register.md"
+   ],
+   "body": "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm-version-history",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM version history, 1969 to 2026\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/swmm-version-history.md"
+   ],
+   "body": "2026-12-01 (split): EPA's table, the manuals, the disagreements and the apps moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S401 ingest): a paragraph added after After SWMM 5, headed Added 1 December 2026 (S401)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm-versions-apps",
+   "kind": "review",
+   "title": "Read what changed on \"Apps that hold or run SWMM's versions\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/swmm-versions-apps.md"
+   ],
+   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. In the SWMM Ecosystem paragraph, nothing from it is used above became nothing from it is used in the timeline on SWMM version history, 1969 to 2026. Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm-versions-disagreements",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM versions: where the sources disagree\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/swmm-versions-disagreements.md"
+   ],
+   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm-versions-epa-documents",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM versions in EPA's documents and manuals\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/swmm-versions-epa-documents.md"
+   ],
+   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:cost-allocation-explorer",
+   "kind": "review",
+   "title": "Read what changed on \"Cost Allocation Game Theory Explorer (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/cost-allocation-explorer.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:openswmm-6-and-hydrocouple",
+   "kind": "review",
+   "title": "Read what changed on \"OpenSWMM 6 and HydroCouple\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/openswmm-6-and-hydrocouple.md"
+   ],
+   "body": "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:robert-dickinson-career-notes",
+   "kind": "review",
+   "title": "Read what changed on \"Robert (Bob) Dickinson: career notes from the sources\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/robert-dickinson-career-notes.md"
+   ],
+   "body": "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Two references now name the main page: in the table above became in the table on Robert (Bob) Dickinson, and The table row above became The table row on Robert (Bob) Dickinson. Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:robert-dickinson-positions",
+   "kind": "review",
+   "title": "Read what changed on \"Robert (Bob) Dickinson: positions and disagreements\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/robert-dickinson-positions.md"
+   ],
+   "body": "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Everything else is as Bob read it.; 2026-12-01 (S406 ingest): a sentence added to the first position, headed Added 1 December 2026 (S406); 2026-12-01 (S403 ingest): a paragraph added at the end, headed Added 1 December 2026 (S403)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:robert-dickinson-record",
+   "kind": "review",
+   "title": "Read what changed on \"Robert (Bob) Dickinson: his record, counted\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/robert-dickinson-record.md"
+   ],
+   "body": "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:robert-dickinson",
+   "kind": "review",
+   "title": "Read what changed on \"Robert (Bob) Dickinson\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/robert-dickinson.md"
+   ],
+   "body": "2026-12-01 (split): the career notes, positions and disagreements, and the counted record moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S403 ingest): a paragraph added after the table, headed Added 1 December 2026 (S403)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:rules-for-responsible-modeling-app",
+   "kind": "review",
+   "title": "Read what changed on \"Rules for Responsible Modeling (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/rules-for-responsible-modeling-app.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm5-language-ports",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM5 language translations (swmm5-*)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm5-language-ports.md"
+   ],
+   "body": "2026-12-01 (S407 ingest): a paragraph added after the shortfall paragraph, headed Added 1 December 2026 (S407)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm6-language-ports",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM6 language translations (swmm6-*)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm6-language-ports.md"
+   ],
+   "body": "2026-12-01 (S402 ingest): a sentence added after the Python shortfall, headed Added 1 December 2026 (S402)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:under-load",
+   "kind": "review",
+   "title": "Read what changed on \"Under Load (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/under-load.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:world-rainfall-pattern-painter",
+   "kind": "review",
+   "title": "Read what changed on \"World Rainfall Pattern Painter (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/world-rainfall-pattern-painter.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2286,7 +2483,75 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S400 ingest, after Bob's review that day): Q130 and Q131 added",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S61-cost-allocation-explorer-app-md",
+   "kind": "review",
+   "title": "Read what changed on \"S61: Cost Allocation Game Theory Explorer, technical summary (app .md, v1.0.1)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S61-cost-allocation-explorer-app-md.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S62-rules-for-responsible-modeling-app-md",
+   "kind": "review",
+   "title": "Read what changed on \"S62: Rules for Responsible Modeling, technical summary (app .md, v2026.1.2)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S62-rules-for-responsible-modeling-app-md.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S65-world-rainfall-pattern-painter-app-md",
+   "kind": "review",
+   "title": "Read what changed on \"S65: World Rainfall Pattern Painter, technical summary (app .md, v3.2.0)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S65-world-rainfall-pattern-painter-app-md.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S77-under-load-app-md",
+   "kind": "review",
+   "title": "Read what changed on \"S77: Under Load, technical summary (app .md, v1.4.0)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S77-under-load-app-md.md"
+   ],
+   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2294,27 +2559,23 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 12 wiki pages you have never reviewed",
+   "title": "Read the 8 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
    "updated": "",
    "waiting_on": "bob",
    "links": [
-    "wiki/entities/fluid-dna-flow.md",
-    "wiki/entities/openswmm-workbench.md",
-    "wiki/entities/quiet-failure.md",
-    "wiki/sources/S392-four-engine-pipe-comparator-app-md-v1-5-1.md",
-    "wiki/sources/S393-network-mentor-ai-app-md-v1-1-0.md",
-    "wiki/sources/S394-swmm-icm-knowledge-library-app-md-v87.md",
-    "wiki/sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md",
-    "wiki/sources/S396-note-openswmm-workbench-findings.md",
-    "wiki/sources/S397-note-wasm-vs-native-380-nodes.md",
-    "wiki/sources/S398-note-ai-findings-new-to-bob.md",
-    "wiki/sources/S399-quiet-failure-app-md-v1-1-0.md",
-    "wiki/sources/S400-fluid-dna-flow-app-md-v2-0-1.md"
+    "wiki/concepts/swmm1-listing-faults.md",
+    "wiki/sources/S401-note-q20-common-test-models.md",
+    "wiki/sources/S402-note-q22-python-port-unrun-models.md",
+    "wiki/sources/S403-note-q06-start-dates.md",
+    "wiki/sources/S404-note-q38-drop-unattributed-grades.md",
+    "wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md",
+    "wiki/sources/S406-note-q40-model-never-the-problem.md",
+    "wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md"
    ],
-   "body": "Pages with reviewed: no. wiki/entities/fluid-dna-flow.md, wiki/entities/openswmm-workbench.md, wiki/entities/quiet-failure.md, wiki/sources/S392-four-engine-pipe-comparator-app-md-v1-5-1.md, wiki/sources/S393-network-mentor-ai-app-md-v1-1-0.md, wiki/sources/S394-swmm-icm-knowledge-library-app-md-v87.md, wiki/sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md, wiki/sources/S396-note-openswmm-workbench-findings.md, wiki/sources/S397-note-wasm-vs-native-380-nodes.md, wiki/sources/S398-note-ai-findings-new-to-bob.md, wiki/sources/S399-quiet-failure-app-md-v1-1-0.md, wiki/sources/S400-fluid-dna-flow-app-md-v2-0-1.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md",
    "idle": null,
    "stale": false,
    "score": 140

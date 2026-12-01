@@ -5,13 +5,16 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->120 open and 11 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->114 open and 17 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
 
 Hydraulics
-- [Dynamic wave routing](wiki/concepts/dynamic-wave-routing.md): SWMM 5's node-link solution of the St. Venant equations, its inherited stability options, and why it tops the forum's problem list.
+- [Dynamic wave routing](wiki/concepts/dynamic-wave-routing.md): SWMM 5's node-link solution of the St. Venant equations: the procedure from the manual, implicit or explicit, and pointers to three more pages.
+- [Dynamic wave stability: devices, defaults and planned fixes](wiki/concepts/dynamic-wave-stability-devices.md): minimum surface area, inertial damping and the other devices, where they came from, and the fixes Bob has planned.
+- [Dynamic wave in SWMM 5.2.4, measured](wiki/concepts/dynamic-wave-measured.md): the inertial terms, the 0.5 relaxation factor, control sections, restarts, the trials and gravity, as apps and a poster measured them.
+- [Other schemes inside SWMM 5's dynamic wave](wiki/concepts/dynamic-wave-other-schemes.md): RASPIPE, an implicit box scheme, a JavaScript port and finite-volume links run in or beside the engine.
 - [Kinematic wave and steady flow routing](wiki/concepts/kinematic-wave-and-steady-flow.md): the two simpler routing methods, their dendritic limit, and which products have them.
 - [SWMM 5 network objects, boundary and initial conditions](wiki/concepts/swmm5-network-objects.md): the four node types, conduits, control settings, and how a run starts, from Chapter 2 of the EPA manual.
 - [How SWMM 5 is organized: objects, state and the time loop](wiki/concepts/swmm5-objects-state-time-loop.md): compartments, objects, the 21 state variables, the runoff and routing loop, interpolation and units, from the EPA hydraulics manual.
@@ -57,7 +60,10 @@ Reading and trusting results
 - [WebAssembly builds against native builds](wiki/concepts/wasm-against-native-builds.md): 59 of 449 models differ in the browser, all traced to the C math library; and ten builds of one engine.
 
 History
-- [SWMM version history, 1969 to 2026](wiki/concepts/swmm-version-history.md): dated timeline, 1969 to 2026, with the disagreements marked.
+- [SWMM version history, 1969 to 2026](wiki/concepts/swmm-version-history.md): dated timeline, 1969 to 2026; EPA's documents, the disagreements and the apps on three more pages.
+- [SWMM versions in EPA's documents and manuals](wiki/concepts/swmm-versions-epa-documents.md): EPA's Table 1-1, the user's manuals and their printings, the 2006 QA report, Version III and the SWMM 4.4 releases.
+- [SWMM versions: where the sources disagree](wiki/concepts/swmm-versions-disagreements.md): the version facts on which Bob's articles and EPA's documents differ, and which are settled.
+- [Apps that hold or run SWMM's versions](wiki/concepts/swmm-versions-apps.md): SWMM Ecosystem, The Runoff Block, Visual SWMM and OpenSWMM Code with its 34 releases.
 - [Block architecture and interface files](wiki/concepts/block-architecture.md): the 1971 blocks, the interface tape, and what SWMM 5 unified.
 - [Engine speed, 1988 to 2024](wiki/concepts/engine-speed-1988-2024.md): the 54,060-fold claim and a check of its arithmetic.
 - [Anecdotes of SWMM](wiki/concepts/swmm-anecdotes.md): recollections in people's own words: SWMM 2.5 as 20,000 punch cards, Canberra in 1991 and 1992 for XP-EXTRAN, double pipes (barrels) for a phosphate plant, reel tapes and card decks.
@@ -67,7 +73,8 @@ History
 
 Measurement and method
 - [The top 25 problems in 31 years of forum threads](wiki/concepts/forum-problems-top-25.md): what 2,879 forum threads were about, ranked.
-- [The SWMM findings register](wiki/concepts/findings-register.md): the numbered record of what was checked; seed entries F-0001 to F-0014.
+- [The SWMM findings register](wiki/concepts/findings-register.md): the numbered record of what was checked; seed entries F-0001 to F-0014, and F-0015 to F-0028 for the SWMM 1 listing.
+- [SWMM 1 listing faults, F-0015 to F-0028](wiki/concepts/swmm1-listing-faults.md): the fourteen faults found by running the 1971 listing, numbered at Bob's word; which the optional repaired engine changes.
 - [Negative results](wiki/concepts/negative-results.md): five ideas that did not work, kept on purpose.
 - [App complexity index (HydroCouple = 100)](wiki/concepts/app-complexity-index.md): the eight-dimension index with HydroCouple = 100, and nine scores on record.
 - [Six quality markers for app-building work](wiki/concepts/app-quality-markers.md): six markers of checking in Bob's app-building conversations, by quarter.
@@ -425,7 +432,10 @@ Repositories
 - [swmm-brain (the old brain repository)](wiki/entities/swmm-brain-repo.md): the earlier brain repository this one replaced, and what carried over.
 
 People
-- [Robert (Bob) Dickinson](wiki/entities/robert-dickinson.md): professional timeline from his own articles, with the dates that disagree.
+- [Robert (Bob) Dickinson](wiki/entities/robert-dickinson.md): professional timeline from his own articles; his 1974, 1977 and 1978 dates as he gave them on 1 December 2026.
+- [Robert (Bob) Dickinson: career notes from the sources](wiki/entities/robert-dickinson-career-notes.md): comments, the 2006 QA report, the MWH Soft press release and a webinar, adding to his dated table.
+- [Robert (Bob) Dickinson: positions and disagreements](wiki/entities/robert-dickinson-positions.md): what he has argued in public, and where his own articles disagree with each other.
+- [Robert (Bob) Dickinson: his record, counted](wiki/entities/robert-dickinson-record.md): his published work as the Knowledge Library counts it, his better-received posts, and his citation record.
 - [Lewis A. (Lew) Rossman](wiki/entities/lew-rossman.md): author of EPANET and of the SWMM 5 engine.
 - [Wayne C. Huber](wiki/entities/wayne-huber.md): first author of the SWMM 3 and SWMM 4 manuals.
 - [James P. (Jim) Heaney](wiki/entities/james-heaney.md): co-author of the SWMM 3 manual and first author of the 1982 cost allocation paper.
@@ -730,6 +740,13 @@ App summaries
 - [S398](wiki/sources/S398-note-ai-findings-new-to-bob.md) (2026-12-01): note, Bob's answer on which findings the AI raised were new to him: five of six.
 - [S399](wiki/sources/S399-quiet-failure-app-md-v1-1-0.md) (2026-12-01): Quiet Failure v1.1.0, app .md; its first summary, with every figure rerun.
 - [S400](wiki/sources/S400-fluid-dna-flow-app-md-v2-0-1.md) (2026-11-21): Fluid DNA Flow v2.0.1, app .md; a single-file rebuild of the Replit FluidDnaFlow, checked against exact and published answers.
+- [S401](wiki/sources/S401-note-q20-common-test-models.md) (2026-12-01): note, Bob's answer to Q20: the lines forward from SWMM 5 use test models going back to SWMM 3 or EXTRAN 3.
+- [S402](wiki/sources/S402-note-q22-python-port-unrun-models.md) (2026-12-01): note, Bob's answer to Q22: the SWMM6 Python port's 67 unrun models are not worth running.
+- [S403](wiki/sources/S403-note-q06-start-dates.md) (2026-12-01): note, Bob's start dates: 1974 a class, 1977 SWMM on punch cards, 1978 a paid graduate student managing SWMM 2.5.
+- [S404](wiki/sources/S404-note-q38-drop-unattributed-grades.md) (2026-12-01): note, Bob's answer to Q38: drop the review grades with no reviewer on record.
+- [S405](wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md) (2026-12-01): note, Bob's answer to Q18: give the SWMM 1 listing faults register numbers.
+- [S406](wiki/sources/S406-note-q40-model-never-the-problem.md) (2026-12-01): note, Bob's answer to Q40: "q40 is okay".
+- [S407](wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md) (2026-12-01): note, Bob's answers to Q26 and Q28: redo the skipped SWMM5 gate runs.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

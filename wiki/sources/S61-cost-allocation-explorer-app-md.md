@@ -9,6 +9,7 @@ ingested: 2026-11-14
 tags: [apps, cost-allocation, game-theory, verification, lovable]
 drafted_by: Lovable (an AI app builder)
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so"
 ---
 **What it is.** The technical summary that ships with the Cost Allocation Game Theory Explorer, version 1.0.1, a Lovable app at https://heaneywrr1982.lovable.app. The app compares five ways of sharing the cost of a joint water project among 3 or 4 partners. Raw file: [raw/apps/cost-allocation-explorer-v1.0.1.md](../../raw/apps/cost-allocation-explorer-v1.0.1.md).
 
@@ -30,7 +31,7 @@ reviewed: 2026-11-15
 - The linear-program solver is the app's own, by vertex enumeration (`src/lib/lp.ts`), pivot tolerance 1e-9, feasibility tolerance 1e-6, designed for at most 5 variables and about 31 constraints.
 - Audit: a coalition is overcharged when it pays more than its own cost by more than 1e-6.
 - Optional AI text explains failed audit constraints through the Lovable AI Gateway, model identifier `openai/gpt-6-astra`; any explanation quoting a decimal that does not match the supplied figures at 2 decimals is dropped. The AI does not compute an allocation.
-- Review records in the project: 76/100 (C) and A-/A (about 90/100), tool and dates "not checked"; the summary says the project cannot say whether either was a human or an AI review.
+- Review records in the project: two review grades with no reviewer on record, dropped at Bob's word (Q38) [S404](S404-note-q38-drop-unattributed-grades.md).
 - Changes: 1.0.0 (2026-11-14) added the summary, dark mode, AI audit explanations, scenario export and import, exact MCRS and Nucleolus, and 101 tests; 1.0.1 (same day) rewrote the summary from current source and a fresh run.
 - License: MIT, copyright 2026 Robert Dickinson. No new license is claimed for the paper.
 

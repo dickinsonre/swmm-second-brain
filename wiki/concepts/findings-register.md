@@ -1,10 +1,11 @@
 ---
 title: The SWMM findings register
 type: concept
-updated: 2026-11-18
-sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315]
+updated: 2026-12-01
+sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405]
 tags: [findings, verification, method]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405)"
 ---
 A numbered, dated record of what was checked and what came back, proposed in October 2026 because Bob's apps are safe on Netlify and GitHub while the findings exist only inside chat transcripts [S03](../sources/S03-findings-register-format.md).
 
@@ -34,6 +35,8 @@ A numbered, dated record of what was checked and what came back, proposed in Oct
 **A new candidate.** [Green-Ampt Newton test order](green-ampt-newton-test-order.md): a note of 14 November 2026 that asks for a register ID; status in the note "working", runs not rerun [S67](../sources/S67-note-green-ampt-newton-test-order.md).
 
 **More candidates from the apps.** Five numbered defects in EPA 5.2.4 found by translating it [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md); a possible `culvert.c` defect and 20 reading notes on OpenSWMM 6, all from source reading and JavaScript copies [S72](../sources/S72-li-swmm6-code-house-article.md). None has a register ID (Q47).
+
+**Added 1 December 2026 (S405).** At Bob's word, "q18 - give numbers" [S405](../sources/S405-note-q18-swmm1-listing-fault-ids.md), the fourteen faults found in the 1971 SWMM 1 listing take F-0015 to F-0028: see [SWMM 1 listing faults, F-0015 to F-0028](swmm1-listing-faults.md). The next free number is F-0029.
 
 **Linked pages.** [Preissmann slot and surcharge](preissmann-slot-and-surcharge.md) (F-0001), [Continuity is not validation](continuity-is-not-validation.md) (F-0003, F-0007), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md) (F-0005).
 

@@ -1,10 +1,11 @@
 ---
 title: Rules for Responsible Modeling (app)
 type: entity
-updated: 2026-11-14
-sources: [S62, S63]
+updated: 2026-12-01
+sources: [S62, S63, S404]
 tags: [apps, calibration, uncertainty, swmm5, wasm, lovable]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's interactive edition of the 2005 book by [William (Bill) James](william-james.md), built with Lovable and served at https://rulesforresponsiblemodeling.lovable.app [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md). Version 2026.1.2, 14 November 2026, MIT license [S62](../sources/S62-rules-for-responsible-modeling-app-md.md). Its subject is on [Calibration, validation and uncertainty](../concepts/calibration-validation-uncertainty.md).
 
@@ -32,7 +33,7 @@ Bob's interactive edition of the 2005 book by [William (Bill) James](william-jam
 **Checks** [S62](../sources/S62-rules-for-responsible-modeling-app-md.md)
 - `bun test tests`, 14 November 2026: 61 passed, 0 failed, 9 files, 5,064 expectation calls.
 - The tests use the project's own fixtures. Published benchmark tables verified: 0.
-- Review log: 83/100, 85/100 and 80/100 in early November 2026, reviewer not recorded (Q38).
+- Review log: three grades in early November 2026, reviewer not recorded; dropped at Bob's word (Q38) [S404](../sources/S404-note-q38-drop-unattributed-grades.md).
 - Human checks of this revision: 0.
 
 **What it says of itself.** "These are measured software checks, not field validation, native-solver equivalence or engineering approval" [S62](../sources/S62-rules-for-responsible-modeling-app-md.md). The 17 chapter mappings to the printed book have not been checked by a person, and the chat answers are not verified against the book's text [S62](../sources/S62-rules-for-responsible-modeling-app-md.md).

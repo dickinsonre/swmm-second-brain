@@ -1,10 +1,11 @@
 ---
 title: SWMM6 language translations (swmm6-*)
 type: entity
-updated: 2026-11-15
-sources: [S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S70, S71, S119]
+updated: 2026-12-01
+sources: [S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S70, S71, S119, S402]
 tags: [swmm6, translation, verification]
 reviewed: 11/16/2026
+changed_after_review: "2026-12-01 (S402 ingest): a sentence added after the Python shortfall, headed Added 1 December 2026 (S402)"
 ---
 Thirteen public repositories under SWMMBobSWMM6, each a translation of the OpenSWMM 6 1D engine (HydroCouple/openswmm.engine, branch `swmm6_rel`, commit 88329d6) into one language, held to the same `.out` and `.rpt` as the C++ engine [S23](../sources/S23-swmm6-csharp-readme.md). Each README says it is "not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6" [S23](../sources/S23-swmm6-csharp-readme.md). How a model passes is on [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 
@@ -28,7 +29,7 @@ Thirteen public repositories under SWMMBobSWMM6, each a translation of the OpenS
 | Ruby | 478 | 450 | 2.89 | system glibc (+ Fiddle) | [S35](../sources/S35-swmm6-ruby-readme.md) |
 | Rust | 480 | 452 | not given | not stated | [S29](../sources/S29-swmm6-rust-readme.md) |
 
-No port reports a model that ran to the end and differed. Every shortfall in the table is a run that did not finish within its limit, counted as "untested, not failed" [S28](../sources/S28-swmm6-python-readme.md) [S34](../sources/S34-swmm6-hy-readme.md) [S35](../sources/S35-swmm6-ruby-readme.md). Python stopped by choice after 413 models; its 67 slowest were not run on that build [S28](../sources/S28-swmm6-python-readme.md). The same four decks stopped Hy and Ruby at 1,800 s: `SCANLON.inp`, `72_H&H_Elements(2).inp`, `legacy_small.inp`, `refactored_small.inp` [S34](../sources/S34-swmm6-hy-readme.md) [S35](../sources/S35-swmm6-ruby-readme.md).
+No port reports a model that ran to the end and differed. Every shortfall in the table is a run that did not finish within its limit, counted as "untested, not failed" [S28](../sources/S28-swmm6-python-readme.md) [S34](../sources/S34-swmm6-hy-readme.md) [S35](../sources/S35-swmm6-ruby-readme.md). Python stopped by choice after 413 models; its 67 slowest were not run on that build [S28](../sources/S28-swmm6-python-readme.md). **Added 1 December 2026 (S402):** they will not be run; Bob: "some models ran too long not worh it" [S402](../sources/S402-note-q22-python-port-unrun-models.md) (Q22, settled by him). The same four decks stopped Hy and Ruby at 1,800 s: `SCANLON.inp`, `72_H&H_Elements(2).inp`, `legacy_small.inp`, `refactored_small.inp` [S34](../sources/S34-swmm6-hy-readme.md) [S35](../sources/S35-swmm6-ruby-readme.md).
 
 **As two apps count them.** [SWMM Engine What If (app)](swmm-engine-what-if.md) lists 12 translations, read on 11 November 2026, and names swmm6-ruby among the repositories then empty [S70](../sources/S70-swmm-engine-what-if-app-md.md); the swmm6-ruby README here is later (Q48). [SWMM Engines, Byte for Byte (app)](swmm-engines-byte-for-byte.md) stores six, as of 6 November [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md). Neither app re-ran the SWMM6 ports.
 

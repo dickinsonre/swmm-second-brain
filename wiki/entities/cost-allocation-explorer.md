@@ -1,10 +1,11 @@
 ---
 title: Cost Allocation Game Theory Explorer (app)
 type: entity
-updated: 2026-11-14
-sources: [S61, S64]
+updated: 2026-12-01
+sources: [S61, S64, S404]
 tags: [apps, cost-allocation, game-theory, lovable, verification]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's app version of the 1982 paper he wrote with [James P. (Jim) Heaney](james-heaney.md), built with Lovable and served at https://heaneywrr1982.lovable.app [S61](../sources/S61-cost-allocation-explorer-app-md.md) [S64](../sources/S64-li-heaney-1982-paper-cost-allocation-app.md). Version 1.0.1, 14 November 2026, MIT license [S61](../sources/S61-cost-allocation-explorer-app-md.md). The methods are on [Cost allocation by cooperative game theory](../concepts/cost-allocation-methods.md). It has no hydraulics in it: no rainfall, flow or depth file is read or written [S61](../sources/S61-cost-allocation-explorer-app-md.md).
 
@@ -26,7 +27,7 @@ The March column comes from a passage that reads as AI-drafted and was not check
 - Vitest, 14 November 2026: 101 of 101 tests in 11 files, 18.14 seconds.
 - 47 numeric comparisons against the 1982 paper (Three Towns, Table 1, the two-person and empty-core examples): largest absolute difference 0.00421052631579 $M, against the paper's rounded empty-core figures.
 - 8 of the tests cover interface crashes and mode switching; 1 is a placeholder.
-- Two review grades are on record, 76/100 (C) and A-/A (about 90/100). The summary cannot say who or what gave them (Q38).
+- Two review grades are on record; the summary cannot say who or what gave them, and they are dropped at Bob's word (Q38) [S404](../sources/S404-note-q38-drop-unattributed-grades.md).
 
 **The AI inside it.** Optional text explains a failed audit line. It is sent the computed figures only, and an explanation that quotes a number not among them is dropped. It computes no allocation [S61](../sources/S61-cost-allocation-explorer-app-md.md).
 

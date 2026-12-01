@@ -1,10 +1,11 @@
 ---
 title: Calibration, validation and uncertainty
 type: concept
-updated: 2026-11-18
-sources: [S62, S63, S157, S238, S239, S249, S272, S286, S289]
+updated: 2026-12-01
+sources: [S62, S63, S157, S238, S239, S249, S272, S286, S289, S406]
 tags: [calibration, uncertainty, method, verification]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (S406 ingest): a sentence added to Where this meets the rest of the wiki, headed Added 1 December 2026 (S406)"
 ---
 What it takes to trust a model's number, as [William (Bill) James](../entities/william-james.md) set it out in Rules for Responsible Modeling (2005) and as Bob's [Rules for Responsible Modeling (app)](../entities/rules-for-responsible-modeling-app.md) puts it into practice [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md).
 
@@ -42,7 +43,7 @@ The summary calls these "illustrative rules, not independently sourced standards
 
 **The app applies the rule to itself.** Its summary says its 61 passing tests are "measured software checks, not field validation", counts 0 field datasets and 0 published benchmark tables verified, and marks what no person has checked [S62](../sources/S62-rules-for-responsible-modeling-app-md.md).
 
-**Where this meets the rest of the wiki.** [Continuity is not validation](continuity-is-not-validation.md) is the same point for mass balance. [Subcatchment width](subcatchment-width.md) is a fitting knob Bob objects to. Bob's statement that "the model is never the problem" [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md) sits beside engine defects recorded in [The SWMM findings register](findings-register.md) (Q40 in [Open questions](../open-questions.md)).
+**Where this meets the rest of the wiki.** [Continuity is not validation](continuity-is-not-validation.md) is the same point for mass balance. [Subcatchment width](subcatchment-width.md) is a fitting knob Bob objects to. Bob's statement that "the model is never the problem" [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md) sits beside engine defects recorded in [The SWMM findings register](findings-register.md) (Q40 in [Open questions](../open-questions.md)). **Added 1 December 2026 (S406):** asked whether the sentence still stands as written, Bob answered "q40 is okay" [S406](../sources/S406-note-q40-model-never-the-problem.md); both stay as their sources have them.
 
 **Not in the sources yet.** The book's own rules and wording, and any calibration of a real catchment.
 

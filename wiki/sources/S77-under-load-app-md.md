@@ -9,10 +9,11 @@ ingested: 2026-11-15
 tags: [apps, swmm5, dynamic-wave, sensitivity, verification, wasm, ai-agents]
 drafted_by: Claude (Anthropic), at Bob's direction
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so"
 ---
 **What it is.** The technical summary that ships with Under Load, version 1.4.0: eight instruments around EPA SWMM 5.2.4 in the browser, the main one a sweep that finds how far a model's design storm is from its next regime change. Raw file: [raw/apps/under-load.md](../../raw/apps/under-load.md). Bob uploaded it on 14 November 2026.
 
-**How it was written.** By Claude (Anthropic), October and November 2026, under Bob's direction. Bob supplied the eight office-hours topics and his answers. Versions 1.1.0 to 1.3.0 repair findings of three outside reviews (70, 83 and 84 of 100; the reviewer is not named). Version 1.4.0 repairs what Claude's own review found: 16 of 26 probes failed on 1.3.0.
+**How it was written.** By Claude (Anthropic), October and November 2026, under Bob's direction. Bob supplied the eight office-hours topics and his answers. Versions 1.1.0 to 1.3.0 repair findings of three outside reviews (the reviewer is not named; their grades are review grades with no reviewer on record, dropped at Bob's word (Q38) [S404](S404-note-q38-drop-unattributed-grades.md)). Version 1.4.0 repairs what Claude's own review found: 16 of 26 probes failed on 1.3.0.
 
 **Claims worth keeping**
 - Load knob: a multiplier on every rain gage series and every FLOW row of [INFLOWS]. Dry-weather flow is not scaled.

@@ -1,10 +1,11 @@
 ---
 title: World Rainfall Pattern Painter (app)
 type: entity
-updated: 2026-11-14
-sources: [S65, S66]
+updated: 2026-12-01
+sources: [S65, S66, S404]
 tags: [apps, rainfall, design-storms, lovable, verification]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's design-storm generator, built with Lovable and served at https://rain-canvas-studio.lovable.app, with a public API [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). Version 3.2.0 of 2 November 2026; summary rewritten 14 November 2026; MIT license [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). Its site name and `file:` identifier are `rain-canvas-studio` [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). The method is on [Design storms and temporal patterns](../concepts/design-storm-patterns.md).
 
@@ -36,7 +37,7 @@ Bob's design-storm generator, built with Lovable and served at https://rain-canv
 - 14 November 2026: 1,496 Vitest tests in 18 files and 6 live API tests in 1 file, all passed.
 - Every one of the 339 patterns returns its depth: largest difference 1.776e-15 in in the calculator and 0.0002 in (0.005 %) through the API's 4-decimal rounding.
 - Published ordinate comparisons, as the summary lists them: NRCS WinTR-55 whole-hour values for SCS Types IA and II, and DWD KOSTRA examples for the Euler Type II arrangement. The uniform block is checked against its definition.
-- A method fidelity review on 2 November 2026 graded it B-; reviewer and tool not recorded (Q38).
+- A method fidelity review on 2 November 2026; reviewer and tool not recorded, so its grade is dropped at Bob's word (Q38) [S404](../sources/S404-note-q38-drop-unattributed-grades.md).
 
 **What the summary will not claim** [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md)
 - That any person has checked the 339 source notes against the original documents.

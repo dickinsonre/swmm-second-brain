@@ -9,6 +9,7 @@ ingested: 2026-11-14
 tags: [apps, calibration, uncertainty, swmm5, wasm, verification, lovable]
 drafted_by: Lovable (an AI app builder)
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so"
 ---
 **What it is.** The technical summary that ships with Rules for Responsible Modeling, version 2026.1.2, a Lovable app at https://rulesforresponsiblemodeling.lovable.app. The app holds chapter lessons, micro-apps, a browser SWMM Playground, a browser-local Model Library and a fictional worked case. Raw file: [raw/apps/Rules for Responsible Modeling lessons and browser drainage experiments.md](../../raw/apps/Rules%20for%20Responsible%20Modeling%20lessons%20and%20browser%20drainage%20experiments.md).
 
@@ -28,7 +29,7 @@ reviewed: 2026-11-15
 - Ensemble sampling is seeded (mulberry32): Manning n from 0.011 to 0.025, rainfall factor 0.7 to 1.5, imperviousness 45 to 75 %. Run sizes 20, 40, 100, 200. Convergence compares the first half of the runs with all of them at the 0.5 and 0.95 quantiles and needs both changes under 5 %.
 - Climate example factors 1.0, 1.1, 1.2, 1.3; the Playground's baseline and double-rain factors 1.0 and 2.0 are "illustrative, not climate projections".
 - A chat function, "Ask James", is configured with `google/gemini-3-flash-preview`; it answers from app-written summaries, not verified book text.
-- Review log: grades 83/100 (2026-11-02), 85/100 and 80/100 (2026-11-01); reviewer and whether these were AI reviews: not checked.
+- Review log: three review grades with no reviewer on record, dropped at Bob's word (Q38) [S404](S404-note-q38-drop-unattributed-grades.md).
 - Credits as the summary gives them: William James, 2005, Rules for Responsible Modeling, 4th Edition; EPA SWMM. For Manning, Horton, Nash-Sutcliffe and mulberry32 the author and year are "not checked", and the summary says not to attach them from memory.
 - License: MIT, Robert Dickinson, 2026. The engine's license file is not kept beside the binary.
 - Changes: 2026.1 (2026-11-02), 2026.1.1 and 2026.1.2 (both 2026-11-14).

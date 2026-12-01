@@ -8,3 +8,5 @@ waiting_on: bob
 links: [wiki/open-questions.md, tasks/README.md]
 ---
 Done when each open question that names Bob has a list. Say "Q45 critical" or "Q22 nice" and the agent writes a task file carrying that question, so the board files it under that list instead of Not sorted.
+
+2026-12-01: Claude sent the ten oldest stale questions. Bob answered rather than sorted: Q18, Q20, Q22, Q38 and Q40 settled (S401 to S406); Q06 settled for 1974, 1977 and 1978, with 1980 still open; Q26 and Q28 to be rerun (tasks T0008 and T0009, S407). "q36 is okay for now" is held: Q36 was not in the ten, and Bob was asked whether he meant Q34 or Q26. Q34 and Q49 not yet answered.

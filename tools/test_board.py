@@ -17,7 +17,8 @@ def test_lists_add_up():
 def test_every_unticked_question_is_on_the_board_once():
     text = read(os.path.join(ROOT, 'wiki', 'open-questions.md'))
     open_q = set(re.findall(r'^- \[ \] (Q\d+) ', text, re.M))
-    carried = {i['question'] for i in I if i['kind'] == 'task' and i.get('question')}
+    # A done task may carry a question its work settled; only open tasks must carry open questions.
+    carried = {i['question'] for i in I if i['kind'] == 'task' and i.get('question') and i['list'] != 'done'}
     shown = {i['id'] for i in I if i['kind'] == 'question'}
     assert shown == open_q - carried
     assert carried <= open_q

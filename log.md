@@ -1136,3 +1136,21 @@ Bob read S396 (five findings in Caleb Buahin's OpenSWMM workbench). `reviewed:` 
 ## [2026-12-01] review | Remaining pages marked read
 
 Bob asked that the rest be marked read. The 6 source pages still at `reviewed: no` (S392, S393, S395, S397, S399, S400) are set to 12/1/2026, and the 6 pages carrying `changed_after_review:` from the S400 ingest and the Continuity is not validation split have that line removed and `reviewed:` set to 12/1/2026. Only front matter changed. No page now says `reviewed: no` or carries `changed_after_review:`.
+
+## [2026-12-01] lint | Split Dynamic wave routing, SWMM version history and Robert (Bob) Dickinson
+
+At Bob's word ("yes"), the three pages left on Q59 (1,447, 1,276 and 1,429 words) became twelve, each under 600 words. Dynamic wave routing (474): stability devices, defaults and planned fixes (461); 5.2.4 measured (351); other schemes inside the engine (257). SWMM version history (536): EPA's documents and manuals (510); where the sources disagree (147); apps that hold or run the versions (193). Robert (Bob) Dickinson (554): career notes (486); positions and disagreements (250); his record, counted (238).
+
+Text moved word for word, checked by script against each page as it was: no number or link lost, the tables intact. Changed, and named in each page's changed_after_review: one new opening line per page; dropped joining phrases ("Two more sources on the solver", "Two apps test the iteration", "Two pages from the 18 November uploads test..."); "Both summaries Claude wrote from the pages (Q108)" became one sentence on each of the two pages its paragraph went to; three "above" references now name the main page. Bob had reviewed all three on 12/1/2026; every page keeps that date. Q59 ticked; task T0003 done.
+
+## [2026-12-01] ingest | S401 to S407: Bob's answers to eight open questions
+
+Claude sent Bob the ten oldest stale questions; he answered eight in chat within five minutes. Each answer is a Template A note in raw/notes, his words under Original Text, typed in by Claude: Q20 (S401), Q22 (S402), Q06 (S403, two messages), Q38 (S404), Q18 (S405), Q40 (S406), Q26 and Q28 (S407, two messages).
+
+Settled and ticked: Q18 (the fourteen SWMM 1 listing faults are F-0015 to F-0028, new page), Q20 (the lines forward from SWMM 5 use test models back to SWMM 3 or EXTRAN 3; contradicts S22, Bob's word is later), Q22 (the 67 are not to be run), Q38 (the grades are no longer quoted: Cost Allocation Explorer, Rules for Responsible Modeling, World Rainfall Pattern Painter, Under Load and their source pages), Q40 ("q40 is okay"). Q06: 1974 a class, 1977 punch cards, 1978 a paid graduate student managing SWMM 2.5; "since 1980" still open. Q26 and Q28: runs to do, carried by tasks T0008 and T0009, waiting on the agent.
+
+Pages changed, each with changed_after_review where Bob had reviewed it: SWMM version history, OpenSWMM 6 and HydroCouple, SWMM6 language translations, Robert (Bob) Dickinson and its positions page, Calibration, validation and uncertainty, the findings register, the four Q38 app pages and S61, S62, S65 and S77, open questions.
+
+Held: "q36 is okay for now". Q36 was not among the ten, so Bob was asked whether he meant Q34 or Q26 before it is filed. Noted for Bob: two more review grades with no reviewer on record, outside Q38's list (One Model Three Engines, S202; SWMMCRAFT, S231), are untouched.
+
+One tool change: tools/test_board.py now checks only open tasks for carrying an unticked question, because done task T0003 carries Q59, which its work settled. 7 checks pass. Board after: 150 open, 66 waiting on Bob (26 of them pages to read after these changes), 33 stale.

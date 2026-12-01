@@ -1,10 +1,11 @@
 ---
 title: Under Load (app)
 type: entity
-updated: 2026-11-15
-sources: [S77]
+updated: 2026-12-01
+sources: [S77, S404]
 tags: [apps, swmm5, dynamic-wave, sensitivity, ai-agents, verification]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's app that wraps EPA SWMM 5.2.4, running in the browser, in eight instruments, one per topic of an office-hours conversation. Version 1.4.0, 11 November 2026 [S77](../sources/S77-under-load-app-md.md).
 
@@ -34,7 +35,7 @@ On its Narrows preset the next edge is +1.88 % (a conduit runs full) and the nex
 
 **Checks.** The omega patch has no effect at its default: byte-identical `.out` on 72 of 72 EPA regression models that run. The browser build against a native gcc build is on [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md). 43 headless-browser probes pass [S77](../sources/S77-under-load-app-md.md).
 
-**History.** 1.0.0 on 29 October 2026, then three outside reviews graded 70, 83 and 84 of 100, each answered by a version, and a self-review for 1.4.0 in which 16 of 26 probes failed on 1.3.0 [S77](../sources/S77-under-load-app-md.md).
+**History.** 1.0.0 on 29 October 2026, then three outside reviews, each answered by a version (their grades, reviewer not named, are dropped at Bob's word, Q38 [S404](../sources/S404-note-q38-drop-unattributed-grades.md)), and a self-review for 1.4.0 in which 16 of 26 probes failed on 1.3.0 [S77](../sources/S77-under-load-app-md.md).
 
 **What it does not show.** The three presets are invented and sit near capacity by design. A flooding episode narrower than the gap between samples is invisible. No person has reviewed the networks or the text line by line [S77](../sources/S77-under-load-app-md.md).
 
