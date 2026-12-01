@@ -35,6 +35,8 @@ wiki/
   start-here.md     for a new reader: how to read a claim, four first tasks, where the working materials are
   overview.md       the current synthesis, by Bob's six publishing themes
   open-questions.md contradictions, doubtful numbers and gaps, as a checklist
+tasks/         one markdown file per task, T####-slug.md (copy tasks/_TEMPLATE.md); see Tasks and the board
+board.json     what the Brain Board shows; written by tools/board.py, never by hand
 index.md       catalog of every wiki page, one line each. Read this first.
 log.md         append-only record of every ingest, query and lint
 tools/         manifest.py, lint.py, search.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
@@ -108,7 +110,7 @@ Bob says "ingest" with a file, a folder, or "the next batch".
 5. Where the new source contradicts a page, apply page rule 3.
 6. Update `wiki/overview.md` if the synthesis moved.
 7. Update `index.md`. Append to `log.md`.
-8. Run `python3 tools/manifest.py`, `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app.
+8. Run `python3 tools/manifest.py`, `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app. Last, run `python3 tools/board.py` so the Brain Board shows the new state.
 9. Tell Bob in a few lines: what was ingested, pages created and changed, and any contradiction found.
 
 ### Query
@@ -128,6 +130,17 @@ Bob says "lint", or after every third ingest.
 3. Check arithmetic in the sources where it can be checked (dates, ratios, sums) and record what does not add up.
 4. Write every finding into `wiki/open-questions.md` as `- [ ]` items. Tick an item only when a source or Bob settles it, and say which.
 5. Append to `log.md`.
+
+## Tasks and the board
+
+The Brain Board (`tools/board.py`, page `build/brain-board.html`) shows what is open and whose move it is. It reads four places: `tasks/`, the unticked lines of `wiki/open-questions.md`, pages with `changed_after_review`, and `queued` rows of `raw/MANIFEST.csv`. Only work that lives nowhere else gets a task file. This repository is public, and so are the tasks (Bob, 1 December 2026).
+
+1. **Add a task** when Bob says "add a task", "todo" or "remind me to" about work in or around this repository: copy `tasks/_TEMPLATE.md` to the next free `T####-slug.md`. `title` starts with a verb. `list` is `critical`, `should`, `nice` or `unsorted` (Bob's word, or `unsorted` if he gave none). `waiting_on` is `bob`, `agent` or `none`.
+2. **Sort a question** when Bob says "Q45 critical": write a task with `question: Q45`, the list he named, and the question's first sentence as its title. The question then leaves Not sorted. Do not edit the question.
+3. **When the agent is blocked** on Bob, it adds a line to `wiki/open-questions.md` that says "Bob to ..." (the board counts that wording as waiting on him), or sets `waiting_on: bob` on the task. It does not guess past the block.
+4. **Every change to a task** sets `updated:` to today and adds a dated note at the bottom of the file. "Mark T0003 done" sets `list: done` and `done:`. Task files are never deleted; done tasks are the archive.
+5. **After any operation** (ingest, query, lint, review, task change) run `python3 tools/board.py` and commit `board.json` with the change. Rebuild the page with `python3 tools/board.py --html` and `node tools/board_docx.js` when the page or its essay changes. `python3 tools/test_board.py` must pass.
+6. The board never writes. A tick on the page copies a sentence for the agent; the agent makes the change here.
 
 ## Formats
 

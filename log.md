@@ -1045,3 +1045,7 @@ Bob read the 1 December rewrite of the Added 18 November 2026 paragraph (five bu
 ## [2026-12-01] review | Run duration floor reread
 
 Bob read the 17 November addition to Run duration floored to whole seconds (third sighting, the two-pipe benchmark, S204). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] build | Brain Board and tasks/
+
+Bob asked for a task board like one shown at the second brain working group, kept public here. Added `tasks/` (template, README, six seed tasks written by Claude: T0001 to T0006), `tools/board.py` (writes `board.json` from tasks, open questions, changed_after_review pages and queued manifest rows), the page `tools/board_template.html` with `tools/board_figs.js`, the Doc essay `tools/board_doc.json` and its .docx build `tools/board_docx.js`, `tools/test_board.py` (7 checks) and `tools/board_complexity.js` (index 40.8, HydroCouple = 100). New section "Tasks and the board" in CLAUDE.md; ingest step 8 now ends with `python3 tools/board.py`. First run: 177 open items, 96 waiting on Bob, 76 stale. Added `raw/apps/brain-board-v1.0.0.md`, queued.

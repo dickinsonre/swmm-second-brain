@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Brain Board</title>
+<link rel="alternate" type="text/markdown" href="brain-board.md">
+<style>
+:root{
+  color-scheme: dark;
+  --bg:#0b1220; --card:#131c2e; --field:#1a2438; --line:#2a3752; --line-soft:#212c42;
+  --ink:#e2e8f0; --ink-strong:#f8fafc; --ink-dim:#94a3b8; --ink-faint:#7c8aa3; --head:#dbe7f7;
+  --row-hover:#1a2438; --shadow:rgba(0,0,0,.45);
+  --headerbg:#0d1830; --onheader:#eaf2ff; --headersub:#93a8c8; --btn-dark:#2f4f7a;
+  --accent:#60a5fa; --accent-ink:#0b1220; --link:#8cc2ff;
+  --panel:#152238; --panel-line:#2b3d5c; --panel-ink:#c3d7f3;
+  --hi-bg:#2a1c0f; --hi-line:#7c4a1d; --hi-ink:#fdba74;
+  --warn-bg:#2a1416; --warn-line:#7f2b32; --warn-ink:#fca5a5;
+  --ok-bg:#0f2318; --ok-line:#245c39; --ok-ink:#86efac;
+  --pill-rate-bg:#16283f; --pill-rate-ink:#93c5fd;
+  --group:#f59e0b; --group-ink:#1a1204;
+  --code-bg:#070d18; --code-ink:#dbe4f0;
+  --font-ui:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme: light;
+  --bg:#f9fafb; --card:#ffffff; --field:#ffffff; --line:#e5e7eb; --line-soft:#f1f3f5;
+  --ink:#1f2937; --ink-strong:#111827; --ink-dim:#4b5563; --ink-faint:#6b7280; --head:#1e3a5f;
+  --row-hover:#f3f6fa; --shadow:rgba(0,0,0,.06);
+  --headerbg:#1e3a5f; --onheader:#ffffff; --headersub:#c7d7ea; --btn-dark:#2b5580;
+  --accent:#2563eb; --accent-ink:#ffffff; --link:#1d4ed8;
+  --panel:#eff6ff; --panel-line:#dbeafe; --panel-ink:#1e3a5f;
+  --hi-bg:#fff7ed; --hi-line:#fed7aa; --hi-ink:#c2410c;
+  --warn-bg:#fef2f2; --warn-line:#fecaca; --warn-ink:#991b1b;
+  --ok-bg:#f0fdf4; --ok-line:#bbf7d0; --ok-ink:#166534;
+  --pill-rate-bg:#dbeafe; --pill-rate-ink:#1e40af;
+  --group:#d97706; --group-ink:#ffffff;
+  --code-bg:#0f172a; --code-ink:#e2e8f0;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:15px/1.5 var(--font-ui)}
+a{color:var(--link)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:20;background:var(--headerbg);color:var(--onheader);box-shadow:0 1px 0 var(--line)}
+.row1{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:10px 0 4px}
+.brand b{display:block;font-size:18px}
+.brand span{font-size:12.5px;color:var(--headersub)}
+.spacer{flex:1}
+.hbtn{background:transparent;border:1px solid var(--btn-dark);color:var(--onheader);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12.5px}
+.hbtn:hover{background:var(--btn-dark)}
+.seg{display:inline-flex;border:1px solid var(--btn-dark);border-radius:8px;overflow:hidden}
+.seg button{background:transparent;border:0;color:var(--headersub);padding:5px 10px;cursor:pointer;font-size:12.5px}
+.seg button.on{background:var(--btn-dark);color:var(--onheader)}
+nav.views{display:flex;gap:2px}
+nav.views a{color:var(--headersub);text-decoration:none;padding:8px 12px 9px;font-weight:600;font-size:13.5px;border-bottom:2px solid transparent}
+nav.views a.on{color:var(--onheader);border-bottom-color:var(--accent)}
+main{padding:18px 0 80px}
+.lists{display:flex;gap:4px 18px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:14px}
+.lists button{background:none;border:0;border-bottom:3px solid transparent;padding:8px 2px 9px;cursor:pointer;font-weight:700;font-size:16px;color:var(--ink-dim)}
+.lists button.on{color:var(--ink-strong);border-bottom-color:var(--hi-ink)}
+.lists .n{display:inline-block;margin-left:6px;background:var(--field);border:1px solid var(--line);border-radius:999px;padding:0 8px;font:600 12.5px var(--font-mono);color:var(--ink)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.filters select,.filters input{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.filters input{flex:1;min-width:180px}
+.toggle{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.toggle.on{background:var(--hi-bg);border-color:var(--hi-line);color:var(--hi-ink);font-weight:600}
+.group{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--group);border-radius:12px;margin-bottom:16px;box-shadow:0 1px 2px var(--shadow)}
+.ghead{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line-soft)}
+.gicon{width:32px;height:32px;border-radius:8px;background:var(--group);color:var(--group-ink);display:grid;place-items:center;font-weight:800}
+.ghead h2{margin:0;font-size:18px;color:var(--ink-strong)}
+.gcount{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:0 9px;font:700 13px var(--font-mono)}
+.waits{padding:10px 16px 4px}
+.waits h3{margin:0 0 8px;font-size:14px;color:var(--ink-strong)}
+.pill{display:flex;align-items:baseline;gap:8px;border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin:0 0 7px;cursor:pointer;background:var(--field);max-width:100%}
+.pill .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.pill:hover{border-color:var(--accent)}
+.age{font:500 12px var(--font-mono);color:var(--ink-faint);white-space:nowrap}
+.age.stale{color:var(--warn-ink);font-weight:700}
+.more{background:none;border:0;color:var(--link);cursor:pointer;padding:2px 0 8px;font-size:13px}
+.row{display:flex;gap:10px;padding:12px 16px;border-top:1px solid var(--line-soft)}
+.row:hover{background:var(--row-hover)}
+.chk{width:22px;height:22px;flex:none;border:2px solid var(--ink-dim);border-radius:6px;background:transparent;cursor:pointer;margin-top:1px;display:grid;place-items:center;font-size:14px;color:var(--ok-ink)}
+.chk.on{border-color:var(--ok-ink);background:var(--ok-bg)}
+.rank{font:700 13px var(--font-mono);color:var(--ink-faint);width:28px;flex:none;padding-top:2px}
+.rbody{min-width:0;flex:1}
+.rtitle{cursor:pointer;font-weight:600;color:var(--ink-strong)}
+.rmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+.tag{font:600 11.5px var(--font-mono);border-radius:6px;padding:1px 7px;background:var(--pill-rate-bg);color:var(--pill-rate-ink)}
+.tag.bob{background:var(--hi-bg);color:var(--hi-ink)}
+.tag.local{background:var(--ok-bg);color:var(--ok-ink)}
+.open{font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:3px 9px;text-decoration:none;color:var(--ink);background:var(--field)}
+.open:hover{border-color:var(--accent)}
+.move{font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:3px 6px;background:var(--field)}
+.detail{margin-top:8px;color:var(--ink-dim);font-size:14px;white-space:pre-wrap}
+.empty{color:var(--ink-dim);padding:30px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel);color:var(--panel-ink);border:1px solid var(--panel-line);border-radius:10px;padding:10px 16px;box-shadow:0 4px 18px var(--shadow);max-width:92vw;display:none;z-index:50}
+.page{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px clamp(16px,4vw,44px)}
+.page h1{color:var(--head);margin:0 0 6px;font-size:clamp(22px,2.6vw,30px)}
+.page h2{color:var(--head);margin:34px 0 4px;font-size:21px}
+.page h3{color:var(--head);margin:22px 0 6px;font-size:16px}
+.page .s{font-style:italic;color:var(--ink-dim);margin:0 0 10px}
+.page p,.page li{font-family:var(--font-read);font-size:16.5px;line-height:1.6}
+.byline{color:var(--ink-faint);font-size:13px}
+.panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:10px;padding:14px 18px;margin:16px 0}
+.panel h3{margin-top:6px}
+figure{margin:18px 0;background:var(--field);border:1px solid var(--line);border-radius:10px;padding:10px}
+figcaption{font-size:13.5px;color:var(--ink-dim);margin-top:6px}
+.toc{columns:2 240px;font-size:14px;margin:10px 0}
+.toc a{display:block;padding:2px 0}
+table.kv{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+table.kv td,table.kv th{border:1px solid var(--line);padding:6px 9px;text-align:left}
+table.kv th{background:var(--field)}
+code{font-family:var(--font-mono);font-size:.9em;background:var(--field);border:1px solid var(--line-soft);border-radius:4px;padding:0 4px}
+pre{background:var(--code-bg);color:var(--code-ink);padding:12px;border-radius:8px;overflow:auto;font-size:13px}
+@media (max-width:640px){.lists button{font-size:14px}.pill .t{white-space:normal}.pill{border-radius:12px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="row1">
+    <div class="brand"><b>Brain Board</b><span id="sub">swmm-second-brain</span></div>
+    <div class="spacer"></div>
+    <button class="hbtn" id="refresh" title="Read the newest board.json from GitHub">Refresh from GitHub</button>
+    <div class="seg" id="theme-toggle" role="group" aria-label="Colour theme"><button data-t="dark" class="on">Dark</button><button data-t="light">Light</button><button data-t="auto">Auto</button></div>
+  </div>
+  <nav class="views"><a href="#board" data-v="board" class="on">Board</a><a href="#about" data-v="about">About</a><a href="#doc" data-v="doc">Doc</a></nav>
+</div></header>
+<main class="wrap" id="main"></main>
+<div class="toast" id="toast"></div>
+<script type="application/json" id="board-data">/*__DATA__*/</script>
+<script type="application/json" id="doc-data">/*__DOC__*/</script>
+<script type="application/json" id="complexity-data">/*__COMPLEXITY__*/</script>
+<script type="text/markdown" id="app-md">/*__APPMD__*/</script>
+<script>/*__FIGS__*/</script>
+<script>
+const VERSION='1.0.0';
+const LIVE='https://raw.githubusercontent.com/dickinsonre/swmm-second-brain/main/board.json';
+const BLOB='https://github.com/dickinsonre/swmm-second-brain/blob/main/';
+let DATA=JSON.parse(document.getElementById('board-data').textContent);
+const DOC=JSON.parse(document.getElementById('doc-data').textContent);
+const CX=JSON.parse(document.getElementById('complexity-data').textContent);
+const LISTNAMES={ranked:'Ranked',critical:'Critical path',should:'Should do',nice:'Nice to have',unsorted:'Not sorted',done:'Done archive'};
+const S={view:'board',list:'critical',area:'',waiting:false,q:'',open:{},more:{}};
+const store={get(k,d){try{const v=localStorage.getItem('brainboard_'+k);return v===null?d:JSON.parse(v);}catch(e){return d;}},
+  set(k,v){try{localStorage.setItem('brainboard_'+k,JSON.stringify(v));}catch(e){}}};
+let LOCALDONE=store.get('done',{});
+
+/* theme */
+const CHART_THEME={
+  light:{face:'#ffffff',ink:'#1f2937',dim:'#4b5563',faint:'#6b7280',line:'#d1d5db',field:'#f9fafb',panel:'#eff6ff',accent:'#2563eb',
+    hi:'#c2410c',hibg:'#fff7ed',warn:'#991b1b',warnbg:'#fef2f2',ok:'#166534',okbg:'#f0fdf4'},
+  dark:{face:'#0f1a2c',ink:'#e2e8f0',dim:'#a3b1c6',faint:'#7c8aa3',line:'#2a3752',field:'#16223a',panel:'#152238',accent:'#60a5fa',
+    hi:'#fdba74',hibg:'#2a1c0f',warn:'#fca5a5',warnbg:'#2a1416',ok:'#86efac',okbg:'#0f2318'}};
+let THEME='dark',THEME_PREF='dark';
+function prefersDark(){try{return matchMedia('(prefers-color-scheme: dark)').matches;}catch(e){return true;}}
+function TH(){return Object.assign({font:'Inter, system-ui, sans-serif',mono:'JetBrains Mono, ui-monospace, monospace'},CHART_THEME[THEME]);}
+function applyTheme(p){THEME_PREF=(p==='light'||p==='auto')?p:'dark';THEME=THEME_PREF==='auto'?(prefersDark()?'dark':'light'):THEME_PREF;
+  document.documentElement.setAttribute('data-theme',THEME);
+  document.querySelectorAll('#theme-toggle button').forEach(b=>b.classList.toggle('on',b.dataset.t===THEME_PREF));store.set('theme',THEME_PREF);}
+document.querySelectorAll('#theme-toggle button').forEach(b=>b.onclick=()=>{applyTheme(b.dataset.t);render();});
+try{const mq=matchMedia('(prefers-color-scheme: dark)');mq.addEventListener('change',()=>{if(THEME_PREF==='auto'){applyTheme('auto');render();}});}catch(e){}
+applyTheme(store.get('theme','dark'));
+
+/* helpers */
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const md=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>');
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',4200);}
+function copy(text,msg){const done=()=>toast(msg+'  Copied: "'+text+'"');
+  try{navigator.clipboard.writeText(text).then(done,()=>toast('Say to Claude Code: "'+text+'"'));}catch(e){toast('Say to Claude Code: "'+text+'"');}}
+function todayISO(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function daysBetween(a,b){return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/864e5);}
+/* idle and stale are recomputed against today, so an old board.json still ages honestly */
+function prep(D){const t=todayISO();D.items.forEach(i=>{const d=i.updated||i.added;i.idleNow=d?daysBetween(d,t):null;
+  i.staleNow=i.list!=='done'&&i.waiting_on==='bob'&&i.idleNow!==null&&i.idleNow>D.stale_days;
+  i.scoreNow=i.list==='done'?0:D.weights[i.list]+(i.waiting_on==='bob'?40:0)+Math.min(i.idleNow||0,60);});return D;}
+prep(DATA);
+function effList(i){return LOCALDONE[i.id]?'done':i.list;}
+function ageLabel(i){if(i.idleNow===null)return'';return i.staleNow?`stale · idle ${i.idleNow} days`:(i.list==='done'?`done ${esc(i.done||'')}`:`${i.idleNow} day${i.idleNow===1?'':'s'} old`);}
+function linkHref(l){return /^https?:/.test(l)?l:BLOB+l;}
+function linkName(l){return 'Open '+l.split('/').pop();}
+function instr(i,kind,arg){const id=i.id;
+  if(kind==='done'){if(i.kind==='question')return `Tick ${id} in wiki/open-questions.md, settled by Bob`;
+    if(i.kind==='review')return `I have read ${i.links[0]}: remove its changed_after_review line`;
+    if(i.kind==='ingest')return `Ingest the next batch of queued ${id.slice(2)} sources`;return `Mark ${id} done in the Brain Board`;}
+  if(i.kind==='question')return `${id} ${arg}`;return `Move ${id} to ${LISTNAMES[arg]}`;}
+
+function filtered(list){const q=S.q.toLowerCase();return DATA.items.filter(i=>{
+  const L=effList(i);if(list==='ranked'?L==='done':L!==list)return false;
+  if(S.area&&i.area!==S.area)return false;if(S.waiting&&i.waiting_on!=='bob')return false;
+  if(q&&!(i.title+' '+i.body+' '+i.area).toLowerCase().includes(q))return false;return true;});}
+
+function rowHTML(i,rank){const on=!!LOCALDONE[i.id]||i.list==='done';
+  const opts=['critical','should','nice','unsorted'].filter(l=>l!==i.list).map(l=>`<option value="${l}">${LISTNAMES[l]}</option>`).join('');
+  return `<div class="row">${rank?`<span class="rank">${rank}</span>`:''}<button class="chk ${on?'on':''}" data-done="${esc(i.id)}" aria-label="Mark done" ${i.list==='done'?'disabled':''}>${on?'✓':''}</button>
+  <div class="rbody"><div class="rtitle" data-open="${esc(i.id)}">${md(i.title)} <span class="age ${i.staleNow?'stale':''}">${ageLabel(i)}</span></div>
+  <div class="rmeta"><span class="tag ${i.waiting_on==='bob'?'bob':''}">${i.waiting_on==='bob'?'waits on you':i.waiting_on==='agent'?'waits on the agent':'nobody'}</span>
+  <span class="tag">${esc(i.kind)}</span>${S.list==='ranked'?`<span class="tag">${LISTNAMES[i.list]}</span><span class="tag">${esc(i.area)}</span>`:''}
+  ${LOCALDONE[i.id]?'<span class="tag local">ticked here, not yet in the repo</span>':''}
+  ${i.links.slice(0,4).map(l=>`<a class="open" href="${esc(linkHref(l))}" target="_blank" rel="noopener">↗ ${esc(linkName(l))}</a>`).join('')}
+  ${i.list!=='done'?`<select class="move" data-move="${esc(i.id)}" aria-label="Move to list"><option value="">Move to…</option>${opts}</select>`:''}</div>
+  ${S.open[i.id]?`<div class="detail">${md(i.body||'No notes.')}</div>`:''}</div></div>`;}
+
+function groupHTML(area,items){const waits=items.filter(i=>i.waiting_on==='bob'&&(i.kind==='question'||i.kind==='review'));
+  const rows=items.filter(i=>!waits.includes(i)).sort((a,b)=>b.scoreNow-a.scoreNow);
+  waits.sort((a,b)=>(b.idleNow||0)-(a.idleNow||0));const lim=S.more[area]?waits.length:6;
+  const ini=area.replace(/^Open questions: /,'').split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  return `<section class="group"><div class="ghead"><div class="gicon">${esc(ini)}</div><h2>${esc(area)}</h2><span class="gcount">${items.length}</span></div>
+  ${waits.length?`<div class="waits"><h3>${waits.length} ${waits.length===1?'item waits':'items wait'} on you</h3>
+   ${waits.slice(0,lim).map(i=>`<div class="pill" data-open="${esc(i.id)}"><span class="t">• ${md(i.title)}</span><span class="age ${i.staleNow?'stale':''}">${ageLabel(i)}</span></div>
+   ${S.open[i.id]?`<div style="margin:-2px 0 10px 14px">${rowHTML(i)}</div>`:''}`).join('')}
+   ${waits.length>lim?`<button class="more" data-more="${esc(area)}">Show all ${waits.length}</button>`:''}</div>`:''}
+  ${rows.map(i=>rowHTML(i)).join('')}</section>`;}
+
+function boardHTML(){const lists=['ranked','critical','should','nice','unsorted','done'];
+  const cnt=l=>DATA.items.filter(i=>{const L=effList(i);return l==='ranked'?L!=='done':L===l;}).length;
+  const areas=[...new Set(DATA.items.map(i=>i.area))];
+  let h=`<div class="lists" role="tablist">${lists.map(l=>`<button role="tab" data-list="${l}" class="${S.list===l?'on':''}">${LISTNAMES[l]}<span class="n">${cnt(l)}</span></button>`).join('')}</div>
+  <div class="filters"><select id="area" aria-label="Area"><option value="">All lists</option>${areas.map(a=>`<option ${S.area===a?'selected':''}>${esc(a)}</option>`).join('')}</select>
+  <button class="toggle ${S.waiting?'on':''}" id="waiting">Waiting on you</button><input id="q" type="search" placeholder="Search" value="${esc(S.q)}"></div>`;
+  const items=filtered(S.list);
+  if(!items.length)return h+'<div class="empty">Nothing here with these filters.</div>';
+  if(S.list==='ranked'){const r=items.sort((a,b)=>b.scoreNow-a.scoreNow);
+    return h+`<section class="group"><div class="ghead"><div class="gicon">#</div><h2>Ranked by score</h2><span class="gcount">${r.length}</span></div>${r.slice(0,S.more.ranked?r.length:60).map((i,k)=>rowHTML(i,k+1)).join('')}
+    ${r.length>60&&!S.more.ranked?`<div class="waits"><button class="more" data-more="ranked">Show all ${r.length}</button></div>`:''}</section>`;}
+  const by={};items.forEach(i=>(by[i.area]=by[i.area]||[]).push(i));
+  const order=Object.keys(by).sort((a,b)=>Math.max(...by[b].map(i=>i.scoreNow))-Math.max(...by[a].map(i=>i.scoreNow)));
+  return h+order.map(a=>groupHTML(a,by[a])).join('');}
+
+function aboutHTML(){const c=DATA.counts;return `<article class="page"><h1>About the Brain Board</h1>
+<p class="byline">Version ${VERSION} · data generated ${esc(DATA.generated)} · <a href="${DATA.repo}" target="_blank" rel="noopener">${DATA.repo.replace('https://','')}</a></p>
+<p>A task board for Bob Dickinson's second brain. It shows <code>board.json</code>, which <code>tools/board.py</code> writes from four places in the repository: task files in <code>tasks/</code>, unticked questions in <code>wiki/open-questions.md</code>, wiki pages with a <code>changed_after_review</code> line, and queued rows in <code>raw/MANIFEST.csv</code>.</p>
+<table class="kv"><tr><th>Open items</th><td>${c.ranked}</td></tr><tr><th>Waiting on Bob</th><td>${c.waiting_bob}</td></tr><tr><th>Stale when generated (Bob's, idle more than ${DATA.stale_days} days)</th><td>${c.stale}</td></tr>
+<tr><th>By kind</th><td>${Object.entries(c.by_kind).map(([k,v])=>k+' '+v).join(', ')}</td></tr></table>
+<h2>How to change it</h2><p>The page never writes. Tell Claude Code, in the repository: "add a task: …", "Q45 critical", "Mark T0003 done". Ticking a box or choosing Move to… copies that sentence for you. Ticks are kept in this browser, marked "ticked here, not yet in the repo", until the agent makes the change and you press Refresh.</p>
+<h2>AI use</h2><p>${esc(DOC.ai_use)}</p>
+<h2>Credits and licenses</h2><p>Idea from a board shown at the second brain working group at Network School. Pattern of the wiki: Andrej Karpathy's LLM wiki. Tools MIT; wiki text CC BY 4.0, as in the repository's LICENSE. Built for Robert Dickinson.</p>
+<p><a href="brain-board.md" id="mdlink">Technical summary (.md)</a> · <a href="brain-board-doc.docx">The Doc tab as a .docx</a></p></article>`;}
+
+function fig(name,cap){const f=window.BOARD_FIGS[name];return `<figure>${f(TH(),DATA)}<figcaption>${esc(cap)}</figcaption></figure>`;}
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+function docHTML(){const D=DOC,Sm=D.summaries,img=Sm.one_page_image;const secFig={};D.sections.forEach(s=>{if(s.fig)secFig[s.fig]=s.cap;});
+  const toc=['What is unique about this app','The essay in three sizes','Questions to answer before you read on',...D.sections.map(s=>s.h),'Related topics','AI use','Answers to the opening questions','How complex is this app'];
+  let h=`<article class="page"><h1>${esc(D.title)}</h1><p class="byline">${esc(D.byline)}</p>
+  <p><a href="brain-board-doc.docx">Download the .docx</a> (it sits beside this page on Netlify and in the repository's build output).</p>
+  <nav class="toc">${toc.map(t=>`<a href="#d-${slug(t)}">${esc(t)}</a>`).join('')}</nav>
+  <h2 id="d-what-is-unique-about-this-app">What is unique about this app</h2><p>${md(D.unique)}</p>
+  <div class="panel" id="d-the-essay-in-three-sizes"><h3>In one sentence</h3><p>${md(Sm.one_sentence)}</p><h3>In one paragraph</h3><p>${md(Sm.one_paragraph)}</p></div>
+  <h2 id="d-questions-to-answer-before-you-read-on">${D.questions.length} questions to answer before you read on</h2>
+  <p class="s">Try to answer each before reading on; working out an answer yourself helps you remember it. The answers are at the end.</p>
+  <ol>${D.questions.map(q=>`<li>${md(q.q)}</li>`).join('')}</ol>
+  <div class="panel"><h3>In one page</h3>${Sm.one_page.map((p,k)=>`<p>${md(p)}</p>${k===img.after?fig(img.figure,img.caption):''}`).join('')}</div>`;
+  D.sections.forEach(s=>{h+=`<h2 id="d-${slug(s.h)}">${esc(s.h)}</h2><p class="s">${esc(s.s)}</p>${s.p.map(p=>`<p>${md(p)}</p>`).join('')}${s.fig?fig(s.fig,s.cap):''}`;});
+  h+=`<h2 id="d-related-topics">Related topics</h2><p class="s">Five of Bob's other apps that ask the same question another way or take the next step.</p><ul>${D.related.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>: ${esc(r.why)}</li>`).join('')}</ul>
+  <h2 id="d-ai-use">AI use</h2><p class="s">Claude wrote the code, the figures and this essay; Bob asked for it and chose to keep it public.</p><p>${esc(D.ai_use)}</p>
+  <h2 id="d-answers-to-the-opening-questions">Answers to the opening questions</h2><p class="s">Each answer rests on the numbers above.</p>${D.questions.map(q=>`<p><b>${md(q.q)}</b> ${md(q.a)}</p>`).join('')}
+  <h2 id="d-how-complex-is-this-app">How complex is this app</h2><p class="s">${esc(CX.sentence)}</p>${CX.html}</article>`;return h;}
+
+function render(){document.querySelectorAll('nav.views a').forEach(a=>a.classList.toggle('on',a.dataset.v===S.view));
+  document.getElementById('sub').textContent=`swmm-second-brain · data of ${DATA.generated} · ${DATA.counts.ranked} open`;
+  const m=document.getElementById('main');m.innerHTML=S.view==='about'?aboutHTML():S.view==='doc'?docHTML():boardHTML();
+  const mdl=document.getElementById('mdlink');if(mdl)mdl.onclick=e=>{if(location.protocol==='file:'||!location.host){e.preventDefault();const w=window.open();
+    if(w){w.document.title='brain-board.md';w.document.body.innerHTML='<pre style="white-space:pre-wrap"></pre>';w.document.body.firstChild.textContent=document.getElementById('app-md').textContent;}}};}
+
+document.addEventListener('click',e=>{const t=e.target.closest('[data-list],[data-open],[data-done],[data-more],#waiting,nav.views a');if(!t)return;
+  if(t.dataset.list){S.list=t.dataset.list;}
+  else if(t.dataset.v){e.preventDefault();S.view=t.dataset.v;history.replaceState(null,'','#'+S.view);window.scrollTo(0,0);}
+  else if(t.dataset.done){const i=DATA.items.find(x=>x.id===t.dataset.done);if(!i)return;
+    if(LOCALDONE[i.id])delete LOCALDONE[i.id];else{LOCALDONE[i.id]=todayISO();copy(instr(i,'done'),'Paste this to Claude Code.');}store.set('done',LOCALDONE);}
+  else if(t.dataset.open){S.open[t.dataset.open]=!S.open[t.dataset.open];}
+  else if(t.dataset.more){S.more[t.dataset.more]=true;}
+  else if(t.id==='waiting'){S.waiting=!S.waiting;}
+  render();});
+document.addEventListener('change',e=>{if(e.target.id==='area'){S.area=e.target.value;render();}
+  if(e.target.dataset.move&&e.target.value){const i=DATA.items.find(x=>x.id===e.target.dataset.move);copy(instr(i,'move',e.target.value),'Paste this to Claude Code.');e.target.value='';}});
+document.addEventListener('input',e=>{if(e.target.id==='q'){S.q=e.target.value;const pos=e.target.selectionStart;render();const q=document.getElementById('q');q.focus();q.setSelectionRange(pos,pos);}});
+document.getElementById('refresh').onclick=async()=>{try{const r=await fetch(LIVE+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);
+  DATA=prep(await r.json());Object.keys(LOCALDONE).forEach(k=>{const i=DATA.items.find(x=>x.id===k);if(!i||i.list==='done')delete LOCALDONE[k];});store.set('done',LOCALDONE);
+  render();toast('Loaded board.json of '+DATA.generated+' from GitHub.');}catch(err){toast('Could not reach GitHub ('+err.message+'). Showing the copy inside this file, of '+DATA.generated+'.');}};
+const h0=location.hash.slice(1);if(['board','about','doc'].includes(h0))S.view=h0;
+render();
+</script>
+</body>
+</html>

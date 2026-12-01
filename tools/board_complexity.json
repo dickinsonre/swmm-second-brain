@@ -1,0 +1,102 @@
+{
+ "measured": "2026-12-01",
+ "analyzer": "1.7.0",
+ "baseline": "HC-2026-11-10-h",
+ "files": [
+  "tools/board.py",
+  "tools/board_html.py",
+  "tools/board_figs.js",
+  "tools/board_template.html",
+  "tools/board_docx.js",
+  "tools/test_board.py"
+ ],
+ "index": 40.8,
+ "shipped_index": 33.7,
+ "groups": {
+  "size": 35.57578127025042,
+  "structure": 59.07306981584722,
+  "tests": 23.464407330945754,
+  "swmm": 0
+ },
+ "measure": {
+  "bulk": 12892,
+  "branches": 217,
+  "routines": 147,
+  "checks": 21,
+  "lines": 536
+ },
+ "sentence": "The Brain Board scores 40.8 where HydroCouple is 100: a small program that reads a wiki, not models, so it carries no SWMM vocabulary.",
+ "scores": [
+  [
+   "Score",
+   "Value",
+   "Counts behind it",
+   "HydroCouple"
+  ],
+  [
+   "Complexity index",
+   "40.8",
+   "6 source files, 536 code lines",
+   "100"
+  ],
+  [
+   "Size",
+   "35.6",
+   "12892 tokens, 147 routines",
+   "6607205 tokens, 38818 routines"
+  ],
+  [
+   "Structure",
+   "59.1",
+   "217 decisions; stack 7, 4 dependencies, 7 formats",
+   "123080 decisions; 77 dependencies, 43 formats"
+  ],
+  [
+   "Test evidence",
+   "23.5",
+   "21 test markers",
+   "27339 test markers"
+  ],
+  [
+   "SWMM vocabulary",
+   "0.0",
+   "0 SWMM terms",
+   "226 SWMM terms"
+  ]
+ ],
+ "carries": [
+  [
+   "What the app carries",
+   "Count"
+  ],
+  [
+   "Engines",
+   "0 (it reads files, it simulates nothing)"
+  ],
+  [
+   "Sources read by board.py",
+   "4"
+  ],
+  [
+   "Lists",
+   "5, plus Ranked"
+  ],
+  [
+   "Open items on 2026-12-01",
+   "177"
+  ],
+  [
+   "Figures in the Doc",
+   "6"
+  ],
+  [
+   "Checks in tools/test_board.py",
+   "7"
+  ]
+ ],
+ "paras": [
+  "Measured on 2026-12-01 with the SWMM App Complexity Meter, analyzer 1.7.0, baseline HC-2026-11-10-h, on the six hand-written source files: tools/board.py, tools/board_html.py, tools/board_figs.js, tools/board_template.html, tools/board_docx.js, tools/test_board.py. The shipped brain-board.html alone, with board.json and the essay packed in, scores 33.7.",
+  "Cautions. The index measures how much program there is, not whether it is right. The scale is logarithmic, 25 points per factor of ten. This app reads low on SWMM vocabulary by design, and its test evidence comes from one small check script. Most of its weight is data it reads, which the Meter does not count."
+ ],
+ "html": "<table class=\"kv\"><tr><th>Score</th><th>Value</th><th>Counts behind it</th><th>HydroCouple</th></tr><tr><td>Complexity index</td><td>40.8</td><td>6 source files, 536 code lines</td><td>100</td></tr><tr><td>Size</td><td>35.6</td><td>12892 tokens, 147 routines</td><td>6607205 tokens, 38818 routines</td></tr><tr><td>Structure</td><td>59.1</td><td>217 decisions; stack 7, 4 dependencies, 7 formats</td><td>123080 decisions; 77 dependencies, 43 formats</td></tr><tr><td>Test evidence</td><td>23.5</td><td>21 test markers</td><td>27339 test markers</td></tr><tr><td>SWMM vocabulary</td><td>0.0</td><td>0 SWMM terms</td><td>226 SWMM terms</td></tr></table><table class=\"kv\"><tr><th>What the app carries</th><th>Count</th></tr><tr><td>Engines</td><td>0 (it reads files, it simulates nothing)</td></tr><tr><td>Sources read by board.py</td><td>4</td></tr><tr><td>Lists</td><td>5, plus Ranked</td></tr><tr><td>Open items on 2026-12-01</td><td>177</td></tr><tr><td>Figures in the Doc</td><td>6</td></tr><tr><td>Checks in tools/test_board.py</td><td>7</td></tr></table><p>Measured on 2026-12-01 with the SWMM App Complexity Meter, analyzer 1.7.0, baseline HC-2026-11-10-h, on the six hand-written source files: tools/board.py, tools/board_html.py, tools/board_figs.js, tools/board_template.html, tools/board_docx.js, tools/test_board.py. The shipped brain-board.html alone, with board.json and the essay packed in, scores 33.7.</p><p>Cautions. The index measures how much program there is, not whether it is right. The scale is logarithmic, 25 points per factor of ten. This app reads low on SWMM vocabulary by design, and its test evidence comes from one small check script. Most of its weight is data it reads, which the Meter does not count.</p>"
+}
