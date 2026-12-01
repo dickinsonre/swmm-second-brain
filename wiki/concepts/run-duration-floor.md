@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S76, S79, S204]
 tags: [swmm5, findings, time, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S204 ingest): one paragraph added at the end on a third sighting, the two-pipe benchmark (S204)"
+reviewed: 12/1/2026
 ---
 EPA SWMM 5.2.4 computes the length of a run by flooring a floating-point product to whole seconds. For some start dates and end times the product falls just under a whole number, and the run comes out one second short. Two of Bob's apps met this independently, eighteen days apart [S79](../sources/S79-teacher-forced-swmm-summary.md), [S76](../sources/S76-inside-the-network-cfd-app-md.md).
 
