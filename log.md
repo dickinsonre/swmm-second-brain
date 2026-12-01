@@ -945,3 +945,7 @@ Bob read the 17 November addition to Evaporation during rain (DRY_ONLY) (IFS Ana
 ## [2026-12-01] review | Matching glibc math in a translation reread
 
 Bob read the 18 November addition to Matching glibc math in a translation (math library and FMA effects on byte matches, S270). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | RDII unit hydrographs reread
+
+Bob read the 18 November addition to RDII unit hydrographs (RTK) (RDII Rosetta Stone, S332). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
