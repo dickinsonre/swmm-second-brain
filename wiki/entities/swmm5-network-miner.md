@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S97, S326]
 tags: [apps, replit, swmm5, model-library, pyswmm]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S326, S97)"
+reviewed: 12/1/2026
 ---
 Bob's Replit app SWMM5 Network Miner: an app for organizing, searching, inspecting, comparing and running a library of SWMM model files. Version 1.0.0, at `swmm-filebase--robertdickinson.replit.app` [S97](../sources/S97-swmm5-network-miner-replit-summary.md).
 
