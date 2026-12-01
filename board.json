@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 27,
+  "should": 29,
   "nice": 7,
-  "unsorted": 114,
+  "unsorted": 112,
   "done": 2,
   "ranked": 150,
   "waiting_bob": 66,
-  "stale": 33,
+  "stale": 31,
   "by_kind": {
    "task": 7,
-   "question": 111,
-   "review": 27,
+   "question": 109,
+   "review": 29,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 407,
+   "ingested": 411,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -55,7 +55,7 @@
     "wiki/open-questions.md",
     "tasks/README.md"
    ],
-   "body": "Done when each open question that names Bob has a list. Say \"Q45 critical\" or \"Q22 nice\" and the agent writes a task file carrying that question, so the board files it under that list instead of Not sorted.\n\n2026-12-01: Claude sent the ten oldest stale questions. Bob answered rather than sorted: Q18, Q20, Q22, Q38 and Q40 settled (S401 to S406); Q06 settled for 1974, 1977 and 1978, with 1980 still open; Q26 and Q28 to be rerun (tasks T0008 and T0009, S407). \"q36 is okay for now\" is held: Q36 was not in the ten, and Bob was asked whether he meant Q34 or Q26. Q34 and Q49 not yet answered.",
+   "body": "Done when each open question that names Bob has a list. Say \"Q45 critical\" or \"Q22 nice\" and the agent writes a task file carrying that question, so the board files it under that list instead of Not sorted.\n\n2026-12-01: Claude sent the ten oldest stale questions. Bob answered rather than sorted: Q18, Q20, Q22, Q38 and Q40 settled (S401 to S406); Q06 settled for 1974, 1977 and 1978, with 1980 still open; Q26 and Q28 to be rerun (tasks T0008 and T0009, S407). \"q36 is okay for now\" is held: Q36 was not in the ten, and Bob was asked whether he meant Q34 or Q26. Q34 and Q49 not yet answered.\n\n2026-12-01 (later): Bob answered the rest of the ten. Q49: embedded (S408, S411). Q34: MIT, pull request 1 on swmm524-perched waits for his merge (S409). \"q36 is okay for now\" filed under Q36 once he had answered Q34 and Q26 separately (S410); Q36 left open. All ten are answered: Q06 (open for 1980), Q18, Q20, Q22, Q34, Q38, Q40, Q49 settled; Q26 and Q28 carried by T0008 and T0009.",
    "idle": 0,
    "stale": false,
    "score": 340
@@ -795,15 +795,15 @@
    "list": "unsorted",
    "area": "Open questions: Arithmetic and wording to check",
    "added": "2026-11-14",
-   "updated": "2026-11-14",
+   "updated": "2026-12-01",
    "waiting_on": "agent",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "S61 gives 0.00421052631579 $M as the largest difference in 47 comparisons with the 1982 paper. Its own table lists 0.00428571428571 $M for deployment-check.test.ts, \"against 2-decimal displays\", with the paper's page 479 as the reference. Is that row outside the 47, or is the stated largest too small?",
-   "idle": 17,
+   "body": "S61 gives 0.00421052631579 $M as the largest difference in 47 comparisons with the 1982 paper. Its own table lists 0.00428571428571 $M for deployment-check.test.ts, \"against 2-decimal displays\", with the paper's page 479 as the reference. Is that row outside the 47, or is the stated largest too small? Added 2026-12-01: Bob, \"q36 is okay for now\" (S410); left open.",
+   "idle": 0,
    "stale": false,
-   "score": 67
+   "score": 50
   },
   {
    "id": "Q37",
@@ -1418,23 +1418,6 @@
    "score": 104
   },
   {
-   "id": "Q34",
-   "kind": "question",
-   "title": "Q34: S59 says the swmm524-perched repository states no license, while the engine it changes is public domain.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S59 says the swmm524-perched repository states no license, while the engine it changes is public domain. Bob to decide the license.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
-  },
-  {
    "id": "Q39",
    "kind": "question",
    "title": "Q39: Which build of EPA SWMM is swmm5.wasm in the Rules for Responsible Modeling app?",
@@ -1484,23 +1467,6 @@
    "idle": 14,
    "stale": true,
    "score": 104
-  },
-  {
-   "id": "Q49",
-   "kind": "question",
-   "title": "Q49: S71 is a summary written by Claude from the app's page, because the app SWMM Engines, Byte for Byte ships none.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S71 is a summary written by Claude from the app's page, because the app SWMM Engines, Byte for Byte ships none. Bob to read it, and either embed it in the app (so the next version ships its own) or replace it.",
-   "idle": 17,
-   "stale": true,
-   "score": 107
   },
   {
    "id": "Q52",
@@ -2404,6 +2370,23 @@
    "score": 240
   },
   {
+   "id": "R:swmm-engines-byte-for-byte",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM Engines, Byte for Byte (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm-engines-byte-for-byte.md"
+   ],
+   "body": "2026-12-01 (S408 to S411 ingest): a paragraph added before What the page stores, headed Added 1 December 2026 (S408, S411)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:swmm5-language-ports",
    "kind": "review",
    "title": "Read what changed on \"SWMM5 language translations (swmm5-*)\"",
@@ -2416,6 +2399,23 @@
     "wiki/entities/swmm5-language-ports.md"
    ],
    "body": "2026-12-01 (S407 ingest): a paragraph added after the shortfall paragraph, headed Added 1 December 2026 (S407)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm524-perched",
+   "kind": "review",
+   "title": "Read what changed on \"swmm524-perched\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm524-perched.md"
+   ],
+   "body": "2026-12-01 (S409 ingest): a sentence added to the first paragraph, headed Added 1 December 2026 (S409)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2483,7 +2483,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2559,7 +2559,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 8 wiki pages you have never reviewed",
+   "title": "Read the 12 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2573,9 +2573,13 @@
     "wiki/sources/S404-note-q38-drop-unattributed-grades.md",
     "wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md",
     "wiki/sources/S406-note-q40-model-never-the-problem.md",
-    "wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md"
+    "wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md",
+    "wiki/sources/S408-note-q49-embed-swmm-engines-summary.md",
+    "wiki/sources/S409-note-q34-mit-license-perched.md",
+    "wiki/sources/S410-note-q36-okay-for-now.md",
+    "wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md",
    "idle": null,
    "stale": false,
    "score": 140

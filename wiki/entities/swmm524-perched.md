@@ -1,12 +1,13 @@
 ---
 title: swmm524-perched
 type: entity
-updated: 2026-11-18
-sources: [S08, S55, S59, S70, S203]
+updated: 2026-12-01
+sources: [S08, S55, S59, S70, S203, S409]
 tags: [swmm5, engine, lid, infiltration]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (S409 ingest): a sentence added to the first paragraph, headed Added 1 December 2026 (S409)"
 ---
-One of Bob's variants of [EPA SWMM 5](swmm-5.md) [S08](../sources/S08-swmm5org-topic-inside-swmm5.md). Repository SWMMBobSWMM6/swmm524-perched, branch van-genuchten, commit 548e5fbf; the source says no license is stated in the repo and that the EPA base is public domain [S59](../sources/S59-topsoil-recovery-check-app-md.md).
+One of Bob's variants of [EPA SWMM 5](swmm-5.md) [S08](../sources/S08-swmm5org-topic-inside-swmm5.md). Repository SWMMBobSWMM6/swmm524-perched, branch van-genuchten, commit 548e5fbf; the source says no license is stated in the repo and that the EPA base is public domain [S59](../sources/S59-topsoil-recovery-check-app-md.md). **Added 1 December 2026 (S409):** Bob chose the MIT License ("use mit lisence") [S409](../sources/S409-note-q34-mit-license-perched.md); a pull request adds it, for his changes only, and waits for him to merge it [S409](../sources/S409-note-q34-mit-license-perched.md).
 
 **What it adds to 5.2.4** [S59](../sources/S59-topsoil-recovery-check-app-md.md)
 - A `SOIL2` layer under the bio-retention soil. Flow from topsoil to SOIL2 is capped by SOIL2's Green-Ampt capacity with the perched head added.

@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->114 open and 17 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->112 open and 19 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -454,7 +454,7 @@ App summaries
 - [S68](wiki/sources/S68-swmm5-code-house-app-md.md) (2026-11-11): SWMM5 Code House, technical summary, v1.15.1.
 - [S69](wiki/sources/S69-swmm6-code-house-app-md.md) (2026-11-11): SWMM6 Code House, technical summary, v1.2.1.
 - [S70](wiki/sources/S70-swmm-engine-what-if-app-md.md) (2026-11-12): SWMM Engine What If, technical summary, v1.4.
-- [S71](wiki/sources/S71-swmm-engines-byte-for-byte-summary.md) (2026-11-14): SWMM Engines, Byte for Byte, summary written from the page by Claude.
+- [S71](wiki/sources/S71-swmm-engines-byte-for-byte-summary.md) (2026-11-14): SWMM Engines, Byte for Byte, summary written from the page by Claude. Superseded by S411.
 - [S73](wiki/sources/S73-swmm1-engine-app-md-v3-13.md) (2026-11-13): SWMM 1 Engine, technical summary, v3.13; replaces S01 as the current one.
 - [S74](wiki/sources/S74-extran3-workbench-app-md.md) (2026-11-11): EXTRAN III Workbench, technical summary, v1.6.0.
 - [S75](wiki/sources/S75-st-venant-rosetta-stone-app-md.md) (2026-11-13): St. Venant Solver Rosetta Stone, technical summary, v2.4.0; superseded by S186.
@@ -747,6 +747,10 @@ App summaries
 - [S405](wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md) (2026-12-01): note, Bob's answer to Q18: give the SWMM 1 listing faults register numbers.
 - [S406](wiki/sources/S406-note-q40-model-never-the-problem.md) (2026-12-01): note, Bob's answer to Q40: "q40 is okay".
 - [S407](wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md) (2026-12-01): note, Bob's answers to Q26 and Q28: redo the skipped SWMM5 gate runs.
+- [S408](wiki/sources/S408-note-q49-embed-swmm-engines-summary.md) (2026-12-01): note, Bob's answer to Q49: embed the SWMM Engines, Byte for Byte summary in the app.
+- [S409](wiki/sources/S409-note-q34-mit-license-perched.md) (2026-12-01): note, Bob's answer to Q34: the MIT License for swmm524-perched.
+- [S410](wiki/sources/S410-note-q36-okay-for-now.md) (2026-12-01): note, "q36 is okay for now"; Q36 left open.
+- [S411](wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md) (2026-12-01): SWMM Engines, Byte for Byte, app .md, build 2026-12-01: the summary the app now ships, embedded.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

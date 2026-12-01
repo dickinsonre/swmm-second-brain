@@ -1154,3 +1154,9 @@ Pages changed, each with changed_after_review where Bob had reviewed it: SWMM ve
 Held: "q36 is okay for now". Q36 was not among the ten, so Bob was asked whether he meant Q34 or Q26 before it is filed. Noted for Bob: two more review grades with no reviewer on record, outside Q38's list (One Model Three Engines, S202; SWMMCRAFT, S231), are untouched.
 
 One tool change: tools/test_board.py now checks only open tasks for carrying an unticked question, because done task T0003 carries Q59, which its work settled. 7 checks pass. Board after: 150 open, 66 waiting on Bob (26 of them pages to read after these changes), 33 stale.
+
+## [2026-12-01] ingest | S408 to S411: Q49, Q34 and Q36, and the summary SWMM Engines, Byte for Byte now ships
+
+Three more answers as Template A notes: Q49 (S408), Q34 (S409), Q36 (S410). Q49: Claude checked 36 numbers of S71 against the page's embedded data (all present), embedded the summary in the published artifact (W1Qz387qewJSpmAHkZtUMs, new version 1796119005-1362) with a head link and an About-tab link, read the artifact back, and filed the shipped text as raw/apps/swmm-engines-v2026-12-01.md (S411); S71 gets superseded_by: S411. Q34: pull request 1 on SWMMBobSWMM6/swmm524-perched adds an MIT LICENSE for Bob's changes, waiting for his merge. Q36: "okay for now", filed under Q36 after Bob answered Q34 and Q26 separately; left open.
+
+Changed: SWMM Engines, Byte for Byte (Added paragraph), swmm524-perched (Added sentence), open questions (Q34, Q49 ticked; Q36 extended), index, task T0001. All ten questions sent today are now answered.
