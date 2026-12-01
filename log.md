@@ -973,3 +973,7 @@ Bob read the 18 November addition to Inside the Network (app) (version 1.1.1, do
 ## [2026-12-01] review | Mirab Test Bench reread
 
 Bob read the 17 November addition to Mirab Test Bench (app) (SWMM5+ Bench on the same library, S222). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | SWMM & ICM Knowledge Library reread
+
+Bob read the 18 November addition to SWMM & ICM Knowledge Library (app) (the Online Library Mograph counts, S354). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
