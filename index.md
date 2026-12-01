@@ -751,6 +751,7 @@ App summaries
 - [S409](wiki/sources/S409-note-q34-mit-license-perched.md) (2026-12-01): note, Bob's answer to Q34: the MIT License for swmm524-perched.
 - [S410](wiki/sources/S410-note-q36-okay-for-now.md) (2026-12-01): note, "q36 is okay for now"; Q36 left open.
 - [S411](wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md) (2026-12-01): SWMM Engines, Byte for Byte, app .md, build 2026-12-01: the summary the app now ships, embedded.
+- [S412](wiki/sources/S412-note-swmm-engines-netlify-perched-license.md) (2026-12-01): note, SWMM Engines, Byte for Byte deployed to Netlify with its .md; the swmm524-perched MIT License merged.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

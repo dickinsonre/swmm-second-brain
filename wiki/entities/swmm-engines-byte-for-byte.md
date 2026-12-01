@@ -2,16 +2,16 @@
 title: SWMM Engines, Byte for Byte (app)
 type: entity
 updated: 2026-12-01
-sources: [S41, S70, S71, S82, S408, S411]
+sources: [S41, S70, S71, S82, S408, S411, S412]
 tags: [apps, swmm5, swmm6, translation, verification]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S408 to S411 ingest): a paragraph added before What the page stores, headed Added 1 December 2026 (S408, S411)"
+changed_after_review: "2026-12-01 (S408 to S411 ingest): a paragraph added before What the page stores, headed Added 1 December 2026 (S408, S411); 2026-12-01 (S412 ingest): a sentence added to the Added 1 December 2026 paragraph (S412)"
 ---
 Bob's results viewer for the engine translations: every stored verdict of the [Byte-for-byte gate](../concepts/byte-for-byte-gate.md) in one page. It lives in the swmm5-go repository as `app/swmm-engines.html`, with its essay as the Doc tab [S41](../sources/S41-swmm5-go-readme.md). It runs no engine and contains no engine code [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md).
 
 **A caution about its source.** The page ships no technical summary. [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md) was written by Claude on 14 November 2026 from the page's embedded data, with nothing rerun. Treat it as a faithful copy of what the page stores, dated by the page's build stamp, 6 November 2026.
 
-**Added 1 December 2026 (S408, S411).** The app now ships its summary. At Bob's word, "q49 - Read it, then embed it in the app" [S408](../sources/S408-note-q49-embed-swmm-engines-summary.md), the published artifact carries [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md)'s text from build 2026-12-01, embedded and linked from the About tab; only its front matter, opening, AI-use paragraph and Changes list changed [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md). Its 36 checked numbers are all in the page's data [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md). The public Netlify address still serves the earlier build titled Nine SWMM5 Engines [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md).
+**Added 1 December 2026 (S408, S411).** The app now ships its summary. At Bob's word, "q49 - Read it, then embed it in the app" [S408](../sources/S408-note-q49-embed-swmm-engines-summary.md), the published artifact carries [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md)'s text from build 2026-12-01, embedded and linked from the About tab; only its front matter, opening, AI-use paragraph and Changes list changed [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md). Its 36 checked numbers are all in the page's data [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md). The public Netlify address still serves the earlier build titled Nine SWMM5 Engines [S411](../sources/S411-swmm-engines-app-md-v2026-12-01.md). Later that day Bob deployed the new build there, with the .md beside it ("md file works"); the summary's own two lines about the earlier build wait for the next version [S412](../sources/S412-note-swmm-engines-netlify-perched-license.md).
 
 **What the page stores** [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md)
 

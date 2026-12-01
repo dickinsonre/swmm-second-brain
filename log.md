@@ -1160,3 +1160,7 @@ One tool change: tools/test_board.py now checks only open tasks for carrying an 
 Three more answers as Template A notes: Q49 (S408), Q34 (S409), Q36 (S410). Q49: Claude checked 36 numbers of S71 against the page's embedded data (all present), embedded the summary in the published artifact (W1Qz387qewJSpmAHkZtUMs, new version 1796119005-1362) with a head link and an About-tab link, read the artifact back, and filed the shipped text as raw/apps/swmm-engines-v2026-12-01.md (S411); S71 gets superseded_by: S411. Q34: pull request 1 on SWMMBobSWMM6/swmm524-perched adds an MIT LICENSE for Bob's changes, waiting for his merge. Q36: "okay for now", filed under Q36 after Bob answered Q34 and Q26 separately; left open.
 
 Changed: SWMM Engines, Byte for Byte (Added paragraph), swmm524-perched (Added sentence), open questions (Q34, Q49 ticked; Q36 extended), index, task T0001. All ten questions sent today are now answered.
+
+## [2026-12-01] ingest | S412: SWMM Engines, Byte for Byte on Netlify; swmm524-perched license merged
+
+Five of Bob's messages as one Template A note (S412), with what Claude checked marked as its own: GitHub shows pull request 1 on swmm524-perched merged (f63365d, LICENSE on main); Netlify's records show the 2026-12-01 build of SWMM Engines, Byte for Byte deployed to nine-swmm5-engines-not-c at 10:08 and again at 10:12 UTC with the .md. Changed: SWMM Engines, Byte for Byte and swmm524-perched (one sentence each), index. The summary's two lines calling the Netlify build an earlier one stay until the app's next version, at Bob's word.
