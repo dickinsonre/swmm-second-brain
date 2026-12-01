@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S60, S181, S185]
 tags: [hydraulics, swmm5, regulators, primary-document]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on SWMM 4 against SWMM 5 orifices (S181, S185)"
+reviewed: 12/1/2026
 ---
 An orifice is one of SWMM 5's three flow regulator links, with [weirs and outlets](weirs-and-outlets.md) [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). This page is sections 2.1.7 and 6.2 of the EPA hydraulics manual, a primary document, in digest. The equations did not survive the conversion of the raw file, so they are given in words [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
 

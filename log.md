@@ -905,3 +905,7 @@ Bob reread S60 (EPA SWMM Reference Manual, Volume II, Hydraulics), including the
 ## [2026-12-01] review | 32 concept pages marked reviewed
 
 Bob read the concept pages still at `reviewed: no` and asked that they be set to `reviewed: 12/1/2026`. He changed Conduit cross-sections himself on GitHub; the agent changed the other 31. Only the `reviewed:` line changed. No wiki page now says `reviewed: no`.
+
+## [2026-12-01] review | Orifices reread
+
+Bob read the 16 November addition to Orifices (SWMM 4 against SWMM 5 orifices, S181 and S185). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
