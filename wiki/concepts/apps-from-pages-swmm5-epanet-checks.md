@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S268, S269, S270, S271, S272, S273, S274, S275, S276, S277, S278, S279]
 tags: [apps, swmm5, epanet, verification, calibration]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Twelve summaries that Bob uploaded on 18 November 2026 on SWMM5, its history, EPANET and the checks made on engines. Ten were written by Claude from the published pages with nothing rerun (Q111); two ship with their apps, [S268](../sources/S268-inside-the-network-cfd-app-md.md) and [S272](../sources/S272-swmm5-walks-downhill-app-md.md). [S270](../sources/S270-how-many-languages-swmm5-summary.md) and [S279](../sources/S279-finite-difference-vs-ml-summary.md) describe a document and a dashboard, converted to standalone pages for Netlify.
 

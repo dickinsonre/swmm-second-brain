@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S166, S176]
 tags: [icm, 2d, benchmark, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Three small InfoWorks ICM 2D cases, each with one question and a check that can be read from numbers. The note names them for the ICM Lab Canon [S176](../sources/S176-note-icm-2d-benchmark-cases.md). These pages rest on notes written by the GPT plugin for Autodesk [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md): AI-written text whose facts about ICM are reported from Autodesk's 2027 help and were not checked against ICM, and whose tests have not been run (Q90).
 

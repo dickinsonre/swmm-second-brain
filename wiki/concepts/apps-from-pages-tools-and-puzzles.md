@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S273, S289, S290, S291, S292, S293, S294, S295, S296, S297, S298, S299]
 tags: [apps, ai-agents, tools, puzzles]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Eleven summaries that Bob uploaded on 18 November 2026: AI workflows and diagnosis around SWMM, tools, a climate app, a forecast, and four puzzles that are not about water. Three ship with their apps ([S289](../sources/S289-agent-relay-app-md.md), [S290](../sources/S290-swmm-evidence-board-app-md.md), [S291](../sources/S291-seven-studies-swmm-app-md.md)); eight were written by Claude from the published pages (Q111).
 

@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S205, S224, S225, S226, S227, S228, S229, S230, S231, S232, S233, S234, S235, S236, S237, S238, S239, S240, S241, S242, S386]
 tags: [apps, swmm5, generators, rainfall, surfaces]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Nineteen app summaries that Bob uploaded on 17 November 2026: model generators, rainfall and flow-data methods, and the surfaces water runs over. Fifteen were written by Claude (Anthropic) that day from the published pages, with nothing rerun (Q108); four ship with their apps: [S224](../sources/S224-conformal-swmm-app-md.md), [S230](../sources/S230-swmm5-network-shapes-app-md.md), [S231](../sources/S231-swmmcraft-ultimate-app-md.md) and [S238](../sources/S238-narrow-band-app-md.md). Bob deployed all nineteen to Netlify the same day [S205](../sources/S205-note-netlify-addresses.md).
 

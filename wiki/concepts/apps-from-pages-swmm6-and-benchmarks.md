@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S69, S280, S281, S282, S283, S284, S285, S286, S287, S288]
 tags: [apps, swmm6, openswmm, benchmarks, icm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Nine summaries that Bob uploaded on 18 November 2026 on OpenSWMM 6, the benchmarks around it and ICM results. All nine were written by Claude from the published pages with nothing rerun (Q111). [S280](../sources/S280-run-swmm6-ten-minutes-summary.md) and [S281](../sources/S281-swmm6-in-diagrams-summary.md) describe a document and a set of diagrams, converted to standalone pages for Netlify.
 

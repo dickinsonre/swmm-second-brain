@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S158, S298]
 tags: [graph-theory, mathematics, algorithms]
-reviewed: no
+reviewed: 12/1/2026
 ---
 How to move through a graph and how a program finds its way, from [Tivadar Danka](../entities/tivadar-danka.md)'s "Graph Theory For Visual Learners" [S158](../sources/S158-danka-graph-theory-for-visual-learners.md). Terms are on [Graphs: nodes, edges, direction and weight](graph-basics.md).
 

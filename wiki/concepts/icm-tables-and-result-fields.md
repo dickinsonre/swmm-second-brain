@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S162, S163, S17, S166, S178, S179, S243]
 tags: [icm, ruby, data-model, results, comparison]
-reviewed: no
+reviewed: 12/1/2026
 ---
 InfoWorks ICM keeps its two network types in different tables and reports their results under different names. Two notes Bob supplied on 16 November 2026 map the first few. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 

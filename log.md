@@ -901,3 +901,7 @@ Bob asked that every source page still at `reviewed: no` be set to `reviewed: 12
 ## [2026-12-01] review | S60 reread
 
 Bob reread S60 (EPA SWMM Reference Manual, Volume II, Hydraulics), including the Chapter 5 addition of 16 November. Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | 32 concept pages marked reviewed
+
+Bob read the concept pages still at `reviewed: no` and asked that they be set to `reviewed: 12/1/2026`. He changed Conduit cross-sections himself on GitHub; the agent changed the other 31. Only the `reviewed:` line changed. No wiki page now says `reviewed: no`.

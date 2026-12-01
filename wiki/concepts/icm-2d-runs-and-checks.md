@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S166, S173, S174, S175, S184]
 tags: [icm, 2d, timestep, continuity, results, hazard]
-reviewed: no
+reviewed: 12/1/2026
 ---
 How to check an InfoWorks ICM 2D run once it is built: its time stepping, its volumes and the results taken from it. These pages rest on notes written by the GPT plugin for Autodesk [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md): AI-written text whose facts about ICM are reported from Autodesk's 2027 help and were not checked against ICM, and whose tests have not been run (Q90).
 

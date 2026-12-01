@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S205, S256, S257, S258, S259, S260, S261, S262, S263, S264, S265, S266, S267, S385]
 tags: [apps, swmm6, hydrocouple, ai-agents, source-code]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Twelve app summaries that Bob uploaded on 17 November 2026: OpenSWMM 6 and the HydroCouple projects around it, the source code of SWMM5 and SWMM6, and apps that put AI or agents next to an engine. Ten were written by Claude (Anthropic) that day from the published pages, with nothing rerun (Q108); two ship with their apps, [S256](../sources/S256-openswmm-3d-code-model-app-md.md) and [S258](../sources/S258-hydrocouple-interactive-app-md.md). Bob deployed all twelve to Netlify the same day [S205](../sources/S205-note-netlify-addresses.md).
 

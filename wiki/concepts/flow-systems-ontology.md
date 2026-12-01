@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S191, S60]
 tags: [ontology, vocabulary, method]
-reviewed: no
+reviewed: 12/1/2026
 ---
 The Flow Systems Ontology is a published vocabulary for describing how a flow system is put together: which components it has, how they connect, and which way water, air, heat or electricity moves between them [S191](../sources/S191-paper-kukkonen-2022-flow-systems-ontology.md). It was written for building HVAC, by Kukkonen and five co-authors, and is published at https://w3id.org/fso [S191](../sources/S191-paper-kukkonen-2022-flow-systems-ontology.md). It matters to this wiki as an outside vocabulary for network objects, which `ONTOLOGY.md` does not yet have.
 

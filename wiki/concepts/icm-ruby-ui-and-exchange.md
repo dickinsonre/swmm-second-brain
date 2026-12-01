@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S159, S160, S161, S152, S166, S179, S244, S250]
 tags: [icm, ruby, exchange]
-reviewed: no
+reviewed: 12/1/2026
 ---
 InfoWorks ICM runs Ruby in two places: inside the desktop interface, against the network open in GeoPlan, and in ICM Exchange, the command-line runner. Three notes Bob supplied on 16 November 2026 set out how a script differs between them and how to test one. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 

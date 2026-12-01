@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S205, S243, S244, S245, S246, S247, S248, S249, S250, S251, S252, S253, S254, S255]
 tags: [apps, icm, ruby, data]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Thirteen app summaries that Bob uploaded on 17 November 2026: InfoWorks ICM references and scripts, and tools for the data that goes into models. All thirteen were written by Claude (Anthropic) that day from the published pages, with nothing rerun (Q108). Bob deployed all thirteen to Netlify the same day [S205](../sources/S205-note-netlify-addresses.md).
 
