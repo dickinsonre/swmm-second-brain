@@ -1170,3 +1170,5 @@ Five of Bob's messages as one Template A note (S412), with what Claude checked m
 Claude sent the next ten questions (Q03, Q04, Q07, Q08, Q09, Q10, Q11, Q15, Q19, Q23). Bob answered four within three minutes, each filed as a Template A note: Q03 (S414, the wiki notes the arithmetic, the article stays), Q04 (S415, the IBM PC AT throughout), Q07 (S416, "it does both"), Q08 (S417, two reviews). At his "go", Claude read the committed gate records for Q21 and Q24 (S413): swmm6-python's `py_x2.json` shows the two extra decks stopped at 7,000 s; three `crtcheck_result.txt` files give the printf case as 999999.5, so the Pascal and Zig READMEs' 999999.75 is wrong.
 
 Ticked: Q03, Q04, Q07, Q08, Q21, Q24. Changed: Engine speed, 1988 to 2024; the findings register; source pages S19, S28, S35, S43 and S44 (one sentence each, headed Added 1 December 2026); open questions; index.
+
+Later the same minute: Q09 (S418), "it does all blocks now"; ticked, with S391 for the Netlify half. SWMM 1 Engine (app) gets an Added paragraph.

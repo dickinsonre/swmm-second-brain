@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->106 open and 25 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->105 open and 26 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -757,6 +757,7 @@ App summaries
 - [S415](wiki/sources/S415-note-q04-ibm-pc-at.md) (2026-12-01): note, Bob's answer to Q04: "ICM AT" is the IBM PC AT.
 - [S416](wiki/sources/S416-note-q07-subarea-routing-both.md) (2026-12-01): note, Bob's answer to Q07: the subarea routing test "does both".
 - [S417](wiki/sources/S417-note-q08-hydra-two-reviews.md) (2026-12-01): note, Bob's answer to Q08: the hydra counts come from two reviews.
+- [S418](wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md) (2026-12-01): note, Bob's answer to Q09: the SWMM 1 Engine "does all blocks now".
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
