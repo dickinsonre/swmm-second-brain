@@ -953,3 +953,7 @@ Bob read the 18 November addition to RDII unit hydrographs (RTK) (RDII Rosetta S
 ## [2026-12-01] review | Subcatchment width reread
 
 Bob read the 17 November addition to Subcatchment width (The Runoff Block flow lengths and width sensitivity, S206). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | How SWMM 5 is organized reread
+
+Bob read the 17 November addition to How SWMM 5 is organized: objects, state and the time loop (file and call-graph counts at v5.2.4, S251). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.

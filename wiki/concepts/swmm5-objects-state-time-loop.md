@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S60, S157, S251]
 tags: [swmm5, architecture, output, units, primary-document]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S243 to S255 ingest): a paragraph added near the end, headed Added 17 November 2026 (S251)"
+reviewed: 12/1/2026
 ---
 Sections 1.2 to 1.5 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Its figures are not in `raw/` and its two equations did not survive the conversion, so both are described in words.
 
