@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-01
 sources: [S04, S60, S05, S59, S62, S273, S295]
 tags: [verification, method]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (split): the cases moved word for word to three new pages (Closed balance, wrong answer: SWMM cases; Closed balance, wrong answer: other models; The continuity error as a measurement). New here: the paragraph pointing to them. Unchanged and as Bob read them on 15 November 2026: the opening two sentences and the paragraphs on the register rule, the EPA manual, the practice, checks that fail loudly and test suites. One paragraph he had not read stays, headed Added 18 November 2026 (S273, S295)."
+reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (split, after Bob's review that day): the cases moved word for word to three new pages (Closed balance, wrong answer: SWMM cases; Closed balance, wrong answer: other models; The continuity error as a measurement). New here: the paragraph pointing to them. Everything else is as Bob read it."
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 

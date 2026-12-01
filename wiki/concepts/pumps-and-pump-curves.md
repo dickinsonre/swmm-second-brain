@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216]
 tags: [hydraulics, swmm5, pumps, primary-document]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the EXTRAN pump examples, the 2006 report and Registers 31 and 33 (S182, S183, S185, S186); 2026-11-17 (S192 to S202 ingest): one paragraph added at the end on InfoSewer's pump stations (S201); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S214, S216)"
+reviewed: 12/1/2026
 ---
 SWMM 5 treats a pump as a link whose flow comes from a user-supplied pump curve [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Everything on this page is from sections 2.1.6 and 6.1 of the EPA hydraulics manual unless another source is cited.
 

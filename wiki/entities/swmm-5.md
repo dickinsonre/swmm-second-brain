@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S02, S04, S08, S11, S15, S17, S19, S20, S21, S22, S41, S55, S59, S62, S67, S68, S70, S71, S72, S75, S76, S79, S80, S82, S83, S188, S195, S196, S201, S203, S377]
 tags: [swmm5, engine]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S188 to S190 ingest): one paragraph added at the end on the One SWMM engine (S188); 2026-11-17 (S192 to S202 ingest): one paragraph added at the end linking three variants (S195, S196, S201); 2026-11-17 (S203 ingest): one paragraph added at the end on the SOIL2 misread; 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S377)"
+reviewed: 12/1/2026
 ---
 The C rewrite of SWMM, first released as 5.0 build 001 on 29 October 2004 [S22](../sources/S22-li-ten-problems.md). Written and carried for about twenty years by Lewis A. Rossman of EPA [S22](../sources/S22-li-ten-problems.md), [S21](../sources/S21-li-edition-56-swmm-history.md). See [Lewis A. (Lew) Rossman](lew-rossman.md).
 

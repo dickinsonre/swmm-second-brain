@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S03, S10, S22, S60, S69, S72, S76, S77, S78, S157, S199, S200, S81, S215, S216, S211, S231, S228, S286, S274, S288, S325, S342, S328]
 tags: [swmm5, output, reporting]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on the SWMM Results Kit (S199, S200); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S215, S216, S211); 2026-11-17 (S224 to S242 ingest): a paragraph added near the end, headed Added 17 November 2026 (S231, S228); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S286, S274, S288); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S325, S342, S328)"
+reviewed: 12/1/2026
 ---
 A large share of "SWMM is wrong" questions come from comparing two honest numbers that measure different things [S22](../sources/S22-li-ten-problems.md).
 

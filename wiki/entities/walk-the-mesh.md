@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S205, S241, S242, S387, S388, S394]
 tags: [apps, swmm5, quasi-2d, waves, mesh, wasm]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (ingest on a branch, merged after Bob's review of the same day): one paragraph added near the end on its address in the Knowledge Library (S394)"
 ---
 Bob's app Walk the Mesh: an app adapted from a Perplexity "Clairaut" app about walking on a 4D surface: you stand inside a SWMM quasi-2D mesh (a grid of junctions, storage and conduits) and see where a surge launched from you would be after each second, then run EPA SWMM 5.2.4 in the browser on the same mesh for surge and flood runs. Version 1.0, 2026-10-19 [S242](../sources/S242-walk-the-mesh-summary.md). Netlify address: https://walk-the-swmm6-2d-mesh.netlify.app, by Bob's answer of 19 November 2026 [S388](../sources/S388-note-walk-the-mesh-address.md). The note of 17 November gave https://walk-the-mesh.netlify.app [S205](../sources/S205-note-netlify-addresses.md), which is not on his Netlify team [S388](../sources/S388-note-walk-the-mesh-address.md).
 

@@ -1058,6 +1058,10 @@ Bob read the 17 November addition to Wrap, translate or extend (pages for three 
 
 Bob read the 19 November addition to App complexity index (HydroCouple = 100) (three more scores, S389 to S391). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
 
+## [2026-12-01] review | 47 changed pages marked reviewed
+
+Bob glanced at the additions on the 47 pages still carrying `changed_after_review:` and asked that they be marked reviewed on this date. On each page the `changed_after_review:` line is removed and `reviewed:` set to 12/1/2026; nothing else changed. No page now carries `changed_after_review:`. The 11 pages from the S392 to S399 ingest stay at `reviewed: no`.
+
 ## [2026-12-01] ingest | S400: Fluid DNA Flow v2.0.1
 
 One app summary, the first for this app: Fluid DNA Flow 2.0.1 (21 November 2026), a single-file 2D lattice-Boltzmann wind tunnel that rebuilds Bob's Replit app FluidDnaFlow. Drafted by Claude with the app; every number in its Checks comes from a run in Node before release.
@@ -1075,3 +1079,8 @@ At Bob's word ("split it then"), the page, at about 1,600 words, became four, ea
 Every sentence, number and link moved word for word, checked by script against the page as it was. Changed: list markers and joining phrases ("Five cases from the sources", "One more case, outside SWMM"); "In the same study" now names the St. Venant Solver Rosetta Stone; the heading "a fifth case" lost "fifth". Bob had reviewed the page on 2026-11-15; all four pages keep that date, and each changed_after_review line says which paragraphs he read then and which, headed Added 17 November to 1 December 2026, he had not.
 
 Also changed: index (hub line rewritten, three lines added); links on Quiet Failure, Fluid DNA Flow, S399 and S400 now point to the case page they belong to. The other 54 wiki pages that link to the hub are unchanged; the hub links onward.
+
+## [2026-12-01] merge | S400 and the split, after Bob's review of 47 pages
+
+Bob's review (above) marked the old Continuity is not validation page and Open questions reviewed on 12/1/2026, 31 seconds after the split was committed on its branch. So on merge: the hub and the three case pages take reviewed 12/1/2026, not 2026-11-15 as the split entry says, and their changed_after_review lines now name only what is new since his review (the opening lines, the two wording changes and, on the other-models page, the Fluid DNA Flow paragraph). Open questions: reviewed 12/1/2026, with Q130 and Q131 as the change. Socratic Engine Chat keeps its changed_after_review line for the S400 paragraph.
+

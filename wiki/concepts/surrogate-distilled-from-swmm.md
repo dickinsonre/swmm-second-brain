@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S56, S155, S156, S157, S261, S279]
 tags: [surrogates, machine-learning, ideas]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S256 to S267 ingest): a paragraph added near the end, headed Added 17 November 2026 (S261); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S279)"
+reviewed: 12/1/2026
 ---
 An idea of Bob's, dated 29 June 2026, status seed: train a fast emulator on SWMM's own output, not on field gauges [S56](../sources/S56-swmm-brain-note-surrogate.md).
 

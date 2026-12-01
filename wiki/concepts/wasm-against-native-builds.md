@@ -4,8 +4,7 @@ type: concept
 updated: 2026-12-01
 sources: [S68, S73, S74, S76, S77, S78, S79, S80, S81, S82, S83, S157, S193, S194, S195, S196, S197, S199, S206, S210, S211, S212, S214, S222, S224, S229, S228, S242, S231, S227, S270, S274, S275, S283, S291, S285, S271, S377, S397]
 tags: [wasm, verification, swmm5, math-library, apps]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph and a table added at the end on five more apps (S193 to S199); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S206, S210, S211, S212, S214, S222); 2026-11-17 (S224 to S242 ingest): a paragraph added near the end, headed Added 17 November 2026 (S224, S229, S228, S242, S231, S227); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270, S274, S275, S283, S291, S285, S271); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S377); 2026-12-01 (S396 to S397 ingest): a paragraph added at the end, headed Added 1 December 2026 (S397)"
+reviewed: 12/1/2026
 ---
 Most of Bob's engine apps run EPA SWMM 5.2.4 compiled to WebAssembly inside the page. Does that build give the same answers as a native build of the same C? Several apps tested it, and they do not all report the same thing. One of them found the cause [S82](../sources/S82-mirab-test-bench-summary.md).
 

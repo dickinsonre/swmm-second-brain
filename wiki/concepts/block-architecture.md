@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S01, S09, S21, S22, S193, S194, S199]
 tags: [swmm-history, architecture]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on interface files in three apps (S193, S194, S199)"
+reviewed: 12/1/2026
 ---
 SWMM 1 to 4 ran as separate blocks joined by interface files. SWMM 5 is one engine reading one input file [S22](../sources/S22-li-ten-problems.md).
 

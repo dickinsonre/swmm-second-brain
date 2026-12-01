@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S78, S106, S123, S128, S226, S227, S224, S229]
 tags: [apps, generators, swmm5, swmm6, test-models]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S224 to S242 ingest): a paragraph added near the end, headed Added 17 November 2026 (S226, S227, S224, S229)"
+reviewed: 12/1/2026
 ---
 Bob's app that grows a tree-shaped drainage network from a fractal rule, shows every step of the build, writes a runnable SWMM `.inp`, runs it in an embedded EPA SWMM 5.2.4 and audits its hydraulics pipe by pipe. Version 2.3, 12 November 2026. "It is a teaching and test-model generator. It is not a design tool" [S78](../sources/S78-fractal-swmm-generator-app-md.md).
 

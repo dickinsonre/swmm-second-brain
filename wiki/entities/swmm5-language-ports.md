@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S70, S71, S119, S204, S220, S221, S270]
 tags: [swmm5, translation, verification]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S204 ingest): one paragraph added at the end on swmm5-ruby and the two-pipe benchmark (S204); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S220, S221); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270, S41, S47, S53)"
+reviewed: 12/1/2026
 ---
 Nineteen public repositories under SWMMBobSWMM6, each EPA SWMM 5.2.4 "written by a translator that reads EPA's C, and judged against EPA itself" on 480 models [S41](../sources/S41-swmm5-go-readme.md). They are the languages of Bob's Code Rosetta Stone app [S47](../sources/S47-swmm5-php-readme.md). How a model passes is on [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 

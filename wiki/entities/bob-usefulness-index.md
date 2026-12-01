@@ -4,8 +4,7 @@ type: entity
 updated: 2026-12-01
 sources: [S09, S84, S85, S394]
 tags: [apps, publishing, measurement]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S392 to S395 ingest): one sentence added at the end on the library at v87 (S394)"
+reviewed: 12/1/2026
 ---
 Bob's 100-point scorecard for one question: did someone become better able to model, decide, learn or help because of what he shared? Version 2.2, 11 November 2026 [S85](../sources/S85-bob-usefulness-index-app-md.md).
 

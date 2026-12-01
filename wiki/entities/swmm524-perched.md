@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S08, S55, S59, S70, S203]
 tags: [swmm5, engine, lid, infiltration]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S203 ingest): one paragraph added at the end: drain correction, Windows builds, SOIL2 misread; 2026-11-18: in that paragraph, the Windows folder link pinned from the branch to commit 816f2799"
+reviewed: 12/1/2026
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md) [S08](../sources/S08-swmm5org-topic-inside-swmm5.md). Repository SWMMBobSWMM6/swmm524-perched, branch van-genuchten, commit 548e5fbf; the source says no license is stated in the repo and that the EPA base is public domain [S59](../sources/S59-topsoil-recovery-check-app-md.md).
 

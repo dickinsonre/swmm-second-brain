@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S01, S03, S08, S10, S15, S55, S59, S67, S107, S108, S177, S178]
 tags: [hydrology, swmm5, infiltration]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-16 (S166 to S178 ingest): one paragraph added at the end, headed Added 16 November 2026, on the Curve Number on the ICM 2D mesh (S177, S178)"
+reviewed: 12/1/2026
 ---
 SWMM5's infiltration methods, as named in its code [S15](../sources/S15-li-hydrology-code-story.md):
 

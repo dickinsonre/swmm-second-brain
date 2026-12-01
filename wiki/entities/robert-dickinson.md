@@ -4,8 +4,7 @@ type: entity
 updated: 2026-12-01
 sources: [S07, S09, S11, S12, S18, S19, S21, S22, S23, S29, S41, S45, S55, S61, S63, S64, S84, S85, S90, S91, S93, S94, S134, S185, S187, S188, S189, S190, S346, S343, S358, S394]
 tags: [people]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the Challenge Test Cases and his statement on testing (S185, S187); 2026-11-16 (S188 to S190 ingest): one paragraph added at the end on joining MWH Soft (S188, S189, S190); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S346, S343, S358); 2026-12-01 (S392 to S395 ingest): one paragraph added at the end on the Knowledge Library at v87 (S394)"
+reviewed: 12/1/2026
 ---
 Author of every source in this wiki. Professional record only, as he has published it.
 

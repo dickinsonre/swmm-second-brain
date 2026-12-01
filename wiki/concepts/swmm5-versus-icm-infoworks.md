@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S13, S14, S17, S20, S80, S165, S166, S179, S184, S188, S210]
 tags: [comparison, swmm5, icm]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S159 to S165 ingest): one paragraph added at the end, headed Added 16 November 2026, on the two-pipe benchmark design (S165); 2026-11-16 (S179 ingest): the drafter of the seven ICM notes named as ChatGPT (S179); 2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the 2023 2D comparison (S184); 2026-11-16 (S188 to S190 ingest): one paragraph added at the end on the 2021 Water Talks webinar (S188); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S210)"
+reviewed: 12/1/2026
 ---
 Where the two engines differ, from the four comparison sources ingested so far. ICM also contains a SWMM network type ("ICM SWMM") that runs the SWMM5 dynamic wave [S17](../sources/S17-li-routing-options.md); this page compares SWMM 5 with the InfoWorks engine.
 

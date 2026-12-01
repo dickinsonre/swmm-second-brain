@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S23, S28, S29, S30, S34, S35, S41, S70, S71, S195, S196, S197, S263, S377]
 tags: [verification, method, translation]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on three more gates (S195 to S197); 2026-11-17 (S256 to S267 ingest): a paragraph added near the end, headed Added 17 November 2026 (S263); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S377)"
+reviewed: 12/1/2026
 ---
 The test every SWMM5 and SWMM6 translation is held to: run the translation and the original engine on the same decks and compare the files they write, byte for byte [S23](../sources/S23-swmm6-csharp-readme.md) [S41](../sources/S41-swmm5-go-readme.md).
 

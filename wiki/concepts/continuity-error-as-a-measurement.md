@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-01
 sources: [S01, S20, S59, S75, S199, S194, S201, S282, S287, S275, S301, S328]
 tags: [verification, method, continuity]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (split): made from Continuity is not validation, text moved word for word. The opening sentence is new. The four cases before the first Added heading are as Bob read them on 15 November 2026, except that the fourth now names the study (the St. Venant Solver Rosetta Stone) where it said the same study; those under Added 17 and 18 November 2026 he had not read."
+reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (split, after Bob's review that day): made from Continuity is not validation, text moved word for word. New: the opening sentence. The fourth case now names the study (the St. Venant Solver Rosetta Stone) where it said the same study. Everything else is as Bob read it."
 ---
 When the continuity number was itself wrong, when it caught a real fault, and what it means from one engine to another. Part of [Continuity is not validation](continuity-is-not-validation.md).
 

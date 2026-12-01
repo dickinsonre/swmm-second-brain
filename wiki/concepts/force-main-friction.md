@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S10, S20, S115, S120, S201, S315, S319]
 tags: [hydraulics, swmm5, icm, force-mains]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on InfoSewer's Hazen-Williams form (S201); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S315, S319)"
+reviewed: 12/1/2026
 ---
 SWMM 5 offers three friction equations for a pipe under pressure, and the choice can move the answer by a factor of two [S20](../sources/S20-li-edition-54-two-solvers.md).
 
