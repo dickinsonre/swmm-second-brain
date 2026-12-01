@@ -977,3 +977,7 @@ Bob read the 17 November addition to Mirab Test Bench (app) (SWMM5+ Bench on the
 ## [2026-12-01] review | SWMM & ICM Knowledge Library reread
 
 Bob read the 18 November addition to SWMM & ICM Knowledge Library (app) (the Online Library Mograph counts, S354). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | SWMM6 Code House reread
+
+Bob read the 17 November addition to SWMM6 Code House (app) (OpenSWMM 3D Code Model counts, S256). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
