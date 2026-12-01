@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S11, S12, S19, S21, S64, S86, S346]
 tags: [people, swmm-history, university-of-florida]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S346)"
+reviewed: 12/1/2026
 ---
 Of the University of Florida; first author of the SWMM 3 and SWMM 4 user's manuals [S19](../sources/S19-li-edition-29-engine-speed.md).
 

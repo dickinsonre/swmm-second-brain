@@ -1033,3 +1033,7 @@ New pages: S399; entities/quiet-failure. Changed: continuity-is-not-validation (
 Checked at ingest: 10, 15, 1 and 7 of 17 conduits are 58.82, 88.24, 5.88 and 41.18 percent; 5.016 / 2 = 2.508 ac-ft; 2,880 report periods in 10 days at 5 minutes. The summary says every figure was rerun on 1 December and matched the 7 November build. No contradiction: Bob's reading of the RDII case (S398) and the app's (S399) agree that the inflow changed and the volume table shows it.
 
 Counts: 399 of 645 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.
+
+## [2026-12-01] review | Wayne C. Huber reread
+
+Bob read the 18 November addition to Wayne C. Huber (Catching Huber, OpenAlex h-index, S346). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
