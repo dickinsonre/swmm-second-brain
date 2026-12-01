@@ -8,7 +8,7 @@ published: 2021-04-27
 ingested: 2026-11-16
 tags: [icm, swmm5, comparison, time-step, surcharge, history]
 drafted_by: unknown; an automatic caption transcript of the spoken webinar
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A 62-minute Innovyze Water Talks webinar in which Bob compares the two 1D engines inside InfoWorks ICM: the ICM engine ("ICM SIM") and the EPA SWMM 5 engine that runs ICM SWMM networks. Nathan, an Innovyze systems engineer of six years, hosts and asks questions. Raw file: [raw/talks/water-talks-icm-sim-and-icm-swmm-engines-2021.md](../../raw/talks/water-talks-icm-sim-and-icm-swmm-engines-2021.md). Bob supplied the time-stamped transcript and the recording's link on 16 November 2026.
 

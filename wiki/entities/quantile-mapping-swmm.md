@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S237]
 tags: [apps, rainfall, bias-correction, swmm5, swmm6]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Quantile Mapping to SWMM5 / SWMM6: an app that shows how quantile mapping corrects a weather model's rainfall, after Niranjan Kumar et al. (2022), Hydrological Sciences Journal 67:6, runs the paper's three variants (EQM, PQM, GPQM) on a synthetic monsoon, and carries a corrected daily total into SWMM through a JavaScript port of SWMM5's runoff routine. The page works in mm/day, as the paper does. Version 1.2, 2026-10-20 [S237](../sources/S237-quantile-mapping-swmm-summary.md). Netlify address: https://quantile-mapping-swmm.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S244]
 tags: [apps, icm, ruby, exchange, migration]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM Exchange 2026: a reference and Ruby migration guide that takes the October 2021 ICM Exchange manual (Version 2021.8, supplied by Bob) and reconciles it with Autodesk's current Ruby help, with the network tables, run parameters, short codes, an ICMExchange command builder and a Ruby 3.4 checker. Nothing ran inside ICM. Version 2026.2, 2026-11-02 [S244](../sources/S244-icm-exchange-2026-summary.md). Netlify address: https://icm-exchange-2026.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S239]
 tags: [apps, bme, flow-monitoring, calibration, sewers]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Hard Meters, Soft Models: a browser port of the network-domain Bayesian Maximum Entropy of Corinne Wiesner-Friedman's PyBME 0.5.0: flow meters are hard data, a hydraulic model run is soft data, and the graph Laplacian of the pipe network is the prior. Version 1.0, 2026-10-22 [S239](../sources/S239-hard-meters-soft-models-summary.md). Netlify address: https://hard-meters-soft-models.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

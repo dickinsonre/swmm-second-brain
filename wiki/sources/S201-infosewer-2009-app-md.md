@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-11-17
 tags: [apps, infosewer, swmm5, engine, pumps, force-mains, 3d, verification]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that ships with InfoSewer_2009, version 1.2.0 (12 November 2026): a 3D viewer of one 2009 InfoSewer sewer model, colored with steady-state and 24-hour extended period results from swmm5-infosewer, Bob's EPA SWMM 5.2.4 with InfoSewer's routing rules as `FLOW_ROUTING INFOSEWER`. The page runs no engine. Raw file: [raw/apps/InfoSewer_2009-v1.2.0.md](../../raw/apps/InfoSewer_2009-v1.2.0.md).
 

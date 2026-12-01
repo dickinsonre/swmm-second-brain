@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S309]
 tags: [apps, swmm5plus, fortran, c-port, audits]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5+ Explorer: the Fortran source, the Lovable sketch, and a proposed C port, checked against upstream. Version 1.0.1, 2026-10-24 [S309](../sources/S309-swmm5plus-explorer-summary.md). Its `links:` line names no live Netlify address [S309](../sources/S309-swmm5plus-explorer-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S192, S185]
 tags: [apps, swmm4, swmm5, dynamic-wave, verification, comparison]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app that carries EPA's 2006 quality assurance report, turns its figures into data, and runs [EPA SWMM 5](swmm-5.md) 5.2.4 on the same twenty models beside them. Version 2.0.0, 12 November 2026 [S192](../sources/S192-swmm-qa-report-bench-app-md.md). The report itself is digested on [SWMM 4 against SWMM 5: the 2006 quality assurance tests](../concepts/swmm4-versus-swmm5-qa-2006.md) [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md).
 

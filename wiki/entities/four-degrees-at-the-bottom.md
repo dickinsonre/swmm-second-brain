@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S374]
 tags: [apps, lakes, heat, ice]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Four Degrees at the Bottom: a lake run a year at a time, with water's two oddities switched off. Version and date 2026-09-30 [S374](../sources/S374-four-degrees-at-the-bottom-summary.md). Its `links:` line names no live Netlify address [S374](../sources/S374-four-degrees-at-the-bottom-summary.md).
 

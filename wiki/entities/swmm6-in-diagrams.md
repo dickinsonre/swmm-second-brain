@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S281]
 tags: [diagrams, swmm6, openswmm, slot, anderson, virtual-junctions, finite-volume]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's set of diagrams SWMM6 in Diagrams: ten 1,600 px boards that set SWMM5 beside OpenSWMM 6.0.0-alpha.4 (the SWMM2D street mesh, the dynamic slot, semi-implicit node continuity, Anderson acceleration, virtual junctions, finite-volume routing, the 2D surface, gridded groundwater, the engine and its API), six of them with runs on small test chains. Version and date 2026-11-14 [S281](../sources/S281-swmm6-in-diagrams-summary.md). Its `links:` line names no live Netlify address [S281](../sources/S281-swmm6-in-diagrams-summary.md).
 

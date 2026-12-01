@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S235]
 tags: [apps, swmm5, swmm6, reports, pdf, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM PDF Wizard: a wizard that turns a SWMM model set (.inp, .rpt, .out from EPA SWMM 5 or OpenSWMM 6, plus figures and PDFs handed over by other apps) into a sendable PDF report, laid out in the page and finished by pdfcraft-cli 0.8.0 (ArtCraft's Rust PDF workbench) compiled to WebAssembly. It does not run SWMM. Version 1.1.0, 2026-10-19 [S235](../sources/S235-swmm-pdf-wizard-summary.md). Netlify address: https://swmm-pdf-wizard.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

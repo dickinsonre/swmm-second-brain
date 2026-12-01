@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S306]
 tags: [apps, swmm6, openswmm, reinforcement-learning, control]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app OpenSWMM Gymnasium: a reinforcement-learning framework for the SWMM engine, explained and run. Version 1.0, 2026-10-25 [S306](../sources/S306-openswmm-gymnasium-summary.md). Its `links:` line names no live Netlify address [S306](../sources/S306-openswmm-gymnasium-summary.md).
 

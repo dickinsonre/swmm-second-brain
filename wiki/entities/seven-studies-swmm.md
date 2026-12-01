@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S291]
 tags: [apps, teaching, judgment, swmm5, wasm, uncertainty]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Seven Studies for SWMM: seven habits of thought, from metacognition to intellectual humility, each given one lab on the same four-pipe SWMM model run by EPA SWMM 5.2.2 compiled to WebAssembly in the page. Version 1.0.0, 2026-11-17 [S291](../sources/S291-seven-studies-swmm-app-md.md). Its `links:` line names no live Netlify address [S291](../sources/S291-seven-studies-swmm-app-md.md).
 

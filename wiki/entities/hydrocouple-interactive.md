@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S209, S258]
 tags: [apps, hydrocouple, swmm6, teaching, coupling]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app HydroCouple Interactive: an unofficial restatement of the six pages of hydrocouple.org, read on 13 November 2026, with its eight static figures turned into 18 working diagrams and labs. HydroCouple is Caleb Buahin's open architecture for coupling water models, with Open-Source SWMM 6.0 at its center. No engine runs. Version 1.0.0, 2026-11-13 [S258](../sources/S258-hydrocouple-interactive-app-md.md). Netlify address: https://hydrocouple-interactive.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S275]
 tags: [apps, gis, import, swmm5, wasm, sanitary]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Des Moines Sewer to SWMM5: a bridge from the City of Des Moines' public sewer GIS to an EPA SWMM 5.2 input file by fixed, documented import rules, with EPA SWMM 5.2.4 running in the page and two samples from real city records. Version 1.0, 2026-10-18 [S275](../sources/S275-des-moines-sewer-swmm5-summary.md). Netlify address, from its `links:` line: https://des-moines-sewer-swmm5.netlify.app [S275](../sources/S275-des-moines-sewer-swmm5-summary.md).
 

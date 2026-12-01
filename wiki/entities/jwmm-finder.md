@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S343]
 tags: [apps, papers, jwmm, search, calibration]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app JWMM Finder: all 750 papers of the Journal of Water Management Modeling, searchable in the browser. Version 1.0.0, 2026-11-06 [S343](../sources/S343-jwmm-finder-summary.md). Its `links:` line names no live Netlify address [S343](../sources/S343-jwmm-finder-summary.md).
 

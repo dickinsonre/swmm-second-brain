@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S194]
 tags: [apps, swmm4, transport, storage, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app that compiles the SWMM 4.4 Runoff and Transport blocks to WebAssembly twice, as shipped and with a Transport fix from his review, and runs a SWMM 5 model through both. Published 22 October 2026, with no version number of its own [S194](../sources/S194-swmm4-twin-engines-summary.md).
 

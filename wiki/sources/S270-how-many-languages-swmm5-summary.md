@@ -8,7 +8,7 @@ published: 2026-10-28
 ingested: 2026-11-18
 tags: [documents, swmm5, language-ports, glibc, wasm, byte-for-byte]
 drafted_by: Claude (Anthropic), from the published document
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the document How Many Languages Can the SWMM5 Engine Live In?, version 2026-10-28: a Claude Docs document that measures which languages can host a port of EPA SWMM 5.2.4 matching a Linux build byte for byte, and why the math library and number formatter decide it. Raw file: [raw/apps/how-many-languages-swmm5-v2026-10-28.md](../../raw/apps/how-many-languages-swmm5-v2026-10-28.md).
 

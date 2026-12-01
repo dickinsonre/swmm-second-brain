@@ -9,7 +9,7 @@ ingested: 2026-11-19
 tags: [apps, hec-ras, icm, swmm5, swmm6, pressurization, verification]
 drafted_by: Claude (Anthropic), with the app
 superseded_by: S392
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Four-Engine Pipe Comparator, version 1.5.0: what HEC-RAS Pipe Networks, InfoWorks ICM, EPA SWMM5 and OpenSWMM 6 each pay for pressurization, on one shared benchmark. Raw file: [raw/apps/four-engine-pipe-comparator.md](../../raw/apps/four-engine-pipe-comparator.md).
 

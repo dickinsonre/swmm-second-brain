@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S318]
 tags: [apps, epanet, wntr, resilience, tanks]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app WNTR Toolkit: resilience ensembles for EPANET networks, from real WNTR runs on Net3. Version 1.0.0, 2026-10-25 [S318](../sources/S318-wntr-toolkit-summary.md). Its `links:` line names no live Netlify address [S318](../sources/S318-wntr-toolkit-summary.md).
 

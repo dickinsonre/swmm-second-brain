@@ -890,6 +890,70 @@ Created 8 source pages and 1 entity page (SWMM Enablement Showcase). `superseded
 
 Open questions: Q125 (Water Modeling to 3000's address: two summaries give water-modellng-in-year-3000, and Bob's Netlify team has water-modeling-in-year-3000), Q126 (Ponce's tests went from 208 to 216 in a version that changed no calculation), Q127 (is the Netlify project bellinge-swmm5-swmm6 Bellinge?). One sentence each added to Q52, Q53 (Bellinge's byline is now Bob's alone), Q100 and Q108. Netlify reads were made through Bob's connector, read-only.
 
+## [2026-12-01] review | 192 entity pages marked reviewed
+
+Bob asked that every entity page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed Agent Relay and AI Engineering Lab himself on GitHub; the agent changed the other 190. Only the `reviewed:` line changed. The 64 pages with `changed_after_review:` were not touched.
+
+## [2026-12-01] review | 165 source pages marked reviewed
+
+Bob asked that every source page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed S167 himself on GitHub; the agent changed the other 164 (S158 to S391). Only the `reviewed:` line changed. S60, which carries `changed_after_review:`, was not touched.
+
+## [2026-12-01] review | S60 reread
+
+Bob reread S60 (EPA SWMM Reference Manual, Volume II, Hydraulics), including the Chapter 5 addition of 16 November. Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | 32 concept pages marked reviewed
+
+Bob read the concept pages still at `reviewed: no` and asked that they be set to `reviewed: 12/1/2026`. He changed Conduit cross-sections himself on GitHub; the agent changed the other 31. Only the `reviewed:` line changed. No wiki page now says `reviewed: no`.
+
+## [2026-12-01] review | Orifices reread
+
+Bob read the 16 November addition to Orifices (SWMM 4 against SWMM 5 orifices, S181 and S185). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Topsoil Recovery Check reread
+
+Bob read the 17 November addition to Topsoil Recovery Check (version 2026-11-17 of the summary, S203). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Two-layer soil infiltration reread
+
+Bob read the 17 November addition to Two-layer soil infiltration (SOIL2): stock EPA 5.2.4 reads a SOIL2 line as a second SOIL line (S203). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | St. Venant Solver Rosetta Stone reread
+
+Bob read the 16 November addition to St. Venant Solver Rosetta Stone (version 2.6.2, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Lew Rossman reread
+
+Bob read the 16 November addition to Lew Rossman (author of the 2006 QA report, S185). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Engine speed reread
+
+Bob read the 17 November addition to Engine speed, 1988 to 2024 (speed in the browser, S196 and S197). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | EXTRAN's three solvers reread
+
+Bob read the 16 November addition to EXTRAN's three solvers: XROUTE, YROUTE, ZROUTE (Examples 2 to 7, Registers 23, 31 and 32; S185, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Weirs and outlets reread
+
+Bob read the 17 November addition to Weirs and outlets (the weir surcharge flag on EXTRAN4, S192). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Evaporation during rain reread
+
+Bob read the 17 November addition to Evaporation during rain (DRY_ONLY) (IFS Analysis Explorer climate files, S255). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Matching glibc math in a translation reread
+
+Bob read the 18 November addition to Matching glibc math in a translation (math library and FMA effects on byte matches, S270). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | RDII unit hydrographs reread
+
+Bob read the 18 November addition to RDII unit hydrographs (RTK) (RDII Rosetta Stone, S332). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | Subcatchment width reread
+
+Bob read the 17 November addition to Subcatchment width (The Runoff Block flow lengths and width sensitivity, S206). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
 ## [2026-12-01] ingest | S392 to S395: four newer app summaries
 
 Four app summaries that replace ingested versions: Four-Engine Pipe Comparator 1.5.1 (S392, replaces S378) and the EXTRAN Features Upgrader 2.0.1 (S395, replaces S379), both phone-layout fixes with "Nothing that computes changed"; Network Mentor AI 1.1.0 (S393, replaces S349), the first summary the app ships itself, so S349's written-from-the-page caution no longer applies; SWMM & ICM Knowledge Library artifact v87 (S394, replaces S84): 10,151 records, 454 app entries, and 4,398 LinkedIn comments named for the first time.

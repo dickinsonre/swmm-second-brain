@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-17
 tags: [apps, ai-agents, teaching, engine-chat]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Socratic Engine Chat, version 1.0.0: a working demonstration of the socratic-engine-chat pattern Bob proposed: a plain-English chat over a deliberately small engine (Manning's formula for five pipes flowing full) that keeps three promises: every number comes from the engine, nothing changes without the user's click, and in Learn mode the user predicts before the engine answers. Raw file: [raw/apps/socratic-engine-chat-v1.0.0.md](../../raw/apps/socratic-engine-chat-v1.0.0.md).
 

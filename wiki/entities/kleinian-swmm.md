@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S227]
 tags: [apps, swmm5, generators, kinematic-wave, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Kleinian SWMM: a generator that grows a storm sewer from a Kleinian (Schottky) group, or in a second mode from a finite group mod p: tiles become subcatchments, orbit points junctions and arcs conduits, written as a SWMM5 .inp and run in the page on EPA SWMM 5.2.4 with Bob's KW/SF extension, compiled to WebAssembly. Version 1.6.1, 2026-11-03 [S227](../sources/S227-kleinian-swmm-summary.md). Netlify address: https://kleinian-swmm.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

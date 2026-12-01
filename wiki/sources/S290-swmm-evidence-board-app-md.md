@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-18
 tags: [apps, tacit-knowledge, diagnosis, teaching, swmm5, corpus]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Evidence Board, version 1.0.0: eight SWMM models, seven with one planted fault and one clean control, cut into report tiles; the page logs which tiles an experienced modeler opens and in five cases locks the tile that points at the fault until a first diagnosis. Raw file: [raw/apps/swmm-evidence-board-v1.0.0.md](../../raw/apps/swmm-evidence-board-v1.0.0.md).
 

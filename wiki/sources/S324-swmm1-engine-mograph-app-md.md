@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-18
 tags: [films, swmm1, history, mograph]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the film SWMM 1 Engine Mograph, version 1.0: a 60-second film of the wonders of the SWMM 1 Engine. Raw file: [raw/apps/swmm1-engine-mograph-v1.0.md](../../raw/apps/swmm1-engine-mograph-v1.0.md).
 

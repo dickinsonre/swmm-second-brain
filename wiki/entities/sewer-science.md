@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S339]
 tags: [apps, vacuum-sewers, gravity-sewers, icm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Sewer Science: vacuum against gravity sewers, and how to represent a vacuum system in InfoWorks ICM. Version 1.0, 2026-10-22 [S339](../sources/S339-sewer-science-summary.md). Its `links:` line names no live Netlify address [S339](../sources/S339-sewer-science-summary.md).
 

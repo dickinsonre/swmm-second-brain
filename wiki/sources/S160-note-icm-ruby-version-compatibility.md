@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, ruby, exchange, versions, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on testing an ICM Ruby script in the Ruby that ICM embeds, after ICM changed Ruby versions. Raw file: [raw/notes/icm-ruby-version-compatibility.md](../../raw/notes/icm-ruby-version-compatibility.md).
 

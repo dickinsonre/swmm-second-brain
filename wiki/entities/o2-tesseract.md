@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S299]
 tags: [apps, puzzles, four-dimensions, counting]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app O2 Tesseract: the QiYi O2 puzzle carried from its 3D toy into four dimensions and on to seventeen: in 4D, eight balls in eight windows turned by six planes, with a cycle formula for the distance of any position. Version 3.3, 2026-10-20 [S299](../sources/S299-o2-tesseract-summary.md). Netlify address, from its `links:` line: https://o2-tesseract.netlify.app [S299](../sources/S299-o2-tesseract-summary.md).
 

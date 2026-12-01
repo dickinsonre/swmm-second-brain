@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S303]
 tags: [films, swmm6, hydrocouple, mograph]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's film HydroCouple SWMM6 Mograph: five wonders of the hydrocouple.org home page in sixty seconds. Version 1.1, 2026-11-10 [S303](../sources/S303-hydrocouple-swmm6-mograph-summary.md). Its `links:` line names no live Netlify address [S303](../sources/S303-hydrocouple-swmm6-mograph-summary.md).
 

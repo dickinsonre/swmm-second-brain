@@ -8,7 +8,7 @@ published: 2026-10-22
 ingested: 2026-11-17
 tags: [apps, swmm4, transport, storage, wasm, conversion, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM 4 Twin Engines: the SWMM 4.4 Runoff and Transport blocks compiled to WebAssembly twice, as shipped and with a Transport fix from Bob's review, with a SWMM 5 to SWMM 4 converter. Raw file: [raw/apps/swmm4-twin-engines-v2026-10-22.md](../../raw/apps/swmm4-twin-engines-v2026-10-22.md).
 

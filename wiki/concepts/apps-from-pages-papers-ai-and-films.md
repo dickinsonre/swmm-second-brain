@@ -4,7 +4,8 @@ type: concept
 updated: 2026-12-01
 sources: [S343, S344, S345, S346, S347, S348, S349, S350, S351, S352, S353, S354, S355, S356, S357, S358, S359, S393]
 tags: [apps, papers, ai, films]
-reviewed: no
+reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (ingest on a branch, merged after Bob's review of the same day): a Since then paragraph added on Network Mentor AI 1.1.0 (S393)"
 ---
 Seventeen summaries that Bob uploaded on 18 November 2026 on the modeling literature, AI tools that check their own answers, and films and pages about Bob's work. Three ship with their apps ([S346](../sources/S346-catching-huber-app-md.md), [S354](../sources/S354-online-library-mograph-app-md.md), [S355](../sources/S355-swmm-second-brain-mograph-app-md.md)); fourteen were written by Claude from the published pages with nothing rerun; Bob marked all of them reviewed on 18 November 2026 (Q116, settled).
 

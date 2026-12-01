@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S243]
 tags: [apps, icm, 2d, ruby, schema]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM 2D Table Atlas: a reference to the 21 hw_2d network tables of InfoWorks ICM: every field from a Ruby schema dump set beside the types, US display units, defaults, limits and meanings in Autodesk's help, each row labelled by its evidence. It runs nothing. Version 1.1, 2026-11-02 [S243](../sources/S243-icm-2d-table-atlas-summary.md). Netlify address: https://icm-2d-table-atlas.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

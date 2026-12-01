@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S260]
 tags: [apps, swmm6, flooding, 2d, ports, licensing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Sandbox Companion: one HTML file that carries three parts of Pablo Martinez Rodriguez's UK Flood Sandbox (Northumbria University, Apache-2.0, commit d0b4379) into a browser: a replay of his shipped Jesmond Vale run of the Newcastle upon Tyne thunderstorm of 28 June 2012, his .inp import checks, and his hazard and damage arithmetic, translated from Python. No engine runs; the replay is a run OpenSWMM 6.0.0a4 made on his computer. Version 1.0, 2026-11-08 [S260](../sources/S260-sandbox-companion-summary.md). Netlify address: https://sandbox-companion.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -8,7 +8,7 @@ published: 2026-10-30
 ingested: 2026-11-17
 tags: [apps, swmm5, icm, solvers, preissmann, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 Implicit Box Solver Test Bench, version 2026-10-02: one .inp run twice in the browser, with stock EPA SWMM 5.2.4 dynamic wave and with an implicit Preissmann four-point box scheme (pbox.c) built into the same engine, the published method InfoWorks ICM's 1D engine is documented as using. It is not InfoWorks code. Raw file: [raw/apps/swmm5-implicit-box-bench-v2026-10-02.md](../../raw/apps/swmm5-implicit-box-bench-v2026-10-02.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, xpswmm, history, file-formats, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of Visual SWMM, version 0.1.1. It is the summary of version 0.1.0 [S207](S207-visual-swmm-summary.md) with one patch added, and it replaces S207 as the current source for the app. Raw file: [raw/apps/visual-swmm-v0.1.1.md](../../raw/apps/visual-swmm-v0.1.1.md).
 

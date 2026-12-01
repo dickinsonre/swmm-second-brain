@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S301]
 tags: [apps, swmm5, swmm6, dynamic-wave, momentum, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app St. Venant Term Budget: does friction dominate? Per-link momentum terms, read from a SWMM .out file. Version 1.0, 2026-10-05 [S301](../sources/S301-st-venant-term-budget-summary.md). Its `links:` line names no live Netlify address [S301](../sources/S301-st-venant-term-budget-summary.md).
 

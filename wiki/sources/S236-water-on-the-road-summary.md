@@ -8,7 +8,7 @@ published: 2026-10-15
 ingested: 2026-11-17
 tags: [apps, swmm5, inlets, streets, hec-22, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Water on the Road, version 1.1: a rebuild in one page of the six-step road-drainage workflow of Nhat Tien Vo's VNTool Civil 3D plugin (his post of 10 October 2026): pipe network from a polyline, structures by spacing, fit to the road, catchments from the corridor surface, HEC-22 hydraulics, and water on the road. Its HEC-22 code is a line-for-line port of EPA SWMM 5.2.4's inlet.c; no engine runs in the page. Raw file: [raw/apps/water-on-the-road-v1.1.md](../../raw/apps/water-on-the-road-v1.1.md).
 

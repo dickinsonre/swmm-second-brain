@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S279]
 tags: [dashboards, surrogates, machine-learning, saint-venant, extrapolation]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's dashboard Finite difference vs ML for flood modeling: a dashboard of one synthetic experiment: a 1D Saint-Venant finite difference solver on an 8-mile reach and two scikit-learn surrogates (a neural network and a random forest) trained on 200 of its runs, scored against ten reasons, each with a test. Version and date 2026-10-09 [S279](../sources/S279-finite-difference-vs-ml-summary.md). Its `links:` line names no live Netlify address [S279](../sources/S279-finite-difference-vs-ml-summary.md).
 

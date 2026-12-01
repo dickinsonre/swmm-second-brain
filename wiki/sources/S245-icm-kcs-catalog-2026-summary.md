@@ -8,7 +8,7 @@ published: 2026-11-06
 ingested: 2026-11-17
 tags: [apps, icm, infodrainage, support-articles, kcs]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM + InfoDrainage KCS Catalog, version 2026.5: a finder for 183 Autodesk support articles on InfoWorks ICM (101) and InfoDrainage (82), plus an audit that grades 77 April 2024 ICM article titles against five KCS title gates and proposes 2026 titles. Neither data set is connected to the live knowledge base. Raw file: [raw/apps/icm-kcs-catalog-2026-v2026.5.md](../../raw/apps/icm-kcs-catalog-2026-v2026.5.md).
 

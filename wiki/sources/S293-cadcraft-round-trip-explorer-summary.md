@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-18
 tags: [apps, cad, dxf, interoperability, testing]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app CADCraft Round-Trip Explorer, version 1.1: a test of CADCraft (github.com/storytold/cadcraft), an open-source AutoCAD clone: 112 third-party DXF files opened and re-saved, then judged entity by entity by ezdxf 1.4.4. Raw file: [raw/apps/cadcraft-round-trip-explorer-v1.1.md](../../raw/apps/cadcraft-round-trip-explorer-v1.1.md).
 

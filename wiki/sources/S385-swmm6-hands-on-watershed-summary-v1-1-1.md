@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, swmm6, snow, groundwater, emulator, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of SWMM6 Hands-On Watershed, version 1.1.1. It is the summary of version 1.1.0 [S261](S261-swmm6-hands-on-watershed-summary.md) with one patch added, and it replaces S261 as the current source for the app. Raw file: [raw/apps/swmm6-hands-on-watershed-v1.1.1.md](../../raw/apps/swmm6-hands-on-watershed-v1.1.1.md).
 

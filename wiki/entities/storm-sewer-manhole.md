@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S269]
 tags: [apps, manholes, surcharge, flooding, teaching, si-units]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Storm Sewer Manhole: a one-page explainer that cuts a street, a manhole and its two 24 in (600 mm) pipes in half and steps a storm through it in eight steps, from dry weather to the cover lifting and draining down, built in SI units. Version and date 2026-10-20 [S269](../sources/S269-storm-sewer-manhole-summary.md). Its `links:` line names no live Netlify address [S269](../sources/S269-storm-sewer-manhole-summary.md).
 

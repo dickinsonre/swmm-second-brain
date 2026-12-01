@@ -8,7 +8,7 @@ published: 2025-04-06
 ingested: 2026-11-16
 tags: [extran, test-models, orifices, storage, swmm5, icm]
 drafted_by: Robert Dickinson, with an input-file summary created with AI help and passages that read as AI-written
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The article on Example 5 of the 1981 EXTRAN manual: a storage unit drained by a side outlet orifice. Raw file: [raw/linkedin/2025-04-06-extran-5-storage-facility-side-outlet-orifice-ai-github-dickinson-jh2ne.md](../../raw/linkedin/2025-04-06-extran-5-storage-facility-side-outlet-orifice-ai-github-dickinson-jh2ne.md). Created 19 January 2025, published 6 April 2025, the first of the four.
 

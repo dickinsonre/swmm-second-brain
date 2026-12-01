@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S210]
 tags: [apps, swmm5, icm, solvers, preissmann, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5 Implicit Box Solver Test Bench: one .inp run twice in the browser, with stock EPA SWMM 5.2.4 dynamic wave and with an implicit Preissmann four-point box scheme (pbox.c) built into the same engine, the published method InfoWorks ICM's 1D engine is documented as using. It is not InfoWorks code. Version 2026-10-02, 2026-10-30 [S210](../sources/S210-swmm5-implicit-box-bench-summary.md). Netlify address: https://swmm5-implicit-box-bench.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

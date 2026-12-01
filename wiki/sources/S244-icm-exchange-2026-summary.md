@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, icm, ruby, exchange, migration]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM Exchange 2026, version 2026.2: a reference and Ruby migration guide that takes the October 2021 ICM Exchange manual (Version 2021.8, supplied by Bob) and reconciles it with Autodesk's current Ruby help, with the network tables, run parameters, short codes, an ICMExchange command builder and a Ruby 3.4 checker. Nothing ran inside ICM. Raw file: [raw/apps/icm-exchange-2026-v2026.2.md](../../raw/apps/icm-exchange-2026-v2026.2.md).
 

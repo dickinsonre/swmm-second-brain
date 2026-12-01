@@ -8,7 +8,7 @@ published: 2026-10-17
 ingested: 2026-11-18
 tags: [apps, swmm4, fortran, wasm, conversion, swmm5, history]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM 4.4H Workbench, version 2026-10-17: the 2004 SWMM 4.4H Fortran engine (the CDM/OSU release by Moore, Dickinson and Huber) translated by f2c and compiled to WebAssembly, carried as distributed and with 121 marked corrections, beside EPA SWMM 5.2.4 and a SWMM5-to-SWMM4 deck converter. Raw file: [raw/apps/swmm44h-engine-swmm5-import-v2026-10-17.md](../../raw/apps/swmm44h-engine-swmm5-import-v2026-10-17.md).
 

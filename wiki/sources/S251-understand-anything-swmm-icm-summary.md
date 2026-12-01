@@ -8,7 +8,7 @@ published: 2026-11-05
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, icm, code-graphs, ruby]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Understand Anything for SWMM and ICM, version 2.0: a measurement of the file links and call graph of EPA SWMM 5.2.4 with the compiler and linker, a comparison with OpenSWMM 6, a census of 532 ICM Ruby scripts, and a scoring of code-graph tools (a June hand-drawn map and graphify) against that referee. It updates a June 2026 app that explained the Understand Anything plugin with a map drawn from memory. Raw file: [raw/apps/understand-anything-swmm-icm-v2.0.md](../../raw/apps/understand-anything-swmm-icm-v2.0.md).
 

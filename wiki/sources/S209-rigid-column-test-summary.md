@@ -8,7 +8,7 @@ published: 2026-09-30
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, surcharge, preissmann-slot, verification]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app The Rigid Column Test, version 2026-09-30: a full horizontal pipe between two fixed heads, started from rest, which has an exact answer, V(t) = V_inf tanh(t/tau), put to EPA SWMM 5.2.4 and OpenSWMM 6.0.0-alpha.4, varying the surcharge method, node storage and virtual junctions one at a time. The page works in SI units; the US figures here are conversions, ours or the summary's. Raw file: [raw/apps/rigid-column-test-v2026-09-30.md](../../raw/apps/rigid-column-test-v2026-09-30.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S322]
 tags: [apps, swmm4, swmm5, conversion, history]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Legacy SWMM Converter: SWMM4 card decks to SWMM5, with both engines in the page. Version 1.0.0, 2026-10 [S322](../sources/S322-legacy-swmm-converter-summary.md). Its `links:` line names no live Netlify address [S322](../sources/S322-legacy-swmm-converter-summary.md).
 

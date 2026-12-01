@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, swmm5, epanet, coupling, python, javascript, verification]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Two Engines, One Town: working code for driving EPA SWMM 5.2.4 and EPANET 2.3 from Python and JavaScript, and a Coupling Lab that runs EPANET's Net1 into a sewer modeled in SWMM. Raw file: [raw/apps/two-engines-one-town-v2026-11-02.md](../../raw/apps/two-engines-one-town-v2026-11-02.md).
 

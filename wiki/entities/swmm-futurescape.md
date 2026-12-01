@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S357]
 tags: [apps, design-fiction, swmm-2030]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Futurescape: a design-fiction archive of EPA SWMM in 2030, with every claim labelled. Version 2.0, 2026-10-25 [S357](../sources/S357-swmm-futurescape-summary.md). Its `links:` line names no live Netlify address [S357](../sources/S357-swmm-futurescape-summary.md).
 

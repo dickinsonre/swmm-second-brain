@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S222, S223]
 tags: [apps, swmm5plus, fortran, branches, builds]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5+ Branch Atlas: a measurement of all nine branches of CIMM-ORG/SWMM5plus (2019 to 2024), the Fortran 2008 finite-volume engine by Ben Hodges and his students for CIMM, with an attempt to build and run each one outside Intel Fortran. Version and date 2026-10-26 [S223](../sources/S223-swmm5plus-branch-atlas-summary.md). Netlify address: https://swmm5plus-branch-atlas.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

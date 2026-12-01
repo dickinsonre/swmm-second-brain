@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S356]
 tags: [apps, teaching, swmm5, icm, swmm6, evidence]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Monday Test: nine experiences for SWMM5, ICM and SWMM6 modelers. Version 1.1, 2026-10-20 [S356](../sources/S356-the-monday-test-summary.md). Its `links:` line names no live Netlify address [S356](../sources/S356-the-monday-test-summary.md).
 

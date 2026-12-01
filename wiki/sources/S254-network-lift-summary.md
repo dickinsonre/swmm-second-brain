@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-17
 tags: [apps, cad, dxf, network-import, icm, swmm5]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Network Lift, version 1.2: an app that reads a drainage drawing saved as DXF, finds the manholes and pipes, matches the text labels to them, works out flow direction, fills missing inverts and slopes, checks the network and writes Excel, CSV, SWMM5 and DXF for InfoWorks ICM, SewerGEMS or SWMM. The idea came from the NETWORK2EXCEL AutoLISP post. Raw file: [raw/apps/network-lift-v1.2.md](../../raw/apps/network-lift-v1.2.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S252]
 tags: [apps, file-formats, documentation, tools]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app CHM Reader 2026: a single-file app that opens Microsoft Compiled HTML Help (.chm) files without Windows, a plugin or an upload, shows their Contents, Index, full-text Search and raw Files, and exports the text as Markdown or plain text in parts sized to a context window, to get old SWMM, ICM or other help files into a form Claude reads. Version 1.0.0, 2026-11-02 [S252](../sources/S252-chm-reader-2026-summary.md). Netlify address: https://chm-reader-2026.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

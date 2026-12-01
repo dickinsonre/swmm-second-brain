@@ -8,7 +8,7 @@ published: 2026-10-04
 ingested: 2026-11-18
 tags: [apps, engine-comparison, verification, swmm5, extran, step-sensitivity]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Agreement Is the Null, version 1.1.0: a rethink of engine comparison measured on 16 public test models (864 conduits, 328 runs of EPA SWMM 5.2.4), putting every option difference on one scale: the uniform change in Manning's n that moves the result as far. Raw file: [raw/apps/engine-ageement-is-the-null-v1.1.0.md](../../raw/apps/engine-ageement-is-the-null-v1.1.0.md).
 

@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S205, S206, S207, S208, S209, S210, S211, S212, S213, S214, S215, S216, S217, S218, S219, S220, S221, S222, S223, S384]
 tags: [apps, swmm5, history, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Eighteen app summaries that Bob uploaded on 17 November 2026, on the history of SWMM and the insides of SWMM5. All eighteen were written by Claude (Anthropic) that day from the published pages, at Bob's request, with nothing rerun (Q108). Bob deployed all eighteen to Netlify the same day [S205](../sources/S205-note-netlify-addresses.md).
 

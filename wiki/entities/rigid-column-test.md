@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S29, S205, S209]
 tags: [apps, swmm5, swmm6, surcharge, preissmann-slot, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Rigid Column Test: a full horizontal pipe between two fixed heads, started from rest, which has an exact answer, V(t) = V_inf tanh(t/tau), put to EPA SWMM 5.2.4 and OpenSWMM 6.0.0-alpha.4, varying the surcharge method, node storage and virtual junctions one at a time. The page works in SI units; the US figures here are conversions, ours or the summary's. Version and date 2026-09-30 [S209](../sources/S209-rigid-column-test-summary.md). Netlify address: https://rigid-column-test.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

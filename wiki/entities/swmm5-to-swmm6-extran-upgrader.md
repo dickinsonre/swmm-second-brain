@@ -4,7 +4,8 @@ type: entity
 updated: 2026-12-01
 sources: [S379, S395]
 tags: [apps, swmm6, swmm5, extran, virtual-junctions]
-reviewed: no
+reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (ingest on a branch, merged after Bob's review of the same day): the version sentence now gives 2.0.1 (S395)"
 ---
 Bob's app SWMM5 → SWMM6 EXTRAN Features Upgrader switches on, in a SWMM5 .inp, the four features OpenSWMM 6 inherited from the [EXTRAN](extran.md) line: the dynamic Preissmann slot, semi-implicit node continuity, Anderson acceleration and virtual junctions. It downloads a SWMM6 file, or a SWMM5 file free of SWMM6-only keywords, each of which is a fatal ERROR 205 in stock 5.2.4. Version 2.0.1, 2026-11-21 [S395](../sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md); first delivered 2026-08-08 [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md). Version 2.0.1 only makes three tables scroll inside their cards on a 390 px phone; "Nothing that computes changed", so the measurements below, from 2.0.0, stand [S395](../sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md). It carries 15 models, a four-engine compatibility matrix with verbatim messages and a release ladder measured with git [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md).
 

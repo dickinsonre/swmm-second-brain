@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S188, S20, S265]
 tags: [time-step, icm, swmm5, stability, comparison]
-reviewed: no
+reviewed: 12/1/2026
 ---
 How the two 1D engines choose their time step, as Bob and Nathan described them in a 2021 webinar [S188](../sources/S188-talk-water-talks-icm-sim-vs-icm-swmm-2021.md). Everything on this page is spoken experience from that talk unless another source is cited; no run file from it is in this wiki.
 

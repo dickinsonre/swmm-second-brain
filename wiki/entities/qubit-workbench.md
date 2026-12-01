@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S373]
 tags: [apps, quantum, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Qubit Workbench: exact quantum arithmetic on 1 to 12 qubits in the browser. Version 1.0, 2026-10-09 [S373](../sources/S373-qubit-workbench-summary.md). Its `links:` line names no live Netlify address [S373](../sources/S373-qubit-workbench-summary.md).
 

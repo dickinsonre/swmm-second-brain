@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S312]
 tags: [apps, aquatwin, 2d-surface, diffusion-wave, numerics]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Aquanuity Theory: a reader's edition of the numerics behind AquaTwin Sewer 2D, with a solver bench. Version 1.0, 2026-10-24 [S312](../sources/S312-aquanuity-theory-summary.md). Its `links:` line names no live Netlify address [S312](../sources/S312-aquanuity-theory-summary.md).
 

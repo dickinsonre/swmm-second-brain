@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-18
 tags: [apps, manholes, surcharge, flooding, teaching, si-units]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Storm Sewer Manhole, version 2026-10-20: a one-page explainer that cuts a street, a manhole and its two 24 in (600 mm) pipes in half and steps a storm through it in eight steps, from dry weather to the cover lifting and draining down, built in SI units. Raw file: [raw/apps/storm-sewer-manhole-v2026-10-20.md](../../raw/apps/storm-sewer-manhole-v2026-10-20.md).
 

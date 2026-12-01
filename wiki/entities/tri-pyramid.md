@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S87, S274]
 tags: [apps, results, visualization, swmm5, wasm, report-step]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Tri-Pyramid: a demographic-profile chart for a sewer: every node and link binned by fullness, flooding and conduit Froude number, mirrored nodes against links and animated through the run, with EPA SWMM 5.2.4 in the browser. Version 3.0, 2026-10-20 [S274](../sources/S274-tri-pyramid-summary.md). Netlify address, from its `links:` line: https://tri-pyrimid-swmm5-swmm6.netlify.app [S274](../sources/S274-tri-pyramid-summary.md).
 

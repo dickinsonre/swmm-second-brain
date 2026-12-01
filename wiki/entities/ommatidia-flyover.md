@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S359]
 tags: [apps, swmm5, out-reader, 3d]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Ommatidia Flyover: a compound-eye organism that flies over a SWMM model to where flow is peaking. Version 1.4.1, 2026-11 [S359](../sources/S359-ommatidia-flyover-summary.md). Its `links:` line names no live Netlify address [S359](../sources/S359-ommatidia-flyover-summary.md).
 

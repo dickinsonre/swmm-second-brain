@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S364]
 tags: [apps, toys, lego]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app LEGO Water Flow Lab: will a molecule built from LEGO parts go down a pipe?. Version 1.0, 2026-10 [S364](../sources/S364-lego-water-flow-lab-summary.md). Its `links:` line names no live Netlify address [S364](../sources/S364-lego-water-flow-lab-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S253]
 tags: [apps, swmm6, 2d, rain-on-grid, flooding]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Rain-on-Grid Workbench: a map of the seven numbered algorithms of UrbanSystemsLab/urban-flood-modeling-workflows (Shrestha, Mustafa, Kennedy and McPhearson 2026, Environmental Modelling and Software 206, 107169) onto SWMM6, with the ones it ports run in the browser and the step the repository lacks added: writing a model file. Version 1.0, 2026-10-06 [S253](../sources/S253-rain-on-grid-workbench-summary.md). Netlify address: https://rain-on-grid-workbench.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

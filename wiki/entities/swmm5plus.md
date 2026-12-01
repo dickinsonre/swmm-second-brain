@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S222, S223, S82, S309, S310, S311]
 tags: [swmm5plus, finite-volume, fortran, engines]
-reviewed: no
+reviewed: 12/1/2026
 ---
 SWMM5+ is a finite-volume dynamic-wave engine written in Fortran 2008 by Ben Hodges and his students at the University of Texas at Austin for CIMM, kept as CIMM-ORG/SWMM5plus [S223](../sources/S223-swmm5plus-branch-atlas-summary.md). It keeps EPA SWMM 5.1.13, in C, as its front end for reading the .inp [S223](../sources/S223-swmm5plus-branch-atlas-summary.md). It is about 88,000 lines of modern Fortran built around coarrays and HDF5, usually run in a container; version 1.0.3 is public domain (Unlicense) [S222](../sources/S222-swmm5plus-bench-summary.md).
 

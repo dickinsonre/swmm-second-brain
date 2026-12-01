@@ -8,7 +8,7 @@ published: 2026-10-31
 ingested: 2026-11-18
 tags: [apps, generators, swmm5, swmm6, storage, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Cymatic Synapse Generator, version 1.15: a generator that turns a Grok Imagine render into an EPA SWMM 5.2.4 model (a twin-rail trunk, storage hubs with throttled outlets, contours and Voronoi subcatchments) and runs it in EPA 5.2.4 and OpenSWMM 6 DW and FV in the browser. Raw file: [raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md](../../raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md).
 

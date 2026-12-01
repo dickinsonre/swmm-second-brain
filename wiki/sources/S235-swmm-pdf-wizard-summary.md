@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, reports, pdf, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM PDF Wizard, version 1.1.0: a wizard that turns a SWMM model set (.inp, .rpt, .out from EPA SWMM 5 or OpenSWMM 6, plus figures and PDFs handed over by other apps) into a sendable PDF report, laid out in the page and finished by pdfcraft-cli 0.8.0 (ArtCraft's Rust PDF workbench) compiled to WebAssembly. It does not run SWMM. Raw file: [raw/apps/swmm-pdf-wizard-v1.1.0.md](../../raw/apps/swmm-pdf-wizard-v1.1.0.md).
 

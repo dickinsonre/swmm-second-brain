@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S310]
 tags: [apps, swmm5plus, fortran, repositories]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5+ Repo Explorer: the SWMM5+ source at afd44de, with its links to EPA SWMM 5.1.13 checked. Version 1.0.0, 2026-10-25 [S310](../sources/S310-swmm5plus-repo-explorer-summary.md). Its `links:` line names no live Netlify address [S310](../sources/S310-swmm5plus-repo-explorer-summary.md).
 

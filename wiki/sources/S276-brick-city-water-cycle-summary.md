@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-11-18
 tags: [apps, teaching, water-cycle, lid, detention, swmm5, 3d]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Brick City Water Cycle, version 1.0: a toy-brick 3D board of a small town's supply, wastewater and storm water in sixteen stages, with the storm drains, pond and green infrastructure a real EPA SWMM 5.2.4 model whose results the page replays. Raw file: [raw/apps/brick-city-water-cycle-v1.0.md](../../raw/apps/brick-city-water-cycle-v1.0.md).
 

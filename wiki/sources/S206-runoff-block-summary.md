@@ -8,7 +8,7 @@ published: 2026-11-03
 ingested: 2026-11-17
 tags: [apps, swmm5, runoff, subcatchment, history, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app The Runoff Block, version 1.1: one subcatchment run by EPA SWMM 5.2.4 compiled to WebAssembly, with tabs for surface, infiltration, LID, groundwater and snow, the SWMM 1 and SWMM 4.4H engines run on the same block, and the 59 runoff chats Bob held with an AI from November 2023 on. Raw file: [raw/apps/runoff-block-v1.1.md](../../raw/apps/runoff-block-v1.1.md).
 

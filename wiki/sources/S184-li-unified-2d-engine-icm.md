@@ -8,7 +8,7 @@ published: 2023-05-26
 ingested: 2026-11-16
 tags: [icm, 2d, swmm5, conversion, comparison]
 drafted_by: Robert Dickinson, with a conversion walk-through that reads as AI-written
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's article on converting an InfoWorks 1D and 2D network to an ICM SWMM network and running both on ICM's one 2D engine. Raw file: [raw/linkedin/2023-05-26-utilizing-unified-2d-engine-both-icm-infoworks-swmm-robert-dickinson.md](../../raw/linkedin/2023-05-26-utilizing-unified-2d-engine-both-icm-infoworks-swmm-robert-dickinson.md). Created 7 November 2022, published 26 May 2023.
 

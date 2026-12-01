@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S276]
 tags: [apps, teaching, water-cycle, lid, detention, swmm5, 3d]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Brick City Water Cycle: a toy-brick 3D board of a small town's supply, wastewater and storm water in sixteen stages, with the storm drains, pond and green infrastructure a real EPA SWMM 5.2.4 model whose results the page replays. Version 1.0, 2026-10-24 [S276](../sources/S276-brick-city-water-cycle-summary.md). Netlify address, from its `links:` line: https://brick-city-water-cycle.netlify.app [S276](../sources/S276-brick-city-water-cycle-summary.md).
 

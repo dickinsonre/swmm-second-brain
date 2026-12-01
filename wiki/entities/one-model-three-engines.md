@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S202]
 tags: [apps, infosewer, icm, conversion, backwater]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's 2026 field guide to moving the InfoSewer training model into ICM InfoWorks and ICM SWMM. Version 1.1, 2 November 2026 [S202](../sources/S202-one-model-three-engines-summary.md).
 

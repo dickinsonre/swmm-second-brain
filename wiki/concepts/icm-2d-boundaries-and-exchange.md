@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S166, S168, S170, S171]
 tags: [icm, 2d, boundary-conditions, 1d-2d, river]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Where water enters and leaves an InfoWorks ICM 2D zone: its edges, its manholes and its river banks. These pages rest on notes written by the GPT plugin for Autodesk [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md): AI-written text whose facts about ICM are reported from Autodesk's 2027 help and were not checked against ICM, and whose tests have not been run (Q90).
 

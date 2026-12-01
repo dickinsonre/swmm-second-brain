@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S358]
 tags: [apps, hub, repositories]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Bob Dickinson's SWMM Universe: a hub page for Robert Dickinson's apps, repositories and writing. Version and date 2026-08-31 [S358](../sources/S358-bob-dickinsons-swmm-universe-summary.md). Its `links:` line names no live Netlify address [S358](../sources/S358-bob-dickinsons-swmm-universe-summary.md).
 

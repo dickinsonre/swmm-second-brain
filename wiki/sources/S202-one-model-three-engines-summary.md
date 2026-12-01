@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, infosewer, icm, swmm5, conversion, backwater, hot-start, ruby]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of One Model, Three Engines, version 1.1 (2 November 2026): a 2026 field guide to moving the InfoSewer training model into ICM InfoWorks and ICM SWMM, with the seven steps, a compare tool, and labs on backwater and spin-up. Raw file: [raw/apps/one-model-three-engines-v1.1.md](../../raw/apps/one-model-three-engines-v1.1.md).
 

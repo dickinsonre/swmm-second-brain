@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S327]
 tags: [apps, swmm5, generators, trees, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Collatz Wave Maker: the Collatz tree as a branching sewer, run in EPA SWMM 5.2.4. Version 2.0, 2026-10-25 [S327](../sources/S327-collatz-wave-maker-summary.md). Its `links:` line names no live Netlify address [S327](../sources/S327-collatz-wave-maker-summary.md).
 

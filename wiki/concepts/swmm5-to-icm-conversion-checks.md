@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S164, S165, S45, S166, S179, S184, S188, S202, S204]
 tags: [icm, swmm5, conversion, verification, benchmark]
-reviewed: no
+reviewed: 12/1/2026
 ---
 When a SWMM5 model and its ICM copy disagree, the difference may come from the engines or from the conversion. Two notes Bob supplied on 16 November 2026 set out how to tell which. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 

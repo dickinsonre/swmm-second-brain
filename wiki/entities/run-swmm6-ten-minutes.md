@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S280]
 tags: [documents, swmm6, openswmm, python, parity, tutorial]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's document Run SWMM6 in Ten Minutes: a Claude Docs document that walks a reader through installing OpenSWMM 6 (pip openswmm 6.0.0a4.dev1), running a three-conduit model from Python, and comparing it with EPA SWMM 5.2.4. Version and date 2026-10-05 [S280](../sources/S280-run-swmm6-ten-minutes-summary.md). Its `links:` line names no live Netlify address [S280](../sources/S280-run-swmm6-ten-minutes-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S317]
 tags: [apps, swmm5, epanet, pressurized-networks]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM vs EPANET: one pressurized network, two engines, one browser tab. Version 1.0, 2026-10 [S317](../sources/S317-swmm-vs-epanet-summary.md). Its `links:` line names no live Netlify address [S317](../sources/S317-swmm-vs-epanet-summary.md).
 

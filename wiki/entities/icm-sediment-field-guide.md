@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S246]
 tags: [apps, icm, sediment, 2d, teaching]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM Sediment Field Guide: Bob's earlier outline for a LinkedIn article on 1D and 2D sediment modeling in InfoWorks ICM, brought to November 2026 and written in full, with two labs that run the textbook formulas the article names. ICM's solver is not run. Version 1.1, 2026-11-02 [S246](../sources/S246-icm-sediment-field-guide-summary.md). Netlify address: https://icm-sediment-field-guide.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

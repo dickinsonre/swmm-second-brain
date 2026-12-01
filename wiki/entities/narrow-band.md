@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S238]
 tags: [apps, rainfall, extremes, uncertainty, mevd, gev]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Narrow Band: a refit of Fatemeh Arab Sadeghabadi's GEV versus MEVD 200-year daily rain comparison on synthetic rain whose true value is known exactly, counting how often each method's 90 % bootstrap band holds the truth. Her R code was ported to JavaScript; the engine works in mm and the page shows inches by default. Version 1.0.0, 2026-11-16 [S238](../sources/S238-narrow-band-app-md.md). Netlify address: https://narrow-band.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

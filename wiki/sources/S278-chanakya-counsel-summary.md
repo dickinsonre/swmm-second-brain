@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-18
 tags: [apps, decision-making, review, swmm5, teaching]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Chanakya's Counsel for SWMM, version 1.6.0: a decision app that walks one SWMM drainage decision through five stations taken from Kautilya's Arthashastra (Brief, Audit, Spies, Alternatives, Writ), with six measures run in EPA SWMM 5.2.4 on one sample model. Raw file: [raw/apps/chanakya-swmm5-swmm6-v1.6.0.md](../../raw/apps/chanakya-swmm5-swmm6-v1.6.0.md).
 

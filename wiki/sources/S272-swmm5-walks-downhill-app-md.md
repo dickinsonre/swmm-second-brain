@@ -8,7 +8,7 @@ published: 2026-11-15
 ingested: 2026-11-18
 tags: [apps, calibration, gradient-descent, swmm5, wasm, extran]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 Walks Downhill, version 1.1.0: gradient descent on two SWMM5 knobs with EPA SWMM 5.2.4 in the loop, five engine runs per step, on a built-in six-subcatchment model and nine OWA EXTRAN models. Raw file: [raw/apps/swmm5-walks-downhill-v1.1.0.md](../../raw/apps/swmm5-walks-downhill-v1.1.0.md).
 

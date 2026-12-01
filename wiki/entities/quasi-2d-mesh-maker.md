@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S241, S242]
 tags: [apps, swmm5, quasi-2d, overland-flow, mesh]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Quasi-2D Mesh Maker for SWMM5: a generator that takes a flood boundary, obstructions and a ground surface (planes, a street valley, a sag, rolling ground, a DEM or survey points) and writes a PCSWMM-style quasi-2D overland mesh as a SWMM5 .inp, with links to a 1D sewer. No engine runs in the page. Version 1.0, 2026-10-04 [S241](../sources/S241-quasi-2d-mesh-maker-summary.md). Netlify address: https://quasi-2d-mesh-maker.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

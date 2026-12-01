@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S294]
 tags: [apps, climate, antarctica, teaching, lovable]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Pengu Climate Watch: Bob's Lovable app on Antarctic weather, ice and penguin habitat (four React pages) rebuilt as one HTML file and fact-checked, treating the ice sheet as a reservoir and a glacier's flux gate like a culvert. Version 1.1, 2026-10-25 [S294](../sources/S294-pengu-climate-watch-summary.md). Netlify address, from its `links:` line: https://pengu-cllimate-watch.netlify.app [S294](../sources/S294-pengu-climate-watch-summary.md).
 

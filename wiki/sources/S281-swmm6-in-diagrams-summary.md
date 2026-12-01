@@ -8,7 +8,7 @@ published: 2026-11-14
 ingested: 2026-11-18
 tags: [diagrams, swmm6, openswmm, slot, anderson, virtual-junctions, finite-volume]
 drafted_by: Claude (Anthropic), from the published design
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the set of diagrams SWMM6 in Diagrams, version 2026-11-14: ten 1,600 px boards that set SWMM5 beside OpenSWMM 6.0.0-alpha.4 (the SWMM2D street mesh, the dynamic slot, semi-implicit node continuity, Anderson acceleration, virtual junctions, finite-volume routing, the 2D surface, gridded groundwater, the engine and its API), six of them with runs on small test chains. Raw file: [raw/apps/swmm6-in-diagrams-v2026-11-14.md](../../raw/apps/swmm6-in-diagrams-v2026-11-14.md).
 

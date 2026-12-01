@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-18
 tags: [films, extran, history, mograph]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the film EXTRAN III Mograph, version 1.0: a 60-second film of the wonders of the EXTRAN III Workbench. Raw file: [raw/apps/extran3-mograph-v1.0.md](../../raw/apps/extran3-mograph-v1.0.md).
 

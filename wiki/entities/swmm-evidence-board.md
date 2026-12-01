@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S290]
 tags: [apps, tacit-knowledge, diagnosis, teaching, swmm5, corpus]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Evidence Board: eight SWMM models, seven with one planted fault and one clean control, cut into report tiles; the page logs which tiles an experienced modeler opens and in five cases locks the tile that points at the fault until a first diagnosis. Version 1.0.0, 2026-11-17 [S290](../sources/S290-swmm-evidence-board-app-md.md). Its `links:` line names no live Netlify address [S290](../sources/S290-swmm-evidence-board-app-md.md).
 

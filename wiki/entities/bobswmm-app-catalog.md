@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S267]
 tags: [apps, catalog, lovable, audit]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app BobSWMM App Catalog: Bob's catalog of his own small web apps (BobSWMM, also called the Multiverse Educational Lab), rebuilt from its Lovable source as one HTML file with the finder, toolkits, workflows, a map, a glossary and a Health sheet. The original lives at bobswmmapps.lovable.app. Version 1.0, 2026-10-21 [S267](../sources/S267-bobswmm-app-catalog-summary.md). Netlify address: https://bobswmm-app-catalog.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

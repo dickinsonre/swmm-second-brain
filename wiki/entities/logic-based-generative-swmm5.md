@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S228]
 tags: [apps, swmm5, generators, design-rules, ai, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Logic-Based Generative SWMM5: a storm sewer for a synthetic site designed three ways (Pattern, a regression trained on 40 logic designs; Hybrid, the same samples repaired rule by rule; Logic, forward-chained through the rules), each checked against fifteen rules and run in EPA SWMM 5.2.4 in the page. Version 2.0.0, 2026-10-30 [S228](../sources/S228-logic-based-generative-swmm5-summary.md). Netlify address: https://logic-based-generative-swmm5.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

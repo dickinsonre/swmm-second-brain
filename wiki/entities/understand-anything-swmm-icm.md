@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S251]
 tags: [apps, swmm5, swmm6, icm, code-graphs, ruby]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Understand Anything for SWMM and ICM: a measurement of the file links and call graph of EPA SWMM 5.2.4 with the compiler and linker, a comparison with OpenSWMM 6, a census of 532 ICM Ruby scripts, and a scoring of code-graph tools (a June hand-drawn map and graphify) against that referee. It updates a June 2026 app that explained the Understand Anything plugin with a map drawn from memory. Version 2.0, 2026-11-05 [S251](../sources/S251-understand-anything-swmm-icm-summary.md). Netlify address: https://understand-anything-swmm-icm.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

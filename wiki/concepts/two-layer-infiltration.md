@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S08, S55, S59, S203]
 tags: [hydrology, infiltration, swmm5, enhancement]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S203 ingest): one paragraph added at the end on 5.2.4 misreading SOIL2"
+reviewed: 12/1/2026
 ---
 Bob's proposed enhancement to SWMM 5: let an ordinary subcatchment infiltrate through two soil layers by reusing the LID control's soil layer [S55](../sources/S55-swmm-brain-readme.md).
 

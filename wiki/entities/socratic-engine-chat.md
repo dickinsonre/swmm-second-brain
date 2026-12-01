@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S264]
 tags: [apps, ai-agents, teaching, engine-chat]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Socratic Engine Chat: a working demonstration of the socratic-engine-chat pattern Bob proposed: a plain-English chat over a deliberately small engine (Manning's formula for five pipes flowing full) that keeps three promises: every number comes from the engine, nothing changes without the user's click, and in Learn mode the user predicts before the engine answers. Version 1.0.0, 2026-10-19 [S264](../sources/S264-socratic-engine-chat-summary.md). Netlify address: https://socratic-engine-chat.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

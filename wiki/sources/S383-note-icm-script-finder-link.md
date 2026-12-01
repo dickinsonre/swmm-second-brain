@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [icm, ruby, sql, scripts, sites]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's request to link a search page for the InfoWorks ICM community scripts from the wiki, with what Claude read on the page. Raw file: [raw/notes/icm-script-finder-link-2026-11-19.md](../../raw/notes/icm-script-finder-link-2026-11-19.md).
 

@@ -8,7 +8,7 @@ published: 2026-10-18
 ingested: 2026-11-18
 tags: [apps, gis, import, swmm5, wasm, sanitary]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Des Moines Sewer to SWMM5, version 1.0: a bridge from the City of Des Moines' public sewer GIS to an EPA SWMM 5.2 input file by fixed, documented import rules, with EPA SWMM 5.2.4 running in the page and two samples from real city records. Raw file: [raw/apps/des-moines-sewer-swmm5-v1.0.md](../../raw/apps/des-moines-sewer-swmm5-v1.0.md).
 

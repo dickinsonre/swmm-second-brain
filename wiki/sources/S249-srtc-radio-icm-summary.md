@@ -8,7 +8,7 @@ published: 2026-09-30
 ingested: 2026-11-17
 tags: [apps, icm, ruby, calibration, sensitivity]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SRTC Radio for ICM, version 1.0.0: the slider layer for srtc_icm.rb, a Ruby script for InfoWorks ICM (hw_ and sw_ networks): load the response surface the script harvests from one base and two extreme runs per parameter layer, tune multipliers with sliders against an observed hydrograph without re-simulating, and export srtc_tuned.json for the script's apply phase. ICM runs outside the page. Raw file: [raw/apps/srtc-radio-icm-v1.0.0.md](../../raw/apps/srtc-radio-icm-v1.0.0.md).
 

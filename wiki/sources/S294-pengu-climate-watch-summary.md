@@ -8,7 +8,7 @@ published: 2026-10-25
 ingested: 2026-11-18
 tags: [apps, climate, antarctica, teaching, lovable]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Pengu Climate Watch, version 1.1: Bob's Lovable app on Antarctic weather, ice and penguin habitat (four React pages) rebuilt as one HTML file and fact-checked, treating the ice sheet as a reservoir and a glacier's flux gate like a culvert. Raw file: [raw/apps/pengu-cllimate-watch-v1.1.md](../../raw/apps/pengu-cllimate-watch-v1.1.md).
 

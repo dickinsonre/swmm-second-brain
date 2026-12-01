@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S336]
 tags: [apps, sanitary-flow, peaking, infosewer, icm, ruby]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Flow Factor Wizard: peakable sanitary flow for InfoWorks ICM, computed the InfoSewer way. Version 1.0, 2026-10-21 [S336](../sources/S336-flow-factor-wizard-summary.md). Its `links:` line names no live Netlify address [S336](../sources/S336-flow-factor-wizard-summary.md).
 

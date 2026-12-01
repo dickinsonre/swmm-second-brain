@@ -8,7 +8,7 @@ published: 2026-11-05
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, engine, dynamic-wave, finite-volume, hec-ras, continuity, corpus]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of SWMM5 RASPIPE version 1.3: EPA SWMM 5.2.4 with a semi-implicit finite-volume pipe solver written from HEC's public manuals, switched on by `FLOW_ROUTING RASPIPE`. Version 1.3 adds OpenSWMM 6.0.0-alpha.4's modified dynamic wave and finite volume as comparison lines. Raw file: [raw/apps/swmm5-raspipe-v1.3.md](../../raw/apps/swmm5-raspipe-v1.3.md).
 

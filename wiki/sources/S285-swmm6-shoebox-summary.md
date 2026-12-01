@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-11-18
 tags: [apps, swmm6, openswmm, detention, infiltration, green-ampt, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM6 Shoebox, version 1.1: a one-site stormwater desk (a catchment, a pond with a two-stage outlet, a pipe) where 18 console controls write a .inp that OpenSWMM 6 alpha.4 and EPA SWMM 5.2.4 solve in the tab, with design storms, a rain year, a 144-design survey and a water-balance rail. Raw file: [raw/apps/swmm6-shoebox-v1.1.md](../../raw/apps/swmm6-shoebox-v1.1.md).
 

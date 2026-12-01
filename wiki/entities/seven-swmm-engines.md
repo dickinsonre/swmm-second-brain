@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S199, S200, S81, S22, S225, S234, S240, S282, S283]
 tags: [apps, swmm5, swmm6, swmm4, extran, wasm, comparison]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app that runs one SWMM 5 input file through seven engines compiled to WebAssembly and compares what they report. Version 1.2, built 28 October 2026 [S199](../sources/S199-seven-swmm-engines-summary.md). Its engines are the ones the [Bellinge (app)](bellinge-app.md) runs [S81](../sources/S81-bellinge-summary.md), and [One SWMM (app)](one-swmm.md) is built on it [S200](../sources/S200-one-swmm-summary.md).
 

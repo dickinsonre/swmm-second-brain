@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S341]
 tags: [apps, icm, quizzes]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM Modeller Type: the InfoWorks ICM modeller quiz, with its scoring engine opened up. Version 1.1.0, 2026-10 [S341](../sources/S341-icm-modeller-type-summary.md). Its `links:` line names no live Netlify address [S341](../sources/S341-icm-modeller-type-summary.md).
 

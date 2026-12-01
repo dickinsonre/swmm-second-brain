@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S369]
 tags: [apps, 3d, fiction, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Riverworld in 3D: a 3D model of Philip José Farmer's river planet, with three engineering checks. Version 1.1.0, 2026-11-17 [S369](../sources/S369-riverworld-3d-app-md.md). Its `links:` line names no live Netlify address [S369](../sources/S369-riverworld-3d-app-md.md).
 

@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S19, S196, S197]
 tags: [swmm-history, performance]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on browser speed (S196, S197)"
+reviewed: 12/1/2026
 ---
 One test model, timed 36 years apart, on the hardware of each day [S19](../sources/S19-li-edition-29-engine-speed.md).
 

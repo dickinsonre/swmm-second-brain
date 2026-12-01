@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S319]
 tags: [apps, pipes, friction, epanet, swmm5, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Bernoulli Flow in a Pipe: two gauges, one pipe, three friction laws, checked against EPANET 2.2 and SWMM 5.2.4. Version 2.2, 2026-11-03 [S319](../sources/S319-bernoulli-flow-in-a-pipe-summary.md). Its `links:` line names no live Netlify address [S319](../sources/S319-bernoulli-flow-in-a-pipe-summary.md).
 

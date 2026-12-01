@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S277]
 tags: [apps, epanet, head, solver, javascript-port, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app EPANET Total Head Explorer: a teaching explorer built on a JavaScript port of the EPANET 2.2 hydraulic solver, run on the EPANET manual's tutorial network (Listing C.1), from the three heads at one point to the network solve trial by trial. Version and date 2026-11-03 [S277](../sources/S277-epanet-total-head-explorer-summary.md). Netlify address, from its `links:` line: https://epanet-total-head-explorer.netlify.app [S277](../sources/S277-epanet-total-head-explorer-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S234]
 tags: [apps, swmm5, swmm6, inlets, streets, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Inlet Library: the SWMM counterpart of Christian Leonardo's Drainage.4d file generator for 12d Model: agency libraries of street sections and inlet designs, each inlet shown in plan and 3D with its capture computed by the HEC-22 code SWMM runs, written as [STREETS], [INLETS], [CURVES] and [INLET_USAGE] for EPA SWMM 5.2.4 or SWMM6. Version 1.0, 2026-10-26 [S234](../sources/S234-swmm-inlet-library-summary.md). Netlify address: https://swmm-inlet-library.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

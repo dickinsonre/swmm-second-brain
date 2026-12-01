@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S206]
 tags: [apps, swmm5, runoff, subcatchment, history, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Runoff Block: one subcatchment run by EPA SWMM 5.2.4 compiled to WebAssembly, with tabs for surface, infiltration, LID, groundwater and snow, the SWMM 1 and SWMM 4.4H engines run on the same block, and the 59 runoff chats Bob held with an AI from November 2023 on. Version 1.1, 2026-11-03 [S206](../sources/S206-runoff-block-summary.md). Netlify address: https://runoff-block.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

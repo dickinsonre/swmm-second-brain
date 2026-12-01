@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S316]
 tags: [apps, epanet, wasm, owa, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app EPANET Web: a browser workspace for EPANET models on OWA EPANET 2.3.5. Version 1.0, 2026-10-25 [S316](../sources/S316-epanet-web-summary.md). Its `links:` line names no live Netlify address [S316](../sources/S316-epanet-web-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S231]
 tags: [apps, swmm5, editor, teaching, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMMCRAFT Ultimate: a block-world editor for SWMM 5 networks with EPA SWMM 5.2.4 compiled to WebAssembly inside the one page: draw or import a model, press RUN and watch the engine's depths and flows. A teaching and inspection tool for small networks, not a design package. Version 2.7, 2026-11-14 [S231](../sources/S231-swmmcraft-ultimate-app-md.md). Netlify address: https://swmmcraft-ultimate.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

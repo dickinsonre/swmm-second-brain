@@ -8,7 +8,7 @@ published: 2026-10-26
 ingested: 2026-11-17
 tags: [apps, swmm5plus, fortran, branches, builds]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5+ Branch Atlas, version 2026-10-26: a measurement of all nine branches of CIMM-ORG/SWMM5plus (2019 to 2024), the Fortran 2008 finite-volume engine by Ben Hodges and his students for CIMM, with an attempt to build and run each one outside Intel Fortran. Raw file: [raw/apps/swmm5plus-branch-atlas-v2026-10-26.md](../../raw/apps/swmm5plus-branch-atlas-v2026-10-26.md).
 

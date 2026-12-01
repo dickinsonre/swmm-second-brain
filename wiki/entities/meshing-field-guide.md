@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S247]
 tags: [apps, icm, 2d, mesh, teaching]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Meshing Field Guide: a 2026 edition of Innovyze's January 2014 note Tips for a Good Meshing Experience for InfoWorks ICM, each tip summarized (not reproduced) with what has changed by November 2026, plus a browser teaching mesher on cdt2d. ICM's mesher is not run. Version 1.0, 2026-11-02 [S247](../sources/S247-meshing-field-guide-summary.md). Netlify address: https://meshing-field-guide.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

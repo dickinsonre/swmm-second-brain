@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-18
 tags: [apps, graphs, search, group-theory, puzzles]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Cube as a Graph, version 1.7: Rubik's cube (3x3x3 and 2x2x2) solved as a graph problem: Thistlethwaite's four subgroups with a bidirectional breadth-first search in each coset graph, and eight other methods to pick from. Raw file: [raw/apps/use-graphs-solve-cube-v1.7.md](../../raw/apps/use-graphs-solve-cube-v1.7.md).
 

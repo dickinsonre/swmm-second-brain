@@ -8,7 +8,7 @@ published: 2026-10-26
 ingested: 2026-11-17
 tags: [apps, swmm5, output, inference, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 Self-Regeneration, version 1.0.0: an app that reads only a SWMM5 binary .out, writes a new .inp in four rungs, runs each in EPA SWMM 5.2.4 in the page and diffs every regenerated .out against the original, element by element; the original .inp, when present, is used only to score. Raw file: [raw/apps/swmm5-self-regeneration-v1.0.0.md](../../raw/apps/swmm5-self-regeneration-v1.0.0.md).
 

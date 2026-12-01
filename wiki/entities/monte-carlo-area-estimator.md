@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S367]
 tags: [apps, mathematics, monte-carlo]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Monte Carlo Area Estimator: throw random points at a box to measure a shape. Version 1.0.0, 2026-10-24 [S367](../sources/S367-monte-carlo-area-estimator-summary.md). Its `links:` line names no live Netlify address [S367](../sources/S367-monte-carlo-area-estimator-summary.md).
 

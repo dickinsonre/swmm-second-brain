@@ -8,7 +8,7 @@ published: 2026-10-21
 ingested: 2026-11-17
 tags: [apps, catalog, lovable, audit]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app BobSWMM App Catalog, version 1.0: Bob's catalog of his own small web apps (BobSWMM, also called the Multiverse Educational Lab), rebuilt from its Lovable source as one HTML file with the finder, toolkits, workflows, a map, a glossary and a Health sheet. The original lives at bobswmmapps.lovable.app. Raw file: [raw/apps/bobswmm-app-catalog-v1.0.md](../../raw/apps/bobswmm-app-catalog-v1.0.md).
 

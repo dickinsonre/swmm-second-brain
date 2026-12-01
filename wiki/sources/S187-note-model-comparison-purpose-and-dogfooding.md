@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [purpose, testing, apps, ai-use]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's two statements of 16 November 2026 on what this wiki is for and how his apps are tested, copied into a note in his words. Raw file: [raw/notes/model-comparison-purpose-and-dogfooding-2026-11-16.md](../../raw/notes/model-comparison-purpose-and-dogfooding-2026-11-16.md).
 

@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S166, S169, S177, S178]
 tags: [icm, 2d, rainfall, infiltration, curve-number]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Rain on an InfoWorks ICM 2D mesh, where it overlaps subcatchments, and the infiltration it loses, including the history of the Curve Number on the mesh from Bob's own articles.
 

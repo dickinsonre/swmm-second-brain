@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S69, S72, S286]
 tags: [apps, calibration, testing, swmm5, swmm6, held-out, defects]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Exam-First SWMM Harness: a calibration and testing harness built on "write the exam before the code": a frozen exam, a loop that rewrites the settings block of harness.py keeping an edit only when held-out scores improve, and a sealed set opened once, around EPA SWMM 5.2.4 and OpenSWMM 6.0.0-alpha.4 pinned by SHA-256. Version and date 2026-10-19 [S286](../sources/S286-exam-first-swmm-harness-summary.md). Netlify address, from its `links:` line: https://swmm5-swmm6-loop-harness.netlify.app [S286](../sources/S286-exam-first-swmm-harness-summary.md).
 

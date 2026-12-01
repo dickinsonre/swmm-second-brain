@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S283]
 tags: [apps, generators, swmm5, swmm6, storage, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Cymatic Synapse Generator: a generator that turns a Grok Imagine render into an EPA SWMM 5.2.4 model (a twin-rail trunk, storage hubs with throttled outlets, contours and Voronoi subcatchments) and runs it in EPA 5.2.4 and OpenSWMM 6 DW and FV in the browser. Version 1.15, 2026-10-31 [S283](../sources/S283-cymatic-synapse-generator-summary.md). Netlify address, from its `links:` line: https://cymatic-synapse-swmm5-swmm6.netlify.app [S283](../sources/S283-cymatic-synapse-generator-summary.md).
 

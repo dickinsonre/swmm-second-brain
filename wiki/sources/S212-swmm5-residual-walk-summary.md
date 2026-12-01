@@ -8,7 +8,7 @@ published: 2026-11-04
 ingested: 2026-11-17
 tags: [apps, swmm5, dynamic-wave, numerics, continuity, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 Residual Walk, version 1.0: four tests of the dynamic wave iteration on EPA SWMM 5.2.4 in the page, made from two fractal pictures: the walk of trials inside one time step, the cliff where a short outfall link breaks it, step-halving refinement, and a Cantor storm. Raw file: [raw/apps/swmm5-residual-walk-v1.0.md](../../raw/apps/swmm5-residual-walk-v1.0.md).
 

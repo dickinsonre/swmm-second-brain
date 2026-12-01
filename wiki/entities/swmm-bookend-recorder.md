@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S292]
 tags: [apps, tools, video, gif, provenance]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Enablement Bookend Recorder: a browser screen recorder for app videos and GIFs that shows the maker's face full size only at the start and end, keeps it small or hidden in between, and cuts GIFs from a screen-only track; 1.1.0 adds narration over an existing MP4, pinned comments and backdrops. Version 1.1.0, 2026-10-27 [S292](../sources/S292-swmm-bookend-recorder-summary.md). Netlify address, from its `links:` line: https://swmm-bookend-recorder.netlify.app [S292](../sources/S292-swmm-bookend-recorder-summary.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-09
 ingested: 2026-11-17
 tags: [apps, swmm5, controls, storage, cellular-automata, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Rule 110 in SWMM5, version 1.0.0: an unmodified EPA SWMM 5.2.4 model whose storage nodes are the cells of any of the 256 elementary cellular automata, written by the page, run in the browser and checked cell by cell against the automaton. Raw file: [raw/apps/rule110-swmm5-v1.0.0.md](../../raw/apps/rule110-swmm5-v1.0.0.md).
 

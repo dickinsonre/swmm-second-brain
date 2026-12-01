@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S366]
 tags: [apps, neural-networks, hopfield, cross-sections]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Inventing Memory: a Hopfield forgetting machine that remembers SWMM5 cross-section shapes. Version 1.0, 2026-10-25 [S366](../sources/S366-inventing-memory-summary.md). Its `links:` line names no live Netlify address [S366](../sources/S366-inventing-memory-summary.md).
 

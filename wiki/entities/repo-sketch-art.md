@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S353]
 tags: [apps, repositories, porting]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Repo Sketch Art: open the box before you port it. Version 1.2.0, 2026-10-31 [S353](../sources/S353-repo-sketch-art-summary.md). Its `links:` line names no live Netlify address [S353](../sources/S353-repo-sketch-art-summary.md).
 

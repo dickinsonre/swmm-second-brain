@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S338]
 tags: [apps, dry-weather-flow, population, gis, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Geo Flow Population Calculator: households to subcatchments to dry weather flow in SWMM5. Version 2, 2026-10-25 [S338](../sources/S338-geo-flow-population-calculator-summary.md). Its `links:` line names no live Netlify address [S338](../sources/S338-geo-flow-population-calculator-summary.md).
 

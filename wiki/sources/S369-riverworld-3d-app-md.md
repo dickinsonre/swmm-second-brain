@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-18
 tags: [apps, 3d, fiction, not-water]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Riverworld in 3D, version 1.1.0: a 3D model of Philip José Farmer's river planet, with three engineering checks. Raw file: [raw/apps/riverworld-3d-v1.1.0.md](../../raw/apps/riverworld-3d-v1.1.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, swmm5, inp, verification, hashing]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Canon, version 1.4: five fingerprints for every SWMM 5 .inp, each forgetting one more kind of difference (bytes, spelling, order, names, and the defaults EPA fills in), plus a sixth for the .out; the lowest fingerprint two files share says what separates them. It reads files and runs no engine. Raw file: [raw/apps/swmm-canon-v1.4.md](../../raw/apps/swmm-canon-v1.4.md).
 

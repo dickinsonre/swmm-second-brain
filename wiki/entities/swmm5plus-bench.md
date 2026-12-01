@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S192, S205, S222]
 tags: [apps, swmm5plus, swmm5, finite-volume, comparison]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5+ Bench: one SWMM model run through two dynamic-wave engines side by side: CIMM's finite-volume SWMM5+ 1.0.3 through Ehsan Madadi's swmm5plus-capi C interface (recorded runs, or a Live bridge to a local library), and EPA SWMM 5.2.4 compiled into the page; 34 models recorded. Version 1.0, 2026-10-24 [S222](../sources/S222-swmm5plus-bench-summary.md). Netlify address: https://swmm5plus-bench.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

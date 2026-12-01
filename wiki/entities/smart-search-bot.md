@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S350]
 tags: [apps, ai, search, swmm5, fact-checking]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Smart Search Bot: answer a SWMM5 question, then check every sentence. Version 1.0, 2026-10-25 [S350](../sources/S350-smart-search-bot-summary.md). Its `links:` line names no live Netlify address [S350](../sources/S350-smart-search-bot-summary.md).
 

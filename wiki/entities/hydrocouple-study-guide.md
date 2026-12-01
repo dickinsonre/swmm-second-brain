@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S304]
 tags: [apps, hydrocouple, cpp, api, documentation]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app HydroCouple Study Guide: the guide, checked against the headers it describes. Version 1.0, 2026-10-25 [S304](../sources/S304-hydrocouple-study-guide-summary.md). Its `links:` line names no live Netlify address [S304](../sources/S304-hydrocouple-study-guide-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S212]
 tags: [apps, swmm5, dynamic-wave, numerics, continuity, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5 Residual Walk: four tests of the dynamic wave iteration on EPA SWMM 5.2.4 in the page, made from two fractal pictures: the walk of trials inside one time step, the cliff where a short outfall link breaks it, step-halving refinement, and a Cantor storm. Version 1.0, 2026-11-04 [S212](../sources/S212-swmm5-residual-walk-summary.md). Netlify address: https://swmm5-residual-walk.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

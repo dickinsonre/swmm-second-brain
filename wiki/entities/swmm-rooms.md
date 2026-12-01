@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S232]
 tags: [apps, swmm5, swmm6, hydrocouple, teaching]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Rooms: an isometric building of 36 rooms, each one feature of EPA SWMM 5.2, OpenSWMM 6 or the HydroCouple component framework, with its input keywords, a plain description, a pipe to every feature it feeds, a provenance note and a keeper who walks you through. Nothing runs. Version 1.4, 2026-10-20 [S232](../sources/S232-swmm-rooms-summary.md). Netlify address: https://swmm-rooms.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S201]
 tags: [apps, infosewer, 3d, pumps]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's 3D viewer of one 2009 InfoSewer sewer model, colored with steady-state and 24-hour extended-period results from [swmm5-infosewer](swmm5-infosewer.md). Version 1.2.0, 12 November 2026. The page runs no engine; the results are packed into it [S201](../sources/S201-infosewer-2009-app-md.md).
 

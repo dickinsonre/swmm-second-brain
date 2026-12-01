@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S10, S22, S63, S206]
 tags: [hydrology, swmm5, calibration]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S206)"
+reviewed: 12/1/2026
 ---
 Subcatchment width is a fitting parameter that the documentation presents as a length you can measure [S22](../sources/S22-li-ten-problems.md).
 

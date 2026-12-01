@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S334]
 tags: [apps, icm, ruby, infoswmm, importer]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Ruby Glory Map: a map of the InfoSWMM multi-scenario importer for InfoWorks ICM. Version 1.0, 2026-10-25 [S334](../sources/S334-ruby-glory-map-summary.md). Its `links:` line names no live Netlify address [S334](../sources/S334-ruby-glory-map-summary.md).
 

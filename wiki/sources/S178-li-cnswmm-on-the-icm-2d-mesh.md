@@ -7,7 +7,7 @@ author: Robert Dickinson
 published: 2024-05-28
 ingested: 2026-11-16
 tags: [icm, 2d, infiltration, curve-number]
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's short article announcing CNSWMM infiltration on the ICM 2D mesh in ICM 2025.1. Raw file: [raw/linkedin/2024-05-28-curve-number-cnswmm-infiltration-model-2d-simulations-dickinson-bqsne.md](../../raw/linkedin/2024-05-28-curve-number-cnswmm-infiltration-model-2d-simulations-dickinson-bqsne.md).
 

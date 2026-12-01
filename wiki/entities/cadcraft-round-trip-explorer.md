@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S293]
 tags: [apps, cad, dxf, interoperability, testing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app CADCraft Round-Trip Explorer: a test of CADCraft (github.com/storytold/cadcraft), an open-source AutoCAD clone: 112 third-party DXF files opened and re-saved, then judged entity by entity by ezdxf 1.4.4. Version 1.1, 2026-10-19 [S293](../sources/S293-cadcraft-round-trip-explorer-summary.md). Netlify address, from its `links:` line: https://cadcraft-round-trip-explorer.netlify.app [S293](../sources/S293-cadcraft-round-trip-explorer-summary.md).
 

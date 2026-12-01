@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-18
 tags: [apps, teaching, judgment, swmm5, wasm, uncertainty]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Seven Studies for SWMM, version 1.0.0: seven habits of thought, from metacognition to intellectual humility, each given one lab on the same four-pipe SWMM model run by EPA SWMM 5.2.2 compiled to WebAssembly in the page. Raw file: [raw/apps/seven-studies-swmm-v1.0.0.md](../../raw/apps/seven-studies-swmm-v1.0.0.md).
 

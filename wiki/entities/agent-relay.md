@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S289]
 tags: [apps, ai-agents, digital-delivery, gis, swmm5, calibration]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Agent Relay: the seven-box AI-enabled digital-delivery workflow from Ranjeet Bandiwadekar's LinkedIn diagram, run once on an invented town: five rule-based agents read and write one versioned GIS layer, EPA SWMM 5.2.2 runs in the browser, and a person approves every write. Version 1.0.0, 2026-11-17 [S289](../sources/S289-agent-relay-app-md.md). Its `links:` line names no live Netlify address [S289](../sources/S289-agent-relay-app-md.md).
 

@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S158]
 tags: [graph-theory, mathematics]
-reviewed: no
+reviewed: 12/1/2026
 ---
 When can a graph be drawn with no crossing edges? From [Tivadar Danka](../entities/tivadar-danka.md)'s "Graph Theory For Visual Learners" [S158](../sources/S158-danka-graph-theory-for-visual-learners.md).
 

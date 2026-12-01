@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, sites, netlify]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's answer to a question about where Walk the Mesh is deployed, with the checks Claude made before asking. Raw file: [raw/apps/walk-the-mesh-address-2026-11-19.md](../../raw/apps/walk-the-mesh-address-2026-11-19.md).
 

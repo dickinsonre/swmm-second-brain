@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S230]
 tags: [apps, swmm5, corpus, graphs, network-shape]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Shapes of SWMM5 Networks: an app that reduces each SWMM5 .inp to its tree and longest path to the outfall and lays 1,311 network shapes from the 1729 corpus on one outfall, in five views, after Dominic Roye's The Shapes of Rivers. No engine runs. Version 1.1.0, 2026-11-16 [S230](../sources/S230-swmm5-network-shapes-app-md.md). Netlify address: https://swmm5-network-shapes.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

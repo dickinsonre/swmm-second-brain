@@ -8,7 +8,7 @@ published: 2026-11-03
 ingested: 2026-11-17
 tags: [apps, icm, ruby, wasm, testing]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Thirty-One Rubies, version 1.0: one file that runs 44 ICM Ruby scripts from 31 of Bob's apps on CRuby 3.4.1 compiled to WebAssembly, against a strict stand-in for the ICM Ruby API built from Autodesk's public table, field and method lists, on a made-up sewer network. Raw file: [raw/apps/thirty-one-rubies-v1.0.md](../../raw/apps/thirty-one-rubies-v1.0.md).
 

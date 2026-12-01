@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S244, S250]
 tags: [apps, icm, ruby, wasm, testing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Thirty-One Rubies: one file that runs 44 ICM Ruby scripts from 31 of Bob's apps on CRuby 3.4.1 compiled to WebAssembly, against a strict stand-in for the ICM Ruby API built from Autodesk's public table, field and method lists, on a made-up sewer network. Version 1.0, 2026-11-03 [S250](../sources/S250-thirty-one-rubies-summary.md). Netlify address: https://thirty-one-rubies.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

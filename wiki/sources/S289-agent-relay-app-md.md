@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-18
 tags: [apps, ai-agents, digital-delivery, gis, swmm5, calibration]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Agent Relay, version 1.0.0: the seven-box AI-enabled digital-delivery workflow from Ranjeet Bandiwadekar's LinkedIn diagram, run once on an invented town: five rule-based agents read and write one versioned GIS layer, EPA SWMM 5.2.2 runs in the browser, and a person approves every write. Raw file: [raw/apps/agent-relay-v1.0.0.md](../../raw/apps/agent-relay-v1.0.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-10-22
 ingested: 2026-11-17
 tags: [apps, bme, flow-monitoring, calibration, sewers]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Hard Meters, Soft Models, version 1.0: a browser port of the network-domain Bayesian Maximum Entropy of Corinne Wiesner-Friedman's PyBME 0.5.0: flow meters are hard data, a hydraulic model run is soft data, and the graph Laplacian of the pipe network is the prior. Raw file: [raw/apps/hard-meters-soft-models-v1.0.md](../../raw/apps/hard-meters-soft-models-v1.0.md).
 

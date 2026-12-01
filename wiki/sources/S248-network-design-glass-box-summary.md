@@ -8,7 +8,7 @@ published: 2026-09-30
 ingested: 2026-11-17
 tags: [apps, icm, pipe-sizing, design-rules]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Network Design Glass Box, version 1.0: a from-scratch version of the rule-based pipe sizer Autodesk describes for InfoWorks ICM Ultimate 2027 (Network Design): penalty weights pick among sizes that pass the design rules, relaxed rules are tried when none passes, and every pipe's deciding rule is shown. It is built from Autodesk's public description, not ICM's code, and the page works in SI units. Raw file: [raw/apps/network-design-glass-box-v1.0.md](../../raw/apps/network-design-glass-box-v1.0.md).
 

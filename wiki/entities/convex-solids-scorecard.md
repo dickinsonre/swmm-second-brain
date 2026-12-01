@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S368]
 tags: [dashboards, physics, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's dashboard Convex Solids Scorecard: what the Convex Solids Physics build measures about itself. Version and date 2026-10-09 [S368](../sources/S368-convex-solids-scorecard-summary.md). Its `links:` line names no live Netlify address [S368](../sources/S368-convex-solids-scorecard-summary.md).
 

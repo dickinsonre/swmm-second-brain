@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S331, S332, S333, S334, S335, S336, S337, S338, S339, S340, S341, S342]
 tags: [apps, icm, infosewer, ruby, sanitary-flow]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Twelve summaries that Bob uploaded on 18 November 2026 on InfoWorks ICM beside SWMM5, Ruby for ICM, InfoSewer and sanitary flows. One ships with its app ([S331](../sources/S331-icm-river-reach-modeler-app-md.md)); eleven were written by Claude from the published pages with nothing rerun; Bob marked all of them reviewed on 18 November 2026 (Q116, settled).
 

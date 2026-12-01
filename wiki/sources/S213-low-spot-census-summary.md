@@ -8,7 +8,7 @@ published: 2026-11-05
 ingested: 2026-11-17
 tags: [apps, swmm5, inlets, 2d, surfaces]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Low-Spot Census, version 1.0: an app that finds every place a surface (grid, LandXML TIN or GeoTIFF) can hold water, checks each low spot against the inlets in a SWMM model or CSV, and shows what a 2D mesh does to it. It runs no engine in the page. Raw file: [raw/apps/low-spot-census-v1.0.md](../../raw/apps/low-spot-census-v1.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-08
 ingested: 2026-11-17
 tags: [apps, swmm6, flooding, 2d, ports, licensing]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Sandbox Companion, version 1.0: one HTML file that carries three parts of Pablo Martinez Rodriguez's UK Flood Sandbox (Northumbria University, Apache-2.0, commit d0b4379) into a browser: a replay of his shipped Jesmond Vale run of the Newcastle upon Tyne thunderstorm of 28 June 2012, his .inp import checks, and his hazard and damage arithmetic, translated from Python. No engine runs; the replay is a run OpenSWMM 6.0.0a4 made on his computer. Raw file: [raw/apps/sandbox-companion-v1.0.md](../../raw/apps/sandbox-companion-v1.0.md).
 

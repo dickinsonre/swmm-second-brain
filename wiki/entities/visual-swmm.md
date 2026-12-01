@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S205, S207, S384]
 tags: [apps, xpswmm, history, file-formats, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Visual SWMM: a browser reader for XP-SWMM .xp model files: a 140 KB WebAssembly module written in C from the 1999 XP engine reader and field dictionary draws the network and shows every card as named fields; it does not solve. The name is a working title, reused from Bob's later CAiCE product. Version 0.1.1, 2026-11-19 [S384](../sources/S384-visual-swmm-summary-v0-1-1.md); version 0.1.0 of 14 November 2026 is summarized in [S207](../sources/S207-visual-swmm-summary.md). Netlify address: https://visual-swmm.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

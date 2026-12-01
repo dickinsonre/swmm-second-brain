@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S158, S60, S08, S195]
 tags: [graph-theory, mathematics, kinematic-wave, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Cycles make a graph resilient and its paths ambiguous; trees have none. From [Tivadar Danka](../entities/tivadar-danka.md)'s "Graph Theory For Visual Learners" [S158](../sources/S158-danka-graph-theory-for-visual-learners.md), with the SWMM side from other sources.
 

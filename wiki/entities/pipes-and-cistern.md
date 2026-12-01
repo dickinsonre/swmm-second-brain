@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S365]
 tags: [apps, teaching, tanks, orifices]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Pipes & Cistern: the exam rate problems, and what a real tank with a hole does instead. Version 1.0, 2026-10-25 [S365](../sources/S365-pipes-and-cistern-summary.md). Its `links:` line names no live Netlify address [S365](../sources/S365-pipes-and-cistern-summary.md).
 

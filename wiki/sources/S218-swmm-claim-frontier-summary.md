@@ -8,7 +8,7 @@ published: 2026-09-30
 ingested: 2026-11-17
 tags: [apps, verification, findings, claims-register]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Claim Frontier, version 1.0: a register of the claims made in Bob's SWMM work, each placed on a tier (analytic or exhaustive, engine-verified, evidence, wall, conjecture, hunch) and tied to the engine builds it was verified on, with a graph, the walls, corpus coverage and the loop that produces new claims. It reruns none of them. Raw file: [raw/apps/swmm-claim-frontier-v1.0.md](../../raw/apps/swmm-claim-frontier-v1.0.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S220]
 tags: [apps, swmm5, rust, translation, byte-for-byte, findings]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app swmm5-rs Side by Side: a comparison of EPA SWMM 5.2.4's C with swmm5-rs, the same 54 source files translated statement by statement to Rust by c2rust, model by model and byte by byte on 113 models. Version 1.2, 2026-10-19 [S220](../sources/S220-swmm5-rs-side-by-side-summary.md). Netlify address: https://swmm5-rs-side-by-side.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

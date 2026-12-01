@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S204, S205, S214]
 tags: [apps, swmm5, pumps, controls, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Lead Pump Pointer: a three-pump lift station run through EPA SWMM 5.2.4 in the browser under six control rules (five through SWMM's step API, one in plain [CONTROLS] text), with pumps knocked out at bad moments, to test whether a lead-pump pointer changes the result. Version 1.1, 2026-11-03 [S214](../sources/S214-lead-pump-pointer-summary.md). Netlify address: https://lead-pump-pointer.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

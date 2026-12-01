@@ -4,7 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S185, S186, S192]
 tags: [swmm4, swmm5, dynamic-wave, verification, comparison, primary-document]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Before SWMM 5 replaced SWMM 4, EPA ran both on the same twenty networks and compared the answers. This page is that report, Lewis Rossman's quality assurance report of 2006, a primary document, in digest [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md).
 

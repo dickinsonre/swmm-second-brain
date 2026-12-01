@@ -8,7 +8,7 @@ published: 2026-11-04
 ingested: 2026-11-17
 tags: [apps, swmm5, rpt, diagnosis, graphs, negative-result]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Trouble Graph, version 1.3: an app that reads a SWMM5 .inp with the .rpt from a run of it, pins each flagged report record to its element, joins records that sit close together and ranks the places where separate tables testify against the same few elements. It runs no engine and does not change the model. Raw file: [raw/apps/swmm-trouble-graph-v1.3.md](../../raw/apps/swmm-trouble-graph-v1.3.md).
 

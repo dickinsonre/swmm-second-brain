@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S382]
 tags: [apps, films, ewri, conference]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's film Modeling Confluence Mograph: a 44-second, six-scene motion graphic of the call for abstracts for the EWRI Modeling Confluence Conference, August 8 to 11, 2027, at ASCE World Headquarters, Reston, Virginia. Version 1.0, 2026-11-18; artifact https://claude.ai/artifact/TWCK37t5UnwWevhs65cyqn; Netlify: none yet [S382](../sources/S382-modeling-confluence-mograph-app-md.md).
 

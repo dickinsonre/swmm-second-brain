@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S41, S47, S53, S270]
 tags: [documents, swmm5, language-ports, glibc, wasm, byte-for-byte]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's document How Many Languages Can the SWMM5 Engine Live In?: a Claude Docs document that measures which languages can host a port of EPA SWMM 5.2.4 matching a Linux build byte for byte, and why the math library and number formatter decide it. Version and date 2026-10-28 [S270](../sources/S270-how-many-languages-swmm5-summary.md). Its `links:` line names no live Netlify address [S270](../sources/S270-how-many-languages-swmm5-summary.md).
 

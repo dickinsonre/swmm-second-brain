@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S308, S377]
 tags: [documents, swmm5, fiction, gravity, weirs, finite-volume]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's document Thaw on the Thoth: a story of two boys, one Martian canal and the spring thaw of 2097. Version and date 2026-10-21 [S308](../sources/S308-thaw-on-the-thoth-summary.md). Its `links:` line names no live Netlify address [S308](../sources/S308-thaw-on-the-thoth-summary.md).
 

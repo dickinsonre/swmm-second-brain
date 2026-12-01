@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, swmm5, swmm6, swmm4, extran, engine-comparison, bellinge, wasm]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that now ships with the Bellinge app, version 2.4 (19 November 2026). It replaces [S81](S81-bellinge-summary.md), the summary of version 2.0 written from the page, as the current source for the app. Raw file: [raw/apps/bellinge-v2.4.md](../../raw/apps/bellinge-v2.4.md).
 

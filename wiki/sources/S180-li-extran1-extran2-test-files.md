@@ -8,7 +8,7 @@ published: 2025-04-07
 ingested: 2026-11-16
 tags: [extran, test-models, swmm-history, swmm5, icm]
 drafted_by: Robert Dickinson, with an input-file summary created with AI help and passages that read as AI-written
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** One of four articles of April 2025 on the test models of the 1981 EXTRAN manual; this one covers Extran1 (free outfall) and Extran2 (fixed backwater with a tide gate). Raw file: [raw/linkedin/2025-04-07-extran1-extran2-from-extran-manual-ai-github-swmm5-used-dickinson-ds25e.md](../../raw/linkedin/2025-04-07-extran1-extran2-from-extran-manual-ai-github-swmm5-used-dickinson-ds25e.md).
 

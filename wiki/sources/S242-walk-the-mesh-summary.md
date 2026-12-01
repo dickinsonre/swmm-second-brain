@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-17
 tags: [apps, swmm5, quasi-2d, waves, mesh, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Walk the Mesh, version 1.0: an app adapted from a Perplexity "Clairaut" app about walking on a 4D surface: you stand inside a SWMM quasi-2D mesh (a grid of junctions, storage and conduits) and see where a surge launched from you would be after each second, then run EPA SWMM 5.2.4 in the browser on the same mesh for surge and flood runs. Raw file: [raw/apps/walk-the-mesh-v1.0.md](../../raw/apps/walk-the-mesh-v1.0.md).
 

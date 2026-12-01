@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-17
 tags: [swmm5, icm, benchmark, verification, byte-for-byte, run-record, time]
 drafted_by: Claude (Anthropic), from runs it made at Bob's request
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A run record, on the note template, for step 1 of the two-pipe benchmark designed in [S165](S165-note-epa-swmm-ruby-icm-benchmark.md): the model, the two engine builds, the commands, the gate result and the results on the 1-minute grid. Its status line reads "working". Raw file: [raw/notes/two-pipe-benchmark-step1-run-2026-11-17.md](../../raw/notes/two-pipe-benchmark-step1-run-2026-11-17.md).
 

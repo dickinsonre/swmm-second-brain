@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S387, S388, S384, S385, S386]
 tags: [apps, showcase, sites, publishing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's one-page showcase of twelve of his browser apps. Each card carries a screenshot, the app's Netlify address, its own version and date, one finding with its numbers, one limit, and the engines it runs [S387](../sources/S387-swmm-enablement-showcase-app-md.md). Version 1.0, 2026-11-19. The summary gives Netlify as not yet deployed, with the suggested site name swmm-enablement-showcase [S387](../sources/S387-swmm-enablement-showcase-app-md.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S255]
 tags: [apps, climate, evaporation, swmm5, data]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app IFS Analysis Explorer: an app that computes the layout of Beyond Weather's repackaging of ECMWF's 6-hourly operational analysis (January 2011 to September 2026) as one Icechunk/Zarr repository on AWS, and bridges it to SWMM5 with a climate-file converter and a generated Python script. It never reads the data itself. Version 1.0, 2026-10-16 [S255](../sources/S255-ifs-analysis-explorer-summary.md). Netlify address: https://ifs-analysis-explorer.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

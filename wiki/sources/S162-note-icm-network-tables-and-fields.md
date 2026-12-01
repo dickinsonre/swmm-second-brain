@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, ruby, data-model, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on finding the right table and field names for an ICM Ruby script, written for a Smart Table Exporter (the note's name for the script). Raw file: [raw/notes/icm-network-tables-and-fields.md](../../raw/notes/icm-network-tables-and-fields.md).
 

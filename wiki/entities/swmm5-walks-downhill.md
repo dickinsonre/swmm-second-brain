@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S272]
 tags: [apps, calibration, gradient-descent, swmm5, wasm, extran]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5 Walks Downhill: gradient descent on two SWMM5 knobs with EPA SWMM 5.2.4 in the loop, five engine runs per step, on a built-in six-subcatchment model and nine OWA EXTRAN models. Version 1.1.0, 2026-11-15 [S272](../sources/S272-swmm5-walks-downhill-app-md.md). Its `links:` line names no live Netlify address [S272](../sources/S272-swmm5-walks-downhill-app-md.md).
 

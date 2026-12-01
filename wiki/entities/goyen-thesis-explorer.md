@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S344]
 tags: [apps, papers, rainfall-runoff, thesis]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Goyen Thesis Explorer: a reader and evidence bench for Allan Goyen's 2000 thesis on urban rainfall-runoff. Version 2.1.0, 2026-10-22 [S344](../sources/S344-goyen-thesis-explorer-summary.md). Its `links:` line names no live Netlify address [S344](../sources/S344-goyen-thesis-explorer-summary.md).
 

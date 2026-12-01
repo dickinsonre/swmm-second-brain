@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, icm, sediment, 2d, teaching]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM Sediment Field Guide, version 1.1: Bob's earlier outline for a LinkedIn article on 1D and 2D sediment modeling in InfoWorks ICM, brought to November 2026 and written in full, with two labs that run the textbook formulas the article names. ICM's solver is not run. Raw file: [raw/apps/icm-sediment-field-guide-v1.1.md](../../raw/apps/icm-sediment-field-guide-v1.1.md).
 
