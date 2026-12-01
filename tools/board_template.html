@@ -136,15 +136,19 @@ pre{background:var(--code-bg);color:var(--code-ink);padding:12px;border-radius:8
 <script type="application/json" id="board-data">/*__DATA__*/</script>
 <script type="application/json" id="doc-data">/*__DOC__*/</script>
 <script type="application/json" id="complexity-data">/*__COMPLEXITY__*/</script>
+<script type="application/json" id="doc-snapshot">/*__SNAP__*/</script>
+<script type="text/plain" id="docx-b64">/*__DOCX__*/</script>
 <script type="text/markdown" id="app-md">/*__APPMD__*/</script>
 <script>/*__FIGS__*/</script>
 <script>
-const VERSION='1.0.0';
+const VERSION='1.0.1';
 const LIVE='https://raw.githubusercontent.com/dickinsonre/swmm-second-brain/main/board.json';
 const BLOB='https://github.com/dickinsonre/swmm-second-brain/blob/main/';
 let DATA=JSON.parse(document.getElementById('board-data').textContent);
 const DOC=JSON.parse(document.getElementById('doc-data').textContent);
 const CX=JSON.parse(document.getElementById('complexity-data').textContent);
+/* the Doc's figures use the first run's board.json, so they match the essay's numbers; the Board uses live data */
+const SNAP=JSON.parse(document.getElementById('doc-snapshot').textContent);SNAP.items.forEach(i=>{i.idleNow=i.idle;});
 const LISTNAMES={ranked:'Ranked',critical:'Critical path',should:'Should do',nice:'Nice to have',unsorted:'Not sorted',done:'Done archive'};
 const S={view:'board',list:'critical',area:'',waiting:false,q:'',open:{},more:{}};
 const store={get(k,d){try{const v=localStorage.getItem('brainboard_'+k);return v===null?d:JSON.parse(v);}catch(e){return d;}},
@@ -240,14 +244,14 @@ function aboutHTML(){const c=DATA.counts;return `<article class="page"><h1>About
 <h2>How to change it</h2><p>The page never writes. Tell Claude Code, in the repository: "add a task: …", "Q45 critical", "Mark T0003 done". Ticking a box or choosing Move to… copies that sentence for you. Ticks are kept in this browser, marked "ticked here, not yet in the repo", until the agent makes the change and you press Refresh.</p>
 <h2>AI use</h2><p>${esc(DOC.ai_use)}</p>
 <h2>Credits and licenses</h2><p>Idea from a board shown at the second brain working group at Network School. Pattern of the wiki: Andrej Karpathy's LLM wiki. Tools MIT; wiki text CC BY 4.0, as in the repository's LICENSE. Built for Robert Dickinson.</p>
-<p><a href="brain-board.md" id="mdlink">Technical summary (.md)</a> · <a href="brain-board-doc.docx">The Doc tab as a .docx</a></p></article>`;}
+<p><a href="#about" data-dl="md">Technical summary (.md)</a> · <a href="#about" data-dl="docx">The Doc tab as a .docx</a></p></article>`;}
 
-function fig(name,cap){const f=window.BOARD_FIGS[name];return `<figure>${f(TH(),DATA)}<figcaption>${esc(cap)}</figcaption></figure>`;}
+function fig(name,cap){const f=window.BOARD_FIGS[name];return `<figure>${f(TH(),SNAP)}<figcaption>${esc(cap)}</figcaption></figure>`;}
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function docHTML(){const D=DOC,Sm=D.summaries,img=Sm.one_page_image;const secFig={};D.sections.forEach(s=>{if(s.fig)secFig[s.fig]=s.cap;});
   const toc=['What is unique about this app','The essay in three sizes','Questions to answer before you read on',...D.sections.map(s=>s.h),'Related topics','AI use','Answers to the opening questions','How complex is this app'];
   let h=`<article class="page"><h1>${esc(D.title)}</h1><p class="byline">${esc(D.byline)}</p>
-  <p><a href="brain-board-doc.docx">Download the .docx</a> (it sits beside this page on Netlify and in the repository's build output).</p>
+  <p><a href="#doc" data-dl="docx">Download the .docx</a> (carried inside this page, so it works wherever the page is).</p>
   <nav class="toc">${toc.map(t=>`<a href="#d-${slug(t)}">${esc(t)}</a>`).join('')}</nav>
   <h2 id="d-what-is-unique-about-this-app">What is unique about this app</h2><p>${md(D.unique)}</p>
   <div class="panel" id="d-the-essay-in-three-sizes"><h3>In one sentence</h3><p>${md(Sm.one_sentence)}</p><h3>In one paragraph</h3><p>${md(Sm.one_paragraph)}</p></div>
@@ -263,10 +267,17 @@ function docHTML(){const D=DOC,Sm=D.summaries,img=Sm.one_page_image;const secFig
 
 function render(){document.querySelectorAll('nav.views a').forEach(a=>a.classList.toggle('on',a.dataset.v===S.view));
   document.getElementById('sub').textContent=`swmm-second-brain · data of ${DATA.generated} · ${DATA.counts.ranked} open`;
-  const m=document.getElementById('main');m.innerHTML=S.view==='about'?aboutHTML():S.view==='doc'?docHTML():boardHTML();
-  const mdl=document.getElementById('mdlink');if(mdl)mdl.onclick=e=>{if(location.protocol==='file:'||!location.host){e.preventDefault();const w=window.open();
-    if(w){w.document.title='brain-board.md';w.document.body.innerHTML='<pre style="white-space:pre-wrap"></pre>';w.document.body.firstChild.textContent=document.getElementById('app-md').textContent;}}};}
+  const m=document.getElementById('main');m.innerHTML=S.view==='about'?aboutHTML():S.view==='doc'?docHTML():boardHTML();}
 
+/* downloads come from copies carried inside this file, so they never depend on files beside the page */
+function download(kind){try{let blob,name;
+  if(kind==='docx'){const b=atob(document.getElementById('docx-b64').textContent.trim());const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+    blob=new Blob([u],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});name='brain-board-doc.docx';}
+  else{blob=new Blob([document.getElementById('app-md').textContent.replace(/<\\\//g,'</')],{type:'text/markdown'});name='brain-board.md';}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);toast('Downloading '+name+'.');}
+  catch(err){toast('This viewer blocks downloads. Open the page on Netlify to download it.');}}
+document.addEventListener('click',e=>{const d=e.target.closest('[data-dl]');if(d){e.preventDefault();download(d.dataset.dl);return;}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-list],[data-open],[data-done],[data-more],#waiting,nav.views a');if(!t)return;
   if(t.dataset.list){S.list=t.dataset.list;}
   else if(t.dataset.v){e.preventDefault();S.view=t.dataset.v;history.replaceState(null,'','#'+S.view);window.scrollTo(0,0);}

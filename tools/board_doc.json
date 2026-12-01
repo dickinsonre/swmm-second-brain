@@ -1,6 +1,6 @@
 {
  "title": "The Brain Board: who is holding the ball",
- "byline": "Robert Dickinson, with Claude (Anthropic). Version 1.0.0, 1 December 2026. Numbers from board.json of 1 December 2026.",
+ "byline": "Robert Dickinson, with Claude (Anthropic). Version 1.0.1, 1 December 2026. Numbers and figures from the first run's board.json, 1 December 2026; the Board tab shows live data.",
  "unique": "Not unique as a tool. A task board over markdown files is common: Obsidian plugins, GitHub Projects and the board in the screenshot from the second brain working group all do it. What this one adds is where the items come from. Most of them are not typed in as tasks at all. They are read out of the wiki's own bookkeeping: unticked open questions, pages changed after Bob's review, and queued sources in the manifest. So the board reports how far behind the wiki is, and on whom, without anyone keeping a second list.",
  "summaries": {
   "one_sentence": "The Brain Board reads the second brain's own files and shows 177 open items in five lists, and 96 of them wait on Bob, 76 for more than seven days.",
