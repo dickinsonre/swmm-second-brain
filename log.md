@@ -937,3 +937,7 @@ Bob read the 16 November addition to EXTRAN's three solvers: XROUTE, YROUTE, ZRO
 ## [2026-12-01] review | Weirs and outlets reread
 
 Bob read the 17 November addition to Weirs and outlets (the weir surcharge flag on EXTRAN4, S192). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Evaporation during rain reread
+
+Bob read the 17 November addition to Evaporation during rain (DRY_ONLY) (IFS Analysis Explorer climate files, S255). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
