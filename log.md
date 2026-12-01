@@ -921,3 +921,7 @@ Bob read the 17 November addition to Two-layer soil infiltration (SOIL2): stock 
 ## [2026-12-01] review | St. Venant Solver Rosetta Stone reread
 
 Bob read the 16 November addition to St. Venant Solver Rosetta Stone (version 2.6.2, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Lew Rossman reread
+
+Bob read the 16 November addition to Lew Rossman (author of the 2006 QA report, S185). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.

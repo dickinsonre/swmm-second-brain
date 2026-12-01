@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-16
 sources: [S09, S11, S19, S21, S22, S41, S60, S68, S185]
 tags: [people, swmm5, epa]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the 2006 QA report (S185)"
+reviewed: 12/1/2026
 ---
 Of EPA's Office of Research and Development. Author of EPANET, and architect and author of the SWMM 5 engine [S21](../sources/S21-li-edition-56-swmm-history.md).
 
