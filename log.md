@@ -917,3 +917,13 @@ Not filed: the private prototype that puts other engines in the workbench (unpub
 Checked at ingest: 616.630 / 30 = 20.554 mm; 22,313,705.42 m3 over 34,892,436 m2 is 0.6395 m. S397's result fits S82's math-library finding, but no musl build was made (Q129).
 
 Counts: 397 of 643 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.
+
+## [2026-12-01] query | Did the AI raise anything Bob did not have in mind?
+
+On 29 November Bob pasted the closing question of a piece about AI and asked for a fair answer about all the apps Claude had made for him. Claude answered from the chat archive and this wiki and named six candidate findings. On 1 December Bob said which were new to him: "1,2,4,5,6 are new,  3 for rdii just menas the inflow was changed so that makes sense". Claude filed his answer, with the question as asked and a short account of Claude's own answer marked as AI-written, as raw/notes/ai-findings-new-to-bob-2026-12-01.md, and ingested it as S398.
+
+New page: concepts/ai-raised-findings (the six, their sources, Bob's answer, the errors on the other side). Changed: agreement-is-the-null (one paragraph); overview (reviewed; one bullet under theme 6, Added 1 December 2026, with a changed_after_review line).
+
+Checked at ingest: findings 1, 2, 5 and 6 are in the wiki with their numbers (S203, S194, S75 and Q50). Finding 3, the Quiet Failure bench, has no source in raw/; its app summary has not been uploaded.
+
+Counts: 398 of 644 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.

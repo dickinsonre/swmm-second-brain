@@ -1,8 +1,8 @@
 ---
 title: "Agreement Is the Null (app)"
 type: entity
-updated: 2026-11-18
-sources: [S273]
+updated: 2026-12-01
+sources: [S273, S398]
 tags: [apps, engine-comparison, verification, swmm5, extran, step-sensitivity]
 reviewed: no
 ---
@@ -19,5 +19,7 @@ Bob's app Agreement Is the Null: a rethink of engine comparison measured on 16 p
 **What it does not show.** No ICM, HEC-RAS, SWMM6, SWMM5+ or XPSWMM run: option switches stand in for cross-engine differences; no observed data; only the time step refined; fixed routing steps only; medians hide worst instants (one conduit moved 80%); the Lineage tab's scheme summaries are recalled from documentation and were not run. [S273](../sources/S273-agreement-is-the-null-summary.md)
 
 **Noted at ingest.** The summary lists the models as "16 small models, close cousins, not the larger corpus". Its percentages are differences between runs of one engine, not errors against observations.
+
+**New to Bob.** The idea behind this app, agreement between engines as the null result, is one of five findings Bob said were new to him [S398](../sources/S398-note-ai-findings-new-to-bob.md). See [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).
 
 See [Apps summarized on 17 and 18 November 2026: SWMM5, EPANET and the checks on them](../concepts/apps-from-pages-swmm5-epanet-checks.md), [Continuity is not validation](../concepts/continuity-is-not-validation.md), [The EXTRAN manual test models](../concepts/extran-manual-test-models.md), [Time stepping in ICM and SWMM 5](../concepts/time-stepping-icm-and-swmm5.md), [SWMM 5 versus ICM InfoWorks](../concepts/swmm5-versus-icm-infoworks.md).
