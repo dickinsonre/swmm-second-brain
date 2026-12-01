@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S103, S146, S245]
 tags: [apps, replit, infosewer, icm, migration]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S243 to S255 ingest): a paragraph added near the end, headed Added 17 November 2026 (S245)"
+reviewed: 12/1/2026
 ---
 Bob's Replit app InfoSewer to InfoWorks ICM: a guide to moving InfoSewer model data into InfoWorks ICM, pointing to a Ruby import tool as the preferred route and a manual ODIC workflow as the alternative, with browser tools to check IDs and CSV headers and to compose SQL; it converts nothing itself. Version 1.0.0, at `infosewericminfoworksimport.com` [S146](../sources/S146-infosewer-to-infoworks-icm-replit-summary.md).
 

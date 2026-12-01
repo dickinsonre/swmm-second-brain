@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S69, S72, S256]
 tags: [apps, swmm6, source-code, openswmm, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S256 to S267 ingest): a paragraph added near the end, headed Added 17 November 2026 (S256)"
+reviewed: 12/1/2026
 ---
 Bob's walkable 3D map of the OpenSWMM 6 engine source (see [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md)). Version 1.2.1 [S69](../sources/S69-swmm6-code-house-app-md.md). Its sister app is the [SWMM5 Code House (app)](swmm5-code-house.md).
 

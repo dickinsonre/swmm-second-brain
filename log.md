@@ -954,6 +954,34 @@ Bob read the 18 November addition to RDII unit hydrographs (RTK) (RDII Rosetta S
 
 Bob read the 17 November addition to Subcatchment width (The Runoff Block flow lengths and width sensitivity, S206). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
 
+## [2026-12-01] review | How SWMM 5 is organized reread
+
+Bob read the 17 November addition to How SWMM 5 is organized: objects, state and the time loop (file and call-graph counts at v5.2.4, S251). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | Where languages part from C reread
+
+Bob read the 18 November addition to Where languages part from C (formatter rounding and undefined behavior across languages, S270). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | InfoSewer to InfoWorks ICM reread
+
+Bob read the 17 November addition to InfoSewer to InfoWorks ICM (app) (live Autodesk pages for the import series, S245). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | Inside the Network reread
+
+Bob read the 18 November addition to Inside the Network (app) (version 1.1.1, documentation only, S268). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Mirab Test Bench reread
+
+Bob read the 17 November addition to Mirab Test Bench (app) (SWMM5+ Bench on the same library, S222). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | SWMM & ICM Knowledge Library reread
+
+Bob read the 18 November addition to SWMM & ICM Knowledge Library (app) (the Online Library Mograph counts, S354). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | SWMM6 Code House reread
+
+Bob read the 17 November addition to SWMM6 Code House (app) (OpenSWMM 3D Code Model counts, S256). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
 ## [2026-12-01] ingest | S392 to S395: four newer app summaries
 
 Four app summaries that replace ingested versions: Four-Engine Pipe Comparator 1.5.1 (S392, replaces S378) and the EXTRAN Features Upgrader 2.0.1 (S395, replaces S379), both phone-layout fixes with "Nothing that computes changed"; Network Mentor AI 1.1.0 (S393, replaces S349), the first summary the app ships itself, so S349's written-from-the-page caution no longer applies; SWMM & ICM Knowledge Library artifact v87 (S394, replaces S84): 10,151 records, 454 app entries, and 4,398 LinkedIn comments named for the first time.
