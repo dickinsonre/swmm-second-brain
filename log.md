@@ -927,3 +927,8 @@ New page: concepts/ai-raised-findings (the six, their sources, Bob's answer, the
 Checked at ingest: findings 1, 2, 5 and 6 are in the wiki with their numbers (S203, S194, S75 and Q50). Finding 3, the Quiet Failure bench, has no source in raw/; its app summary has not been uploaded.
 
 Counts: 398 of 644 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.
+
+## [2026-12-01] lint | One paragraph rewritten on Matching glibc math in a translation
+
+Bob, reviewing, found the Added 18 November 2026 paragraph unclear. Checked against S270's raw file, three of its statements were not in the source: a recommendation of a correctly rounded library such as CORE-MATH (the source names CORE-MATH only in its credits); "languages that call the platform C library (Rust, Python, Ruby, PHP, Fortran, C# on Linux) matched glibc exactly", which recast a number-formatting result as a math result and named Ruby, whose formatting the source shows differing from C; and the reason devices move most ("a last-bit difference flips a switch one step earlier"). The paragraph is now five bullets that state only what S270 measures, a line linking S397, and the reason under "Not in the sources". No other page repeats the three statements. The error was made at the S268 to S299 ingest of 18 November.
+

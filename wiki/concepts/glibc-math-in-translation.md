@@ -1,11 +1,11 @@
 ---
 title: Matching glibc math in a translation
 type: concept
-updated: 2026-11-18
-sources: [S23, S24, S27, S28, S30, S32, S33, S34, S35, S41, S44, S51, S52, S54, S70, S82, S270]
+updated: 2026-12-01
+sources: [S23, S24, S27, S28, S30, S32, S33, S34, S35, S41, S44, S51, S52, S54, S70, S82, S270, S397]
 tags: [translation, numerics, verification]
 reviewed: 2026-11-15
-changed_after_review: "2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270)"
+changed_after_review: "2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270); 2026-12-01 (lint): the Added 18 November 2026 paragraph rewritten as five bullets; three statements S270 does not make removed (a CORE-MATH recommendation, Ruby and others matching glibc math, which mixed a formatting result into a math result, and the reason devices move most, now under Not in the sources)"
 ---
 A byte-for-byte translation needs every math function to return the same bits as the one the original engine calls. The SWMM6 C++ engine calls glibc 2.39's math library; the SWMM6 ports use 19 of its functions [S24](../sources/S24-swmm6-go-readme.md). The ports took two routes.
 
@@ -25,6 +25,16 @@ A byte-for-byte translation needs every math function to return the same bits as
 
 **Added 15 November 2026.** The same problem appears without any translation, between a native build and a WebAssembly build of the same C. In one census 59 of 449 models gave different `.out` files in the browser than in a native glibc build, and all 59 matched a native build linked against musl [S82](../sources/S82-mirab-test-bench-summary.md). See [WebAssembly builds against native builds](wasm-against-native-builds.md).
 
-**Added 18 November 2026.** A document of 28 October 2026, before these ports, measured why the math library decides a byte match. EPA 5.2.4 rebuilt with musl's math library in place of glibc's changed 55 of 440 corpus runs and moved one peak node depth from 20.56 to 23.21 ft; turning on FMA contraction changed 107 of 440; models with pumps, rules, weirs or orifices moved most, because a last-bit difference flips a switch one step earlier. Java's Math differs from glibc in the last bit on 1% of calls, JavaScript 6% and Go 32%; languages that call the platform C library (Rust, Python, Ruby, PHP, Fortran, C# on Linux) matched glibc exactly [S270](../sources/S270-how-many-languages-swmm5-summary.md). It recommended Fortran and C# next, or a correctly rounded library such as CORE-MATH for the rest [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+**Added 18 November 2026 (rewritten 1 December 2026).** Why the math library decides a byte match, measured on 28 October 2026, before these ports [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+
+- **The test.** EPA 5.2.4 built twice, the same in every way but the C math library: glibc, which Linux builds use, and musl, which the browser (wasm) build matched bit for bit. Run on 440 corpus models, 55 gave different results. The largest move: Hydrology/SCANLON.inp, node 09304006R0, peak depth 20.56 ft on one build and 23.21 ft on the other [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+- **A compiler switch does the same.** FMA, which rounds a multiply and an add once instead of twice, changed 107 of 440 when turned on [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+- **Which models move.** Of the 55 that changed, 36 % have pumps, 27 % control rules and 44 % weirs or orifices; of the 385 that did not, 11 %, 7 % and 13 % [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+- **Other languages' math.** Against glibc, Java's Math differs in the last bit on 1 % of calls, JavaScript on 6 % and Go on 32 %; sqrt matched in all 13 libraries compared [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+- **Its answer.** Six languages can host a port that matches a Linux build of 5.2.4 without extra work: C++, Rust, Fortran, C#, Python and PHP. Fortran and C# were its next two ports [S270](../sources/S270-how-many-languages-swmm5-summary.md).
+
+The same effect turned up again on 30 November 2026: a browser build of 5.2.4 differed from the native build on one model of four [S397](../sources/S397-note-wasm-vs-native-380-nodes.md).
+
+**Not in the sources.** Why devices move most is not stated in [S270](../sources/S270-how-many-languages-swmm5-summary.md). A likely reason: pumps, rules, weirs and orifices act on thresholds, so a difference in the last digit can switch one a step earlier, and the two runs part from there.
 
 See [Byte-for-byte gate](byte-for-byte-gate.md), [SWMM6 language translations](../entities/swmm6-language-ports.md).

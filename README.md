@@ -9,7 +9,7 @@ It is not a search index. Each source is read once and compiled into pages; a qu
 | Path | What |
 |---|---|
 | `raw/` | Sources. <!-- state:raw_files -->644 files, about 1,616,000 words<!-- /state:raw_files -->. Never edited. `raw/MANIFEST.csv` has a hash, a word count and a status for each |
-| `wiki/` | <!-- state:wiki_pages -->786 pages, about 382,000 words: 398 sources, 91 concepts, 294 entities and 3 synthesis pages (the overview, the open-questions list and the start-here guide)<!-- /state:wiki_pages --> |
+| `wiki/` | <!-- state:wiki_pages -->786 pages, about 383,000 words: 398 sources, 91 concepts, 294 entities and 3 synthesis pages (the overview, the open-questions list and the start-here guide)<!-- /state:wiki_pages --> |
 | `wiki/start-here.md` | For a new reader: how to read a claim, and four first tasks that end in something done |
 | `index.md` | Catalog of every page |
 | `log.md` | What was done and when |
