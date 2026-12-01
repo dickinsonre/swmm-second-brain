@@ -4,7 +4,7 @@ file: brain-board.html
 version: 1.0.0
 date: 2026-12-01
 author: Robert Dickinson
-links: {netlify: not yet deployed, artifact: published 2026-12-01, repo: https://github.com/dickinsonre/swmm-second-brain}
+links: {netlify: https://brain-board-swmm.netlify.app, artifact: published 2026-12-01, repo: https://github.com/dickinsonre/swmm-second-brain}
 engines: []
 units: days (idle time); no physical units
 ai_use: built with Claude (Anthropic, Opus 5.5); see AI use

@@ -1100,3 +1100,7 @@ Bob said "add this" to three slides of the "Second Brain 101" deck (Network Scho
 ## [2026-12-01] merge | brain-board into main
 
 At Bob's word ("merge it then"). The branch's two commits (the Brain Board and tasks/; the three templates and four modes) merged with no conflict in CLAUDE.md, the tools or the tasks; README and this log were resolved by keeping main's entries first and the branch's after them. Before merging, the 26 files were read for anything that should not be public: no addresses, e-mail addresses or private material; the one raw file added, `raw/apps/brain-board-v1.0.0.md`, stays queued (merged, not ingested). Task T0003 gets a dated note: Continuity is not validation is split; three of Q59's four pages remain.
+
+## [2026-12-01] deploy | Brain Board on Netlify
+
+Bob deployed the Brain Board as https://brain-board-swmm.netlify.app (the name brain-board was taken). Added the address to `tools/board_app.md` (for the next version's summary) and `tasks/README.md`. `raw/apps/brain-board-v1.0.0.md` keeps "not yet deployed", as raw files are never edited.
