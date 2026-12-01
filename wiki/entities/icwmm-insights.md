@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S345]
 tags: [apps, papers, icwmm, similarity]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICWMM Insights: Robert Dickinson's ICWMM papers and the Bill James similarity score. Version 1.0, 2026-10-24 [S345](../sources/S345-icwmm-insights-summary.md). Its `links:` line names no live Netlify address [S345](../sources/S345-icwmm-insights-summary.md).
 

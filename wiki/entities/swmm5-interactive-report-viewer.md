@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S325]
 tags: [apps, swmm5, rpt, out, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5 Interactive Report Viewer: the .rpt, .inp and .out of an EPA SWMM 5 run, read and checked. Version 2.1, 2026-10-31 [S325](../sources/S325-swmm5-interactive-report-viewer-summary.md). Its `links:` line names no live Netlify address [S325](../sources/S325-swmm5-interactive-report-viewer-summary.md).
 

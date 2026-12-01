@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S205, S261, S385]
 tags: [apps, swmm6, snow, groundwater, emulator, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM6 Hands-On Watershed: one page that carries the OpenSWMM 6 engine compiled to WebAssembly (swmm6_rel at 137e65e of 10 September 2026, reporting 6.0.0-alpha.4), a 179.06 ac synthetic catchment with snow and groundwater, eight knobs moved by hand gestures through the webcam, and a neural-network emulator that answers while the hand moves. The idea follows Alireza Razeghi Haghighi's Riverlight post; none of Riverlight's code is used. Version 1.1.1, 2026-11-19 [S385](../sources/S385-swmm6-hands-on-watershed-summary-v1-1-1.md); version 1.1.0 of 8 November 2026 is summarized in [S261](../sources/S261-swmm6-hands-on-watershed-summary.md). Netlify address: https://swmm6-hands-on-watershed.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

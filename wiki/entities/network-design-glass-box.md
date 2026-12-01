@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S248]
 tags: [apps, icm, pipe-sizing, design-rules]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Network Design Glass Box: a from-scratch version of the rule-based pipe sizer Autodesk describes for InfoWorks ICM Ultimate 2027 (Network Design): penalty weights pick among sizes that pass the design rules, relaxed rules are tried when none passes, and every pipe's deciding rule is shown. It is built from Autodesk's public description, not ICM's code, and the page works in SI units. Version 1.0, 2026-09-30 [S248](../sources/S248-network-design-glass-box-summary.md). Netlify address: https://network-design-glass-box.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

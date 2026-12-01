@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-16
 sources: [S158]
 tags: [people, graph-theory, mathematics]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Author of *The Palindrome*, a Substack newsletter. His post on graph theory has a companion video of his own [S158](../sources/S158-danka-graph-theory-for-visual-learners.md).
 

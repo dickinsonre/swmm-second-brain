@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S266]
 tags: [apps, code-quality, swmm5, swmm6, icm, ai-agents]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Six Tools Workbench: Robert C. Martin's six public agent-built tools (bookwriter, scriptwriter, crapper, mutator, dryer, uml-viewer) shown at toy size in the browser, with results from rebuilt versions of the four code tools run on EPA SWMM 5.2.4, OpenSWMM 6 and Autodesk's public ICM Ruby scripts. The real-code results are a fixed snapshot. Version 1.1, 2026-10-11 [S266](../sources/S266-six-tools-workbench-summary.md). Netlify address: https://six-tools-workbench.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

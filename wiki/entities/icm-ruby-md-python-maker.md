@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S333]
 tags: [apps, icm, ruby, python, conversion]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM Ruby MD Python Maker: write up an InfoWorks ICM Ruby script, move it to Python, draft its tests. Version 2.0, 2026-10-24 [S333](../sources/S333-icm-ruby-md-python-maker-summary.md). Its `links:` line names no live Netlify address [S333](../sources/S333-icm-ruby-md-python-maker-summary.md).
 

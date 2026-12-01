@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S352]
 tags: [apps, markdown, conversion, library]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Info to Mark Magic: web pages and HTML into clean Markdown for the BobSWMM library. Version 2.0, 2026-10 [S352](../sources/S352-info-to-mark-magic-summary.md). Its `links:` line names no live Netlify address [S352](../sources/S352-info-to-mark-magic-summary.md).
 

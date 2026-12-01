@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S233]
 tags: [apps, swmm5, swmm6, icm, st-venant, teaching]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Hydraulic Library: 70 library entries, each an equation with a SWMM 5, ICM and SWMM 6 note, and 119 interactive diagrams and calculators from Bob's SWMM-ICM-StVenant project, rebuilt from his Lovable app into one file. No engine runs; the diagrams and calculators are teaching models. Version 2.0, 2026-10-21 [S233](../sources/S233-swmm-hydraulic-library-summary.md). Netlify address: https://swmm-hydraulic-library.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

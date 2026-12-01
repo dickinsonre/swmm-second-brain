@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S361, S390]
 tags: [apps, hydrology, calculators, audits]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Ponce Hydrology Lab: thirty-six hydrology and hydraulics modules after Victor Miguel Ponce's web library. Version 1.3, 2026-11-19 [S390](../sources/S390-ponce-hydrology-lab-app-md-v1-3.md); version 1.2 of 22 October 2026 is summarized in [S361](../sources/S361-ponce-hydrology-lab-summary.md). Netlify address: https://ponce-hydrology-lab.netlify.app [S390](../sources/S390-ponce-hydrology-lab-app-md-v1-3.md).
 

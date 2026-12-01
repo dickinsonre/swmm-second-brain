@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S199, S200, S225, S240, S359]
 tags: [swmm5, swmm6, results-reading, library, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 The shared library that reads every .rpt and .out file in Bob's engine apps into one run record, so that every view in an app sees the same numbers. Version 1.0.0 went into [Seven SWMM Engines (app)](seven-swmm-engines.md) on 28 October 2026 [S199](../sources/S199-seven-swmm-engines-summary.md); [One SWMM (app)](one-swmm.md) uses 1.0.1 [S200](../sources/S200-one-swmm-summary.md).
 

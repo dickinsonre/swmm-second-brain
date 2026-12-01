@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S377]
 tags: [apps, swmm5, finite-volume, dynamic-wave, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app FV Link Lab runs stock EPA SWMM 5.2.4 and [swmm524-fvlink](swmm524-fvlink.md) side by side in the browser, both compiled to WebAssembly. The user picks a sample or loads an .inp, clicks conduits to make them finite volume (FV), runs both engines and compares hydrographs, peaks, step counts and wall time, or runs a byte-for-byte null check. Version 1.1.0, 2026-11-18 [S377](../sources/S377-fv-link-lab-app-md.md). Tabs: Run, Evidence, Defects, Mars, About and Doc; the Doc essay is *One Pipe, Its Own Clock*, 11 sections and 21 figures, also shipped as a .docx [S377](../sources/S377-fv-link-lab-app-md.md). Artifact https://claude.ai/artifact/VoY6Vve25S2JznvXz7YQk2; Netlify: none yet [S377](../sources/S377-fv-link-lab-app-md.md).
 

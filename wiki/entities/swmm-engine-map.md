@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S263]
 tags: [apps, swmm5, engines, translation, byte-for-byte]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Engine Map: a hydrocouple.org-style site that maps the SWMM engines Bob's SWMM Enablement work has built or measured (C++, Rust and the translated ports), with EPA SWMM 5.2.4 as the fixed point, and runs four engines in the browser against EPA byte for byte. Version and date 2026-10-29 [S263](../sources/S263-swmm-engine-map-summary.md). Netlify address: https://swmm-engine-map.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

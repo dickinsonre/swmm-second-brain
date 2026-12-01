@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S323]
 tags: [films, extran, history, mograph]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's film EXTRAN III Mograph: a 60-second film of the wonders of the EXTRAN III Workbench. Version 1.0, 2026-11-16 [S323](../sources/S323-extran3-mograph-app-md.md). Its `links:` line names no live Netlify address [S323](../sources/S323-extran3-mograph-app-md.md).
 

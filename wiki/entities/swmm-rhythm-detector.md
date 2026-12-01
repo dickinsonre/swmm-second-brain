@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S216]
 tags: [apps, swmm5, pumps, output, findings, aliasing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Rhythm Detector: an app that reads an EPA SWMM 5.2.4 .out and looks in every link flow and node depth for a steady beat, then names its cause from the .rpt and .inp (pump cycle, control rule, daily pattern, rain interval) or flags it as unexplained; no engine runs in the page. Version 1.0, 2026-11-06 [S216](../sources/S216-swmm-rhythm-detector-summary.md). Netlify address: https://swmm-rhythm-detector.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S332]
 tags: [apps, rdii, rtk, infoswmm, icm, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app RDII Rosetta Stone: InfoSWMM RDII mapped to EPA SWMM5 and InfoWorks ICM, with live RTK math. Version 1.0, 2026-10-21 [S332](../sources/S332-rdii-rosetta-stone-summary.md). Its `links:` line names no live Netlify address [S332](../sources/S332-rdii-rosetta-stone-summary.md).
 

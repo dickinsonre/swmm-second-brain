@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S197]
 tags: [apps, swmm5, wasm, speed, byte-for-byte]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app that runs one .inp on two WebAssembly builds of [EPA SWMM 5](swmm-5.md) 5.2.4, stock and fast, times each phase, and checks that both write the same .out and .rpt bytes. Version 1.0.0, 11 November 2026 [S197](../sources/S197-swmm5-engine-race-app-md.md).
 

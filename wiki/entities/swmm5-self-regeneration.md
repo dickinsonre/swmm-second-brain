@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S211]
 tags: [apps, swmm5, output, inference, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM5 Self-Regeneration: an app that reads only a SWMM5 binary .out, writes a new .inp in four rungs, runs each in EPA SWMM 5.2.4 in the page and diffs every regenerated .out against the original, element by element; the original .inp, when present, is used only to score. Version 1.0.0, 2026-10-26 [S211](../sources/S211-swmm5-self-regeneration-summary.md). Netlify address: https://swmm5-self-regeneration.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

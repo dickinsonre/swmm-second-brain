@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S282]
 tags: [apps, swmm6, openswmm, cde, versioning, storage-volume]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Forma × SWMM6: a SWMM6 model kept the way a common data environment keeps a drawing: one fictional subdivision, Cedar Run, as four versions, each run in EPA SWMM 5.2.4 and OpenSWMM 6 alpha 4 in the browser, compared line by line, with a SWMM Static Volume Summary and, on the Netlify edition, a connection to the user's own Autodesk Forma project. Version 1.2, 2026-11-01 [S282](../sources/S282-forma-swmm6-summary.md). Netlify address, from its `links:` line: https://forma-swmm6.netlify.app [S282](../sources/S282-forma-swmm6-summary.md).
 

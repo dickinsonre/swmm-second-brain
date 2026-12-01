@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S224]
 tags: [apps, swmm5, swmm6, generators, wasm, openswmm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Conformal SWMM: a generator that bends one square street grid through five complex functions (z, z squared, e to the z, a rational function with two poles, z cubed), writes each as a SWMM5 model and runs it on the OpenSWMM legacy engine 5.3.0-beta.3 compiled to WebAssembly in the page. Version 1.0.0, 2026-11-14 [S224](../sources/S224-conformal-swmm-app-md.md). Netlify address: https://conformal-swmm.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

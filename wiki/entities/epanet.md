@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S21, S11, S198, S115, S120, S277, S315, S316, S318, S317]
 tags: [epanet, engine, water-distribution]
-reviewed: no
+reviewed: 12/1/2026
 ---
 EPA's program for pressurized water distribution networks. [Lewis A. (Lew) Rossman](lew-rossman.md) is its author [S21](../sources/S21-li-edition-56-swmm-history.md). Bob calls him "a brilliant programmer, developer and explainer of EPANET and SWMM for decades" [S11](../sources/S11-li-my-history-with-swmm.md).
 

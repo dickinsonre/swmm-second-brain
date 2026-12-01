@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S196]
 tags: [swmm5, swmm6, engine, dynamic-wave, finite-volume, hec-ras]
-reviewed: no
+reviewed: 12/1/2026
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 with a semi-implicit finite-volume pipe solver written from HEC's public manuals, switched on by `FLOW_ROUTING RASPIPE`. Version 1.3; a page runs it beside EPA 5.2.4 and OpenSWMM 6.0.0-alpha.4 [S196](../sources/S196-swmm5-raspipe-summary.md).
 

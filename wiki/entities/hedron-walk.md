@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S226]
 tags: [apps, swmm5, generators, rule-30, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Hedron Walk: a generator that turns a picture of a winding path tiled with triangles (and a second picture, the Mobius gimbal) into a SWMM5 model, a ribbon about 3,600 ft by 300 ft with 1,408 subcatchments, 21 trunk pipes, a vortex chamber, a ring pond, an orifice, a weir and two outfalls, run on EPA SWMM 5.2.4 in the page. Rule 30 decides which triangles are paved. Version 1.7.0, 2026-10-31 [S226](../sources/S226-hedron-walk-summary.md). Netlify address: https://hedron-walk.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

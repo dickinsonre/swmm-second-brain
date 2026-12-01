@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S351]
 tags: [apps, swmm5, manuals, calculators]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Guide Buddy: a companion to the EPA SWMM Applications Manual, with checked calculators. Version 1.0, 2026-10-24 [S351](../sources/S351-swmm-guide-buddy-summary.md). Its `links:` line names no live Netlify address [S351](../sources/S351-swmm-guide-buddy-summary.md).
 

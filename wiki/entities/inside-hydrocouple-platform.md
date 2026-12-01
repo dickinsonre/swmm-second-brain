@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S259]
 tags: [apps, hydrocouple, swmm6, platform, findings]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Inside hydrocouple.platform: an explainer of the hydrocouple.platform repository (commit 3d7d3a1) read from source: its architecture, how a run moves through it, its rules, SWMM packaging and AI agents, with a numbered register of ten findings, each with its source lines. The platform itself was not run. Version 1.1, 2026-10-24 [S259](../sources/S259-inside-hydrocouple-platform-summary.md). Netlify address: https://inside-hydrocouple-platform.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

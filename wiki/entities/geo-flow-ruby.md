@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S337]
 tags: [apps, dry-weather-flow, population, gis, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Geo Flow Ruby: household points to subcatchment population to SWMM dry-weather flow. Version and date 2026-10-21 [S337](../sources/S337-geo-flow-ruby-summary.md). Its `links:` line names no live Netlify address [S337](../sources/S337-geo-flow-ruby-summary.md).
 

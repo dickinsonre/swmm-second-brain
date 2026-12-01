@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S305]
 tags: [apps, swmm6, openswmm, mcp, repositories]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app OpenSWMM MCP Repo Viewer: HydroCouple's MCP server for OpenSWMM 6, with the engine, GUI and gymnasium. Version 1.1, 2026-10-25 [S305](../sources/S305-openswmm-mcp-repo-viewer-summary.md). Its `links:` line names no live Netlify address [S305](../sources/S305-openswmm-mcp-repo-viewer-summary.md).
 

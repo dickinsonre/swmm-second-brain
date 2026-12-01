@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S348]
 tags: [apps, surrogates, machine-learning, literature, audits]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app HydroNeural: a SWMM5 surrogate console, with its mock data and its literature review audited. Version 1.0, 2026-10-22 [S348](../sources/S348-hydroneural-summary.md). Its `links:` line names no live Netlify address [S348](../sources/S348-hydroneural-summary.md).
 

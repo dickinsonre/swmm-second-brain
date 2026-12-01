@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S372]
 tags: [apps, machines, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Lever Espresso Machine: how a spring-lever espresso machine makes coffee, step by step. Version and date 2026-10-20 [S372](../sources/S372-lever-espresso-machine-summary.md). Its `links:` line names no live Netlify address [S372](../sources/S372-lever-espresso-machine-summary.md).
 

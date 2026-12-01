@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S375]
 tags: [apps, topology, mathematics, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Topology Surface Explorer: surfaces built by gluing the edges of a polygon. Version and date 2026-10-28 [S375](../sources/S375-topology-surface-explorer-summary.md). Its `links:` line names no live Netlify address [S375](../sources/S375-topology-surface-explorer-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S371]
 tags: [apps, history, ships, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Trireme Under Oar and Sail: how 170 rowers drove a 120-foot Athenian warship. Version 1.2, 2026-10-22 [S371](../sources/S371-trireme-under-oar-and-sail-summary.md). Its `links:` line names no live Netlify address [S371](../sources/S371-trireme-under-oar-and-sail-summary.md).
 

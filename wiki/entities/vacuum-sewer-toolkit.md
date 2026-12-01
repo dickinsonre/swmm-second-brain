@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S340]
 tags: [apps, vacuum-sewers, epa-1991, icm, ruby]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Vacuum Sewer Toolkit: EPA 1991 vacuum sewer design and InfoWorks ICM Ruby, corrected. Version 1.0, 2026-10-25 [S340](../sources/S340-vacuum-sewer-toolkit-summary.md). Its `links:` line names no live Netlify address [S340](../sources/S340-vacuum-sewer-toolkit-summary.md).
 

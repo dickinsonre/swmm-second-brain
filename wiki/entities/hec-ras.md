@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S378, S196]
 tags: [program, hec-ras, pipes, pressurization]
-reviewed: no
+reviewed: 12/1/2026
 ---
 HEC-RAS is the US Army Corps of Engineers' Hydrologic Engineering Center program [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). Its Pipe Networks, at version 7.0.1, is one of the four engines the [Four-Engine Pipe Comparator](four-engine-pipe-comparator.md) compares for pressurized flow in closed conduits [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). The comparator never runs HEC-RAS; what it says of it is a reading of HEC-RAS 7.0 release notes and documentation [S378](../sources/S378-four-engine-pipe-comparator-app-md.md).
 

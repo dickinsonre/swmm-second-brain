@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S307]
 tags: [designs, swmm5, swmm6, icm, one-swmm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's design sketch SWMM Front Door: one page that asks what you want to do with a SWMM model. Version 0.1, 2026-11-09 [S307](../sources/S307-swmm-front-door-summary.md). Its `links:` line names no live Netlify address [S307](../sources/S307-swmm-front-door-summary.md).
 

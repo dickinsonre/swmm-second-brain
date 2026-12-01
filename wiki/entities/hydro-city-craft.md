@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S363]
 tags: [apps, openstreetmap, minecraft, impervious-cover]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Hydro City Craft: OpenStreetMap streets and water built in Minecraft blocks. Version 1.1, 2026-10-26 [S363](../sources/S363-hydro-city-craft-summary.md). Its `links:` line names no live Netlify address [S363](../sources/S363-hydro-city-craft-summary.md).
 

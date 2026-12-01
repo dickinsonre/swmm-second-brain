@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S330]
 tags: [apps, rainfall, noaa-atlas-14, design-storms]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app NA Rain Grid: NOAA Atlas 14 rainfall frequency into IDF curves, design storms and SWMM 5 input. Version 2.0.0, 2026-10-25 [S330](../sources/S330-na-rain-grid-summary.md). Its `links:` line names no live Netlify address [S330](../sources/S330-na-rain-grid-summary.md).
 

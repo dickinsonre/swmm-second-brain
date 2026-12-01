@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S278]
 tags: [apps, decision-making, review, swmm5, teaching]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Chanakya's Counsel for SWMM: a decision app that walks one SWMM drainage decision through five stations taken from Kautilya's Arthashastra (Brief, Audit, Spies, Alternatives, Writ), with six measures run in EPA SWMM 5.2.4 on one sample model. Version 1.6.0, 2026-10-20 [S278](../sources/S278-chanakya-counsel-summary.md). Netlify address, from its `links:` line: https://chanakya-swmm5-swmm6.netlify.app [S278](../sources/S278-chanakya-counsel-summary.md).
 

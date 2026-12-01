@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S377, S308]
 tags: [swmm5, engine, finite-volume, dynamic-wave]
-reviewed: no
+reviewed: 12/1/2026
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): EPA SWMM 5.2.4 with a new `[FV_LINKS]` input section. Conduits listed there are solved by an explicit finite-volume scheme on their own cells; every other link and node stays stock dynamic wave [S377](../sources/S377-fv-link-lab-app-md.md). Branch `swmm524-fvlink` of SWMMBobSWMM6/Stormwater-Management-Model, base commit 7952ca8 (tag v5.2.4); its `fvlink` folder at the branch head of 19 November 2026: https://github.com/SWMMBobSWMM6/Stormwater-Management-Model/tree/6d64881ef29dfffb0d8031bcad5d34e86ff1f613/fvlink [S377](../sources/S377-fv-link-lab-app-md.md). The app that runs it is [FV Link Lab](fv-link-lab.md).
 

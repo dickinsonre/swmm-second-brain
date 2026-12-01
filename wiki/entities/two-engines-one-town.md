@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S198]
 tags: [apps, swmm5, epanet, coupling]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app of working code for driving [EPA SWMM 5](swmm-5.md) 5.2.4 and [EPANET](epanet.md) 2.3 from Python and JavaScript, with a Coupling Lab that sends a town's delivered water into a sewer. Built 2 November 2026, with no version number of its own [S198](../sources/S198-two-engines-one-town-summary.md).
 

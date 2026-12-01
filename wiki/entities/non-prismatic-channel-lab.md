@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S240]
 tags: [apps, swmm5, open-channels, losses, normal-flow-limit, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Non-Prismatic Channel Lab: a 2,000 ft channel whose width you shape, solved by EPA SWMM 5.2.4 in the browser on an .inp the page writes and by a standard-step energy solution of the same channel; the gap between the two water surfaces is the cost of cutting a non-prismatic channel into prismatic links. Version 1.0, 2026-11-02 [S240](../sources/S240-non-prismatic-channel-lab-summary.md). Netlify address: https://non-prismatic-channel-lab.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

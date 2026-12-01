@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S328]
 tags: [apps, swmm5, wasm, report-parsing, flooding]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app BlueSky-ICM: five blue-sky tools for SWMM5 and ICM on EPA SWMM 5.2.4 in the browser. Version 1.0.0, 2026-10-21 [S328](../sources/S328-bluesky-icm-summary.md). Its `links:` line names no live Netlify address [S328](../sources/S328-bluesky-icm-summary.md).
 

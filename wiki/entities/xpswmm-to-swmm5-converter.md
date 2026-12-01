@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S321]
 tags: [apps, xpswmm, conversion, swmm5, datum]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app XPSWMM to SWMM5 Converter: reads XPSWMM .xp cards and writes an EPA SWMM 5.2 .inp, in the browser. Version 1.0.0, 2026-10-25 [S321](../sources/S321-xpswmm-to-swmm5-converter-summary.md). Its `links:` line names no live Netlify address [S321](../sources/S321-xpswmm-to-swmm5-converter-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S215]
 tags: [apps, swmm5, rpt, diagnosis, graphs, negative-result]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Trouble Graph: an app that reads a SWMM5 .inp with the .rpt from a run of it, pins each flagged report record to its element, joins records that sit close together and ranks the places where separate tables testify against the same few elements. It runs no engine and does not change the model. Version 1.3, 2026-11-04 [S215](../sources/S215-swmm-trouble-graph-summary.md). Netlify address: https://swmm-trouble-graph.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

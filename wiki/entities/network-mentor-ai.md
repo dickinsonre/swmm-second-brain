@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S349]
 tags: [apps, teaching, onboarding, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Network Mentor AI: an onboarding studio for drainage modeling software. Version 1.0.0, 2026-10-25 [S349](../sources/S349-network-mentor-ai-summary.md). Its `links:` line names no live Netlify address [S349](../sources/S349-network-mentor-ai-summary.md).
 

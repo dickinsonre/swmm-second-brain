@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S298]
 tags: [apps, graphs, search, group-theory, puzzles]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Cube as a Graph: Rubik's cube (3x3x3 and 2x2x2) solved as a graph problem: Thistlethwaite's four subgroups with a bidirectional breadth-first search in each coset graph, and eight other methods to pick from. Version 1.7, 2026-10-20 [S298](../sources/S298-cube-as-a-graph-summary.md). Netlify address, from its `links:` line: https://use-graphs-solve-cube.netlify.app [S298](../sources/S298-cube-as-a-graph-summary.md).
 

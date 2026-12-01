@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S287]
 tags: [apps, benchmarks, review, swmm5, swmm6, verification, leaderboard]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app OpenHydro Bench Review: a review, as an app, of Scott Jeffers's OpenHydro Bench (github.com/scott-jeffers/benchmark1d2d at 8e42875), which Scott asked Bob to run through AI criticism before presenting it to the ASCE stormwater modeling committee; it reruns his SWMM inputs, runner and scorer and rebuilds his leaderboard with his own code. Version 1.7, 2026-10-18 [S287](../sources/S287-openhydro-bench-review-summary.md). Netlify address, from its `links:` line: https://open-hydro-bench-review.netlify.app [S287](../sources/S287-openhydro-bench-review-summary.md).
 

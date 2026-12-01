@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S362]
 tags: [apps, teaching, children, saint-venant]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app St. Venant Water Flow for Grandkids: how water moves, for children under ten, with a grown-up mode. Version 2.1, 2026-10-22 [S362](../sources/S362-st-venant-water-flow-summary.md). Its `links:` line names no live Netlify address [S362](../sources/S362-st-venant-water-flow-summary.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S296]
 tags: [apps, geometry, four-dimensions, curvature, webgl]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Surcell: a flight game inside curved three-dimensional worlds that sit in four dimensions (the 3D boundary, or "surcell", of a 4D shape), with light traced along geodesics on the graphics card and a panel that measures curvature where you stand. Version and date 2026-10-28 [S296](../sources/S296-surcell-summary.md). Netlify address, from its `links:` line: https://surcell-fly-inside-4d.netlify.app [S296](../sources/S296-surcell-summary.md).
 

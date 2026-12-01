@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S346]
 tags: [apps, publications, h-index]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Catching Huber: a publication ledger and h-index simulator for a SWMM developer. Version 1.1.0, 2026-11-16 [S346](../sources/S346-catching-huber-app-md.md). Its `links:` line names no live Netlify address [S346](../sources/S346-catching-huber-app-md.md).
 

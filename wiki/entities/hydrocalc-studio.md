@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S360]
 tags: [apps, open-channel, calculators, gradually-varied-flow]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app HydroCalc Studio: eight open-channel and routing calculators, each showing its equation. Version 1.0, 2026-10-24 [S360](../sources/S360-hydrocalc-studio-summary.md). Its `links:` line names no live Netlify address [S360](../sources/S360-hydrocalc-studio-summary.md).
 

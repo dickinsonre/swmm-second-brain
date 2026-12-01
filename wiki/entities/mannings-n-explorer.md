@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S320]
 tags: [apps, mannings-n, solvers, routing, audits]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Manning's n Explorer: how Manning's n travels between solvers. Version 3.1, 2026-10-24 [S320](../sources/S320-mannings-n-explorer-summary.md). Its `links:` line names no live Netlify address [S320](../sources/S320-mannings-n-explorer-summary.md).
 

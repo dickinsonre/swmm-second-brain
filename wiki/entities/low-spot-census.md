@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S213]
 tags: [apps, swmm5, inlets, 2d, surfaces]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Low-Spot Census: an app that finds every place a surface (grid, LandXML TIN or GeoTIFF) can hold water, checks each low spot against the inlets in a SWMM model or CSV, and shows what a 2D mesh does to it. It runs no engine in the page. Version 1.0, 2026-11-05 [S213](../sources/S213-low-spot-census-summary.md). Netlify address: https://low-spot-census.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

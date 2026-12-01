@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S201, S70]
 tags: [swmm5, infosewer, engine, pumps, force-mains]
-reviewed: no
+reviewed: 12/1/2026
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 with InfoSewer's routing rules, switched on by `FLOW_ROUTING INFOSEWER`. Repository SWMMBobSWMM6/swmm5-infosewer, private; the build described is commit 12492d6 [S201](../sources/S201-infosewer-2009-app-md.md). It is one of the engines on the extend road in [Wrap, translate or extend](../concepts/wrap-translate-or-extend.md) [S70](../sources/S70-swmm-engine-what-if-app-md.md).
 

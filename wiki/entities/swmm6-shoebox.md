@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S285]
 tags: [apps, swmm6, openswmm, detention, infiltration, green-ampt, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM6 Shoebox: a one-site stormwater desk (a catchment, a pond with a two-stage outlet, a pipe) where 18 console controls write a .inp that OpenSWMM 6 alpha.4 and EPA SWMM 5.2.4 solve in the tab, with design storms, a rain year, a 144-design survey and a water-balance rail. Version 1.1, 2026-10-24 [S285](../sources/S285-swmm6-shoebox-summary.md). Netlify address, from its `links:` line: https://swmm6-shoebox.netlify.app [S285](../sources/S285-swmm6-shoebox-summary.md).
 

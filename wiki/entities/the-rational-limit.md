@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S329]
 tags: [apps, swmm5, rational-method, runoff]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app The Rational Limit: Q = CiA as the steady state a shallow-water simulation settles to. Version 1.0, 2026-10-12 [S329](../sources/S329-the-rational-limit-summary.md). Its `links:` line names no live Netlify address [S329](../sources/S329-the-rational-limit-summary.md).
 

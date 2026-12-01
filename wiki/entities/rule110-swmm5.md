@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S204, S205, S229]
 tags: [apps, swmm5, controls, storage, cellular-automata, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Rule 110 in SWMM5: an unmodified EPA SWMM 5.2.4 model whose storage nodes are the cells of any of the 256 elementary cellular automata, written by the page, run in the browser and checked cell by cell against the automaton. Version 1.0.0, 2026-11-09 [S229](../sources/S229-rule110-swmm5-summary.md). Netlify address: https://rule110-swmm5.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

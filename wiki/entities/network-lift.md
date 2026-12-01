@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S254]
 tags: [apps, cad, dxf, network-import, icm, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Network Lift: an app that reads a drainage drawing saved as DXF, finds the manholes and pipes, matches the text labels to them, works out flow direction, fills missing inverts and slopes, checks the network and writes Excel, CSV, SWMM5 and DXF for InfoWorks ICM, SewerGEMS or SWMM. The idea came from the NETWORK2EXCEL AutoLISP post. Version 1.2, 2026-10-19 [S254](../sources/S254-network-lift-summary.md). Netlify address: https://network-lift.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

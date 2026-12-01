@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S380]
 tags: [apps, 2d, flood, audit]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Flood Pipeline Audit Bench audits one small open-source flood model, github.com/Muhammad7006/3D-flood-modeling at commit e7da94d (506 lines), by re-running its own storage-cell solver, transcribed into Python and into JavaScript. Version 1.0.0, 2026-11-18 [S380](../sources/S380-flood-audit-bench-app-md.md). Six sample terrains ship with it, and a user can load an ESRI ASCII grid, a numeric grid or x y z triples [S380](../sources/S380-flood-audit-bench-app-md.md). Its `links:` line names no Netlify or artifact address [S380](../sources/S380-flood-audit-bench-app-md.md).
 

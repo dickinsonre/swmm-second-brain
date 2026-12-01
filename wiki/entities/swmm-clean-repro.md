@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S219]
 tags: [apps, swmm5, sharing, anonymizing, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Clean Repro: a tool that takes a SWMM5 model that cannot be shared, cuts out the smallest piece that shows the problem, removes names, comments, paths, coordinates, dates and datum, and runs both versions through EPA SWMM 5.2.4 in the browser to show the answer did not change. The file stays in the browser. Version 1.0, 2026-10-13 [S219](../sources/S219-swmm-clean-repro-summary.md). Netlify address: https://swmm-clean-repro.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

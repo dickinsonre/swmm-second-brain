@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S195, S227, S229]
 tags: [swmm5, engine, kinematic-wave, steady-flow, graph]
-reviewed: no
+reviewed: 12/1/2026
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. Version 1.1, repository SWMMBobSWMM6/swmm5-kw, no license stated; a page runs it beside stock 5.2.4 in WebAssembly [S195](../sources/S195-swmm5-kw-summary.md).
 

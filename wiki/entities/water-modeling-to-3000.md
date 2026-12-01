@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S295, S391]
 tags: [apps, forecast, swmm6, history, verification]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Water Modeling to 3000: Bob's timeline of water modeling from a baseline of 12 October 2026 to the year 3000: a forecast to 2050 in labelled tiers, then dream time, with one check (continuity first) carried through every horizon. Version 2.6, 2026-10-14 [S295](../sources/S295-water-modeling-to-3000-summary.md). Netlify address, from its `links:` line: https://water-modellng-in-year-3000.netlify.app [S295](../sources/S295-water-modeling-to-3000-summary.md).
 

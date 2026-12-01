@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S208]
 tags: [apps, swmm5, inp, verification, hashing]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Canon: five fingerprints for every SWMM 5 .inp, each forgetting one more kind of difference (bytes, spelling, order, names, and the defaults EPA fills in), plus a sixth for the .out; the lowest fingerprint two files share says what separates them. It reads files and runs no engine. Version 1.4, 2026-11-02 [S208](../sources/S208-swmm-canon-summary.md). Netlify address: https://swmm-canon.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

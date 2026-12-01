@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S300]
 tags: [apps, swmm6, openswmm, 2d-surface, verification, webgpu]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM6 2D Flood Lab: an unofficial browser port of the OpenSWMM 6.0.0-alpha.4 local-inertial surface solver. Version 0.2.0, 2026-10-10 [S300](../sources/S300-swmm6-2d-flood-lab-summary.md). Its `links:` line names no live Netlify address [S300](../sources/S300-swmm6-2d-flood-lab-summary.md).
 

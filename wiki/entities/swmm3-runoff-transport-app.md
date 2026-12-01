@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S193, S74]
 tags: [apps, swmm3, history, runoff, transport, wasm]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app that runs the Runoff and Transport blocks of SWMM Version III, the November 1981 release, in the browser from 1981 card formats. Published 23 October 2026, with no version number of its own [S193](../sources/S193-swmm3-runoff-transport-summary.md).
 

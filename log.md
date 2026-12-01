@@ -889,3 +889,7 @@ Bob uploaded eight files to `raw/apps/` on 19 November 2026. Three are new versi
 Created 8 source pages and 1 entity page (SWMM Enablement Showcase). `superseded_by:` added to S207, S261, S225, S81, S361 and S73. Changed 9 entity pages (Visual SWMM, SWMM6 Hands-On Watershed, Four Ways to K, Walk the Mesh, Ponce Hydrology Lab, SWMM 4.4H Workbench, Water Modeling to 3000; Bellinge and SWMM 1 Engine by Added paragraphs, as Bob had reviewed them) and 6 concept pages (App complexity index and OpenSWMM 6 solvers, measured by Added paragraphs; a "Since then" line under four of the apps-from-pages tables). Overview: one bullet under SWMM history and new counts; start-here: the app count, now 268 with 114 reachable.
 
 Open questions: Q125 (Water Modeling to 3000's address: two summaries give water-modellng-in-year-3000, and Bob's Netlify team has water-modeling-in-year-3000), Q126 (Ponce's tests went from 208 to 216 in a version that changed no calculation), Q127 (is the Netlify project bellinge-swmm5-swmm6 Bellinge?). One sentence each added to Q52, Q53 (Bellinge's byline is now Bob's alone), Q100 and Q108. Netlify reads were made through Bob's connector, read-only.
+
+## [2026-12-01] review | 192 entity pages marked reviewed
+
+Bob asked that every entity page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed Agent Relay and AI Engineering Lab himself on GitHub; the agent changed the other 190. Only the `reviewed:` line changed. The 64 pages with `changed_after_review:` were not touched.

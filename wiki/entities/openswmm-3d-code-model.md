@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S251, S256]
 tags: [apps, swmm6, openswmm, source-code, 3d]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app OpenSWMM 3D Code Model: the OpenSWMM engine source (HydroCouple/openswmm.engine, swmm6_rel at b92a4f1 of 11 November 2026, 6.0.0-alpha.4) drawn as a city: 925 hand-written source files as boxes on folder platforms, with include links, git activity and change since the previous survey. It measures source code and contains no engine. Version 1.1, 2026-11-11 [S256](../sources/S256-openswmm-3d-code-model-app-md.md). Netlify address: https://openswmm-3d-code-model.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

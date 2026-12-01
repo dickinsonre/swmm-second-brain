@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-17
 sources: [S205, S218]
 tags: [apps, verification, findings, claims-register]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Claim Frontier: a register of the claims made in Bob's SWMM work, each placed on a tier (analytic or exhaustive, engine-verified, evidence, wall, conjecture, hunch) and tied to the engine builds it was verified on, with a graph, the walls, corpus coverage and the loop that produces new claims. It reruns none of them. Version 1.0, 2026-09-30 [S218](../sources/S218-swmm-claim-frontier-summary.md). Netlify address: https://swmm-claim-frontier.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S335]
 tags: [films, infosewer, icm, exchange, ruby]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's film InfoSewer Exchange in Motion: the 0060 InfoSewer to ICM importer under ICM Exchange, played in eight scenes. Version 1.0, 2026-11-10 [S335](../sources/S335-infosewer-exchange-in-motion-summary.md). Its `links:` line names no live Netlify address [S335](../sources/S335-infosewer-exchange-in-motion-summary.md).
 

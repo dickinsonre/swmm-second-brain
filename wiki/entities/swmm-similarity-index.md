@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S342]
 tags: [apps, swmm5, epanet, icm, similarity, rpt]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM Similarity Index: Bill James scoring for SWMM5, EPANET and ICM models. Version 1.0, 2026-10 [S342](../sources/S342-swmm-similarity-index-summary.md). Its `links:` line names no live Netlify address [S342](../sources/S342-swmm-similarity-index-summary.md).
 

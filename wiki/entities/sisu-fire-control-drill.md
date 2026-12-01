@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S370]
 tags: [apps, games, fiction, not-water]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Sisu Fire Control Drill: the computer scene from Heinlein's Citizen of the Galaxy, rebuilt as a game. Version 1.0, 2026-11 [S370](../sources/S370-sisu-fire-control-drill-summary.md). Its `links:` line names no live Netlify address [S370](../sources/S370-sisu-fire-control-drill-summary.md).
 

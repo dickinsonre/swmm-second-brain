@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S331]
 tags: [apps, icm, swmm5, open-channel, gradually-varied-flow]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app ICM River Reach Modeler: steady 1D river reach hydraulics for SWMM5 and InfoWorks ICM modellers. Version 1.1.0, 2026-11-12 [S331](../sources/S331-icm-river-reach-modeler-app-md.md). Its `links:` line names no live Netlify address [S331](../sources/S331-icm-river-reach-modeler-app-md.md).
 

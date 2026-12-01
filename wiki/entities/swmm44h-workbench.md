@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S271, S391]
 tags: [apps, swmm4, fortran, wasm, conversion, swmm5, history]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app SWMM 4.4H Workbench: the 2004 SWMM 4.4H Fortran engine (the CDM/OSU release by Moore, Dickinson and Huber) translated by f2c and compiled to WebAssembly, carried as distributed and with 121 marked corrections, beside EPA SWMM 5.2.4 and a SWMM5-to-SWMM4 deck converter. Version and date 2026-10-17 [S271](../sources/S271-swmm44h-workbench-summary.md). Netlify address, from its `links:` line: https://swmm44h-engine-swmm5-import.netlify.app [S271](../sources/S271-swmm44h-workbench-summary.md).
 

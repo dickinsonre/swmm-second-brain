@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S378]
 tags: [apps, hec-ras, icm, swmm5, swmm6, pressurization]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Four-Engine Pipe Comparator compares how [HEC-RAS](hec-ras.md) Pipe Networks, [InfoWorks ICM](infoworks-icm.md), EPA SWMM5 and OpenSWMM 6 route unsteady flow through closed conduits, and what pressurization costs each in stable timestep. Version 1.5.0, 2026-11-18 [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). No engine runs inside the page; its 128 capability cells are a reading of documentation, release notes, source and upstream measurements [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). It generates a surcharge benchmark as a SWMM5 .inp, the one format all four read [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). Its `links:` line names no Netlify or artifact address [S378](../sources/S378-four-engine-pipe-comparator-app-md.md).
 
