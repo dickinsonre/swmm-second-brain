@@ -1088,3 +1088,15 @@ Bob's review (above) marked the old Continuity is not validation page and Open q
 ## [2026-12-01] review | What the AI raised that Bob did not have in mind read
 
 Bob read the new concept page What the AI raised that Bob did not have in mind (S398). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] build | Brain Board and tasks/
+
+Bob asked for a task board like one shown at the second brain working group, kept public here. Added `tasks/` (template, README, six seed tasks written by Claude: T0001 to T0006), `tools/board.py` (writes `board.json` from tasks, open questions, changed_after_review pages and queued manifest rows), the page `tools/board_template.html` with `tools/board_figs.js`, the Doc essay `tools/board_doc.json` and its .docx build `tools/board_docx.js`, `tools/test_board.py` (7 checks) and `tools/board_complexity.js` (index 40.8, HydroCouple = 100). New section "Tasks and the board" in CLAUDE.md; ingest step 8 now ends with `python3 tools/board.py`. First run: 177 open items, 96 waiting on Bob, 76 stale. Added `raw/apps/brain-board-v1.0.0.md`, queued.
+
+## [2026-12-01] schema | Three templates and four modes
+
+Bob said "add this" to three slides of the "Second Brain 101" deck (Network School Astana, 5 November 2026): Template A for his own words kept verbatim, B for others' content always attributed, C for AI synthesis marked as such; the A skeleton; and a router from four modes of interaction through a ladder of context tiers. Added `raw/notes/_TEMPLATE_A.md` (housekeeping, not a source) and two CLAUDE.md sections, "Three templates: who wrote it" and "Modes: what Bob asks, and where it goes". The older `raw/notes/_TEMPLATE.md` stays for notes already written on it. The deck's "approved or not" flag has no counterpart here; filed as task T0007 for Bob.
+
+## [2026-12-01] merge | brain-board into main
+
+At Bob's word ("merge it then"). The branch's two commits (the Brain Board and tasks/; the three templates and four modes) merged with no conflict in CLAUDE.md, the tools or the tasks; README and this log were resolved by keeping main's entries first and the branch's after them. Before merging, the 26 files were read for anything that should not be public: no addresses, e-mail addresses or private material; the one raw file added, `raw/apps/brain-board-v1.0.0.md`, stays queued (merged, not ingested). Task T0003 gets a dated note: Continuity is not validation is split; three of Q59's four pages remain.

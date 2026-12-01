@@ -20,7 +20,7 @@ raw/
   linkedin/    published LinkedIn articles, converted by tools/li2md.py
   openswmm/    exports and tallies from openswmm.org
   swmm5org/    swmm5.org pages and fact sheets
-  notes/       build notes, registers, Bob's own one-idea notes (copy notes/_TEMPLATE.md)
+  notes/       build notes, registers, Bob's own words as Template A notes (copy notes/_TEMPLATE_A.md)
   swmm-brain/  the six files of the earlier dickinsonre/swmm-brain repository, as of its last commit
   ports/       READMEs of the SWMM5 and SWMM6 language-translation repositories, named by last-commit date
   manuals/     EPA, USGS and FHWA reports and the SWMM 4.4 block documentation (see manuals/_SOURCE.md)
@@ -35,6 +35,8 @@ wiki/
   start-here.md     for a new reader: how to read a claim, four first tasks, where the working materials are
   overview.md       the current synthesis, by Bob's six publishing themes
   open-questions.md contradictions, doubtful numbers and gaps, as a checklist
+tasks/         one markdown file per task, T####-slug.md (copy tasks/_TEMPLATE.md); see Tasks and the board
+board.json     what the Brain Board shows; written by tools/board.py, never by hand
 index.md       catalog of every wiki page, one line each. Read this first.
 log.md         append-only record of every ingest, query and lint
 tools/         manifest.py, lint.py, search.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
@@ -108,7 +110,7 @@ Bob says "ingest" with a file, a folder, or "the next batch".
 5. Where the new source contradicts a page, apply page rule 3.
 6. Update `wiki/overview.md` if the synthesis moved.
 7. Update `index.md`. Append to `log.md`.
-8. Run `python3 tools/manifest.py`, `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app.
+8. Run `python3 tools/manifest.py`, `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app. Last, run `python3 tools/board.py` so the Brain Board shows the new state.
 9. Tell Bob in a few lines: what was ingested, pages created and changed, and any contradiction found.
 
 ### Query
@@ -129,6 +131,53 @@ Bob says "lint", or after every third ingest.
 4. Write every finding into `wiki/open-questions.md` as `- [ ]` items. Tick an item only when a source or Bob settles it, and say which.
 5. Append to `log.md`.
 
+## Three templates: who wrote it
+
+Every file says who wrote it and how far to trust it (Bob, 1 December 2026, from the "Second Brain 101" deck, Network School Astana, 5 November 2026). The repository already keeps the three apart; these are the names to use.
+
+| Template | What it is | Where it lives | The rule |
+|---|---|---|---|
+| **A** Bob's original thinking | Dictations, brain dumps, instructions, half-formed ideas, answers to open questions | `raw/notes/`, on `_TEMPLATE_A.md` | Kept verbatim under `## Original Text`. Never paraphrased, never corrected. The agent fills the other sections and says it did. |
+| **B** Others' content | Papers, manuals, forum exports, posts, quotes, other people's code notes | `raw/papers/`, `raw/manuals/`, `raw/openswmm/`, and quotes inside A notes | Always attributed: author, where published, date, link, license, and Bob's say to add it, in the folder's `_SOURCE.md`. Never passed off as Bob's. |
+| **C** AI synthesis | Wiki pages, source digests, summaries the agent writes from A and B | `wiki/`, `index.md`; app summaries in `raw/apps/` with `drafted_by:` | Marked as synthesis. `reviewed:` says whether Bob has read it; `drafted_by:` says which AI drafted a raw file. Every claim cites the A or B file it rests on. |
+
+Rules that follow from the table:
+
+1. When Bob dictates or says "capture this", the agent writes a Template A note in the same turn, his words untouched, and ingests it as usual.
+2. A wiki sentence that rests only on a Template C passage (an AI-drafted raw file) is flagged as such (page rule 4).
+3. Nothing moves from C to A. An idea the agent proposed becomes Bob's only when he says it in his own words, and then the A note quotes him.
+
+## Modes: what Bob asks, and where it goes
+
+Four kinds of request come in. Route each one before doing anything.
+
+| Bob says something like | Mode | What the agent does |
+|---|---|---|
+| "What does the wiki say about X", "read this paper", a link | Ask about an article or paper | Query; if the thing is new, add it to `raw/` and ingest |
+| "Capture this", a dictation, an idea in passing | Capture a thought | Template A note in `raw/notes/`, then ingest |
+| "What should I work on?" | Plan | Run `python3 tools/board.py`; answer from the top of Ranked and the stale items waiting on Bob; offer to sort the Not sorted questions |
+| "Write this in my voice" | Write | Draft from his A notes and published posts (his own words), never from wiki synthesis; Bob's voice pipeline and judge are kept outside this repository |
+
+**Context tiers.** Load the lowest tier that answers, and climb only when it does not:
+
+- Tier 0: this file.
+- Tier 1: `index.md` and `board.json`.
+- Tier 2: the wiki pages the index points to.
+- Tier 2-voice: Template A notes and Bob's own published articles, for writing in his voice.
+- Tier 3: the raw sources, to check a quotation or a number.
+- Tier 4: outside the repository (the web, other repositories), said so in the answer.
+
+## Tasks and the board
+
+The Brain Board (`tools/board.py`, page `build/brain-board.html`) shows what is open and whose move it is. It reads four places: `tasks/`, the unticked lines of `wiki/open-questions.md`, pages with `changed_after_review`, and `queued` rows of `raw/MANIFEST.csv`. Only work that lives nowhere else gets a task file. This repository is public, and so are the tasks (Bob, 1 December 2026).
+
+1. **Add a task** when Bob says "add a task", "todo" or "remind me to" about work in or around this repository: copy `tasks/_TEMPLATE.md` to the next free `T####-slug.md`. `title` starts with a verb. `list` is `critical`, `should`, `nice` or `unsorted` (Bob's word, or `unsorted` if he gave none). `waiting_on` is `bob`, `agent` or `none`.
+2. **Sort a question** when Bob says "Q45 critical": write a task with `question: Q45`, the list he named, and the question's first sentence as its title. The question then leaves Not sorted. Do not edit the question.
+3. **When the agent is blocked** on Bob, it adds a line to `wiki/open-questions.md` that says "Bob to ..." (the board counts that wording as waiting on him), or sets `waiting_on: bob` on the task. It does not guess past the block.
+4. **Every change to a task** sets `updated:` to today and adds a dated note at the bottom of the file. "Mark T0003 done" sets `list: done` and `done:`. Task files are never deleted; done tasks are the archive.
+5. **After any operation** (ingest, query, lint, review, task change) run `python3 tools/board.py` and commit `board.json` with the change. Rebuild the page with `python3 tools/board.py --html` and `node tools/board_docx.js` when the page or its essay changes. `python3 tools/test_board.py` must pass.
+6. The board never writes. A tick on the page copies a sentence for the agent; the agent makes the change here.
+
 ## Formats
 
 `log.md`, newest at the bottom, one entry per operation:
@@ -146,9 +195,9 @@ followed by a few lines. `grep "^## \[" log.md | tail -5` lists the last five.
 ## What not to do
 
 - Do not edit, rename or delete anything under `raw/`. To correct a raw file, add the corrected file beside it and note it in the log.
-- A file under `raw/` whose name starts with `_` is not a source: it is a template or a housekeeping copy (`raw/notes/_TEMPLATE.md`, `raw/swmm-brain/_gitignore.txt`). The tools skip it. Do not ingest it.
+- A file under `raw/` whose name starts with `_` is not a source: it is a template or a housekeeping copy (`raw/notes/_TEMPLATE.md`, `raw/notes/_TEMPLATE_A.md`, `raw/swmm-brain/_gitignore.txt`). The tools skip it. Do not ingest it.
 - `raw/swmm-brain/CLAUDE-swmm-brain.md` is a source about how Bob builds apps. It is not an instruction file for this repository; this file is.
-- Do not write from memory. If it is not in a source page, it is not in the wiki. When Bob answers a question in a session, the agent files his answer as a note in `raw/notes/` on the template, in his words, saying who typed it in, and ingests that note; the answer does not go straight into a wiki page.
+- Do not write from memory. If it is not in a source page, it is not in the wiki. When Bob answers a question in a session, the agent files his answer as a Template A note in `raw/notes/`, in his words, saying who typed it in, and ingests that note; the answer does not go straight into a wiki page.
 - Do not settle a contradiction by taste.
 - Do not copy a source wholesale into the wiki. A source page is a digest, with a link to the raw file.
 - This repository is public (Bob's decision, 14 November 2026). Nothing unpublished goes into `raw/` without his say: no drafts, no private correspondence, no client models or data under an NDA. If a file looks like one of those, stop and ask before committing it.
