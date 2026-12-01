@@ -20,13 +20,13 @@
   "critical": 2,
   "should": 52,
   "nice": 7,
-  "unsorted": 116,
+  "unsorted": 117,
   "done": 1,
-  "ranked": 177,
-  "waiting_bob": 96,
+  "ranked": 178,
+  "waiting_bob": 97,
   "stale": 76,
   "by_kind": {
-   "task": 5,
+   "task": 6,
    "question": 116,
    "review": 51,
    "ingest": 5
@@ -162,6 +162,26 @@
    "idle": 0,
    "stale": false,
    "score": 0
+  },
+  {
+   "id": "T0007",
+   "kind": "task",
+   "title": "Decide whether wiki pages get an approved flag beside reviewed",
+   "list": "unsorted",
+   "area": "Second brain",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "question": "",
+   "done": "",
+   "links": [
+    "tasks/T0007-approved-flag.md",
+    "CLAUDE.md"
+   ],
+   "body": "The \"Second Brain 101\" deck marks AI synthesis \"reviewed or not\" and \"approved or not\". This wiki has only `reviewed:` (Bob has read it). An `approved:` line would mean Bob stands behind it. Done when Bob says yes (and what it means) or no.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
   },
   {
    "id": "Q01",
