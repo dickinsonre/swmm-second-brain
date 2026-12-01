@@ -8,7 +8,7 @@ published: 2026-10-06
 ingested: 2026-11-17
 tags: [apps, swmm6, 2d, rain-on-grid, flooding]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Rain-on-Grid Workbench, version 1.0: a map of the seven numbered algorithms of UrbanSystemsLab/urban-flood-modeling-workflows (Shrestha, Mustafa, Kennedy and McPhearson 2026, Environmental Modelling and Software 206, 107169) onto SWMM6, with the ones it ports run in the browser and the step the repository lacks added: writing a model file. Raw file: [raw/apps/rain-on-grid-workbench-v1.0.md](../../raw/apps/rain-on-grid-workbench-v1.0.md).
 

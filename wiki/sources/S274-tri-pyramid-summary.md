@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-18
 tags: [apps, results, visualization, swmm5, wasm, report-step]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Tri-Pyramid, version 3.0: a demographic-profile chart for a sewer: every node and link binned by fullness, flooding and conduit Froude number, mirrored nodes against links and animated through the run, with EPA SWMM 5.2.4 in the browser. Raw file: [raw/apps/tri-pyrimid-swmm5-swmm6-v3.0.md](../../raw/apps/tri-pyrimid-swmm5-swmm6-v3.0.md).
 

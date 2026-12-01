@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [people, history]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's statement of when he joined Innovyze, copied into a note in his words. Raw file: [raw/notes/innovyze-start-christmas-2007.md](../../raw/notes/innovyze-start-christmas-2007.md).
 

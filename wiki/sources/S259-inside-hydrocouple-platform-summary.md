@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-11-17
 tags: [apps, hydrocouple, swmm6, platform, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Inside hydrocouple.platform, version 1.1: an explainer of the hydrocouple.platform repository (commit 3d7d3a1) read from source: its architecture, how a run moves through it, its rules, SWMM packaging and AI agents, with a numbered register of ten findings, each with its source lines. The platform itself was not run. Raw file: [raw/apps/inside-hydrocouple-platform-v1.1.md](../../raw/apps/inside-hydrocouple-platform-v1.1.md).
 

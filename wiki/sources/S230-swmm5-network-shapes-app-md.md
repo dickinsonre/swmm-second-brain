@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-17
 tags: [apps, swmm5, corpus, graphs, network-shape]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app The Shapes of SWMM5 Networks, version 1.1.0: an app that reduces each SWMM5 .inp to its tree and longest path to the outfall and lays 1,311 network shapes from the 1729 corpus on one outfall, in five views, after Dominic Roye's The Shapes of Rivers. No engine runs. Raw file: [raw/apps/swmm5-network-shapes-v1.1.0.md](../../raw/apps/swmm5-network-shapes-v1.1.0.md).
 

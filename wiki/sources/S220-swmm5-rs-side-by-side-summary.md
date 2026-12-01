@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-17
 tags: [apps, swmm5, rust, translation, byte-for-byte, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app swmm5-rs Side by Side, version 1.2: a comparison of EPA SWMM 5.2.4's C with swmm5-rs, the same 54 source files translated statement by statement to Rust by c2rust, model by model and byte by byte on 113 models. Raw file: [raw/apps/swmm5-rs-side-by-side-v1.2.md](../../raw/apps/swmm5-rs-side-by-side-v1.2.md).
 

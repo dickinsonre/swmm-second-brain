@@ -8,7 +8,7 @@ published: 2026-10-14
 ingested: 2026-11-18
 tags: [apps, forecast, swmm6, history, verification]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Water Modeling to 3000, version 2.6: Bob's timeline of water modeling from a baseline of 12 October 2026 to the year 3000: a forecast to 2050 in labelled tiers, then dream time, with one check (continuity first) carried through every horizon. Raw file: [raw/apps/water-modellng-in-year-3000-v2.6.md](../../raw/apps/water-modellng-in-year-3000-v2.6.md).
 

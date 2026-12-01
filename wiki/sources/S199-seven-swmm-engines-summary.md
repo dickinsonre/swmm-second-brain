@@ -8,7 +8,7 @@ published: 2026-10-28
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, swmm4, extran, wasm, comparison, water-quality, results-reading]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Seven SWMM Engines, version 1.2 (built 28 October 2026): one SWMM 5 input file run through seven engines compiled to WebAssembly in the page, EPA SWMM 5.2.4, OpenSWMM 6 alpha.1 to alpha.4, SWMM 4.4H and EXTRAN III, with their reports compared. Raw file: [raw/apps/seven-swmm-engines-v1.2.md](../../raw/apps/seven-swmm-engines-v1.2.md).
 

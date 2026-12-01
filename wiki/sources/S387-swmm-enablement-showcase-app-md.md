@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, showcase, sites, publishing]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of SWMM Enablement Showcase, version 1.0: one page that links twelve of Bob's browser apps, each with one finding and one limit. Raw file: [raw/apps/swmm-enablement-showcase-v1.0.md](../../raw/apps/swmm-enablement-showcase-v1.0.md).
 

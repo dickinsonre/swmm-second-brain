@@ -8,7 +8,7 @@ published: 2026-11-01
 ingested: 2026-11-17
 tags: [apps, swmm5, rust, gis, plugins, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app swmm5-rust in RustGIS, version 0.1.0: swmm5-rust, EPA SWMM 5.2.4 translated into safe Rust (63 files, about 56,000 lines), run as the RustGIS plugin it was built to be: the page plays RustGIS's side of plugin ABI 1 around the WebAssembly module from swmm5-rust-0.1.0.rgplugin. RustGIS is the open-source GIS by Qiusheng Wu and opengeos. Raw file: [raw/apps/swmm5-rust-rustgis-v0.1.0.md](../../raw/apps/swmm5-rust-rustgis-v0.1.0.md).
 

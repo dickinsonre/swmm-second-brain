@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [swmm-history, swmm1, verification, apps, wasm]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary carried inside the SWMM 1 Engine page, version 3.15. It replaces [S73](S73-swmm1-engine-app-md-v3-13.md) (version 3.13) as the current source for the app. Version 3.14 had no summary of its own in `raw/`; this file carries its change entry. Raw file: [raw/apps/swmm1-runoff-engine (8).md](../../raw/apps/swmm1-runoff-engine%20%288%29.md).
 

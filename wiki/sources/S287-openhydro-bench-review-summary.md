@@ -8,7 +8,7 @@ published: 2026-10-18
 ingested: 2026-11-18
 tags: [apps, benchmarks, review, swmm5, swmm6, verification, leaderboard]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app OpenHydro Bench Review, version 1.7: a review, as an app, of Scott Jeffers's OpenHydro Bench (github.com/scott-jeffers/benchmark1d2d at 8e42875), which Scott asked Bob to run through AI criticism before presenting it to the ASCE stormwater modeling committee; it reruns his SWMM inputs, runner and scorer and rebuilds his leaderboard with his own code. Raw file: [raw/apps/open-hydro-bench-review-v1.7.md](../../raw/apps/open-hydro-bench-review-v1.7.md).
 

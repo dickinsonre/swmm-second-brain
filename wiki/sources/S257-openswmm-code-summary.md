@@ -8,7 +8,7 @@ published: 2026-11-05
 ingested: 2026-11-17
 tags: [apps, swmm5, source-code, history, versions]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app OpenSWMM Code, version 1.0.0: a browsable atlas of the engine source of 34 EPA SWMM5 releases, 5.0.003 (2004) to 5.2.4 (2023), plus CHI's OpenSWMM 5.1.912 fork, with Compare, Evolution, Search and Release notes views. Nothing is compiled or run. Raw file: [raw/apps/openswmm-code-v1.0.0.md](../../raw/apps/openswmm-code-v1.0.0.md).
 

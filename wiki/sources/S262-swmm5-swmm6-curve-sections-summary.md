@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, cross-sections, geometry, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 · SWMM6 Curve Sections, version 1.0: an app that replaces SWMM's cross-section lookup tables with one boundary curve of arcs and lines, gives the eleven tabulated shapes as curves plus seven families of new ones, runs them in a patched EPA SWMM 5.2.4 (swmm524-curves, reading OpenSWMM's XSECT_GEOMETRY EXACT and XPOLYGON syntax) in the page, and writes input for three kinds of engine. Raw file: [raw/apps/swmm5-swmm6-curve-sections-v1.0.md](../../raw/apps/swmm5-swmm6-curve-sections-v1.0.md).
 

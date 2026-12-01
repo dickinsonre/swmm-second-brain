@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-11-18
 tags: [apps, cfd, hydraulics, swmm5, extran, wasm, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Inside the Network, version 1.1.1: a particle CFD solver that knows only walls, gravity and a friction rule, run beside EPA SWMM 5.2.4 along whole paths of four EXTRAN example networks compressed 50 to 1. This version changes the documentation only. Raw file: [raw/apps/inside-the-network-cfd-v1.1.1.md](../../raw/apps/inside-the-network-cfd-v1.1.1.md).
 

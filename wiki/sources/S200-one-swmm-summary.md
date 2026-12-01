@@ -8,7 +8,7 @@ published: 2026-11-09
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, icm, comparison, results-reading, verification]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of One SWMM, version 0.2.0 (9 November 2026): one page with two faces for Bob's SWMM5, SWMM6 and ICM tools. The Simple face is four doors; the Expert face holds every engine and the Agent verbs. Raw file: [raw/apps/one-swmm-v0.2.0.md](../../raw/apps/one-swmm-v0.2.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-11
 ingested: 2026-11-17
 tags: [apps, swmm5, wasm, speed, byte-for-byte, corpus, findings]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that ships with SWMM5 Engine Race, version 1.0.0 (11 November 2026). The page runs one .inp on two WebAssembly builds of EPA SWMM 5.2.4, stock and fast, times each phase, and checks that both write the same .out and .rpt bytes. Raw file: [raw/apps/swmm5-engine-race-v1.0.0.md](../../raw/apps/swmm5-engine-race-v1.0.0.md).
 

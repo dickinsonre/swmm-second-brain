@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, file-formats, documentation, tools]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app CHM Reader 2026, version 1.0.0: a single-file app that opens Microsoft Compiled HTML Help (.chm) files without Windows, a plugin or an upload, shows their Contents, Index, full-text Search and raw Files, and exports the text as Markdown or plain text in parts sized to a context window, to get old SWMM, ICM or other help files into a form Claude reads. Raw file: [raw/apps/chm-reader-2026-v1.0.0.md](../../raw/apps/chm-reader-2026-v1.0.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-11-17
 tags: [apps, swmm5, hot-start, solvers, ai-agents, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Run Supervisor, version 2026-10-24: EPA SWMM 5.2.4 in WebAssembly cut into 15-minute windows joined by hot-start files; after each window a supervisor (Claude, rules, a fixed preset or a replay) picks how hard the solver works in the next, and every run is scored against an all-careful dynamic-wave run. Raw file: [raw/apps/swmm-run-supervisor-v2026-10-24.md](../../raw/apps/swmm-run-supervisor-v2026-10-24.md).
 

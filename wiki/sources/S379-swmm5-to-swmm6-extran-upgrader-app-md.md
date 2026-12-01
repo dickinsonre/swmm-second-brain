@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-19
 tags: [apps, swmm6, swmm5, extran, virtual-junctions, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5 → SWMM6 EXTRAN Features Upgrader, version 2.0.0: it switches on SWMM6's four EXTRAN-heritage features in a SWMM5 input file and checks the result on four engines. Raw file: [raw/apps/swmm5-to-swmm6-extran-upgrader.md](../../raw/apps/swmm5-to-swmm6-extran-upgrader.md).
 

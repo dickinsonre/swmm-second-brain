@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-18
 tags: [films, second-brain, wiki, mograph]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the film SWMM Second Brain Mograph, version 1.0: a 60-second film of the wonders of the SWMM Second Brain. Raw file: [raw/apps/swmm-second-brain-mograph-v1.0.md](../../raw/apps/swmm-second-brain-mograph-v1.0.md).
 

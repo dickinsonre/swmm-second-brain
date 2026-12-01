@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, hydrology, calculators, audits]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that now ships with the Ponce Hydrology Lab, version 1.3 (19 November 2026). It replaces [S361](S361-ponce-hydrology-lab-summary.md), the summary of version 1.2 written from the page, as the current source for the app. Raw file: [raw/apps/ponce-hydrology-lab-v1.3.md](../../raw/apps/ponce-hydrology-lab-v1.3.md).
 

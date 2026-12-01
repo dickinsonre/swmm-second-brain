@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, icm, 2d, ruby, schema]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM 2D Table Atlas, version 1.1: a reference to the 21 hw_2d network tables of InfoWorks ICM: every field from a Ruby schema dump set beside the types, US display units, defaults, limits and meanings in Autodesk's help, each row labelled by its evidence. It runs nothing. Raw file: [raw/apps/icm-2d-table-atlas-v1.1.md](../../raw/apps/icm-2d-table-atlas-v1.1.md).
 

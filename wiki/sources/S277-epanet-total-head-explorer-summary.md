@@ -8,7 +8,7 @@ published: 2026-11-03
 ingested: 2026-11-18
 tags: [apps, epanet, head, solver, javascript-port, verification]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app EPANET Total Head Explorer, version 2026-11-03: a teaching explorer built on a JavaScript port of the EPANET 2.2 hydraulic solver, run on the EPANET manual's tutorial network (Listing C.1), from the three heads at one point to the network solve trial by trial. Raw file: [raw/apps/epanet-total-head-explorer-v2026-11-03.md](../../raw/apps/epanet-total-head-explorer-v2026-11-03.md).
 

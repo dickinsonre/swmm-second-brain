@@ -8,7 +8,7 @@ published: 2026-10-16
 ingested: 2026-11-17
 tags: [apps, climate, evaporation, swmm5, data]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app IFS Analysis Explorer, version 1.0: an app that computes the layout of Beyond Weather's repackaging of ECMWF's 6-hourly operational analysis (January 2011 to September 2026) as one Icechunk/Zarr repository on AWS, and bridges it to SWMM5 with a climate-file converter and a generated Python script. It never reads the data itself. Raw file: [raw/apps/ifs-analysis-explorer-v1.0.md](../../raw/apps/ifs-analysis-explorer-v1.0.md).
 

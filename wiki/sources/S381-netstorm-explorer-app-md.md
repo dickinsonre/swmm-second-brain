@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-19
 tags: [apps, history, netstorm, rainfall, storm]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app NetSTORM Explorer, version 1.0.0: a searchable map of CDM Smith's NetSTORM web page. Raw file: [raw/apps/netstorm-explorer.md](../../raw/apps/netstorm-explorer.md).
 

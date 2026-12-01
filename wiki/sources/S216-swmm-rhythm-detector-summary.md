@@ -8,7 +8,7 @@ published: 2026-11-06
 ingested: 2026-11-17
 tags: [apps, swmm5, pumps, output, findings, aliasing]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Rhythm Detector, version 1.0: an app that reads an EPA SWMM 5.2.4 .out and looks in every link flow and node depth for a steady beat, then names its cause from the .rpt and .inp (pump cycle, control rule, daily pattern, rain interval) or flags it as unexplained; no engine runs in the page. Raw file: [raw/apps/swmm-rhythm-detector-v1.0.md](../../raw/apps/swmm-rhythm-detector-v1.0.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-03
 ingested: 2026-11-18
 tags: [apps, swmm6, user-interface, design-storms, atlas-14, usgs]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM6 UX Explorer, version 2026-11-03: a single-file browser copy of the SWMMVis desktop workspace for OpenSWMM 6 alpha.4 around a small live model (59 junctions, 59 conduits, 58 subcatchments on 222 ac), with NOAA Atlas 14, USGS and 3DEP data tools and three candidate design storms; it also reads and writes a SWMM5 file. Raw file: [raw/apps/swmm6-ux-explorer-v2026-11-03.md](../../raw/apps/swmm6-ux-explorer-v2026-11-03.md).
 

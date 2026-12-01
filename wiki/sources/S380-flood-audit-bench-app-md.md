@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-19
 tags: [apps, 2d, flood, audit, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Flood Pipeline Audit Bench, version 1.0.0: an audit of a 506-line open-source flood model by re-running its own solver. Raw file: [raw/apps/flood-audit-bench.md](../../raw/apps/flood-audit-bench.md).
 

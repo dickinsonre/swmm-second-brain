@@ -8,7 +8,7 @@ published: 2026-10-11
 ingested: 2026-11-17
 tags: [apps, code-quality, swmm5, swmm6, icm, ai-agents]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Six Tools Workbench, version 1.1: Robert C. Martin's six public agent-built tools (bookwriter, scriptwriter, crapper, mutator, dryer, uml-viewer) shown at toy size in the browser, with results from rebuilt versions of the four code tools run on EPA SWMM 5.2.4, OpenSWMM 6 and Autodesk's public ICM Ruby scripts. The real-code results are a fixed snapshot. Raw file: [raw/apps/six-tools-workbench-v1.1.md](../../raw/apps/six-tools-workbench-v1.1.md).
 

@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-17
 tags: [apps, icm, 2d, mesh, teaching]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Meshing Field Guide, version 1.0: a 2026 edition of Innovyze's January 2014 note Tips for a Good Meshing Experience for InfoWorks ICM, each tip summarized (not reproduced) with what has changed by November 2026, plus a browser teaching mesher on cdt2d. ICM's mesher is not run. Raw file: [raw/apps/meshing-field-guide-v1.0.md](../../raw/apps/meshing-field-guide-v1.0.md).
 

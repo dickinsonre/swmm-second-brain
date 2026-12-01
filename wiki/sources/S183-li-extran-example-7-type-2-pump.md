@@ -8,7 +8,7 @@ published: 2025-04-07
 ingested: 2026-11-16
 tags: [extran, test-models, pumps, swmm5, icm]
 drafted_by: Robert Dickinson, with an input-file summary created with AI help and passages that read as AI-written
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The article on Example 7 of the 1981 EXTRAN manual, an in-line pump. Raw file: [raw/linkedin/2025-04-07-example-7-extran-manual-type-2-pump-ai-github-swmm5-dickinson-pj38e.md](../../raw/linkedin/2025-04-07-example-7-extran-manual-type-2-pump-ai-github-swmm5-dickinson-pj38e.md).
 

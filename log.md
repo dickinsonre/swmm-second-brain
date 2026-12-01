@@ -893,3 +893,7 @@ Open questions: Q125 (Water Modeling to 3000's address: two summaries give water
 ## [2026-12-01] review | 192 entity pages marked reviewed
 
 Bob asked that every entity page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed Agent Relay and AI Engineering Lab himself on GitHub; the agent changed the other 190. Only the `reviewed:` line changed. The 64 pages with `changed_after_review:` were not touched.
+
+## [2026-12-01] review | 165 source pages marked reviewed
+
+Bob asked that every source page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed S167 himself on GitHub; the agent changed the other 164 (S158 to S391). Only the `reviewed:` line changed. S60, which carries `changed_after_review:`, was not touched.

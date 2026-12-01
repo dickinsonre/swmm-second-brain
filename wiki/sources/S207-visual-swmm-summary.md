@@ -9,7 +9,7 @@ ingested: 2026-11-17
 superseded_by: S384
 tags: [apps, xpswmm, history, file-formats, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Visual SWMM, version 0.1.0: a browser reader for XP-SWMM .xp model files: a 140 KB WebAssembly module written in C from the 1999 XP engine reader and field dictionary draws the network and shows every card as named fields; it does not solve. The name is a working title, reused from Bob's later CAiCE product. Raw file: [raw/apps/visual-swmm-v0.1.0.md](../../raw/apps/visual-swmm-v0.1.0.md).
 

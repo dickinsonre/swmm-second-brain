@@ -8,7 +8,7 @@ published: 2026-10-06
 ingested: 2026-11-18
 tags: [apps, puzzles]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Loopover, version 1.3: a Loopover sliding-tile puzzle in which each drag shifts one row or column and tiles wrap round the edges, on grids from 3 x 3 to 8 x 8, its layout and colors after Quantum Loopover v1.37 at superliminal.com. Raw file: [raw/apps/loopover-sg-v1.3.md](../../raw/apps/loopover-sg-v1.3.md).
 

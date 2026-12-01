@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-11-18
 tags: [apps, epanet, swmm5, force-mains, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app EPANET for SWMM5 Experts, version 2.0.0: EPANET explained in SWMM5 terms, checked against both engines. Raw file: [raw/apps/epanet-for-swmm5-experts-v2.0.0.md](../../raw/apps/epanet-for-swmm5-experts-v2.0.0.md).
 

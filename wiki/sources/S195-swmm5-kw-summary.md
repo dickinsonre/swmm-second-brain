@@ -8,7 +8,7 @@ published: 2026-11-10
 ingested: 2026-11-17
 tags: [apps, swmm5, engine, kinematic-wave, steady-flow, graph, byte-for-byte, corpus]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of swmm5-kw version 1.1: EPA SWMM 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. The page runs stock 5.2.4 and the extension side by side in WebAssembly. Raw file: [raw/apps/swmm5-kw-v1.1.md](../../raw/apps/swmm5-kw-v1.1.md).
 

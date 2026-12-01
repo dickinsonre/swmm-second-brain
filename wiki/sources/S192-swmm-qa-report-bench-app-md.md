@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-11-17
 tags: [apps, swmm4, swmm5, dynamic-wave, verification, comparison, primary-document, findings]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary that ships with SWMM QA Report Bench, version 2.0.0 (12 November 2026). The app carries EPA's 2006 quality assurance report, which compared SWMM 4.4h with SWMM 5.0.006 on 20 dynamic wave models, turns the report's figures into data, and runs EPA SWMM 5.2.4 on the same 20 input files beside them. Raw file: [raw/apps/swmm-qa-report-bench-v2.0.0.md](../../raw/apps/swmm-qa-report-bench-v2.0.0.md).
 

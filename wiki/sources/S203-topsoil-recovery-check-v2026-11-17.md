@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-17
 tags: [swmm5, lid, infiltration, swmm6, verification, apps]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Version 2026-11-17 of the technical summary that ships with the Topsoil Recovery Check page. It follows version 2026-11-12, [S59](S59-topsoil-recovery-check-app-md.md), and differs from it in six lines. Raw file: [raw/apps/topsoil-recovery-check-v2026-11-17.md](../../raw/apps/topsoil-recovery-check-v2026-11-17.md).
 

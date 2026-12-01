@@ -8,7 +8,7 @@ published: 2026-10-13
 ingested: 2026-11-17
 tags: [apps, swmm5, sharing, anonymizing, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Clean Repro, version 1.0: a tool that takes a SWMM5 model that cannot be shared, cuts out the smallest piece that shows the problem, removes names, comments, paths, coordinates, dates and datum, and runs both versions through EPA SWMM 5.2.4 in the browser to show the answer did not change. The file stays in the browser. Raw file: [raw/apps/swmm-clean-repro-v1.0.md](../../raw/apps/swmm-clean-repro-v1.0.md).
 

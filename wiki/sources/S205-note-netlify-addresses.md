@@ -8,7 +8,7 @@ published: 2026-11-17
 ingested: 2026-11-17
 tags: [apps, netlify, handoff, assets]
 drafted_by: Claude (Anthropic), from read-only Netlify queries at Bob's request
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A record, on the note template, of the Netlify addresses of the 62 apps whose summaries Bob uploaded to `raw/apps/` on 17 November 2026, with how each was checked. Raw file: [raw/notes/netlify-addresses-2026-11-17.md](../../raw/notes/netlify-addresses-2026-11-17.md).
 

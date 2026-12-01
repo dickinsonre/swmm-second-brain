@@ -8,7 +8,7 @@ published: 2026-10-24
 ingested: 2026-11-17
 tags: [apps, swmm5plus, swmm5, finite-volume, comparison]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM5+ Bench, version 1.0: one SWMM model run through two dynamic-wave engines side by side: CIMM's finite-volume SWMM5+ 1.0.3 through Ehsan Madadi's swmm5plus-capi C interface (recorded runs, or a Live bridge to a local library), and EPA SWMM 5.2.4 compiled into the page; 34 models recorded. Raw file: [raw/apps/swmm5plus-bench-v1.0.md](../../raw/apps/swmm5plus-bench-v1.0.md).
 

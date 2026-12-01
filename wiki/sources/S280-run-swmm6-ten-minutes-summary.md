@@ -8,7 +8,7 @@ published: 2026-10-05
 ingested: 2026-11-18
 tags: [documents, swmm6, openswmm, python, parity, tutorial]
 drafted_by: Claude (Anthropic), from the published document
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the document Run SWMM6 in Ten Minutes, version 2026-10-05: a Claude Docs document that walks a reader through installing OpenSWMM 6 (pip openswmm 6.0.0a4.dev1), running a three-conduit model from Python, and comparing it with EPA SWMM 5.2.4. Raw file: [raw/apps/run-swmm6-ten-minutes-v2026-10-05.md](../../raw/apps/run-swmm6-ten-minutes-v2026-10-05.md).
 

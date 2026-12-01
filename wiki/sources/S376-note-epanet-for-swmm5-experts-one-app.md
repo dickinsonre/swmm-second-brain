@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-18
 tags: [apps, epanet, names, rulings]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's ruling on the name of EPANET for SWMM5 Experts. Raw file: [raw/notes/epanet-for-swmm5-experts-one-app-2026-11-18.md](../../raw/notes/epanet-for-swmm5-experts-one-app-2026-11-18.md).
 

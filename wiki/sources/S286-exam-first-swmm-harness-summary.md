@@ -8,7 +8,7 @@ published: 2026-10-19
 ingested: 2026-11-18
 tags: [apps, calibration, testing, swmm5, swmm6, held-out, defects]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Exam-First SWMM Harness, version 2026-10-19: a calibration and testing harness built on "write the exam before the code": a frozen exam, a loop that rewrites the settings block of harness.py keeping an edit only when held-out scores improve, and a sealed set opened once, around EPA SWMM 5.2.4 and OpenSWMM 6.0.0-alpha.4 pinned by SHA-256. Raw file: [raw/apps/swmm5-swmm6-loop-harness-v2026-10-19.md](../../raw/apps/swmm5-swmm6-loop-harness-v2026-10-19.md).
 

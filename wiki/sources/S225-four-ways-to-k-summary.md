@@ -9,7 +9,7 @@ ingested: 2026-11-17
 superseded_by: S386
 tags: [apps, swmm5, minor-losses, manholes, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Four Ways to K, version 1.0: four ways of putting a manhole loss into SWMM5 ([LOSSES], an equivalent Manning n, a side orifice and a HEC-22 calculation) plus a no-loss control, run on one two-pipe test line with EPA SWMM 5.2.4 in the page. Raw file: [raw/apps/four-ways-to-k-v1.0.md](../../raw/apps/four-ways-to-k-v1.0.md).
 

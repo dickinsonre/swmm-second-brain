@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, results, comparison, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on matching node results between ICM's two network types. Raw file: [raw/notes/icm-results-field-crosswalk.md](../../raw/notes/icm-results-field-crosswalk.md).
 

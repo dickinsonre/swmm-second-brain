@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-18
 tags: [apps, puzzles, four-dimensions, counting]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app O2 Tesseract, version 3.3: the QiYi O2 puzzle carried from its 3D toy into four dimensions and on to seventeen: in 4D, eight balls in eight windows turned by six planes, with a cycle formula for the distance of any position. Raw file: [raw/apps/o2-tesseract-v3.3.md](../../raw/apps/o2-tesseract-v3.3.md).
 

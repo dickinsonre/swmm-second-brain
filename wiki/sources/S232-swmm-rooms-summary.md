@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, hydrocouple, teaching]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Rooms, version 1.4: an isometric building of 36 rooms, each one feature of EPA SWMM 5.2, OpenSWMM 6 or the HydroCouple component framework, with its input keywords, a plain description, a pipe to every feature it feeds, a provenance note and a keeper who walks you through. Nothing runs. Raw file: [raw/apps/swmm-rooms-v1.4.md](../../raw/apps/swmm-rooms-v1.4.md).
 

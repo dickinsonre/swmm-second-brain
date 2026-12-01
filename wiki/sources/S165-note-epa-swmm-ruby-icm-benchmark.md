@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, swmm5, ruby, benchmark, comparison, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A test design: one tiny model run in EPA SWMM 5.2.4, the Ruby translation, ICM SWMM and ICM InfoWorks. Raw file: [raw/notes/epa-swmm-ruby-icm-benchmark.md](../../raw/notes/epa-swmm-ruby-icm-benchmark.md).
 

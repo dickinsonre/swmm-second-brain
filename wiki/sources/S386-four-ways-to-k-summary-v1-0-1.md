@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-11-19
 tags: [apps, swmm5, minor-losses, manholes, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of Four Ways to K, version 1.0.1. It is the summary of version 1.0 [S225](S225-four-ways-to-k-summary.md) with one patch added, and it replaces S225 as the current source for the app. Raw file: [raw/apps/four-ways-to-k-v1.0.1.md](../../raw/apps/four-ways-to-k-v1.0.1.md).
 

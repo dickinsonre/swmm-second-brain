@@ -8,7 +8,7 @@ published: 2026-11-12
 ingested: 2026-11-18
 tags: [apps, icm, swmm5, open-channel, gradually-varied-flow]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM River Reach Modeler, version 1.1.0: steady 1D river reach hydraulics for SWMM5 and InfoWorks ICM modellers. Raw file: [raw/apps/icm-river-reach-modeler-v1.1.0.md](../../raw/apps/icm-river-reach-modeler-v1.1.0.md).
 

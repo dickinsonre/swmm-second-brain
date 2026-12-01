@@ -8,7 +8,7 @@ published: 2026-10-21
 ingested: 2026-11-17
 tags: [apps, swmm5, dynamic-wave, time-step, speed, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Selective Fidelity, version 1.0: a patch to EPA SWMM 5.2.4 dynamic wave (fidelity.c, 714 lines, with 17 changed lines in dynwave.c) that solves every step only the conduits the current question depends on, coarsens the rest, promotes any that start to matter and logs every simplification; it runs in the browser. The idea came from an October 2026 post on X about whole-cell biology simulations, which names no scientist or paper and whose 200 times speed claim is unverified. Raw file: [raw/apps/selective-fidelity-v1.0.md](../../raw/apps/selective-fidelity-v1.0.md).
 

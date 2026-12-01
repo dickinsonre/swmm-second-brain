@@ -8,7 +8,7 @@ published: 2026-10-28
 ingested: 2026-11-18
 tags: [apps, geometry, four-dimensions, curvature, webgl]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Surcell, version 2026-10-28: a flight game inside curved three-dimensional worlds that sit in four dimensions (the 3D boundary, or "surcell", of a 4D shape), with light traced along geodesics on the graphics card and a panel that measures curvature where you stand. Raw file: [raw/apps/surcell-fly-inside-4d-v2026-10-28.md](../../raw/apps/surcell-fly-inside-4d-v2026-10-28.md).
 

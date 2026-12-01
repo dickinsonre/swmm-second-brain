@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-19
 tags: [apps, swmm5, finite-volume, dynamic-wave, verification, gravity]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app FV Link Lab, version 1.1.0: finite volume on chosen SWMM conduits, dynamic wave on the rest, in the browser. Raw file: [raw/apps/fv-link-lab.md](../../raw/apps/fv-link-lab.md).
 

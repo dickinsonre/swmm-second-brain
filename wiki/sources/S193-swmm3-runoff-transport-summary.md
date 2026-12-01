@@ -8,7 +8,7 @@ published: 2026-10-23
 ingested: 2026-11-17
 tags: [apps, swmm3, swmm4, history, runoff, transport, wasm, findings]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM 3 Runoff & Transport: the Runoff and Transport blocks of SWMM Version III (the November 1981 release) rebuilt in C and run in the browser as WebAssembly, from 1981 card formats. Raw file: [raw/apps/swmm3-runoff-engine-v2026-10-23.md](../../raw/apps/swmm3-runoff-engine-v2026-10-23.md).
 

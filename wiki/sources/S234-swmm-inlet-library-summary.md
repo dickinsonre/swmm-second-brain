@@ -8,7 +8,7 @@ published: 2026-10-26
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, inlets, streets, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Inlet Library, version 1.0: the SWMM counterpart of Christian Leonardo's Drainage.4d file generator for 12d Model: agency libraries of street sections and inlet designs, each inlet shown in plan and 3D with its capture computed by the HEC-22 code SWMM runs, written as [STREETS], [INLETS], [CURVES] and [INLET_USAGE] for EPA SWMM 5.2.4 or SWMM6. Raw file: [raw/apps/swmm-inlet-library-v1.0.md](../../raw/apps/swmm-inlet-library-v1.0.md).
 

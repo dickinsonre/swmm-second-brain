@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-11-19
 tags: [apps, films, ewri, conference]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Modeling Confluence Mograph, version 1.0: a 44-second film of the call for abstracts for the EWRI Modeling Confluence Conference 2027. Raw file: [raw/apps/modeling-confluence-mograph-v1.0.md](../../raw/apps/modeling-confluence-mograph-v1.0.md).
 

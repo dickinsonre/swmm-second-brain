@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, ruby, exchange, simulation, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on launching an ICM simulation from Exchange and knowing when it has finished. Raw file: [raw/notes/icm-exchange-run-lifecycle.md](../../raw/notes/icm-exchange-run-lifecycle.md).
 

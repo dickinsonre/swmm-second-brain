@@ -8,7 +8,7 @@ published: 2026-11-14
 ingested: 2026-11-17
 tags: [apps, swmm5, editor, teaching, wasm]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMMCRAFT Ultimate, version 2.7: a block-world editor for SWMM 5 networks with EPA SWMM 5.2.4 compiled to WebAssembly inside the one page: draw or import a model, press RUN and watch the engine's depths and flows. A teaching and inspection tool for small networks, not a design package. Raw file: [raw/apps/swmmcraft-ultimate-v2.7.md](../../raw/apps/swmmcraft-ultimate-v2.7.md).
 

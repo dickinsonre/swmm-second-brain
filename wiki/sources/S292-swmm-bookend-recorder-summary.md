@@ -8,7 +8,7 @@ published: 2026-10-27
 ingested: 2026-11-18
 tags: [apps, tools, video, gif, provenance]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Enablement Bookend Recorder, version 1.1.0: a browser screen recorder for app videos and GIFs that shows the maker's face full size only at the start and end, keeps it small or hidden in between, and cuts GIFs from a screen-only track; 1.1.0 adds narration over an existing MP4, pinned comments and backdrops. Raw file: [raw/apps/swmm-bookend-recorder-v1.1.0.md](../../raw/apps/swmm-bookend-recorder-v1.1.0.md).
 

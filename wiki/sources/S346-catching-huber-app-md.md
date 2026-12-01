@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-18
 tags: [apps, publications, h-index]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Catching Huber, version 1.1.0: a publication ledger and h-index simulator for a SWMM developer. Raw file: [raw/apps/catching-huber-v1.1.0.md](../../raw/apps/catching-huber-v1.1.0.md).
 

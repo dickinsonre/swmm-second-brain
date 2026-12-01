@@ -10,7 +10,7 @@ coverage: partial
 read: [front matter and summaries, What it does, How it computes, Inputs and outputs, "Checks (the opening count and Examples 2 to 7 with Register 23 and 31 to 33)", What this does not show, Complexity, Changes]
 tags: [hydraulics, extran, swmm4, swmm5, swmm6, dynamic-wave, pumps, findings, verification, apps]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** The technical summary of the St. Venant Solver Rosetta Stone, version 2.6.2, which supersedes version 2.4.0 ([S75](S75-st-venant-rosetta-stone-app-md.md)). It adds the EXTRAN manual's Examples 2 to 7 on all six solvers and three findings about pumps and tailwater. Raw file: [raw/apps/st-venant-solver-rosetta-stone-v2.6.2.md](../../raw/apps/st-venant-solver-rosetta-stone-v2.6.2.md), about 16,000 words.
 

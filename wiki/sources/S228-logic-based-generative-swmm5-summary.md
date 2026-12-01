@@ -8,7 +8,7 @@ published: 2026-10-30
 ingested: 2026-11-17
 tags: [apps, swmm5, generators, design-rules, ai, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Logic-Based Generative SWMM5, version 2.0.0: a storm sewer for a synthetic site designed three ways (Pattern, a regression trained on 40 logic designs; Hybrid, the same samples repaired rule by rule; Logic, forward-chained through the rules), each checked against fifteen rules and run in EPA SWMM 5.2.4 in the page. Raw file: [raw/apps/logic-based-generative-swmm5-v2.0.0.md](../../raw/apps/logic-based-generative-swmm5-v2.0.0.md).
 

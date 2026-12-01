@@ -8,7 +8,7 @@ published: 2021-12-09
 ingested: 2026-11-16
 drafted_by: "the six named authors (a peer-reviewed journal paper, 2021; it states no AI use)"
 tags: [ontology, vocabulary, method]
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A peer-reviewed paper in *Automation in Construction* 134 (2022) 104067, https://doi.org/10.1016/j.autcon.2021.104067. Received 18 November 2020, accepted 23 November 2021, available online 9 December 2021. It proposes the Flow Systems Ontology (FSO), published at https://w3id.org/fso. Open access under CC BY 4.0. Raw file: [raw/papers/kukkonen-2022-flow-systems-ontology.pdf](../../raw/papers/kukkonen-2022-flow-systems-ontology.pdf), the publisher's PDF, 15 pages. Bob supplied it on 16 November 2026 and said to add it.
 

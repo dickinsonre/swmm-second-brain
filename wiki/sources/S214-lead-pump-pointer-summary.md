@@ -8,7 +8,7 @@ published: 2026-11-03
 ingested: 2026-11-17
 tags: [apps, swmm5, pumps, controls, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Lead Pump Pointer, version 1.1: a three-pump lift station run through EPA SWMM 5.2.4 in the browser under six control rules (five through SWMM's step API, one in plain [CONTROLS] text), with pumps knocked out at bad moments, to test whether a lead-pump pointer changes the result. Raw file: [raw/apps/lead-pump-pointer-v1.1.md](../../raw/apps/lead-pump-pointer-v1.1.md).
 

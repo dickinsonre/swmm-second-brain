@@ -8,7 +8,7 @@ published: 2026-10-21
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, icm, st-venant, teaching]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app SWMM Hydraulic Library, version 2.0: 70 library entries, each an equation with a SWMM 5, ICM and SWMM 6 note, and 119 interactive diagrams and calculators from Bob's SWMM-ICM-StVenant project, rebuilt from his Lovable app into one file. No engine runs; the diagrams and calculators are teaching models. Raw file: [raw/apps/swmm-hydraulic-library-v2.0.md](../../raw/apps/swmm-hydraulic-library-v2.0.md).
 

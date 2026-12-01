@@ -8,7 +8,7 @@ published: 2026-11-11
 ingested: 2026-11-17
 tags: [apps, swmm6, openswmm, source-code, 3d]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app OpenSWMM 3D Code Model, version 1.1: the OpenSWMM engine source (HydroCouple/openswmm.engine, swmm6_rel at b92a4f1 of 11 November 2026, 6.0.0-alpha.4) drawn as a city: 925 hand-written source files as boxes on folder platforms, with include links, git activity and change since the previous survey. It measures source code and contains no engine. Raw file: [raw/apps/openswmm-3d-code-model-v1.1.md](../../raw/apps/openswmm-3d-code-model-v1.1.md).
 

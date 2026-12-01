@@ -8,7 +8,7 @@ published: 2026-11-02
 ingested: 2026-11-18
 tags: [apps, icm, sql, results, link-variables]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app ICM Link Results SQL, version 1.0: the 2026 edition, as an app, of Bob's article on the link variables of InfoWorks ICM SQL: the tsr. time-series fields for InfoWorks and SWMM networks, a builder that writes the aggregate query, and a synthetic sample run. Raw file: [raw/apps/icm-link-results-sql-v1.0.md](../../raw/apps/icm-link-results-sql-v1.0.md).
 

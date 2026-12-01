@@ -8,7 +8,7 @@ published: 2026-11-16
 ingested: 2026-11-16
 tags: [icm, swmm5, conversion, verification, note]
 drafted_by: ChatGPT (OpenAI), from Autodesk Help, per S179
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on checking what survives when a SWMM5 `.inp` is brought into ICM. Raw file: [raw/notes/swmm-inp-conversion-qa.md](../../raw/notes/swmm-inp-conversion-qa.md).
 

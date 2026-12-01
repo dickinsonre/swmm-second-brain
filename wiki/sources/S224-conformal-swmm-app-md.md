@@ -8,7 +8,7 @@ published: 2026-11-14
 ingested: 2026-11-17
 tags: [apps, swmm5, swmm6, generators, wasm, openswmm]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A technical summary of the app Conformal SWMM, version 1.0.0: a generator that bends one square street grid through five complex functions (z, z squared, e to the z, a rational function with two poles, z cubed), writes each as a SWMM5 model and runs it on the OpenSWMM legacy engine 5.3.0-beta.3 compiled to WebAssembly in the page. Raw file: [raw/apps/conformal-swmm-v1.0.0.md](../../raw/apps/conformal-swmm-v1.0.0.md).
 
