@@ -6,7 +6,8 @@ const { Document, Packer, Paragraph, TextRun, HeadingLevel, ImageRun, ExternalHy
   WidthType, ShadingType, AlignmentType, LevelFormat, BorderStyle } = require('docx');
 const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'build');
 const DOC = JSON.parse(fs.readFileSync(path.join(__dirname, 'board_doc.json'), 'utf8'));
-const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'board.json'), 'utf8'));
+// The essay's figures use the first run's board.json (1 December 2026), so they match the essay's numbers.
+const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'board_doc_data.json'), 'utf8'));
 const CX = JSON.parse(fs.readFileSync(path.join(__dirname, 'board_complexity.json'), 'utf8'));
 const FIGS = require('./board_figs.js');
 const P = { face: '#ffffff', ink: '#1f2937', dim: '#4b5563', faint: '#6b7280', line: '#d1d5db', field: '#f9fafb', panel: '#eff6ff',

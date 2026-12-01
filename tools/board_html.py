@@ -1,6 +1,6 @@
 """Write build/brain-board.html: the page template with board.json, the essay, the figures, the complexity box
 and the technical summary inlined, so the single file works offline and on Netlify. Called by board.py --html."""
-import json, os, shutil
+import base64, json, os, shutil
 from common import ROOT, read
 
 OUT = os.path.join(ROOT, 'build')
@@ -20,7 +20,9 @@ def write(data):
     page = read(os.path.join(T, 'board_template.html'))
     for k, v in (('/*__DATA__*/', js(data)), ('/*__DOC__*/', js(doc)), ('/*__COMPLEXITY__*/', js(cx)),
                  ('/*__APPMD__*/', read(os.path.join(T, 'board_app.md')).replace('</', '<\\/')),
-                 ('/*__FIGS__*/', read(os.path.join(T, 'board_figs.js')))):
+                 ('/*__FIGS__*/', read(os.path.join(T, 'board_figs.js'))),
+                 ('/*__SNAP__*/', js(json.loads(read(os.path.join(T, 'board_doc_data.json'))))),
+                 ('/*__DOCX__*/', base64.b64encode(open(os.path.join(OUT, 'brain-board-doc.docx'), 'rb').read()).decode())):
         assert k in page, k
         page = page.replace(k, v)
     out = os.path.join(OUT, 'brain-board.html')

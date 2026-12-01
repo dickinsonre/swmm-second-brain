@@ -34,7 +34,7 @@
   "manifest": {
    "ingested": 400,
    "queued": 240,
-   "superseded": 3,
+   "superseded": 4,
    "duplicate": 4
   }
  },
