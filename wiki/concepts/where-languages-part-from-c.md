@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S38, S39, S40, S43, S44, S45, S46, S47, S48, S49, S50, S51, S53, S54, S70, S270]
 tags: [translation, numerics]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270)"
+reviewed: 12/1/2026
 ---
 The traps the SWMM5 translations met: places where a language computes something other than what EPA's C computes on x86-64. Each README lists its own; these are the ones with numbers or a found case.
 

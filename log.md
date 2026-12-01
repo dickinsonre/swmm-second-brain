@@ -957,3 +957,7 @@ Bob read the 17 November addition to Subcatchment width (The Runoff Block flow l
 ## [2026-12-01] review | How SWMM 5 is organized reread
 
 Bob read the 17 November addition to How SWMM 5 is organized: objects, state and the time loop (file and call-graph counts at v5.2.4, S251). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | Where languages part from C reread
+
+Bob read the 18 November addition to Where languages part from C (formatter rounding and undefined behavior across languages, S270). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
