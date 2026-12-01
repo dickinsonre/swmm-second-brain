@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 36,
+  "should": 38,
   "nice": 7,
-  "unsorted": 105,
+  "unsorted": 103,
   "done": 2,
   "ranked": 150,
-  "waiting_bob": 73,
+  "waiting_bob": 76,
   "stale": 31,
   "by_kind": {
    "task": 7,
-   "question": 102,
-   "review": 36,
+   "question": 100,
+   "review": 38,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 418,
+   "ingested": 421,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -636,23 +636,6 @@
    "score": 62
   },
   {
-   "id": "Q15",
-   "kind": "question",
-   "title": "Q15: S21 says SWMM 5 \"has evolved through eight significant releases\" and its table has seven dated rows; it also says \"four universities\" without naming…",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S21 says SWMM 5 \"has evolved through eight significant releases\" and its table has seven dated rows; it also says \"four universities\" without naming them.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
    "id": "Q25",
    "kind": "question",
    "title": "Q25: S47, S48, S49, S52 and S53 call the %#g case \"the case every runtime reports\", but the Lua and R runtimes report 0 differences, %#g included (S51,…",
@@ -1214,6 +1197,23 @@
    "score": 50
   },
   {
+   "id": "Q132",
+   "kind": "question",
+   "title": "Q132: Which university is \"uc\" in Bob's list of the four universities of Edition 56 (S419)?",
+   "list": "unsorted",
+   "area": "Open questions: Open inside a single source",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Which university is \"uc\" in Bob's list of the four universities of Edition 56 (S419)? UF, OSU and UT match universities the sources name (Florida, Oregon State, Texas at Austin); no source expands UC. Bob to say.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
+  },
+  {
    "id": "Q30",
    "kind": "question",
    "title": "Q30: The two-layer infiltration code.",
@@ -1226,40 +1226,6 @@
     "wiki/open-questions.md"
    ],
    "body": "The two-layer infiltration code. S55 lists lidtwolayer.h, lidtwolayer.c, example files, an integration guide and an OpenSWMM submission under enhancements/twolayer-infiltration/. That folder is not in the old repository. Where are the files, and is SWMMBobSWMM6/swmm524-perched S08 the same design? Added 2026-11-14 from S59: swmm524-perched (commit 548e5fbf) does implement a SOIL2 layer, but with a Green-Ampt cap and perched head, not the percolation rule the README gives, and with no UseAsInfil flag mentioned. So the two are related and not the same. Still open: where lidtwolayer.c is, and whether the UseAsInfil design was built.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q19",
-   "kind": "question",
-   "title": "Q19: Several source pages could not say which AI tool wrote which passages (S11, S12, S16, S20).",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Several source pages could not say which AI tool wrote which passages (S11, S12, S16, S20). If Bob remembers, a line on each source page would replace \"reads as\". Added 2026-11-14: the same holds for S63 and S64. And for S66.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q23",
-   "kind": "question",
-   "title": "Q23: The swmm6-csharp and swmm6-fortran READMEs do not say how those ports reach glibc's math S23 S27; the other ports do.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The swmm6-csharp and swmm6-fortran READMEs do not say how those ports reach glibc's math S23 S27; the other ports do. A line in each README would close it.",
    "idle": 17,
    "stale": false,
    "score": 67
@@ -2398,7 +2364,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2416,6 +2382,40 @@
     "wiki/sources/S19-li-edition-29-engine-speed.md"
    ],
    "body": "2026-12-01 (S415 ingest): a sentence added, headed Added 1 December 2026 (S415)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S23-swmm6-csharp-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S23: swmm6-csharp, the OpenSWMM 6 1D engine in C# (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S23-swmm6-csharp-readme.md"
+   ],
+   "body": "2026-12-01 (S421 ingest): a sentence added, headed Added 1 December 2026 (S421)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S27-swmm6-fortran-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S27: swmm6-fortran, the OpenSWMM 6 1D engine in Fortran (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S27-swmm6-fortran-readme.md"
+   ],
+   "body": "2026-12-01 (S421 ingest): a sentence added, headed Added 1 December 2026 (S421)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2559,7 +2559,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 19 wiki pages you have never reviewed",
+   "title": "Read the 22 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2579,7 +2579,7 @@
     "wiki/sources/S410-note-q36-okay-for-now.md",
     "wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md",
    "idle": null,
    "stale": false,
    "score": 140

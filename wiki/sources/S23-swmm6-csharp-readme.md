@@ -9,6 +9,7 @@ ingested: 2026-11-14
 tags: [swmm6, translation, verification]
 drafted_by: Claude (Anthropic), at Bob's direction
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S421 ingest): a sentence added, headed Added 1 December 2026 (S421)"
 ---
 **What it is.** The README of the public repository SWMMBobSWMM6/swmm6-csharp, as published on 2026-11-04: a translation of the OpenSWMM 6 1D engine into C#, "held to the same output as the C++ engine". It says of itself: "It is not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6." Raw file: [raw/ports/2026-11-04-swmm6-csharp-README.md](../../raw/ports/2026-11-04-swmm6-csharp-README.md).
 
@@ -20,7 +21,7 @@ reviewed: 2026-11-15
 - `cs/runtime` is the small C++ standard library the generated code calls, written to reproduce libstdc++ and glibc where the output depends on them (printf rounding, strtod, sscanf, hash-table node order, introsort swaps); `tests/` compares it case by case.
 - Nothing in the generated engine is edited by hand.
 - Needs the .NET 8 SDK. Median time per model in the gate run: 0.76 s, including .NET start-up and JIT compilation.
-- The README does not say how the C# port reaches glibc's math.
+- The README does not say how the C# port reaches glibc's math. **Added 1 December 2026 (S421):** at Bob's word, pull request 1 on the repository adds a paragraph saying how [S421](S421-note-q23-glibc-line-readmes.md).
 
 **Shared with every port README of this family**
 - The reference is the C++ engine built from HydroCouple/openswmm.engine, branch `swmm6_rel`, commit 88329d6, run on one thread (`OMP_NUM_THREADS=1`).
