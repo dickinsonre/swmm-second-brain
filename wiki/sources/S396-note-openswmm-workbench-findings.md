@@ -8,7 +8,7 @@ published: 2026-11-30
 ingested: 2026-12-01
 tags: [swmm6, openswmm, apps, verification, bellinge, 2d]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** A note on the browser workbench that Caleb Buahin published for OpenSWMM at https://www.hydrocouple.org/openswmm/, read at commit 3d00869 (29 November 2026) of the site repository HydroCouple/hydrocouple.github.io. It records what a run of the Bellinge example, a read of its report and a read of the code found. Raw file: [raw/notes/openswmm-workbench-findings-2026-11-30.md](../../raw/notes/openswmm-workbench-findings-2026-11-30.md).
 

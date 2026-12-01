@@ -1128,3 +1128,7 @@ Bob read S398 (his answer on which AI-raised findings were new to him). `reviewe
 ## [2026-12-01] review | S394 read
 
 Bob read S394 (SWMM & ICM Knowledge Library, artifact v87). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] review | S396 read
+
+Bob read S396 (five findings in Caleb Buahin's OpenSWMM workbench). `reviewed:` set from no to 12/1/2026.
