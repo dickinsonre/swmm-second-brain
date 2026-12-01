@@ -1037,3 +1037,7 @@ Counts: 399 of 645 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. R
 ## [2026-12-01] review | Wayne C. Huber reread
 
 Bob read the 18 November addition to Wayne C. Huber (Catching Huber, OpenAlex h-index, S346). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Matching glibc math reread after the lint rewrite
+
+Bob read the 1 December rewrite of the Added 18 November 2026 paragraph (five bullets from S270, the Not in the sources note, S397). Its `changed_after_review:` line is removed; `reviewed:` stays 12/1/2026.
