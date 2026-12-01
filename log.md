@@ -965,3 +965,7 @@ Bob read the 18 November addition to Where languages part from C (formatter roun
 ## [2026-12-01] review | InfoSewer to InfoWorks ICM reread
 
 Bob read the 17 November addition to InfoSewer to InfoWorks ICM (app) (live Autodesk pages for the import series, S245). Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
+
+## [2026-12-01] review | Inside the Network reread
+
+Bob read the 18 November addition to Inside the Network (app) (version 1.1.1, documentation only, S268). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
