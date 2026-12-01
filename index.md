@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->116 open and 11 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->118 open and 11 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -127,6 +127,7 @@ Engines and programs
 - [InfoWorks ICM](wiki/entities/infoworks-icm.md): the Wallingford and Autodesk engine: solver, surcharge, network types.
 - [InfoSWMM and InfoSewer](wiki/entities/infoswmm-and-infosewer.md): the two Innovyze products Bob led from 2008.
 - [OpenSWMM 6 and HydroCouple](wiki/entities/openswmm-6-and-hydrocouple.md): the commit the translations start from, licence, modules, and four findings.
+- [OpenSWMM workbench (Caleb Buahin's app)](wiki/entities/openswmm-workbench.md): Caleb's browser workbench at hydrocouple.org/openswmm; its Bellinge example rains 30 times the recorded storm.
 - [SWMM6 language translations (swmm6-*)](wiki/entities/swmm6-language-ports.md): thirteen languages, results table, how each was made and rechecked.
 - [SWMM5 language translations (swmm5-*)](wiki/entities/swmm5-language-ports.md): EPA SWMM 5.2.4 in 19 languages, results and speeds as published, how the back ends descend from each other.
 - [swmm6-rust](wiki/entities/swmm6-rust.md): OpenSWMM 6 in safe Rust, 1D on 932 decks and 2D on 1,315 of 1,415, with state-level gates.
@@ -718,6 +719,8 @@ App summaries
 - [S393](wiki/sources/S393-network-mentor-ai-app-md-v1-1-0.md) (2026-11-19): Network Mentor AI v1.1.0, app .md shipped with the app; replaces S349.
 - [S394](wiki/sources/S394-swmm-icm-knowledge-library-app-md-v87.md) (2026-11-20): SWMM & ICM Knowledge Library, technical summary, artifact v87; replaces S84.
 - [S395](wiki/sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md) (2026-11-21): SWMM5 to SWMM6 EXTRAN Features Upgrader v2.0.1, app .md; replaces S379.
+- [S396](wiki/sources/S396-note-openswmm-workbench-findings.md) (2026-11-30): note, five findings in Caleb Buahin's OpenSWMM workbench at commit 3d00869.
+- [S397](wiki/sources/S397-note-wasm-vs-native-380-nodes.md) (2026-11-30): note, a browser build of EPA SWMM 5.2.4 against the native build on four models; one differs.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

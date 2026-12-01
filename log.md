@@ -903,3 +903,17 @@ Not ingested: raw/apps/swmm-enablement-showcase.md. It and the ingested swmm-ena
 Housekeeping: branch ingest-s384-s391 merged into main on Bob's word (1 December 2026). Branches add-fv-link-lab-v1.1.0 and swmm1-engine-v3.15 hold files already on main under other names (raw/apps/fv-link-lab.md, raw/apps/swmm1-runoff-engine (8).md); add-fluid-dna-flow-v2.0.1 holds one file not on main.
 
 Counts: 395 of 641 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Relations: 89 statements. Reader app rebuilt (783 pages) and republished.
+
+## [2026-12-01] ingest | S396 to S397: two notes from the 30 November session
+
+Bob said the findings could go in once Caleb had his note, and on 1 December said Caleb has it. Claude wrote two notes on the template in raw/notes/, each saying who wrote it and that Bob has not read it, and ingested them.
+
+S396, openswmm-workbench-findings-2026-11-30.md: five findings in Caleb Buahin's OpenSWMM workbench (hydrocouple.org/openswmm, site commit 3d00869): the Bellinge example's rain scale factor of 30, a startup bug with the lines that cause it, dark-mode depth colors at 1.05:1, the natural-neighbour fallback on all 27,628 cells, and the workbench reading an EPA 5.2.4 .out. S397, wasm-vs-native-swmm524-380-nodes-2026-11-30.md: a browser build of 5.2.4 byte-identical to native on three models and different on Hydraulics_380_nodes.inp (flow routing continuity -0.516 against -0.078 percent).
+
+New page: entities/openswmm-workbench. Reviewed pages changed, each with an Added 1 December 2026 paragraph and a changed_after_review line: wasm-against-native-builds, openswmm-6-and-hydrocouple, bellinge-app, open-questions (Q128, Q129).
+
+Not filed: the private prototype that puts other engines in the workbench (unpublished), the note sent to Caleb (correspondence), and Bob's answer on which AI findings were news to him (not yet given).
+
+Checked at ingest: 616.630 / 30 = 20.554 mm; 22,313,705.42 m3 over 34,892,436 m2 is 0.6395 m. S397's result fits S82's math-library finding, but no musl build was made (Q129).
+
+Counts: 397 of 643 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Reader app rebuilt and republished.
