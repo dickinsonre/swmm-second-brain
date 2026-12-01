@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->112 open and 19 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->106 open and 25 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -752,6 +752,11 @@ App summaries
 - [S410](wiki/sources/S410-note-q36-okay-for-now.md) (2026-12-01): note, "q36 is okay for now"; Q36 left open.
 - [S411](wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md) (2026-12-01): SWMM Engines, Byte for Byte, app .md, build 2026-12-01: the summary the app now ships, embedded.
 - [S412](wiki/sources/S412-note-swmm-engines-netlify-perched-license.md) (2026-12-01): note, SWMM Engines, Byte for Byte deployed to Netlify with its .md; the swmm524-perched MIT License merged.
+- [S413](wiki/sources/S413-note-gate-records-q21-q24.md) (2026-12-01): note (Claude's check), the gate records settle Q21 (Python's 7,000 s limit covered the extra decks) and Q24 (the printf case is 999999.5).
+- [S414](wiki/sources/S414-note-q03-wiki-notes-arithmetic.md) (2026-12-01): note, Bob's answer to Q03: the wiki notes the Edition 29 arithmetic; the article stays.
+- [S415](wiki/sources/S415-note-q04-ibm-pc-at.md) (2026-12-01): note, Bob's answer to Q04: "ICM AT" is the IBM PC AT.
+- [S416](wiki/sources/S416-note-q07-subarea-routing-both.md) (2026-12-01): note, Bob's answer to Q07: the subarea routing test "does both".
+- [S417](wiki/sources/S417-note-q08-hydra-two-reviews.md) (2026-12-01): note, Bob's answer to Q08: the hydra counts come from two reviews.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

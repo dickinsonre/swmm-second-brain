@@ -1164,3 +1164,9 @@ Changed: SWMM Engines, Byte for Byte (Added paragraph), swmm524-perched (Added s
 ## [2026-12-01] ingest | S412: SWMM Engines, Byte for Byte on Netlify; swmm524-perched license merged
 
 Five of Bob's messages as one Template A note (S412), with what Claude checked marked as its own: GitHub shows pull request 1 on swmm524-perched merged (f63365d, LICENSE on main); Netlify's records show the 2026-12-01 build of SWMM Engines, Byte for Byte deployed to nine-swmm5-engines-not-c at 10:08 and again at 10:12 UTC with the .md. Changed: SWMM Engines, Byte for Byte and swmm524-perched (one sentence each), index. The summary's two lines calling the Netlify build an earlier one stay until the app's next version, at Bob's word.
+
+## [2026-12-01] ingest | S413 to S417: the second ten questions, first answers, and a records check
+
+Claude sent the next ten questions (Q03, Q04, Q07, Q08, Q09, Q10, Q11, Q15, Q19, Q23). Bob answered four within three minutes, each filed as a Template A note: Q03 (S414, the wiki notes the arithmetic, the article stays), Q04 (S415, the IBM PC AT throughout), Q07 (S416, "it does both"), Q08 (S417, two reviews). At his "go", Claude read the committed gate records for Q21 and Q24 (S413): swmm6-python's `py_x2.json` shows the two extra decks stopped at 7,000 s; three `crtcheck_result.txt` files give the printf case as 999999.5, so the Pascal and Zig READMEs' 999999.75 is wrong.
+
+Ticked: Q03, Q04, Q07, Q08, Q21, Q24. Changed: Engine speed, 1988 to 2024; the findings register; source pages S19, S28, S35, S43 and S44 (one sentence each, headed Added 1 December 2026); open questions; index.

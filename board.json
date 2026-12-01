@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 29,
+  "should": 35,
   "nice": 7,
-  "unsorted": 112,
+  "unsorted": 106,
   "done": 2,
   "ranked": 150,
-  "waiting_bob": 66,
+  "waiting_bob": 72,
   "stale": 31,
   "by_kind": {
    "task": 7,
-   "question": 109,
-   "review": 29,
+   "question": 103,
+   "review": 35,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 412,
+   "ingested": 417,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -279,23 +279,6 @@
    "score": 90
   },
   {
-   "id": "Q08",
-   "kind": "question",
-   "title": "Q08: The review of the Rust engine hydra.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The review of the Rust engine hydra. Register entry F-0008 in S04 counts twelve source-level defects, all confirmed. S05 lists \"23 documented deviations from SWMM5 in the Rust hydra engine\". One review counted two ways, or two reviews?",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
    "id": "Q13",
    "kind": "question",
    "title": "Q13: S20 calls SWMM 5 \"the only platform with built in LID and water quality modeling\".",
@@ -328,23 +311,6 @@
    "idle": 15,
    "stale": false,
    "score": 65
-  },
-  {
-   "id": "Q24",
-   "kind": "question",
-   "title": "Q24: The one printf case the runtimes miss is %#g of 999999.75 in S43 and S44, and %#g of 999999.5 in S45, S46, S47, S48, S49, S50, S52 and S53.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The one printf case the runtimes miss is %#g of 999999.75 in S43 and S44, and %#g of 999999.5 in S45, S46, S47, S48, S49, S50, S52 and S53. Each calls it the same case the Go check reports. One value is wrong; crtcheckresult.txt in either repository would settle it.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
   },
   {
    "id": "Q31",
@@ -670,57 +636,6 @@
    "score": 62
   },
   {
-   "id": "Q03",
-   "kind": "question",
-   "title": "Q03: S19 gives 1 January 1988 to 1 January 2024 as 324,360 hours and the speed ratio as 54,060.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S19 gives 1 January 1988 to 1 January 2024 as 324,360 hours and the speed ratio as 54,060. That span is 13,149 days, or 315,576 hours, which gives 52,596. The article's figure equals 37 years of 8,760 hours plus 240 hours.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q04",
-   "kind": "question",
-   "title": "Q04: S19 says \"ICM AT\" in five places and \"IBM PC AT\" in section 6; S22 repeats \"ICM AT\".",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S19 says \"ICM AT\" in five places and \"IBM PC AT\" in section 6; S22 repeats \"ICM AT\". Presumably the IBM PC AT throughout.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q07",
-   "kind": "question",
-   "title": "Q07: S14, section 5, is captioned \"Impervious in SWMM, Impervious to Pervious in InfoWorks\".",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S14, section 5, is captioned \"Impervious in SWMM, Impervious to Pervious in InfoWorks\". Section 1 of the same article defines IMPERV as pervious runoff draining to the impervious area. Which pairing did the test networks use? The screenshots that would show it are not in the export.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
    "id": "Q15",
    "kind": "question",
    "title": "Q15: S21 says SWMM 5 \"has evolved through eight significant releases\" and its table has seven dated rows; it also says \"four universities\" without naming…",
@@ -750,23 +665,6 @@
     "wiki/open-questions.md"
    ],
    "body": "S07 describes the SWMM 1 Engine app as \"the 1971 SWMM 1 Runoff engine\"; since version 2.0 it runs all five blocks S01. S07 links the app on Netlify, while S01 records netlify: none. One of the two needs updating.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q21",
-   "kind": "question",
-   "title": "Q21: S35 says the Python port took 4,056 s on SCANLON.inp and did not finish legacysmall.inp and refactoredsmall.inp in 7,000 s.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S35 says the Python port took 4,056 s on SCANLON.inp and did not finish legacysmall.inp and refactoredsmall.inp in 7,000 s. S28 names the 7,000 s limit only for 72H&HElements(2).inp and does not give the limit for the extra decks. Check against the Python gate records (gate/evidence/py2.json, pyx2.json in swmm6-python).",
    "idle": 17,
    "stale": false,
    "score": 67
@@ -2166,6 +2064,23 @@
    "score": 240
   },
   {
+   "id": "R:engine-speed-1988-2024",
+   "kind": "review",
+   "title": "Read what changed on \"Engine speed, 1988 to 2024\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/engine-speed-1988-2024.md"
+   ],
+   "body": "2026-12-01 (S414, S415 ingest): two sentences added after the arithmetic check, headed Added 1 December 2026 (S414, S415)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:findings-register",
    "kind": "review",
    "title": "Read what changed on \"The SWMM findings register\"",
@@ -2177,7 +2092,7 @@
    "links": [
     "wiki/concepts/findings-register.md"
    ],
-   "body": "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405)",
+   "body": "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2483,7 +2398,92 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q21 and Q24 ticked",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S19-li-edition-29-engine-speed",
+   "kind": "review",
+   "title": "Read what changed on \"S19: Edition 29, From 1988 to 2024: SWMM's 54,000-fold Speed Improvement (LinkedIn, 2024)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S19-li-edition-29-engine-speed.md"
+   ],
+   "body": "2026-12-01 (S415 ingest): a sentence added, headed Added 1 December 2026 (S415)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S28-swmm6-python-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S28: swmm6-python, the OpenSWMM 6 1D engine in Python (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S28-swmm6-python-readme.md"
+   ],
+   "body": "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S35-swmm6-ruby-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S35: swmm6-ruby, the OpenSWMM 6 1D engine in Ruby (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S35-swmm6-ruby-readme.md"
+   ],
+   "body": "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S43-swmm5-pascal-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S43: swmm5-pascal, EPA SWMM 5.2.4 in Free Pascal (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S43-swmm5-pascal-readme.md"
+   ],
+   "body": "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:S44-swmm5-zig-readme",
+   "kind": "review",
+   "title": "Read what changed on \"S44: swmm5-zig, EPA SWMM 5.2.4 in Zig (README)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/sources/S44-swmm5-zig-readme.md"
+   ],
+   "body": "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2559,7 +2559,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 13 wiki pages you have never reviewed",
+   "title": "Read the 18 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2579,7 +2579,7 @@
     "wiki/sources/S410-note-q36-okay-for-now.md",
     "wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md",
    "idle": null,
    "stale": false,
    "score": 140

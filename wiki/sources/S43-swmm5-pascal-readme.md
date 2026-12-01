@@ -9,6 +9,7 @@ ingested: 2026-11-14
 tags: [swmm5, translation, verification]
 drafted_by: Claude (Anthropic), in Claude Code, at Bob's direction
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)"
 ---
 **What it is.** The README of the public repository SWMMBobSWMM6/swmm5-pascal, as published on 2026-11-08: EPA SWMM 5.2.4 in Free Pascal, "written by a translator that reads EPA's C, and judged against EPA itself". Raw file: [raw/ports/2026-11-08-swmm5-pascal-README.md](../../raw/ports/2026-11-08-swmm5-pascal-README.md).
 
@@ -19,7 +20,7 @@ reviewed: 2026-11-15
 - The engine is one unit of 52,072 lines; the 1,477-line back end is built on the Zig back end's analysis. Like Zig, it keeps C's data layout and pointers; `odesolve.c` and `mempool.c` are translated, nothing overridden.
 - "Every float literal is a typed constant": an untyped real constant in Free Pascal is 80-bit Extended, so `x * 0.1` would round twice. No x87 instruction computes or compares in the engine or the runtime.
 - The runtime check found the first strtod slow path wrong on 115,302 of 200,052 cases "while the gate passed all 480 models".
-- printf/strtod/sscanf checked on 1,394,252 cases: 1 differs, `%#g` of 999999.75. Math is glibc's own, declared `external 'm'`, so the port follows EPA on whatever CPU both run on.
+- printf/strtod/sscanf checked on 1,394,252 cases: 1 differs, `%#g` of 999999.75. **Added 1 December 2026 (S413):** the committed `crtcheck_result.txt` gives the argument as `412e847f00000000`, which is 999999.5, as the Ruby README and the Go check say; 999999.75 is the README's slip [S413](S413-note-gate-records-q21-q24.md). Math is glibc's own, declared `external 'm'`, so the port follows EPA on whatever CPU both run on.
 - A run built with range checks on every fixed-array index: 480 of 480, no range error.
 
 **Shared with every README of this family**
