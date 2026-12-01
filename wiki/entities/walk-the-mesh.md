@@ -1,8 +1,8 @@
 ---
 title: "Walk the Mesh (app)"
 type: entity
-updated: 2026-11-19
-sources: [S205, S241, S242, S387, S388]
+updated: 2026-12-01
+sources: [S205, S241, S242, S387, S388, S394]
 tags: [apps, swmm5, quasi-2d, waves, mesh, wasm]
 reviewed: no
 ---
@@ -24,5 +24,7 @@ Bob's app Walk the Mesh: an app adapted from a Perplexity "Clairaut" app about w
 **Noted at ingest.** 600 x 600 ft = 360,000 ft2 = 8.26 ac. 2^(-1/4) = 0.8409. [Quasi-2D Mesh Maker for SWMM5 (app)](quasi-2d-mesh-maker.md) reports the same doubling and fixes it with half-width links instead [S241](../sources/S241-quasi-2d-mesh-maker-summary.md).
 
 **On the showcase.** Walk the Mesh is one of the twelve apps on the [SWMM Enablement Showcase](swmm-enablement-showcase.md), in the group "Surfaces, meshes and sediment" [S387](../sources/S387-swmm-enablement-showcase-app-md.md).
+
+**Its address in the library.** The [SWMM & ICM Knowledge Library](swmm-icm-knowledge-library.md) removed the deleted walk-the-mesh site from its gallery at v83 and lists Walk the Mesh at walk-the-swmm6-2d-mesh since v86 [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md), the address of [S388](../sources/S388-note-walk-the-mesh-address.md).
 
 See [Apps summarized on 17 November 2026: generators, rain and surfaces for SWMM5](../concepts/apps-from-pages-generators-rain-surfaces.md), [Quasi-2D Mesh Maker for SWMM5 (app)](quasi-2d-mesh-maker.md), [ICM 2D: terrain, mesh and subgrid sampling](../concepts/icm-2d-mesh-and-subgrid.md), [The SWMM findings register](../concepts/findings-register.md), [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md).

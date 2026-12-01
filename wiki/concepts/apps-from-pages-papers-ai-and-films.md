@@ -1,8 +1,8 @@
 ---
 title: "Apps summarized on 18 November 2026: papers, AI and films about the work"
 type: concept
-updated: 2026-11-18
-sources: [S343, S344, S345, S346, S347, S348, S349, S350, S351, S352, S353, S354, S355, S356, S357, S358, S359]
+updated: 2026-12-01
+sources: [S343, S344, S345, S346, S347, S348, S349, S350, S351, S352, S353, S354, S355, S356, S357, S358, S359, S393]
 tags: [apps, papers, ai, films]
 reviewed: no
 ---
@@ -33,5 +33,7 @@ Seventeen summaries that Bob uploaded on 18 November 2026 on the modeling litera
 **AI that checks itself.** The AI Engineering Lab's three question-answering pipelines score 13, 20 and 22 of 24 [S347](../sources/S347-ai-engineering-lab-summary.md). HydroNeural's audit found no surrogate behind its console, and of 22 DOIs in its review 8 match exactly [S348](../sources/S348-hydroneural-summary.md). Network Mentor AI's demo numbers were invented and now come from EPA SWMM 5.2.4 [S349](../sources/S349-network-mentor-ai-summary.md). Smart Search Bot checks every sentence it writes [S350](../sources/S350-smart-search-bot-summary.md). The Monday Test keeps one evidence row per claim: of 23 claims, 12 were run on a compiled engine or real script [S356](../sources/S356-the-monday-test-summary.md). SWMM Futurescape re-checked six "verified" claims 94 days later, and three held [S357](../sources/S357-swmm-futurescape-summary.md).
 
 **Tools, films and a hub.** A companion to the EPA SWMM Applications Manual whose calculators had called a surcharged pipe 99% full [S351](../sources/S351-swmm-guide-buddy-summary.md); a web-to-Markdown converter for the library [S352](../sources/S352-info-to-mark-magic-summary.md); a repository sketcher [S353](../sources/S353-repo-sketch-art-summary.md). Two films trace every on-screen number to a facts file [S354](../sources/S354-online-library-mograph-app-md.md) [S355](../sources/S355-swmm-second-brain-mograph-app-md.md). A hub page lists Bob's organizations and counts [S358](../sources/S358-bob-dickinsons-swmm-universe-summary.md). Ommatidia Flyover's .out reader matched 8,875,800 values against the SWMM Results Kit reader with 0 wrong [S359](../sources/S359-ommatidia-flyover-summary.md).
+
+**Since then.** Network Mentor AI 1.1.0 (19 November 2026) ships its own technical summary [S393](../sources/S393-network-mentor-ai-app-md-v1-1-0.md), so its row above is no longer a summary written from the page; the table keeps the version that was summarized on 18 November.
 
 See [Robert (Bob) Dickinson](../entities/robert-dickinson.md), [Calibration, validation and uncertainty](calibration-validation-uncertainty.md), [Apps summarized on 17 and 18 November 2026: AI workflows, tools and puzzles](apps-from-pages-tools-and-puzzles.md).

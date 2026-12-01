@@ -1,11 +1,11 @@
 ---
 title: SWMM & ICM Knowledge Library (app)
 type: entity
-updated: 2026-11-18
-sources: [S09, S22, S84, S85, S354]
+updated: 2026-12-01
+sources: [S09, S22, S84, S85, S354, S394]
 tags: [apps, publishing, catalog, linkedin, openswmm]
 reviewed: 2026-11-15
-changed_after_review: "2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S354)"
+changed_after_review: "2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S354); 2026-12-01 (S392 to S395 ingest): a paragraph added at the end, headed Added 1 December 2026 (S394, artifact v87)"
 ---
 Bob's catalog of his own published work in one searchable HTML file: newsletter editions, LinkedIn articles, posts and reposts, apps, tools, GitHub repositories, gists, blog posts, papers, OpenSWMM.org threads and LinkedIn comments. It answers "has Robert written or built something on X, and where is it?" Artifact v70, 14 November 2026 [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md).
 
@@ -48,3 +48,5 @@ The twelve rows sum to 2,533 (our arithmetic). The rest of the 9,964 are not ite
 **Open.** The library counts 1,327 swmm5.org posts where [S22](../sources/S22-li-ten-problems.md) counts 1,700 or more (Q54). See [Open questions](../open-questions.md) and [swmm5.org](swmm5-org.md).
 
 **Added 18 November 2026.** A 60-second film of the library, Online Library Mograph, counts 25 kinds of record adding to 9,889, and 135 threads started and 2,744 answered adding to 2,879 OpenSWMM.org threads [S354](../sources/S354-online-library-mograph-app-md.md).
+
+**Added 1 December 2026: artifact v87.** The current summary is for artifact v87 of 20 November 2026 [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md). It counts 10,151 records, against 9,964 at v70; app entries 454 (Netlify 349, Replit 85, Lovable 5, featured 15), against 278; LinkedIn posts 74 and reposts 97, against 71 and 89. The other collections in the table above are unchanged. It names two groups the v70 summary left out: 4,398 LinkedIn comments and 2,879 OpenSWMM.org threads, together 7,277 records, "72 percent", "the places where he answers other people" [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md). Parity with the Replit code: 229 of 229 related-item lists, 30 of 30 rankings and 4,032 of 4,032 search scores [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md). Complexity 57.8 on the meter's scale, HydroCouple = 100 [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md). Its own view of what is not unique: "A searchable list of links is an old idea." [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md)

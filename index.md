@@ -714,6 +714,10 @@ App summaries
 - [S389](wiki/sources/S389-bellinge-app-md-v2-4.md) (2026-11-19): Bellinge v2.4, app .md; replaces S81.
 - [S390](wiki/sources/S390-ponce-hydrology-lab-app-md-v1-3.md) (2026-11-19): Ponce Hydrology Lab v1.3, app .md; replaces S361.
 - [S391](wiki/sources/S391-swmm1-engine-app-md-v3-15.md) (2026-11-19): SWMM 1 Engine, technical summary, v3.15; replaces S73.
+- [S392](wiki/sources/S392-four-engine-pipe-comparator-app-md-v1-5-1.md) (2026-11-21): Four-Engine Pipe Comparator v1.5.1, app .md; replaces S378.
+- [S393](wiki/sources/S393-network-mentor-ai-app-md-v1-1-0.md) (2026-11-19): Network Mentor AI v1.1.0, app .md shipped with the app; replaces S349.
+- [S394](wiki/sources/S394-swmm-icm-knowledge-library-app-md-v87.md) (2026-11-20): SWMM & ICM Knowledge Library, technical summary, artifact v87; replaces S84.
+- [S395](wiki/sources/S395-swmm5-to-swmm6-extran-upgrader-app-md-v2-0-1.md) (2026-11-21): SWMM5 to SWMM6 EXTRAN Features Upgrader v2.0.1, app .md; replaces S379.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

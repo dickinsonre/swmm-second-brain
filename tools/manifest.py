@@ -10,6 +10,8 @@ in its `raw:` front matter, otherwise `queued`, with two exceptions:
               matter, later `date:` or higher `version:`). Not ingested.
               Summaries that share a `file:` line but differ in `name:` are
               different apps: they are grouped by name and a note is printed.
+              Two summaries with the same date and version: the ingested
+              one stands and the other is superseded (a SAME VERSION note).
   duplicate   a file whose content is byte-identical to another file. The
               ingested copy is the one kept, else the shortest name.
 
@@ -111,7 +113,14 @@ def main():
                 x['app'] = n or app
                 groups.setdefault(x['app'], []).append((key, x, n))
     for app, items in groups.items():
-        items.sort(key=lambda kv: kv[0])
+        # date, then version; on a tie of both the ingested copy stands (a file name cannot say which
+        # upload is newer: swmm-enablement-showcase.md and -v1.0.md, both 1.0 of 2026-11-19)
+        items.sort(key=lambda kv: (kv[0][0], kv[0][1], kv[1]['status'] == 'ingested', kv[0][2]))
+        for (k1, x1, _), (k2, x2, _) in zip(items, items[1:]):
+            if k1[:2] == k2[:2]:
+                notes.append('SAME VERSION: %s and %s both say %s of %s; %s' % (
+                    x1['path'], x2['path'], x2['version'] or '(none)', k2[0] or '(no date)',
+                    'the ingested one stands' if x2['status'] == 'ingested' else 'the later path stands'))
         newest = items[-1][1]
         for _, x, _n in items[:-1]:
             if x['status'] == 'queued':

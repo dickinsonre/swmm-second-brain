@@ -8,6 +8,7 @@ published: 2026-10-25
 ingested: 2026-11-18
 tags: [apps, teaching, onboarding, swmm5]
 drafted_by: Claude (Anthropic), from the published page
+superseded_by: S393
 reviewed: 2026-11-18
 ---
 **What it is.** A technical summary of the app Network Mentor AI, version 1.0.0: an onboarding studio for drainage modeling software. Raw file: [raw/apps/network-mentor-ai-v1.0.0.md](../../raw/apps/network-mentor-ai-v1.0.0.md).

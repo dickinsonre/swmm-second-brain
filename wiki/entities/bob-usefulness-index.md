@@ -1,10 +1,11 @@
 ---
 title: Bob Usefulness Index (app)
 type: entity
-updated: 2026-11-15
-sources: [S09, S84, S85]
+updated: 2026-12-01
+sources: [S09, S84, S85, S394]
 tags: [apps, publishing, measurement]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-01 (S392 to S395 ingest): one sentence added at the end on the library at v87 (S394)"
 ---
 Bob's 100-point scorecard for one question: did someone become better able to model, decide, learn or help because of what he shared? Version 2.2, 11 November 2026 [S85](../sources/S85-bob-usefulness-index-app-md.md).
 
@@ -36,3 +37,5 @@ The forum figures agree with [OpenSWMM.org (the forum)](openswmm-forum.md): 2,74
 **Checks.** Mechanical only: the scores add to 66; the collection counts add to the library's 9,955 at v63; 57 of 58 distinct numbers in the lines were found in the library's text [S85](../sources/S85-bob-usefulness-index-app-md.md). The library has since moved to v70 and 9,964 records [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md).
 
 **What it is not.** No peer comparison or ranking. The equal pillar weights are a choice carried over from v1.0, not a finding [S85](../sources/S85-bob-usefulness-index-app-md.md).
+
+**Added 1 December 2026.** The library it draws on has moved again, to artifact v87 and 10,151 records [S394](../sources/S394-swmm-icm-knowledge-library-app-md-v87.md).

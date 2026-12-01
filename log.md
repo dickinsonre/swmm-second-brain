@@ -889,3 +889,17 @@ Bob uploaded eight files to `raw/apps/` on 19 November 2026. Three are new versi
 Created 8 source pages and 1 entity page (SWMM Enablement Showcase). `superseded_by:` added to S207, S261, S225, S81, S361 and S73. Changed 9 entity pages (Visual SWMM, SWMM6 Hands-On Watershed, Four Ways to K, Walk the Mesh, Ponce Hydrology Lab, SWMM 4.4H Workbench, Water Modeling to 3000; Bellinge and SWMM 1 Engine by Added paragraphs, as Bob had reviewed them) and 6 concept pages (App complexity index and OpenSWMM 6 solvers, measured by Added paragraphs; a "Since then" line under four of the apps-from-pages tables). Overview: one bullet under SWMM history and new counts; start-here: the app count, now 268 with 114 reachable.
 
 Open questions: Q125 (Water Modeling to 3000's address: two summaries give water-modellng-in-year-3000, and Bob's Netlify team has water-modeling-in-year-3000), Q126 (Ponce's tests went from 208 to 216 in a version that changed no calculation), Q127 (is the Netlify project bellinge-swmm5-swmm6 Bellinge?). One sentence each added to Q52, Q53 (Bellinge's byline is now Bob's alone), Q100 and Q108. Netlify reads were made through Bob's connector, read-only.
+
+## [2026-12-01] ingest | S392 to S395: four newer app summaries
+
+Four app summaries that replace ingested versions: Four-Engine Pipe Comparator 1.5.1 (S392, replaces S378) and the EXTRAN Features Upgrader 2.0.1 (S395, replaces S379), both phone-layout fixes with "Nothing that computes changed"; Network Mentor AI 1.1.0 (S393, replaces S349), the first summary the app ships itself, so S349's written-from-the-page caution no longer applies; SWMM & ICM Knowledge Library artifact v87 (S394, replaces S84): 10,151 records, 454 app entries, and 4,398 LinkedIn comments named for the first time.
+
+Pages changed: the four apps' entity pages; Walk the Mesh (its address in the library); Apps summarized on 18 November 2026 (Network Mentor now ships its summary). Reviewed pages changed, each with an Added 1 December 2026 paragraph and a changed_after_review line: SWMM & ICM Knowledge Library, Robert Dickinson, Bob Usefulness Index.
+
+Checked at ingest: the library's twelve collections sum to 2,720, and with comments and threads 9,997 of 10,151; Network Mentor's C1 full flow, 29.92 cfs, reproduced from Manning's equation. No contradiction found.
+
+Not ingested: raw/apps/swmm-enablement-showcase.md. It and the ingested swmm-enablement-showcase-v1.0.md both say version 1.0 of 2026-11-19 and differ in one line: it gives Walk the Mesh as walk-the-mesh.netlify.app, the address Bob's answer of 19 November corrected (S388). It is the copy from before that correction. tools/manifest.py ordered the two by file name, which made it look newer; the tool now keeps the ingested copy when date and version tie, prints a SAME VERSION note, and marks the other superseded.
+
+Housekeeping: branch ingest-s384-s391 merged into main on Bob's word (1 December 2026). Branches add-fv-link-lab-v1.1.0 and swmm1-engine-v3.15 hold files already on main under other names (raw/apps/fv-link-lab.md, raw/apps/swmm1-runoff-engine (8).md); add-fluid-dna-flow-v2.0.1 holds one file not on main.
+
+Counts: 395 of 641 raw files ingested, 239 queued. Lint: 0 errors, 0 warnings. Relations: 89 statements. Reader app rebuilt (783 pages) and republished.
