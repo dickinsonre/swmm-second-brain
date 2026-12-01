@@ -917,3 +917,7 @@ Bob read the 17 November addition to Topsoil Recovery Check (version 2026-11-17 
 ## [2026-12-01] review | Two-layer soil infiltration reread
 
 Bob read the 17 November addition to Two-layer soil infiltration (SOIL2): stock EPA 5.2.4 reads a SOIL2 line as a second SOIL line (S203). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | St. Venant Solver Rosetta Stone reread
+
+Bob read the 16 November addition to St. Venant Solver Rosetta Stone (version 2.6.2, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
