@@ -1067,3 +1067,11 @@ Created: S400, entities/fluid-dna-flow. Changed: entities/socratic-engine-chat (
 Checked at ingest: Mach 3.46, the 6.0 and 12.5 percent peak excesses, Cd 5.650 at zero Mach, 25.0 million cell updates per second and the thirteen Williamson percentages all reproduce (one differs by 0.1 point, within the rounding of St). Not reproduced: the side-wall tone, 443.4 steps by our arithmetic against 443.6 (Q130). The file's line 54 ends in a leftover code fragment with a blank mutant count (Q130). Whether the warning "past 0.17" is Mach or lattice speed is open (Q131). No contradiction with any page.
 
 Lint note: continuity-is-not-validation is now 1,600 words, past the 600-word rule; a candidate to split at the next lint.
+
+## [2026-12-01] lint | Split Continuity is not validation
+
+At Bob's word ("split it then"), the page, at about 1,600 words, became four, each under 600: the hub [Continuity is not validation] (338 words: the rule, the EPA manual's claim, the practice, checks that fail loudly, test suites, agreement between engines), [Closed balance, wrong answer: SWMM cases] (eight cases, 494 words), [Closed balance, wrong answer: other models] (four cases, 238 words) and [The continuity error as a measurement] (twelve cases where the number was wrong or caught a real fault, 450 words).
+
+Every sentence, number and link moved word for word, checked by script against the page as it was. Changed: list markers and joining phrases ("Five cases from the sources", "One more case, outside SWMM"); "In the same study" now names the St. Venant Solver Rosetta Stone; the heading "a fifth case" lost "fifth". Bob had reviewed the page on 2026-11-15; all four pages keep that date, and each changed_after_review line says which paragraphs he read then and which, headed Added 17 November to 1 December 2026, he had not.
+
+Also changed: index (hub line rewritten, three lines added); links on Quiet Failure, Fluid DNA Flow, S399 and S400 now point to the case page they belong to. The other 54 wiki pages that link to the hub are unchanged; the hub links onward.

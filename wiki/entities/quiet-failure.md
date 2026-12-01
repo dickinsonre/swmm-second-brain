@@ -19,4 +19,4 @@ Bob's app Quiet Failure puts a SWMM report file beside the binary output of the 
 
 **What it does not show** [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md). No observed flow, so it cannot say which model matches a real sewer; one network of 17 circular conduits, no pumps or weirs; five chosen faults, not a survey. The numbers were rerun on 1 December 2026 and matched the November build exactly; no person has reviewed the app.
 
-See [Continuity is not validation](../concepts/continuity-is-not-validation.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md), [Reading SWMM output](../concepts/reading-swmm-output.md).
+See [Closed balance, wrong answer: SWMM cases](../concepts/closed-balance-wrong-answer-swmm.md), [Continuity is not validation](../concepts/continuity-is-not-validation.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md), [Reading SWMM output](../concepts/reading-swmm-output.md).

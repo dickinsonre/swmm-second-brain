@@ -43,7 +43,10 @@ Hydrology
 
 Reading and trusting results
 - [Reading SWMM output](wiki/concepts/reading-swmm-output.md): why the summary table says 73.9 cfs and the .out file 71.18 cfs for the same conduit.
-- [Continuity is not validation](wiki/concepts/continuity-is-not-validation.md): four cases where the mass balance closed and the answer was wrong, or the check itself was.
+- [Continuity is not validation](wiki/concepts/continuity-is-not-validation.md): a closed mass balance shows water was not lost, not that the answer is right; the rule, the EPA manual's claim and what to check instead.
+- [Closed balance, wrong answer: SWMM cases](wiki/concepts/closed-balance-wrong-answer-swmm.md): eight SWMM cases where continuity closed and the answer was wrong, from a sign error to Quiet Failure's five faults.
+- [Closed balance, wrong answer: other models](wiki/concepts/closed-balance-wrong-answer-other-models.md): four cases outside SWMM: rainfall patterns, EPANET tanks, a flood raster and a lattice-Boltzmann solver.
+- [The continuity error as a measurement](wiki/concepts/continuity-error-as-a-measurement.md): twelve cases where the continuity number itself was wrong, or caught a real fault, and its typical band by engine.
 - [Verification against printed runs](wiki/concepts/verification-against-printed-runs.md): how the rebuilt 1971 and 1981 engines are scored against old printouts.
 - [The missing specification](wiki/concepts/the-missing-specification.md): four of the ten problems are one: no written, testable statement of what the engine does.
 - [SWMM 5 versus ICM InfoWorks](wiki/concepts/swmm5-versus-icm-infoworks.md): thirteen differences in one table.

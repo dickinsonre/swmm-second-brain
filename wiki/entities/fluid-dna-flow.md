@@ -35,4 +35,4 @@ Its "drag coefficient" was an unsigned pressure difference, not a force. Its squ
 
 **Open on this page.** A garbled check line with a blank mutant count (Q130), and whether the live warning "past 0.17" means Mach or lattice speed (Q131).
 
-See [Continuity is not validation](../concepts/continuity-is-not-validation.md), [Apps summarized on 18 November 2026: calculators, toys and apps that are not about water](../concepts/apps-from-pages-calculators-toys-and-not-water.md).
+See [Closed balance, wrong answer: other models](../concepts/closed-balance-wrong-answer-other-models.md), [Continuity is not validation](../concepts/continuity-is-not-validation.md), [Apps summarized on 18 November 2026: calculators, toys and apps that are not about water](../concepts/apps-from-pages-calculators-toys-and-not-water.md).

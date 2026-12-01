@@ -29,4 +29,4 @@ reviewed: no
 
 **Checked at ingest.** Our arithmetic: 10, 15, 1 and 7 of 17 conduits are 58.82, 88.24, 5.88 and 41.18 %; 5.016 / 2 = 2.508; 10 days at 5 minutes is 2,880 report periods; 0.0130 x 1.25 = 0.01625, printed as 0.0163. The numbers match those recorded for the 7 November build in Bob's chat of that day, which is not a source here.
 
-**Feeds:** [Quiet Failure (app)](../entities/quiet-failure.md), [Continuity is not validation](../concepts/continuity-is-not-validation.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).
+**Feeds:** [Quiet Failure (app)](../entities/quiet-failure.md), [Closed balance, wrong answer: SWMM cases](../concepts/closed-balance-wrong-answer-swmm.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).
