@@ -1053,3 +1053,7 @@ Bob read the 18 November addition to SWMM5 Network Miner (app) (single-file edit
 ## [2026-12-01] review | Wrap, translate or extend reread
 
 Bob read the 17 November addition to Wrap, translate or extend (pages for three extending engines, S195, S196, S201). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | App complexity index reread
+
+Bob read the 19 November addition to App complexity index (HydroCouple = 100) (three more scores, S389 to S391). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
