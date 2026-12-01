@@ -4,7 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S347]
 tags: [apps, ai, transformers, rag, evaluation, swmm5]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app AI Engineering Lab: twenty modules built from scratch, every one answering SWMM questions. Version 1.0.0, 2026-10-19 [S347](../sources/S347-ai-engineering-lab-summary.md). Its `links:` line names no live Netlify address [S347](../sources/S347-ai-engineering-lab-summary.md).
 
