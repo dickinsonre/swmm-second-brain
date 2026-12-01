@@ -1084,3 +1084,7 @@ Also changed: index (hub line rewritten, three lines added); links on Quiet Fail
 
 Bob's review (above) marked the old Continuity is not validation page and Open questions reviewed on 12/1/2026, 31 seconds after the split was committed on its branch. So on merge: the hub and the three case pages take reviewed 12/1/2026, not 2026-11-15 as the split entry says, and their changed_after_review lines now name only what is new since his review (the opening lines, the two wording changes and, on the other-models page, the Fluid DNA Flow paragraph). Open questions: reviewed 12/1/2026, with Q130 and Q131 as the change. Socratic Engine Chat keeps its changed_after_review line for the S400 paragraph.
 
+
+## [2026-12-01] review | What the AI raised that Bob did not have in mind read
+
+Bob read the new concept page What the AI raised that Bob did not have in mind (S398). `reviewed:` set from no to 12/1/2026.
