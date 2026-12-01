@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-01
 sources: [S400, S268]
 tags: [apps, cfd, lattice-boltzmann, verification, replit]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Bob's app Fluid DNA Flow is a 2D lattice-Boltzmann wind tunnel in one HTML file: flow past a cylinder, square, plate, airfoil, bridge pier, tandem pair, helix or painted cells, with drag, lift and shedding frequency measured every step. Version 2.0.1, 21 November 2026. It rebuilds his Replit app FluidDnaFlow. Artifact only; no Netlify address is recorded. Its one engine is its own lattice-Boltzmann code; it runs no SWMM engine [S400](../sources/S400-fluid-dna-flow-app-md-v2-0-1.md). Compare [Inside the Network (app)](inside-the-network-cfd.md), which runs a particle CFD solver that knows only walls, gravity and a friction rule beside EPA SWMM 5.2.4 [S268](../sources/S268-inside-the-network-cfd-app-md.md).
 

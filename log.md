@@ -1112,3 +1112,7 @@ Bob could not download the .docx from https://brain-board-swmm.netlify.app: the 
 ## [2026-12-01] review | OpenSWMM workbench read
 
 Bob read the new entity page OpenSWMM workbench (Caleb Buahin's app) (S396, S81). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] review | Fluid DNA Flow read
+
+Bob read the new entity page Fluid DNA Flow (app) (S400). `reviewed:` set from no to 12/1/2026.
