@@ -1116,3 +1116,7 @@ Bob read the new entity page OpenSWMM workbench (Caleb Buahin's app) (S396, S81)
 ## [2026-12-01] review | Fluid DNA Flow read
 
 Bob read the new entity page Fluid DNA Flow (app) (S400). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] review | Quiet Failure read
+
+Bob read the new entity page Quiet Failure (app) (S399, S398). `reviewed:` set from no to 12/1/2026.
