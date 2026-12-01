@@ -929,3 +929,7 @@ Bob read the 16 November addition to Lew Rossman (author of the 2006 QA report, 
 ## [2026-12-01] review | Engine speed reread
 
 Bob read the 17 November addition to Engine speed, 1988 to 2024 (speed in the browser, S196 and S197). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | EXTRAN's three solvers reread
+
+Bob read the 16 November addition to EXTRAN's three solvers: XROUTE, YROUTE, ZROUTE (Examples 2 to 7, Registers 23, 31 and 32; S185, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
