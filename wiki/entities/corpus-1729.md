@@ -1,14 +1,17 @@
 ---
 title: 1729-SWMM5-Models-2030 (the corpus)
 type: entity
-updated: 2026-11-18
-sources: [S23, S29, S30, S35, S41, S42, S43, S45, S52, S54, S74, S87, S89, S75, S79, S193, S195, S196, S197, S208, S211, S212, S215, S216, S230, S231, S260, S271, S290, S270, S274]
+updated: 2026-12-01
+sources: [S23, S29, S30, S35, S41, S42, S43, S45, S52, S54, S74, S87, S89, S75, S79, S193, S195, S196, S197, S208, S211, S212, S215, S216, S230, S231, S260, S271, S290, S270, S274, S424]
 tags: [corpus, verification, swmm5, swmm6]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-01 (S424 ingest): a paragraph added after Size and the gate set, headed Added 1 December 2026 (S424)"
 ---
 Bob's public repository of SWMM5 models, https://github.com/SWMMBobSWMM6/1729-SWMM5-Models-2030 [S23](../sources/S23-swmm6-csharp-readme.md).
 
 **Size and the gate set.** The corpus holds 4,540 .inp files. The SWMM5 gate set is 480 of the 518 distinct models (distinct by content) in six folders: EPA, Hydraulics, Hydrology, LID, OWA_EXTRAN and OWA_ROUTING. The other 38 were left out by an early timing survey with a 12-second limit, "whose records were not kept. The cut is rough" [S41](../sources/S41-swmm5-go-readme.md). 49 of the 480 stop on an input error [S41](../sources/S41-swmm5-go-readme.md). EPA 5.2.4 runs all 480 in 256 s [S43](../sources/S43-swmm5-pascal-readme.md).
+
+**Added 1 December 2026 (S424).** The 38 have now been run through the same gate on five fast translations (C++, Rust, Fortran, Go, Zig), each identical to EPA SWMM 5.2.4 on 38 of 38; EPA took 1,471 s for all of them [S424](../sources/S424-note-gate38-fast-ports.md). With them, those five are checked on all 518 distinct models of the six folders [S424](../sources/S424-note-gate38-fast-ports.md).
 
 **As a gate set.** 480 of its models are the gate set every SWMM6 translation is checked on, the same set "the SWMM5 ports were checked on" [S23](../sources/S23-swmm6-csharp-readme.md). The READMEs list what the 480 and the 452 extra decks span between them: EPA's examples, the OWA EXTRAN set, hydrology, hydraulics, water quality, LID, RDII, controls, hot start, input errors, the FV solver and SWMM6's own tests [S23](../sources/S23-swmm6-csharp-readme.md).
 

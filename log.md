@@ -1182,3 +1182,9 @@ Ticked: Q15, Q19, Q23. Added: Q132. Changed: S23 and S27 (one sentence each), op
 ## [2026-12-01] ingest | S422: Q10 and Q11 left as noted
 
 Bob: "for 10 and 11 just leave it as noted and then do a merge". Filed as a Template A note (S422); Q10 and Q11 ticked as settled by him, the two Baker Street differences kept as recorded. All ten of the second set are now answered.
+
+## [2026-12-01] ingest | S423, S424: the 38 left-out models run on the fast ports
+
+Bob set the scope for T0008: "only fast ones" (S423). Claude ran the 38 models that an early timing survey left out of the SWMM5 gate set through swmm5-go's own gate scripts, copied unchanged, on x86-64 Linux with glibc 2.39 and gcc 13.3 (S424). C++, Rust, Fortran, Go and Zig are each identical to EPA SWMM 5.2.4 on 38 of 38; EPA took 1,471 s for all 38. One model first stopped on ERROR 317 in every engine because a rain file was missing from the checkout; it was rerun with the file and all five matched. Free Pascal, Kotlin and Mojo were not run (no compiler); no positive control was run on the 38.
+
+Changed: SWMM5 language translations and the corpus page (one Added sentence or paragraph each), open questions (Q26 ticked, settled by the run), task T0008 (done), index. T0009 (the Python port's other 15 slow models) is still waiting on the agent.

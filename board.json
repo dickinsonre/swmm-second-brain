@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 38,
+  "should": 39,
   "nice": 7,
-  "unsorted": 101,
-  "done": 2,
+  "unsorted": 100,
+  "done": 3,
   "ranked": 148,
-  "waiting_bob": 76,
+  "waiting_bob": 77,
   "stale": 31,
   "by_kind": {
-   "task": 7,
+   "task": 6,
    "question": 98,
-   "review": 38,
+   "review": 39,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 422,
+   "ingested": 424,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -187,23 +187,23 @@
    "id": "T0008",
    "kind": "task",
    "title": "Run the 38 models left out of the SWMM5 gate set on the SWMM5 translations",
-   "list": "unsorted",
+   "list": "done",
    "area": "Engines",
    "added": "2026-12-01",
    "updated": "2026-12-01",
-   "waiting_on": "agent",
+   "waiting_on": "none",
    "question": "Q26",
-   "done": "",
+   "done": "2026-12-01",
    "links": [
     "tasks/T0008-rerun-38-left-out-gate-models.md",
     "wiki/open-questions.md",
     "wiki/entities/swmm5-language-ports.md",
     "raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md"
    ],
-   "body": "Done when the 38 models an early 12-second timing survey left out of the SWMM5 gate set have been run on the translations, with each result counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"q26 and q28 redo\" (S407).",
+   "body": "Done when the 38 models an early 12-second timing survey left out of the SWMM5 gate set have been run on the translations, with each result counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"q26 and q28 redo\" (S407).\n\n2026-12-01: Bob set the scope: \"only fast ones\". Running on the ports within about two times EPA's speed that build here: C++ (swmm5-cplus), Rust, Fortran, Go and Zig. Free Pascal, Kotlin and Mojo are as fast but have no toolchain in this sandbox. The 38 are listed in swmm5-go's gate/excluded_38_times.tsv; each file's MD5 matches its id.\n\n2026-12-01: done. C++, Rust, Fortran, Go and Zig each identical to EPA SWMM 5.2.4 on 38 of 38 (S424). Free Pascal, Kotlin and Mojo not run (no compiler in the sandbox). Q26 ticked.",
    "idle": 0,
    "stale": false,
-   "score": 50
+   "score": 0
   },
   {
    "id": "T0009",
@@ -2081,6 +2081,23 @@
    "score": 240
   },
   {
+   "id": "R:corpus-1729",
+   "kind": "review",
+   "title": "Read what changed on \"1729-SWMM5-Models-2030 (the corpus)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-01",
+   "updated": "2026-12-01",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/corpus-1729.md"
+   ],
+   "body": "2026-12-01 (S424 ingest): a paragraph added after Size and the gate set, headed Added 1 December 2026 (S424)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:cost-allocation-explorer",
    "kind": "review",
    "title": "Read what changed on \"Cost Allocation Game Theory Explorer (app)\"",
@@ -2245,7 +2262,7 @@
    "links": [
     "wiki/entities/swmm5-language-ports.md"
    ],
-   "body": "2026-12-01 (S407 ingest): a paragraph added after the shortfall paragraph, headed Added 1 December 2026 (S407)",
+   "body": "2026-12-01 (S407 ingest): a paragraph added after the shortfall paragraph, headed Added 1 December 2026 (S407); 2026-12-01 (S423, S424 ingest): a sentence added to the Added 1 December 2026 paragraph (S423, S424)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2330,7 +2347,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2525,7 +2542,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 23 wiki pages you have never reviewed",
+   "title": "Read the 25 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2545,7 +2562,7 @@
     "wiki/sources/S410-note-q36-okay-for-now.md",
     "wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md",
    "idle": null,
    "stale": false,
    "score": 140
