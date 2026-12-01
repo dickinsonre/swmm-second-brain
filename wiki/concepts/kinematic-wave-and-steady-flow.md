@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S01, S08, S10, S17, S60, S117, S125, S195]
 tags: [hydraulics, swmm5, routing]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-16 (S60 Chapter 5 ingest): one paragraph added at the end, headed Added 16 November 2026, later, on the area at maximum flow (S60); 2026-11-17 (S192 to S202 ingest): one paragraph added at the end on swmm5-kw (S195)"
+reviewed: 12/1/2026
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 

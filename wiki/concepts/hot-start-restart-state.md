@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S79, S196, S202, S217]
 tags: [swmm5, hot-start, dynamic-wave, findings, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on saved states in two apps (S196, S202); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S217)"
+reviewed: 12/1/2026
 ---
 A SWMM hot start file saves the state of a run so that a later run can begin from it. In EPA SWMM 5.2.4 a run restarted from its own hot start file does not reproduce the run that wrote it [S79](../sources/S79-teacher-forced-swmm-summary.md). The [Teacher-Forced SWMM (app)](../entities/teacher-forced-swmm.md) measured this while trying to use the hot start as a tool, and had to repair it first.
 

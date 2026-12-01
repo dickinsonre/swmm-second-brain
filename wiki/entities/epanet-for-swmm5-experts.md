@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S115, S315, S376]
 tags: [apps, replit, epanet, swmm5, force-mains, hydraulics]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S315, S115); 2026-11-18 (S376 ingest): its last sentence gives Bob's ruling that the two summaries are one app"
+reviewed: 12/1/2026
 ---
 Bob's Replit app EPANET for SWMM5 Experts - The Rosetta Stone: a one-page reference that explains EPANET to people who know SWMM5, with comparison diagrams and hydraulic calculators run in browser JavaScript. Version 1.0, at `epanet-swmm-experts.replit.app` [S115](../sources/S115-epanet-for-swmm5-experts-replit-summary.md).
 

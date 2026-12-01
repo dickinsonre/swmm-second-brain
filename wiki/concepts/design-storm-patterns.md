@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S62, S65, S66, S237, S238, S253, S284, S330]
 tags: [rainfall, design-storms, hydrology, method]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S224 to S242 ingest): a paragraph added near the end, headed Added 17 November 2026 (S237, S238); 2026-11-17 (S243 to S255 ingest): a paragraph added near the end, headed Added 17 November 2026 (S253); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S284); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S330)"
+reviewed: 12/1/2026
 ---
 A design storm is a total depth and a shape. The shape, a hyetograph, says when in the storm the rain falls hardest, and it is the rainfall input a drainage model needs [S66](../sources/S66-li-design-storm-app-66-patterns.md). Bob's [World Rainfall Pattern Painter (app)](../entities/world-rainfall-pattern-painter.md) generates them [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md).
 

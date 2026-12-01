@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-18
 sources: [S05, S74, S81, S199, S323]
 tags: [apps, swmm-history, extran, verification, hydraulics]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S192 to S202 ingest): one paragraph added at the end on its use in Seven SWMM Engines (S199); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S323)"
+reviewed: 12/1/2026
 ---
 Bob's browser app that runs EXTRAN III, the 1981 Extended Transport block of SWMM 3, from the FORTRAN listing printed in its user's manual, beside EPA SWMM 5.2.4. Version 1.6.0, 11 November 2026 [S74](../sources/S74-extran3-workbench-app-md.md). The program itself is on [EXTRAN](extran.md).
 

@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S349, S393]
 tags: [apps, teaching, onboarding, swmm5]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (ingest on a branch, merged after Bob's review of the same day): the page rewritten for version 1.1.0, which ships its own summary (S393)"
 ---
 Bob's app Network Mentor AI: a single-file studio for writing guided tours of six drainage programs (InfoWorks ICM, ICM SWMM networks, EPA SWMM 5, OpenSWMM 6 with HydroCouple, InfoDrainage and Civil 3D drainage) on replicas that share one SWMM model. Version 1.1.0, 19 November 2026, at https://network-mentor-ai.netlify.app [S393](../sources/S393-network-mentor-ai-app-md-v1-1-0.md). It began as Bob's Lovable project network-mentor-ai, MIT License [S393](../sources/S393-network-mentor-ai-app-md-v1-1-0.md).
 

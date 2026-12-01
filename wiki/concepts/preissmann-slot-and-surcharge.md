@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S01, S04, S05, S08, S20, S21, S22, S55, S60, S75, S79, S188, S209, S280, S281, S282, S377, S378, S379]
 tags: [hydraulics, swmm5, icm, surcharge]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S188 to S190 ingest): one paragraph added at the end on the 2021 Water Talks webinar (S188); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S209); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S280, S281, S282); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S377, S378, S379)"
+reviewed: 12/1/2026
 ---
 When a closed pipe fills, the free-surface equations stop applying. The Preissmann slot keeps them valid by putting a narrow virtual slot above the crown: the water level rises into the slot, and the slot width sets the wave speed. A narrower slot gives a faster wave, closer to real pressurized behavior, and needs a smaller time step [S20](../sources/S20-li-edition-54-two-solvers.md).
 

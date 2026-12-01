@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-19
 sources: [S08, S10, S17, S18, S20, S22, S55, S60, S62, S75, S77, S79, S80, S185, S186, S192, S196, S212, S210, S313, S308, S377]
 tags: [hydraulics, swmm5, routing]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on four trials in 5.0.006, the 50 ft/s cap and free-fall depth (S185, S186); 2026-11-17 (S192 to S202 ingest): one paragraph added at the end on the 2006 option set and RASPIPE (S192, S196); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S212, S210); 2026-11-18 (S300 to S375 ingest): a paragraph added near the end, headed Added 18 November 2026 (S313, S308); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S377)"
+reviewed: 12/1/2026
 ---
 Dynamic wave routing solves the full one-dimensional St. Venant equations: continuity and momentum in the conduits and a volume balance at the nodes [S17](../sources/S17-li-routing-options.md). It is the only SWMM5 routing method that handles backwater, entrance and exit losses, flow reversal, pressurized flow, loops and multiple downstream diversions [S17](../sources/S17-li-routing-options.md).
 

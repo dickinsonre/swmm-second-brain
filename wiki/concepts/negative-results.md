@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S03, S04, S05, S215, S245, S251]
 tags: [findings, method]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S215); 2026-11-17 (S243 to S255 ingest): a paragraph added near the end, headed Added 17 November 2026 (S245, S251)"
+reviewed: 12/1/2026
 ---
 Ideas that were tried and did not work. The register treats a disproven idea as a finding, and calls this group "the part no other register in this field has" [S03](../sources/S03-findings-register-format.md).
 

@@ -4,8 +4,7 @@ type: entity
 updated: 2026-11-19
 sources: [S05, S07, S08, S19, S20, S21, S22, S55, S60, S74, S75, S76, S81, S180, S181, S182, S183, S185, S379]
 tags: [swmm-history, hydraulics, engine]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the test models, S185 and the Addendum date (Q94); 2026-11-19 (S377 to S382 ingest): a paragraph added at the end, headed Added 19 November 2026 (S379)"
+reviewed: 12/1/2026
 ---
 The Extended Transport block: SWMM's dynamic-wave hydraulics before SWMM 5, and the ancestor of SWMM 5's [dynamic wave routing](../concepts/dynamic-wave-routing.md) [S20](../sources/S20-li-edition-54-two-solvers.md).
 

@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-17
 sources: [S01, S07, S11, S12, S19, S20, S21, S22, S55, S60, S63, S86, S126, S185, S193, S194, S199, S206, S207, S257]
 tags: [swmm-history, timeline]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-16 (S180 to S187 ingest): one paragraph added at the end on the 2006 QA report's dates (S185); 2026-11-17 (S192 to S202 ingest): one paragraph added at the end on Version III and the SWMM 4.4 sources (S193, S194, S199); 2026-11-17 (S205 to S223 ingest): a paragraph added near the end, headed Added 17 November 2026 (S206, S207); 2026-11-17 (S256 to S267 ingest): a paragraph added near the end, headed Added 17 November 2026 (S257)"
+reviewed: 12/1/2026
 ---
 The timeline as the ingested sources give it. Where two sources differ, both are shown.
 

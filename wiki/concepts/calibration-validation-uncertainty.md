@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S62, S63, S157, S238, S239, S249, S272, S286, S289]
 tags: [calibration, uncertainty, method, verification]
-reviewed: 11/16/2026
-changed_after_review: "2026-11-17 (S224 to S242 ingest): a paragraph added near the end, headed Added 17 November 2026 (S238, S239); 2026-11-17 (S243 to S255 ingest): a paragraph added near the end, headed Added 17 November 2026 (S249); 2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S272, S286, S289)"
+reviewed: 12/1/2026
 ---
 What it takes to trust a model's number, as [William (Bill) James](../entities/william-james.md) set it out in Rules for Responsible Modeling (2005) and as Bob's [Rules for Responsible Modeling (app)](../entities/rules-for-responsible-modeling-app.md) puts it into practice [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md).
 

@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-16
 sources: [S60]
 tags: [hydraulics, swmm5, primary-document]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-16 (S60 Chapter 5 ingest): one paragraph added at the end, headed Added 16 November 2026, later, on storage curves and conduit shapes (S60)"
+reviewed: 12/1/2026
 ---
 SWMM 5 models the conveyance system as links joined at nodes. External flows enter at nodes, travel along links, fill and empty storage nodes, and leave at terminal nodes [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). This page is Chapter 2 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
 

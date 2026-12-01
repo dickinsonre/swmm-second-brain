@@ -1057,3 +1057,7 @@ Bob read the 17 November addition to Wrap, translate or extend (pages for three 
 ## [2026-12-01] review | App complexity index reread
 
 Bob read the 19 November addition to App complexity index (HydroCouple = 100) (three more scores, S389 to S391). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | 47 changed pages marked reviewed
+
+Bob glanced at the additions on the 47 pages still carrying `changed_after_review:` and asked that they be marked reviewed on this date. On each page the `changed_after_review:` line is removed and `reviewed:` set to 12/1/2026; nothing else changed. No page now carries `changed_after_review:`. The 11 pages from the S392 to S399 ingest stay at `reviewed: no`.
