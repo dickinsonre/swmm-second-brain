@@ -941,3 +941,7 @@ Bob read the 17 November addition to Weirs and outlets (the weir surcharge flag 
 ## [2026-12-01] review | Evaporation during rain reread
 
 Bob read the 17 November addition to Evaporation during rain (DRY_ONLY) (IFS Analysis Explorer climate files, S255). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Matching glibc math in a translation reread
+
+Bob read the 18 November addition to Matching glibc math in a translation (math library and FMA effects on byte matches, S270). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.

@@ -4,8 +4,7 @@ type: concept
 updated: 2026-11-18
 sources: [S23, S24, S27, S28, S30, S32, S33, S34, S35, S41, S44, S51, S52, S54, S70, S82, S270]
 tags: [translation, numerics, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-11-18 (S268 to S299 ingest): a paragraph added near the end, headed Added 18 November 2026 (S270)"
+reviewed: 12/1/2026
 ---
 A byte-for-byte translation needs every math function to return the same bits as the one the original engine calls. The SWMM6 C++ engine calls glibc 2.39's math library; the SWMM6 ports use 19 of its functions [S24](../sources/S24-swmm6-go-readme.md). The ports took two routes.
 
