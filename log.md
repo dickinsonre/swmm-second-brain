@@ -897,3 +897,7 @@ Bob asked that every entity page still at `reviewed: no` be set to `reviewed: 12
 ## [2026-12-01] review | 165 source pages marked reviewed
 
 Bob asked that every source page still at `reviewed: no` be set to `reviewed: 12/1/2026`. He changed S167 himself on GitHub; the agent changed the other 164 (S158 to S391). Only the `reviewed:` line changed. S60, which carries `changed_after_review:`, was not touched.
+
+## [2026-12-01] review | S60 reread
+
+Bob reread S60 (EPA SWMM Reference Manual, Volume II, Hydraulics), including the Chapter 5 addition of 16 November. Its `changed_after_review:` line is removed and `reviewed:` moved from 11/16/2026 to 12/1/2026.
