@@ -933,3 +933,7 @@ Bob read the 17 November addition to Engine speed, 1988 to 2024 (speed in the br
 ## [2026-12-01] review | EXTRAN's three solvers reread
 
 Bob read the 16 November addition to EXTRAN's three solvers: XROUTE, YROUTE, ZROUTE (Examples 2 to 7, Registers 23, 31 and 32; S185, S186). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] review | Weirs and outlets reread
+
+Bob read the 17 November addition to Weirs and outlets (the weir surcharge flag on EXTRAN4, S192). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
