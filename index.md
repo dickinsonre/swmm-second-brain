@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->103 open and 29 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->101 open and 31 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -761,6 +761,7 @@ App summaries
 - [S419](wiki/sources/S419-note-q15-releases-universities.md) (2026-12-01): note, Bob's answer to Q15: the eight SWMM releases (1, 2, 2.5, 3, 3.3, 4, 5, 6) and the four universities (UF, OSU, UC, UT).
 - [S420](wiki/sources/S420-note-q19-not-remembered.md) (2026-12-01): note, Bob's answer to Q19: which AI tool wrote which passages is not remembered.
 - [S421](wiki/sources/S421-note-q23-glibc-line-readmes.md) (2026-12-01): note, Bob's answer to Q23: add a line on glibc's math to the swmm6-csharp and swmm6-fortran READMEs (pull requests opened).
+- [S422](wiki/sources/S422-note-q10-q11-leave-as-noted.md) (2026-12-01): note, Bob's answer to Q10 and Q11: leave the Baker Street differences as noted.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

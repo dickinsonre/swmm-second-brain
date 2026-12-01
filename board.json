@@ -20,19 +20,19 @@
   "critical": 2,
   "should": 38,
   "nice": 7,
-  "unsorted": 103,
+  "unsorted": 101,
   "done": 2,
-  "ranked": 150,
+  "ranked": 148,
   "waiting_bob": 76,
   "stale": 31,
   "by_kind": {
    "task": 7,
-   "question": 100,
+   "question": 98,
    "review": 38,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 421,
+   "ingested": 422,
    "queued": 240,
    "superseded": 4,
    "duplicate": 4
@@ -906,40 +906,6 @@
    "idle": 0,
    "stale": false,
    "score": 50
-  },
-  {
-   "id": "Q10",
-   "kind": "question",
-   "title": "Q10: Baker Street pollutant loads.",
-   "list": "unsorted",
-   "area": "Open questions: Open inside a single source",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Baker Street pollutant loads. The 1971 print is far above the listing's result, and removing the division at card TRAN346 explains the peak hours only; hours 0:15, 4:55 and 6:05 are not reproduced S01.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
-  },
-  {
-   "id": "Q11",
-   "kind": "question",
-   "title": "Q11: Baker Street dry-weather flow.",
-   "list": "unsorted",
-   "area": "Open questions: Open inside a single source",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Baker Street dry-weather flow. Figure 2-5 of Volume II gives 2.70 cfs; the rebuilt deck gives 2.51 cfs; not reconciled S01.",
-   "idle": 17,
-   "stale": false,
-   "score": 67
   },
   {
    "id": "Q16",
@@ -2364,7 +2330,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -2559,7 +2525,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 22 wiki pages you have never reviewed",
+   "title": "Read the 23 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2579,7 +2545,7 @@
     "wiki/sources/S410-note-q36-okay-for-now.md",
     "wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md",
+   "body": "Pages with reviewed: no. wiki/concepts/swmm1-listing-faults.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md",
    "idle": null,
    "stale": false,
    "score": 140

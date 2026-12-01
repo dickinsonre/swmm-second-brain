@@ -1178,3 +1178,7 @@ Later the same minute: Q09 (S418), "it does all blocks now"; ticked, with S391 f
 Three more answers as Template A notes. Q15 (S419): the eight releases are SWMM 1, 2, 2.5, 3, 3.3, 4, 5 and 6, and the four universities "uf, osu, uc and UT"; three match universities the sources name, and UC is new question Q132. Q19 (S420): "no i do not remember"; the seven pages keep "reads as". Q23 (S421): Claude read swmm6-fortran (every math call through `cpp_math_*` wrappers bound to C's libm, linked with -lm) and swmm6-csharp (`System.Math`, plus 18 libm functions through DllImport) and opened pull request 1 on each repository with a README paragraph, for Bob to merge.
 
 Ticked: Q15, Q19, Q23. Added: Q132. Changed: S23 and S27 (one sentence each), open questions, index. Of the second ten questions, Q10 and Q11 (Baker Street) are still open.
+
+## [2026-12-01] ingest | S422: Q10 and Q11 left as noted
+
+Bob: "for 10 and 11 just leave it as noted and then do a merge". Filed as a Template A note (S422); Q10 and Q11 ticked as settled by him, the two Baker Street differences kept as recorded. All ten of the second set are now answered.
