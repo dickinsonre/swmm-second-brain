@@ -1120,3 +1120,7 @@ Bob read the new entity page Fluid DNA Flow (app) (S400). `reviewed:` set from n
 ## [2026-12-01] review | Quiet Failure read
 
 Bob read the new entity page Quiet Failure (app) (S399, S398). `reviewed:` set from no to 12/1/2026.
+
+## [2026-12-01] review | S398 read
+
+Bob read S398 (his answer on which AI-raised findings were new to him). `reviewed:` set from no to 12/1/2026.

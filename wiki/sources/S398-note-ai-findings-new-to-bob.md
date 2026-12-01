@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [ai, verification, apps, findings]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 12/1/2026
 ---
 **What it is.** Bob's answer to a question Claude asked him on 1 December 2026: of six findings that turned up while Claude built and checked his apps, which were new to him? Raw file: [raw/notes/ai-findings-new-to-bob-2026-12-01.md](../../raw/notes/ai-findings-new-to-bob-2026-12-01.md).
 
