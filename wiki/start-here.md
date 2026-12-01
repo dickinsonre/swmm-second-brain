@@ -4,7 +4,7 @@ type: synthesis
 updated: 2026-11-19
 sources: [S187, S192, S45, S165, S87, S23, S204, S205, S268, S315, S326, S377, S378, S379, S380, S381, S382, S387, S388, S390, S391]
 tags: [handoff, reading-path, reproduction]
-reviewed: no
+reviewed: 12/1/2026
 ---
 This wiki is a record of Bob Dickinson's work comparing SWMM5, SWMM6, ICM and the engines around them. In his words: "i am doing this to make model comparisons and not be a writer - the simulatons are the whole point" [S187](sources/S187-note-model-comparison-purpose-and-dogfooding.md). This page is for someone arriving without him. It says how to read a claim, gives four first tasks that each end in something you have done, and says where the working materials are.
 
