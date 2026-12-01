@@ -1057,3 +1057,13 @@ Bob read the 17 November addition to Wrap, translate or extend (pages for three 
 ## [2026-12-01] review | App complexity index reread
 
 Bob read the 19 November addition to App complexity index (HydroCouple = 100) (three more scores, S389 to S391). Its `changed_after_review:` line is removed and `reviewed:` moved from 2026-11-15 to 12/1/2026.
+
+## [2026-12-01] ingest | S400: Fluid DNA Flow v2.0.1
+
+One app summary, the first for this app: Fluid DNA Flow 2.0.1 (21 November 2026), a single-file 2D lattice-Boltzmann wind tunnel that rebuilds Bob's Replit app FluidDnaFlow. Drafted by Claude with the app; every number in its Checks comes from a run in Node before release.
+
+Created: S400, entities/fluid-dna-flow. Changed: entities/socratic-engine-chat (Added 1 December 2026: the kernel used in an engine app, 88-check suite), concepts/continuity-is-not-validation (Added 1 December 2026: the Replit engine conserved mass to 1.6e-13 while its Reynolds slider did nothing), open-questions (Q130, Q131), index. Both changed pages were already reviewed by Bob and carry changed_after_review lines. Overview unchanged: the app is one more single-file edition with its original's defects quoted, a pattern theme 6 already records.
+
+Checked at ingest: Mach 3.46, the 6.0 and 12.5 percent peak excesses, Cd 5.650 at zero Mach, 25.0 million cell updates per second and the thirteen Williamson percentages all reproduce (one differs by 0.1 point, within the rounding of St). Not reproduced: the side-wall tone, 443.4 steps by our arithmetic against 443.6 (Q130). The file's line 54 ends in a leftover code fragment with a blank mutant count (Q130). Whether the warning "past 0.17" is Mach or lattice speed is open (Q131). No contradiction with any page.
+
+Lint note: continuity-is-not-validation is now 1,600 words, past the 600-word rule; a candidate to split at the next lint.

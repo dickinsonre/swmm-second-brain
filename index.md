@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->118 open and 11 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->120 open and 11 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -268,6 +268,7 @@ Apps
 - [Hard Meters, Soft Models (app)](wiki/entities/hard-meters-soft-models.md): PyBME's network Bayesian Maximum Entropy in the browser: meters as hard data, a model as soft data; 116 parity checks.
 - [Non-Prismatic Channel Lab (app)](wiki/entities/non-prismatic-channel-lab.md): A shaped channel in 5.2.4 against a standard-step solution; prismatic links show 44 % of a constriction's rise, losses bring 92 %.
 - [Quiet Failure (app)](wiki/entities/quiet-failure.md): eight SWMM models, five wrong on purpose; every one reports a clean continuity error, and halving the RDII looks best.
+- [Fluid DNA Flow (app)](wiki/entities/fluid-dna-flow.md): 2D lattice-Boltzmann flow past obstacles in one file; St 0.3001 on the Schafer-Turek cylinder, peak drag 6.0 % high; seven defects of the Replit original quoted.
 - [Quasi-2D Mesh Maker for SWMM5 (app)](wiki/entities/quasi-2d-mesh-maker.md): A PCSWMM-style quasi-2D overland mesh written as a SWMM5 .inp; its half-width links store exactly the cell area.
 - [Walk the Mesh (app)](wiki/entities/walk-the-mesh.md): A surge walk inside a SWMM quasi-2D mesh; the obvious mesh stores twice the water and waves arrive 1.414 times too late.
 - [ICM 2D Table Atlas (app)](wiki/entities/icm-2d-table-atlas.md): The 21 hw_2d tables of ICM field by field from a Ruby schema dump beside Autodesk's help; 6,823 fields parsed twice.
@@ -725,6 +726,7 @@ App summaries
 - [S397](wiki/sources/S397-note-wasm-vs-native-380-nodes.md) (2026-11-30): note, a browser build of EPA SWMM 5.2.4 against the native build on four models; one differs.
 - [S398](wiki/sources/S398-note-ai-findings-new-to-bob.md) (2026-12-01): note, Bob's answer on which findings the AI raised were new to him: five of six.
 - [S399](wiki/sources/S399-quiet-failure-app-md-v1-1-0.md) (2026-12-01): Quiet Failure v1.1.0, app .md; its first summary, with every figure rerun.
+- [S400](wiki/sources/S400-fluid-dna-flow-app-md-v2-0-1.md) (2026-11-21): Fluid DNA Flow v2.0.1, app .md; a single-file rebuild of the Replit FluidDnaFlow, checked against exact and published answers.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
