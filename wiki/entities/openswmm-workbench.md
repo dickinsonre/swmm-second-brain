@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-01
 sources: [S81, S396]
 tags: [swmm6, openswmm, apps, 2d, bellinge]
-reviewed: no
+reviewed: 12/1/2026
 ---
 Caleb Buahin's browser workbench for OpenSWMM, at https://www.hydrocouple.org/openswmm/, served from the folder `openswmm/` of the site repository HydroCouple/hydrocouple.github.io. It looks and works like a desktop GIS: a layer tree, an inspector, a run bar, and five bundled examples that run offline [S396](../sources/S396-note-openswmm-workbench-findings.md). It is not one of Bob's apps; the engine inside it is [OpenSWMM 6](openswmm-6-and-hydrocouple.md).
 

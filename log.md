@@ -1108,3 +1108,7 @@ Bob deployed the Brain Board as https://brain-board-swmm.netlify.app (the name b
 ## [2026-12-01] build | Brain Board 1.0.1
 
 Bob could not download the .docx from https://brain-board-swmm.netlify.app: the Doc tab linked to `brain-board-doc.docx` beside the page, and the file was not there. The page now carries the .docx (base64) and its .md inside itself and downloads them from those copies. The Doc tab's figures and the .docx now read `tools/board_doc_data.json`, the first run's board.json, so they match the essay's numbers after Refresh loads live data. Added `raw/apps/brain-board-v1.0.1.md`, queued. Complexity index 40.8; the shipped page alone 35.2.
+
+## [2026-12-01] review | OpenSWMM workbench read
+
+Bob read the new entity page OpenSWMM workbench (Caleb Buahin's app) (S396, S81). `reviewed:` set from no to 12/1/2026.
