@@ -1,10 +1,11 @@
 ---
 title: OpenSWMM.org (the forum)
 type: entity
-updated: 2026-11-15
+updated: 2026-12-04
 sources: [S09, S10, S22, S59, S85]
 tags: [openswmm, forum]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-04 (lint): a citation to S10, the top 25 tally, added to the What was asked line; 2026-12-04 (lint): a citation to S09 added to the 20 MB export"
 ---
 The SWMM users' forum at openswmm.org. Bob has posted there since 1995 [S09](../sources/S09-openswmm-thread-list.md).
 
@@ -33,10 +34,10 @@ Busiest years: 2019 with 291 threads, 2018 with 220, 2020 with 212 [S09](../sour
 
 **Who else is in those threads** [S09](../sources/S09-openswmm-thread-list.md): Lew Rossman 213, Mitchell Heineman 201, Michael Gregory 187, Peter Klaver 128, Rob James 111, Joseph Pang 100.
 
-**What was asked.** [The top 25 problems in 31 years of forum threads](../concepts/forum-problems-top-25.md).
+**What was asked.** [The top 25 problems in 31 years of forum threads](../concepts/forum-problems-top-25.md) [S10](../sources/S10-openswmm-top25-problems.md).
 
 **Why it matters.** [S22](../sources/S22-li-ten-problems.md) names the forum, with the SWMM-USERS list and SWMM5.org, as where "the real teaching lived", searchable but not organized, with Bob's 4,014 posts holding a large piece of it. The count in [S22](../sources/S22-li-ten-problems.md) matches the sum in [S09](../sources/S09-openswmm-thread-list.md).
 
-**Not in raw yet.** The full text of the posts. Bob has a 20 MB export; only the thread list is here. Until it is added, this wiki knows what was asked but not what was answered.
+**Not in raw yet.** The full text of the posts. Bob has a 20 MB export [S09](../sources/S09-openswmm-thread-list.md); only the thread list is here. Until it is added, this wiki knows what was asked but not what was answered.
 
 **Counted again elsewhere.** The [Bob Usefulness Index (app)](bob-usefulness-index.md) quotes 2,744 threads answered and 135 started, which sum to the 2,879 above, and scores "Unblock a modeler" 4 of 5 on them. Its caution: "2,744 forum answers is not a count of problems solved"; the thread list holds dates, titles and names, not whether a fix worked [S85](../sources/S85-bob-usefulness-index-app-md.md).

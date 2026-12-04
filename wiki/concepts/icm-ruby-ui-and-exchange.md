@@ -1,12 +1,13 @@
 ---
 title: "ICM Ruby: UI scripts and Exchange scripts"
 type: concept
-updated: 2026-11-17
+updated: 2026-12-04
 sources: [S159, S160, S161, S152, S166, S179, S244, S250]
 tags: [icm, ruby, exchange]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
 ---
-InfoWorks ICM runs Ruby in two places: inside the desktop interface, against the network open in GeoPlan, and in ICM Exchange, the command-line runner. Three notes Bob supplied on 16 November 2026 set out how a script differs between them and how to test one. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
+InfoWorks ICM runs Ruby in two places: inside the desktop interface, against the network open in GeoPlan, and in ICM Exchange, the command-line runner. Three notes Bob supplied on 16 November 2026 set out how a script differs between them and how to test one. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 
 **Two ways in** [S159](../sources/S159-note-icm-ruby-ui-vs-exchange.md)
 

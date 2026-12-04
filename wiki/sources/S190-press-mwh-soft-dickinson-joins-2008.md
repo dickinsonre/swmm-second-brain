@@ -7,6 +7,7 @@ author: MWH Soft (no person named as author)
 published: 2008-01-18
 ingested: 2026-11-16
 tags: [people, history, innovyze]
+drafted_by: MWH Soft (a press release, quoting Paul Boulos and Bob)
 reviewed: 12/1/2026
 ---
 **What it is.** MWH Soft's press release announcing that Bob had joined the company, carried by WEBWIRE on Friday, January 18, 2008. Raw file: [raw/press/2008-01-18-mwh-soft-dickinson-joins.md](../../raw/press/2008-01-18-mwh-soft-dickinson-joins.md). Bob supplied the text on 16 November 2026.

@@ -1,10 +1,11 @@
 ---
 title: LSTM + SWMM5 (app)
 type: entity
-updated: 2026-11-16
+updated: 2026-12-04
 sources: [S157]
 tags: [apps, swmm5, lstm, modpods, surrogates, calibration, wasm, netlify]
 reviewed: 11/16/2026
+changed_after_review: "2026-12-04 (lint): a citation to S157 added to the Calibration paragraph"
 ---
 Bob's app that runs EPA SWMM 5.2.4 in the page as WebAssembly and asks two questions: can an LSTM read the rainfall and runoff of a SWMM model, and can it then calibrate one. Version 2.0, 18 October 2026, on Netlify at lstm-swmm5-amin-talei.netlify.app; the page saves itself as `swmm5-lstm-calibration.html` [S157](../sources/S157-lstm-swmm5-summary.md).
 
@@ -24,7 +25,7 @@ The full table and what it means are on [Where a surrogate of SWMM breaks](../co
 
 **The forget gate as a recession constant.** A cell whose forget gate holds at f decays like a linear reservoir with τ = -Δt / ln f; the default bias gives f = 0.953 and τ = 5.2 h at 15-minute steps [S157](../sources/S157-lstm-swmm5-summary.md).
 
-**Calibration.** On a demo with five hidden parameter multipliers, the LSTM route reached SWMM-confirmed NSE 0.996 but with conduit n × 0.70 against a true × 1.10; a quadratic response surface did better. See [Calibrating SWMM through a surrogate](../concepts/calibrating-through-a-surrogate.md).
+**Calibration.** On a demo with five hidden parameter multipliers, the LSTM route reached SWMM-confirmed NSE 0.996 but with conduit n × 0.70 against a true × 1.10; a quadratic response surface did better [S157](../sources/S157-lstm-swmm5-summary.md). See [Calibrating SWMM through a surrogate](../concepts/calibrating-through-a-surrogate.md).
 
 **Engine findings it records** [S157](../sources/S157-lstm-swmm5-summary.md)
 - F-1: a SWMM5 .out holds, at each report time, the rain of the interval that starts there. See [Reading SWMM output](../concepts/reading-swmm-output.md).

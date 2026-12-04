@@ -1,10 +1,11 @@
 ---
 title: The EXTRAN manual test models
 type: concept
-updated: 2026-11-18
+updated: 2026-12-04
 sources: [S75, S180, S181, S182, S183, S185, S186, S192, S272, S273]
 tags: [extran, test-models, verification, swmm4, swmm5, swmm6, icm]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table"
 ---
 The example networks of the EXTRAN manual are the oldest test models still run against every new SWMM engine. Most are one small network, Example 1, with one device added, so a difference in results points at the device.
 
@@ -24,7 +25,7 @@ The example networks of the EXTRAN manual are the oldest test models still run a
 | 4 | Transverse weir at junction 82309, crest 3.0 ft, coefficient 0.80 | Weirs |
 | 5 | Storage unit at 82309, 40.5 ft high, 800 sq ft, drained by a side orifice to a new node 82308 | Storage and side orifices |
 | 6 | Off-line wet well 82310 and a Type 1 pump, 20 cfs at 1,200 ft3 | Pumping on wet-well volume |
-| 7 | In-line Type 2 pump from 82309 to 15009 | Pumping on inlet depth |
+| 7 | In-line Type 2 pump from 82309 to 15009 | Pumping on inlet depth [S183](../sources/S183-li-extran-example-7-type-2-pump.md) |
 | 8 | Several cross-section shapes, two irregular channels, a hot start | Shapes and natural channels |
 | 9 | Variable-area storage with a side orifice, peak inflow 42.4 cfs (1.2 m3/s; conversion ours) | Storage geometry |
 | 10 | Five Type 3 pumps lifting water up a 50-foot hill between two storage units | Pump switching by depth |

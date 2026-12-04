@@ -1188,3 +1188,15 @@ Bob: "for 10 and 11 just leave it as noted and then do a merge". Filed as a Temp
 Bob set the scope for T0008: "only fast ones" (S423). Claude ran the 38 models that an early timing survey left out of the SWMM5 gate set through swmm5-go's own gate scripts, copied unchanged, on x86-64 Linux with glibc 2.39 and gcc 13.3 (S424). C++, Rust, Fortran, Go and Zig are each identical to EPA SWMM 5.2.4 on 38 of 38; EPA took 1,471 s for all 38. One model first stopped on ERROR 317 in every engine because a rain file was missing from the checkout; it was rerun with the file and all five matched. Free Pascal, Kotlin and Mojo were not run (no compiler); no positive control was run on the 38.
 
 Changed: SWMM5 language translations and the corpus page (one Added sentence or paragraph each), open questions (Q26 ticked, settled by the run), task T0008 (done), index. T0009 (the Python port's other 15 slow models) is still waiting on the agent.
+
+## [2026-12-04] lint | Source lists, drafted_by lines and uncited figures
+
+A health check Bob asked for found pages whose `sources:` list and citations disagree, source pages with no `drafted_by:` line, and a few figures with no source beside them. At his "Fix on a branch", Claude fixed them on wiki pages only; nothing in `raw/` changed.
+
+Source lists. A listed source that a sentence on the page rests on got a citation on that sentence; one that no sentence rests on came off the list; a cited source missing from the list went on it. Citations added: S181, S182 and S183 on EXTRAN; S183 on The EXTRAN manual test models; S166 beside S179 on the four ICM pages; S38 on Where languages part from C; S10 on OpenSWMM.org; S04, S63, S64, S66, S68, S69, S71 and S72 on the overview; S160, S164 and S172 made links in Q90. Taken off: S08 (EXTRAN), S200 (Reading SWMM output), S187 (overview), S256 (open questions). Added to lists: S01 (Byte-for-byte gate), S60 (Bob's GitHub repositories), and S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407 (open questions). S161, S162 and S163 stay on the open questions list: Q90 names them as part of "S159 to S165".
+
+drafted_by. Added where the page or its raw file says who wrote the text: S14, S177 and S178 (Bob's articles), S60 and S185 (Lewis A. Rossman, EPA reports), S190 (MWH Soft). S09, S56, S57, S58 and S87 stay without one, and the twelve `unknown;` lines stay, because neither the page nor the raw file names a writer.
+
+Uncited figures. Citations added on Mirab Test Bench (S82, the 449-file census), Teacher-Forced SWMM (S79), Inside the Network (S76), swmm5-kw (S195), SWMM ICM Knowledge Library (S84), LSTM + SWMM5 (S157), Control Section Lab (S80) and OpenSWMM.org (S09). The other paragraphs a script flagged sit under a heading that carries the citation, are the wiki's own arithmetic, or count the raw queue.
+
+Every reviewed page that changed keeps its `reviewed:` date and has a `changed_after_review` entry dated 2026-12-04 (lint).

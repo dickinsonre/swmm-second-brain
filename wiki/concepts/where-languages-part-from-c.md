@@ -1,10 +1,11 @@
 ---
 title: Where languages part from C
 type: concept
-updated: 2026-11-18
+updated: 2026-12-04
 sources: [S38, S39, S40, S43, S44, S45, S46, S47, S48, S49, S50, S51, S53, S54, S70, S270]
 tags: [translation, numerics]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S38, the Python README, added to the sentence on x86 NaNs printing -nan"
 ---
 The traps the SWMM5 translations met: places where a language computes something other than what EPA's C computes on x86-64. Each README lists its own; these are the ones with numbers or a found case.
 
@@ -14,7 +15,7 @@ On 12 November 2026, 24 of these traps were rerun as probes of a few lines each,
 - Perl adds, subtracts and multiplies whole-number doubles as 64-bit integers, so `0.0 * -3.0` is +0.0 in Perl and -0.0 in C [S49](../sources/S49-swmm5-perl-readme.md).
 - PHP's `-$x` multiplies by -1 and leaves a NaN's sign bit alone; C's negation flips it [S47](../sources/S47-swmm5-php-readme.md).
 - Groovy folds `-0.0d` to +0.0 [S50](../sources/S50-swmm5-groovy-readme.md). PHP's OPcache optimizer treats 0.0 and -0.0 as the same constant [S47](../sources/S47-swmm5-php-readme.md).
-- x86 makes NaNs with the sign bit set (EPA prints `-nan`). Ruby's `Float#/` and V8's optimized code gave NaNs with it clear [S45](../sources/S45-swmm5-ruby-readme.md) [S46](../sources/S46-swmm5-javascript-readme.md).
+- x86 makes NaNs with the sign bit set (EPA prints `-nan`) [S38](../sources/S38-swmm5-python-readme.md). Ruby's `Float#/` and V8's optimized code gave NaNs with it clear [S45](../sources/S45-swmm5-ruby-readme.md) [S46](../sources/S46-swmm5-javascript-readme.md).
 
 **Comparisons and truth**
 - In Groovy, `a > b` and `a >= b` on doubles are true when either side is NaN; C says false. One model's report listed five NaN nodes as not converging [S50](../sources/S50-swmm5-groovy-readme.md).

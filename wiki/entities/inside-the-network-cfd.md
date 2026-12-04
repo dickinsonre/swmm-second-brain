@@ -1,10 +1,11 @@
 ---
 title: Inside the Network (app)
 type: entity
-updated: 2026-11-18
+updated: 2026-12-04
 sources: [S76, S268]
 tags: [apps, cfd, hydraulics, swmm5, extran]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S76 added to the 479 against 480 records finding"
 ---
 Bob's app that runs two models of one sewer in the browser and shows where they differ: a free-surface CFD solver that moves particles of water through chambers and box conduits, and EPA SWMM 5.2.4. Version 1.1.0, 12 November 2026. "It is a demonstration, not a design tool" [S76](../sources/S76-inside-the-network-cfd-app-md.md).
 
@@ -35,7 +36,7 @@ Bob's app that runs two models of one sewer in the browser and shows where they 
 
 On the short true-scale section the CFD stands 1.29 ft above SWMM 5 at the first manhole (2.35 against 1.06 ft); with entry and exit losses of 0.5 and 1.0 SWMM 5 gives 1.92 ft there [S76](../sources/S76-inside-the-network-cfd-app-md.md).
 
-**A finding on the way.** On three example files the page's SWMM engine writes 479 records where a native OWA-based engine writes 480. See [Run duration floored to whole seconds](../concepts/run-duration-floor.md).
+**A finding on the way.** On three example files the page's SWMM engine writes 479 records where a native OWA-based engine writes 480 [S76](../sources/S76-inside-the-network-cfd-app-md.md). See [Run duration floored to whole seconds](../concepts/run-duration-floor.md).
 
 **What it does not show.** Eighteen numbered limits, L-1 to L-18. Among them: two dimensions, so circular pipes are boxes; air has no pressure; inflows carry no momentum; chambers are not compressed, so a riser stores far more than a SWMM 5 junction; no measured data anywhere. No person has reviewed the solver code [S76](../sources/S76-inside-the-network-cfd-app-md.md).
 

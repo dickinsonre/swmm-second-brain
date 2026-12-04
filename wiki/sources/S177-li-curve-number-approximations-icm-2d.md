@@ -7,6 +7,7 @@ author: Robert Dickinson
 published: 2023-09-22
 ingested: 2026-11-16
 tags: [icm, 2d, infiltration, curve-number]
+drafted_by: Robert Dickinson (the article states no AI use)
 reviewed: 12/1/2026
 ---
 **What it is.** Bob's article on standing in for the Curve Number method on an ICM InfoWorks 2D infiltration surface, before ICM offered it there. Raw file: [raw/linkedin/2023-09-22-investigating-curve-number-approximations-icm-2d-robert-dickinson.md](../../raw/linkedin/2023-09-22-investigating-curve-number-approximations-icm-2d-robert-dickinson.md). Most of the results are in images that are not in `raw/`.

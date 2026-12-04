@@ -9,6 +9,7 @@ ingested: 2026-11-16
 coverage: partial
 read: [Chapter 1 Introduction, Chapter 2 Routing Models, Chapter 3 Testing Procedure, "Chapter 4 Extran Manual Test Cases (nine of its pages are not in the raw file)", Chapter 7 Summary and Conclusions, Chapter 8 References]
 tags: [swmm4, swmm5, dynamic-wave, verification, extran, test-models, primary-document, epa]
+drafted_by: Lewis A. Rossman (an EPA report; the markdown is a conversion of the PDF)
 reviewed: 12/1/2026
 ---
 **What it is.** EPA/600/R-06/097, the quality assurance report that compared the dynamic wave routing of SWMM 4.4h with SWMM 5.0.006 on twenty test examples, by Lewis A. Rossman of EPA's National Risk Management Research Laboratory, Cincinnati. A primary document: the engine's author reporting runs of both programs. Raw file: [raw/manuals/SWMM5_QA.md](../../raw/manuals/SWMM5_QA.md), about 12,000 words.

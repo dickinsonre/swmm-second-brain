@@ -1,10 +1,11 @@
 ---
 title: Byte-for-byte gate
 type: concept
-updated: 2026-11-19
-sources: [S23, S28, S29, S30, S34, S35, S41, S70, S71, S195, S196, S197, S263, S377]
+updated: 2026-12-04
+sources: [S01, S23, S28, S29, S30, S34, S35, S41, S70, S71, S195, S196, S197, S263, S377]
 tags: [verification, method, translation]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): S01 added to the sources list; the page already cites it"
 ---
 The test every SWMM5 and SWMM6 translation is held to: run the translation and the original engine on the same decks and compare the files they write, byte for byte [S23](../sources/S23-swmm6-csharp-readme.md) [S41](../sources/S41-swmm5-go-readme.md).
 

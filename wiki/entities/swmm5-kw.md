@@ -1,10 +1,11 @@
 ---
 title: swmm5-kw
 type: entity
-updated: 2026-11-17
+updated: 2026-12-04
 sources: [S195, S227, S229]
 tags: [swmm5, engine, kinematic-wave, steady-flow, graph]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. Version 1.1, repository SWMMBobSWMM6/swmm5-kw, no license stated; a page runs it beside stock 5.2.4 in WebAssembly [S195](../sources/S195-swmm5-kw-summary.md).
 
@@ -23,7 +24,7 @@ One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and
 | Dynamic wave | 71.3 % |
 | CAPACITY | 86.4 % |
 
-Dynamic wave drives 5.73 cfs through the 1.5 ft pipe, about 9 % beyond its full flow by gravity.
+Dynamic wave drives 5.73 cfs through the 1.5 ft pipe, about 9 % beyond its full flow by gravity [S195](../sources/S195-swmm5-kw-summary.md).
 
 **The corpus gate.** 3,759 models of [the corpus](corpus-1729.md). The page says not one model differed from stock except the one the extension exists for, NCIMM_ROUTING/water.inp, which stock refuses with ERROR 131. Switched to KINWAVE, 925 dynamic-wave models stop stock at ERROR 133 or 131; swmm5-kw ran 234 of them to the end [S195](../sources/S195-swmm5-kw-summary.md). See [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 

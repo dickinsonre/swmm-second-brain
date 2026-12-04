@@ -1,12 +1,13 @@
 ---
 title: Checking a SWMM5 model's conversion into ICM
 type: concept
-updated: 2026-11-17
+updated: 2026-12-04
 sources: [S164, S165, S45, S166, S179, S184, S188, S202, S204]
 tags: [icm, swmm5, conversion, verification, benchmark]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
 ---
-When a SWMM5 model and its ICM copy disagree, the difference may come from the engines or from the conversion. Two notes Bob supplied on 16 November 2026 set out how to tell which. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
+When a SWMM5 model and its ICM copy disagree, the difference may come from the engines or from the conversion. Two notes Bob supplied on 16 November 2026 set out how to tell which. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 
 **Three routes, tracked apart** [S164](../sources/S164-note-swmm-inp-conversion-qa.md)
 1. An EPA SWMM `.inp` into an ICM SWMM network.

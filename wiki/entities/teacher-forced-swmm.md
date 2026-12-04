@@ -1,10 +1,11 @@
 ---
 title: Teacher-Forced SWMM (app)
 type: entity
-updated: 2026-11-15
+updated: 2026-12-04
 sources: [S79]
 tags: [apps, swmm5, hot-start, dynamic-wave, engine-comparison]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-04 (lint): a citation to S79 added to the sentence on the exposure ratio and the 5-minute window"
 ---
 Bob's app that asks where in a run two versions of an engine come to differ. Version 1.0, 25 October 2026 [S79](../sources/S79-teacher-forced-swmm-summary.md).
 
@@ -20,7 +21,7 @@ Bob's app that asks where in a run two versions of an engine come to differ. Ver
 | R | restart | A restarted minus A running free; the null control, which must be zero |
 | G | free-run | B free minus A free |
 
-The exposure ratio E is the sum of |G| over the sum of |L|. The default window is 5 minutes.
+The exposure ratio E is the sum of |G| over the sum of |L|. The default window is 5 minutes [S79](../sources/S79-teacher-forced-swmm-summary.md).
 
 **It first had to repair the restart.** Stock SWMM 5.2.4's hot start failed the null control on every restart tried. See [Hot start: what a restart loses](../concepts/hot-start-restart-state.md). It also found [Run duration floored to whole seconds](../concepts/run-duration-floor.md).
 
