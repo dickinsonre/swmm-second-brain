@@ -130,6 +130,7 @@ Vocabulary
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
 - [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
 - [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
+- [Comparing models: what the comparison assumes](wiki/concepts/comparing-models-assumptions.md): Bob's claim that comparisons rest on assumptions and wishful thinking, argued in seven habits with a case each, and what a comparison needs.
 
 ## Entities
 
@@ -770,6 +771,7 @@ App summaries
 - [S425](wiki/sources/S425-swmm5-xsect-lean-readme.md) (2026-11-25): swmm5-xsect-lean README, SWMM5 cross-section geometry checked in Lean 4; 78 theorems, four findings (AI-written).
 - [S426](wiki/sources/S426-note-formal-proofs-citations-checked.md) (2026-12-05): note (run), the formal-proofs answer checked: Lean findings rerun on the v5.2.4 tag; five of eight outside citations confirmed.
 - [S427](wiki/sources/S427-note-formal-proofs-claude-answer.md) (2026-12-04): note, formal proofs for SWMM, a Claude answer Bob filed: six ideas and three limits (AI-written).
+- [S428](wiki/sources/S428-note-comparing-models-assumptions.md) (2026-12-06): note, Bob: people do not know how to compare models; too many assumptions and wishful thinking.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
