@@ -1200,3 +1200,9 @@ Created: Formal proofs for SWMM, AI agents that drive SWMM (concepts); swmm5-xse
 ## [2026-12-06] query | S428: comparing models, assumptions and wishful thinking
 
 Bob: "make the argument that ;eople do not know how to compare models,  they make too many assumptons and wishful thinking", then "put it on the second brain for now". His words filed as a Template A note (S428). Claude's argument, written from wiki pages, filed as the concept page Comparing models: what the comparison assumes: seven habits, each with a cited case (S424, S425, S426, S273, S399, S185, S192, S41), what a comparison needs, and where the argument stops (Rossman's 2006 report did it properly). Linked with an Added line from Continuity is not validation, Agreement Is the Null and the SWMM QA Report Bench. On branch formal-proofs-s425, after S425 to S427.
+
+## [2026-12-06] schema | App table: apps.csv and wiki/app-table.md
+
+Bob: "app table first and have it on the second brain", after a pasted plan (another AI's answer, not filed) listed an app manifest as what a one-week rebuild of his apps would need. New tool `tools/apps.py` writes `apps.csv` and the page `wiki/app-table.md` from the summaries in `raw/apps/`: one row per app at its newest version, grouped as `manifest.py` groups them. 274 apps (four files under raw/apps without a name: or file: line left out). Live address for 194: 41 from the summary's own links: line, 153 by an exact name match in Bob's Netlify site list of 4 December 2026, not opened to check. The site list stays outside the repository; only matched addresses of apps that already have a public summary are written. Repository named for 26, a Checks section in 261.
+
+Schema changed with it: the layout lists apps.csv and app-table.md, the tools line names apps.py, and step 8 of Ingest runs `python3 tools/apps.py`. tools/state.py now names the app table among the synthesis pages.

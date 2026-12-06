@@ -18,17 +18,17 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 46,
+  "should": 47,
   "nice": 7,
   "unsorted": 103,
   "done": 3,
-  "ranked": 158,
-  "waiting_bob": 86,
+  "ranked": 159,
+  "waiting_bob": 87,
   "stale": 31,
   "by_kind": {
    "task": 6,
    "question": 101,
-   "review": 46,
+   "review": 47,
    "ingest": 5
   },
   "manifest": {
@@ -2710,15 +2710,33 @@
    "score": 245
   },
   {
+   "id": "R:start-here",
+   "kind": "review",
+   "title": "Read what changed on \"Start here\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/start-here.md"
+   ],
+   "body": "2026-12-06 (app table): one line added at the end of Where the working materials are, headed Added 6 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 33 wiki pages you have never reviewed",
+   "title": "Read the 34 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
    "updated": "",
    "waiting_on": "bob",
    "links": [
+    "wiki/app-table.md",
     "wiki/concepts/ai-agents-that-drive-swmm.md",
     "wiki/concepts/comparing-models-assumptions.md",
     "wiki/concepts/formal-proofs-for-swmm.md",
@@ -2729,10 +2747,9 @@
     "wiki/sources/S403-note-q06-start-dates.md",
     "wiki/sources/S404-note-q38-drop-unattributed-grades.md",
     "wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md",
-    "wiki/sources/S406-note-q40-model-never-the-problem.md",
-    "wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md"
+    "wiki/sources/S406-note-q40-model-never-the-problem.md"
    ],
-   "body": "Pages with reviewed: no. wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/swmm5-xsect-lean.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/swmm5-xsect-lean.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md",
    "idle": null,
    "stale": false,
    "score": 140
