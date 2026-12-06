@@ -5,7 +5,8 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->101 open and 31 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->103 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Log](log.md): what was done and when.
 
 ## Concepts
@@ -128,6 +129,9 @@ ICM 2D
 Vocabulary
 - [Flow Systems Ontology (FSO)](wiki/concepts/flow-systems-ontology.md): a published vocabulary for flow-system topology, from building HVAC; a proposed alignment of SWMM 5 objects waits in ONTOLOGY.md (Q98).
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
+- [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
+- [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
+- [Comparing models: what the comparison assumes](wiki/concepts/comparing-models-assumptions.md): Bob's claim that comparisons rest on assumptions and wishful thinking, argued in seven habits with a case each, and what a comparison needs.
 
 ## Entities
 
@@ -311,6 +315,7 @@ Apps
 - [SWMM 4.4H Workbench (app)](wiki/entities/swmm44h-workbench.md): SWMM 4.4H Fortran in the browser, as distributed and corrected, with a 300-model SWMM5-to-SWMM4 census.
 - [SWMM5 Walks Downhill (app)](wiki/entities/swmm5-walks-downhill.md): Gradient descent on two SWMM5 knobs with the engine in the loop; extran10 shows a good fit with the wrong knobs.
 - [Agreement Is the Null (app)](wiki/entities/agreement-is-the-null.md): Engine comparison rethought: option differences in one engine priced in Manning's n; no AI-use note on the page.
+- [swmm5-xsect-lean](wiki/entities/swmm5-xsect-lean.md): 78 Lean 4 theorems on SWMM 5.2.4 cross-sections; four findings (egg jump, rect-triangular full area, sMax against table peaks, realpath), three rerun on the v5.2.4 tag.
 - [Tri-Pyramid (app)](wiki/entities/tri-pyramid.md): Nodes and links binned like a population pyramid; the report step caught 31% of one link's peak.
 - [Des Moines Sewer to SWMM5 (app)](wiki/entities/des-moines-sewer-swmm5.md): A city's open sewer GIS to SWMM5; as published the sanitary sample's continuity is 6.184%.
 - [Brick City Water Cycle (app)](wiki/entities/brick-city-water-cycle.md): A town's three water routes on a brick board; the orifice, not the gardens, sets the release.
@@ -762,6 +767,12 @@ App summaries
 - [S420](wiki/sources/S420-note-q19-not-remembered.md) (2026-12-01): note, Bob's answer to Q19: which AI tool wrote which passages is not remembered.
 - [S421](wiki/sources/S421-note-q23-glibc-line-readmes.md) (2026-12-01): note, Bob's answer to Q23: add a line on glibc's math to the swmm6-csharp and swmm6-fortran READMEs (pull requests opened).
 - [S422](wiki/sources/S422-note-q10-q11-leave-as-noted.md) (2026-12-01): note, Bob's answer to Q10 and Q11: leave the Baker Street differences as noted.
+- [S423](wiki/sources/S423-note-t0008-fast-ports-only.md) (2026-12-01): note, Bob's scope for the rerun of the 38 left-out models: "only fast ones".
+- [S424](wiki/sources/S424-note-gate38-fast-ports.md) (2026-12-01): note (run), the 38 left-out models are identical to EPA SWMM 5.2.4 on C++, Rust, Fortran, Go and Zig, 38 of 38 each.
+- [S425](wiki/sources/S425-swmm5-xsect-lean-readme.md) (2026-11-25): swmm5-xsect-lean README, SWMM5 cross-section geometry checked in Lean 4; 78 theorems, four findings (AI-written).
+- [S426](wiki/sources/S426-note-formal-proofs-citations-checked.md) (2026-12-05): note (run), the formal-proofs answer checked: Lean findings rerun on the v5.2.4 tag; five of eight outside citations confirmed.
+- [S427](wiki/sources/S427-note-formal-proofs-claude-answer.md) (2026-12-04): note, formal proofs for SWMM, a Claude answer Bob filed: six ideas and three limits (AI-written).
+- [S428](wiki/sources/S428-note-comparing-models-assumptions.md) (2026-12-06): note, Bob: people do not know how to compare models; too many assumptions and wishful thinking.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

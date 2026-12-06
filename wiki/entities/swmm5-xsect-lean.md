@@ -1,0 +1,40 @@
+---
+title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections)"
+type: entity
+updated: 2026-12-05
+sources: [S425, S426, S427, S366]
+tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
+reviewed: no
+---
+Bob's public repository dickinsonre/swmm5-xsect-lean: 78 machine-checked theorems in Lean 4 about EPA SWMM 5.2.4's [cross-section](../concepts/conduit-cross-sections.md) geometry, `xsect.c` and `xsect.dat`, with four findings in the engine [S425](../sources/S425-swmm5-xsect-lean-readme.md). The README describes the work as Claude's, end to end, on 25 November 2026, with Bob choosing the target and reviewing the findings: an AI-written text [S425](../sources/S425-swmm5-xsect-lean-readme.md).
+
+**What it is built on.** Lean 4.24.0 with the core library only, no Mathlib. Every data theorem closes by `decide +kernel`; the only axioms are `propext`, `Classical.choice` and `Quot.sound` [S425](../sources/S425-swmm5-xsect-lean-readme.md). The 41 tables of `xsect.dat` are copied as exact rationals, and `lookup()` is transcribed line by line [S425](../sources/S425-swmm5-xsect-lean-readme.md).
+
+| File | Theorems | What they say |
+|---|---:|---|
+| `Data.lean` | 31 | the 15 area and depth tables are strictly increasing; peak of every section-factor table; `sMax` against the peaks |
+| `Lookup.lean` | 35 | the low-end quadratic in `lookup()` is monotone on a segment exactly when both end slopes are not negative; certificates for 29 tables; the egg counterexample |
+| `Analytic.lean` | 12 | rectangular, triangular, trapezoidal and rect-triangular areas increase with depth; the rect-triangular full-area finding |
+
+Counts from [S425](../sources/S425-swmm5-xsect-lean-readme.md); a grep of the theorem declarations gives the same 31, 35 and 12 [S426](../sources/S426-note-formal-proofs-citations-checked.md).
+
+**The four findings** [S425](../sources/S425-swmm5-xsect-lean-readme.md)
+
+| # | Finding | Numbers | Rerun on the v5.2.4 tag [S426](../sources/S426-note-formal-proofs-citations-checked.md) |
+|---|---|---|---|
+| 1 | Egg-shaped section factor jumps near empty | S/Sfull 6.011470971500e-04 at A/Afull 0.0040755735, 1.915519392409e-12 at 0.0040755736 | yes, same digits |
+| 2 | RECT_TRIANGULAR accepts a triangle taller than the section, with too small a full area | 1 ft deep, 2 ft wide, 1.5 ft triangle: Full Area 0.50 ft2 against 0.667 ft2, Max/Full Flow 1.54, no warning; ERROR 119 only at 2.0 and 3.0 ft | yes |
+| 3 | `sMax` multipliers differ from their table peaks; the `invLookup()` comment is wrong for semi-elliptical and catenary | 1.065, 1.077, 1.045 against 1.06517, 1.07694, 1.05; flow capped 0.016 % low, 0.006 % high, 0.48 % low | peaks read from `xsect.dat`, same values |
+| 4 | `swmm5.c` 1593: 260-byte buffer to `realpath()`, so fortified Release builds abort | "buffer overflow detected" | not rerun |
+
+Finding 4 is the third sighting of the same line: the [SWMM QA Report Bench](swmm-qa-report-bench.md) calls it B1 and the [Mirab Test Bench](mirab-test-bench.md) P-1 (see [SWMM engines, byte for byte](swmm-engines-byte-for-byte.md)).
+
+**Which source.** The README names USEPA commit `07c371f`, not the v5.2.4 tag that the [byte-for-byte gate](../concepts/byte-for-byte-gate.md) uses. `07c371f` (2025-02-23) descends from the tag, and `xsect.c`, `xsect.dat` and `swmm5.c` are identical in both, so the findings hold for the tag [S426](../sources/S426-note-formal-proofs-citations-checked.md).
+
+**Agrees with another page.** [Inventing Memory](inventing-memory.md) found every section-factor peak within 0.0021 of `sMax`, except semi-elliptical, whose table peaks at 1.050 [S366](../sources/S366-inventing-memory-summary.md). The Lean figures fit that: egg and horseshoe differ by 0.00017 and 0.00006, semi-elliptical by 0.005 [S425](../sources/S425-swmm5-xsect-lean-readme.md) (differences ours).
+
+**Limits it states.** Rationals, not doubles; "`lookup` is monotone on [0,1]" not yet proved; circular, force-main, parabolic, power, mod-basket, rect-round, irregular, custom and street sections not covered, for want of Mathlib [S425](../sources/S425-swmm5-xsect-lean-readme.md). The proofs were not rebuilt for this wiki (Q134) [S426](../sources/S426-note-formal-proofs-citations-checked.md).
+
+**What a Claude answer made of it.** Proof of concept for writing engine properties down once, for specifications from hydraulics, and for proofs as references for the ports (AI-written passage) [S427](../sources/S427-note-formal-proofs-claude-answer.md). See [Formal proofs for SWMM](../concepts/formal-proofs-for-swmm.md).
+
+See [The SWMM findings register](../concepts/findings-register.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).

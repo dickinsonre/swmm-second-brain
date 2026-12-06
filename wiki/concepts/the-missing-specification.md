@@ -1,10 +1,11 @@
 ---
 title: The missing specification
 type: concept
-updated: 2026-11-14
-sources: [S04, S10, S11, S22]
+updated: 2026-12-05
+sources: [S04, S10, S11, S22, S427, S425]
 tags: [documentation, swmm5, swmm6]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026"
 ---
 Four of the ten problems in [S22](../sources/S22-li-ten-problems.md) are one problem: there has never been a written, testable statement of what the engine does and how to read what it prints [S22](../sources/S22-li-ten-problems.md).
 
@@ -26,3 +27,5 @@ Four of the ten problems in [S22](../sources/S22-li-ten-problems.md) are one pro
 **Relation to this wiki.** Problem 9 describes the forum and blog material as "searchable but not organized" [S22](../sources/S22-li-ten-problems.md). Organizing it is what this repository is for.
 
 See [The top 25 problems in 31 years of forum threads](forum-problems-top-25.md), [Lewis A. (Lew) Rossman](../entities/lew-rossman.md), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md).
+
+**Added 5 December 2026.** A Claude answer Bob filed proposes the smallest unit of such a specification: a one-page claim with five fields, function, input domain, property, tolerance and evidence, written from hydraulics rather than from the code, with recurring forum failures as the raw material (AI-written passage) [S427](../sources/S427-note-formal-proofs-claude-answer.md). One part of the engine now has properties written down and machine-checked: the cross-section tables [S425](../sources/S425-swmm5-xsect-lean-readme.md). See [Formal proofs for SWMM](formal-proofs-for-swmm.md).

@@ -1182,3 +1182,27 @@ Ticked: Q15, Q19, Q23. Added: Q132. Changed: S23 and S27 (one sentence each), op
 ## [2026-12-01] ingest | S422: Q10 and Q11 left as noted
 
 Bob: "for 10 and 11 just leave it as noted and then do a merge". Filed as a Template A note (S422); Q10 and Q11 ticked as settled by him, the two Baker Street differences kept as recorded. All ten of the second set are now answered.
+
+## [2026-12-01] ingest | S423, S424: the 38 left-out models run on the fast ports
+
+Bob set the scope for T0008: "only fast ones" (S423). Claude ran the 38 models that an early timing survey left out of the SWMM5 gate set through swmm5-go's own gate scripts, copied unchanged, on x86-64 Linux with glibc 2.39 and gcc 13.3 (S424). C++, Rust, Fortran, Go and Zig are each identical to EPA SWMM 5.2.4 on 38 of 38; EPA took 1,471 s for all 38. One model first stopped on ERROR 317 in every engine because a rain file was missing from the checkout; it was rerun with the file and all five matched. Free Pascal, Kotlin and Mojo were not run (no compiler); no positive control was run on the 38.
+
+Changed: SWMM5 language translations and the corpus page (one Added sentence or paragraph each), open questions (Q26 ticked, settled by the run), task T0008 (done), index. T0009 (the Python port's other 15 slow models) is still waiting on the agent.
+
+## [2026-12-05] ingest | S425 to S427: formal proofs for SWMM, the Lean cross-section repository and a Claude answer
+
+Bob pasted a Claude answer from another chat (started from an X post he said he will delete) on how formal proofs could help SWMM, then: "EXPAND THIS FOR MY SECOND BRAIN,". Read as his say to file the answer and the README of his public repository dickinsonre/swmm5-xsect-lean. Three new raw files in `raw/notes/`: the answer verbatim with his two messages (S427), the README at commit ae9349a (S425), and Claude's check of both (S426).
+
+The check: commit 07c371f, which the Lean work read, descends from the v5.2.4 tag, and `xsect.c`, `xsect.dat` and `swmm5.c` are the same in both. The engine probe and the five rect-triangular models were rerun on the tag with the README's numbers. The proofs were not rebuilt (the proxy refused the Lean toolchain download). Five of eight outside citations say what the answer says; three pages were not reached.
+
+Created: Formal proofs for SWMM, AI agents that drive SWMM (concepts); swmm5-xsect-lean (entity). Changed with an Added paragraph: the findings register, conduit cross-sections, the missing specification, Agreement Is the Null, what the AI raised, the overview (section 6). Open questions: Q50 extended (the diff of the two commits settles that `dwflow.c` and `dynwave.c` are the same; the label is still open); Q133, Q134 and Q135 added. No contradiction found: the Inventing Memory page's "within 0.0021 except semi-elliptical" agrees with the Lean sMax figures.
+
+## [2026-12-06] query | S428: comparing models, assumptions and wishful thinking
+
+Bob: "make the argument that ;eople do not know how to compare models,  they make too many assumptons and wishful thinking", then "put it on the second brain for now". His words filed as a Template A note (S428). Claude's argument, written from wiki pages, filed as the concept page Comparing models: what the comparison assumes: seven habits, each with a cited case (S424, S425, S426, S273, S399, S185, S192, S41), what a comparison needs, and where the argument stops (Rossman's 2006 report did it properly). Linked with an Added line from Continuity is not validation, Agreement Is the Null and the SWMM QA Report Bench. On branch formal-proofs-s425, after S425 to S427.
+
+## [2026-12-06] schema | App table: apps.csv and wiki/app-table.md
+
+Bob: "app table first and have it on the second brain", after a pasted plan (another AI's answer, not filed) listed an app manifest as what a one-week rebuild of his apps would need. New tool `tools/apps.py` writes `apps.csv` and the page `wiki/app-table.md` from the summaries in `raw/apps/`: one row per app at its newest version, grouped as `manifest.py` groups them. 274 apps (four files under raw/apps without a name: or file: line left out). Live address for 194: 41 from the summary's own links: line, 153 by an exact name match in Bob's Netlify site list of 4 December 2026, not opened to check. The site list stays outside the repository; only matched addresses of apps that already have a public summary are written. Repository named for 26, a Checks section in 261.
+
+Schema changed with it: the layout lists apps.csv and app-table.md, the tools line names apps.py, and step 8 of Ingest runs `python3 tools/apps.py`. tools/state.py now names the app table among the synthesis pages.

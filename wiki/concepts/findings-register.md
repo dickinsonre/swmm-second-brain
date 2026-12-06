@@ -1,11 +1,11 @@
 ---
 title: The SWMM findings register
 type: concept
-updated: 2026-12-01
-sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417]
+updated: 2026-12-05
+sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426]
 tags: [findings, verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417)"
+changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426)"
 ---
 A numbered, dated record of what was checked and what came back, proposed in October 2026 because Bob's apps are safe on Netlify and GitHub while the findings exist only inside chat transcripts [S03](../sources/S03-findings-register-format.md).
 
@@ -66,3 +66,5 @@ A numbered, dated record of what was checked and what came back, proposed in Oct
 **Added 18 November 2026.** From the 18 November batch, at the pages' word: alpha.4 Green-Ampt (ED-1, fixed upstream) and flooding summary (ED-2) [S285](../sources/S285-swmm6-shoebox-summary.md); storage nodes written as dividers (DR-1) and an FV junction at 103.4 ft (DR-2, undiagnosed) [S286](../sources/S286-exam-first-swmm-harness-summary.md); slot water booked as storage and still-pool continuity in every dynamic-wave run (O1 to O5) [S282](../sources/S282-forma-swmm6-summary.md); a 121-change corrected SWMM 4.4H with 26 faults left alone and listed [S271](../sources/S271-swmm44h-workbench-summary.md); a benchmark scorer that a forged results file beats [S287](../sources/S287-openhydro-bench-review-summary.md).
 
 **Added 18 November 2026.** From the 18 November uploads, at the pages' word: five OpenSWMM 6 surface-solver observations, S6-1 to S6-5 [S300](../sources/S300-swmm6-2d-flood-lab-summary.md); an OpenSWMM 6 alpha.2 report that counts almost none of the initial stored water, open and not reported, and a bug in corinne-testing/scripts/out-diff.js that reads link type codes as floats [S301](../sources/S301-st-venant-term-budget-summary.md); a gymnasium benchmark that delivers 0.667 in of rain instead of 4.0 [S306](../sources/S306-openswmm-gymnasium-summary.md); fifteen corrections to EPANET for SWMM5 Experts 1.x, C-1 to C-15 [S315](../sources/S315-epanet-for-swmm5-experts-app-md.md).
+
+**Added 5 December 2026 (S425, S426).** [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md) reports four findings in EPA SWMM 5.2.4 under its own numbers, from Lean proofs and an engine probe, in an AI-written README [S425](../sources/S425-swmm5-xsect-lean-readme.md): (1) the egg-shaped section factor jumps from 6.01e-4 to about 1e-12 of full near A/Afull 0.0040756; (2) RECT_TRIANGULAR accepts a triangle taller than the section and reports too small a full area, 0.50 against 0.667 ft2, with no warning; (3) three `sMax` multipliers differ from their table peaks, capping flow 0.016 % and 0.48 % low and 0.006 % high; (4) `swmm5.c` 1593, the `realpath` buffer, which is B1 of the SWMM QA Report Bench and P-1 of the Mirab Test Bench above. Findings 1 to 3 were rerun on the v5.2.4 tag with the same results [S426](../sources/S426-note-formal-proofs-citations-checked.md). None has a register ID (Q47).

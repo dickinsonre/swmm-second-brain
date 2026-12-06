@@ -59,7 +59,7 @@ def render(c):
         return 'about ' + n(int(round(w, -3)))
     return {
         'raw_files': '%s files, %s words' % (n(c['raw']), about(c['raw_words'])),
-        'wiki_pages': '%s pages, %s words: %s sources, %s concepts, %s entities and %s synthesis pages (the overview, the open-questions list and the start-here guide)' % (
+        'wiki_pages': '%s pages, %s words: %s sources, %s concepts, %s entities and %s synthesis pages (the overview, the open-questions list, the start-here guide and the app table)' % (
             n(c['pages']), about(c['wiki_words']), n(c['sources']), n(c['concepts']), n(c['entities']), n(c['synth'])),
         'date': c['date'],
         'ingested': '%s of %s raw files ingested, %s of them in part; %s queued; %s superseded or duplicate' % (

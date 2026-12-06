@@ -1,10 +1,11 @@
 ---
 title: Continuity is not validation
 type: concept
-updated: 2026-12-01
-sources: [S04, S60, S05, S59, S62, S273, S295]
+updated: 2026-12-06
+sources: [S04, S60, S05, S59, S62, S273, S295, S428]
 tags: [verification, method]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026"
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 
@@ -23,3 +24,5 @@ The cases are on three pages: [Closed balance, wrong answer: SWMM cases](closed-
 **Added 18 November 2026.** Agreement between two engines describes the regime when the physics forces the same answer; the finding is where they part [S273](../sources/S273-agreement-is-the-null-summary.md). A model can close its mass balance and still miss the peak, the timing or the flood extent [S295](../sources/S295-water-modeling-to-3000-summary.md).
 
 See also [Verification against printed runs](verification-against-printed-runs.md) and [The SWMM findings register](findings-register.md).
+
+**Added 6 December 2026.** Bob's wider claim, that people do not know how to compare models because of assumptions and wishful thinking, is argued case by case in [Comparing models: what the comparison assumes](comparing-models-assumptions.md) [S428](../sources/S428-note-comparing-models-assumptions.md).
