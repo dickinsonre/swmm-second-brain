@@ -38,7 +38,7 @@ To read the wiki yourself, open the folder in Obsidian (the graph view shows hub
 
 ## State
 
-Counted by `tools/state.py` on <!-- state:date -->2026-12-06<!-- /state:date -->.
+Counted by `tools/state.py` on <!-- state:date -->2026-12-07<!-- /state:date -->.
 
 - <!-- state:ingested -->428 of 677 raw files ingested, 3 of them in part; 241 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
 - <!-- state:oq -->103 open and 32 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
