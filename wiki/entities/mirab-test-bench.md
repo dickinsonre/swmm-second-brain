@@ -1,10 +1,11 @@
 ---
 title: Mirab Test Bench (app)
 type: entity
-updated: 2026-11-17
+updated: 2026-12-04
 sources: [S71, S82, S222]
 tags: [apps, mirab, swmm5plus, swmm5, engine-comparison, findings]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S82 added to Result 2, the 449-file census"
 ---
 Bob's test bench for Mirab, Ehsan Madadi's free desktop application that runs EPA SWMM 5.2 and SWMM5+ in one project. Version 1.0, 24 October 2026 [S82](../sources/S82-mirab-test-bench-summary.md).
 
@@ -16,7 +17,7 @@ Bob's test bench for Mirab, Ehsan Madadi's free desktop application that runs EP
 
 **Result 1: Mirab's EPA engine is the EPA engine.** A native build, Mirab's library and the page's WebAssembly agree bit for bit on every `.anr` value of three samples: 7,200, 42,048 and 18,432 values [S82](../sources/S82-mirab-test-bench-summary.md).
 
-**Result 2: a census that separated WebAssembly from the math library.** Of 449 `.inp` files, 59 gave different `.out` files in the page than in a native glibc build. All 59 matched a native build linked against musl. See [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md).
+**Result 2: a census that separated WebAssembly from the math library.** Of 449 `.inp` files, 59 gave different `.out` files in the page than in a native glibc build. All 59 matched a native build linked against musl [S82](../sources/S82-mirab-test-bench-summary.md). See [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md).
 
 **Result 3: SWMM5+ against EPA SWMM 5.2.4** [S82](../sources/S82-mirab-test-bench-summary.md)
 

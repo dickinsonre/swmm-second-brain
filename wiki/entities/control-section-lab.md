@@ -1,10 +1,11 @@
 ---
 title: Control Section Lab (app)
 type: entity
-updated: 2026-11-15
+updated: 2026-12-04
 sources: [S80]
 tags: [apps, hydraulics, open-channel, swmm5, swmm6, icm, findings]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-04 (lint): a citation to S80 added to the sentence on F6"
 ---
 Bob's app on one question of open-channel hydraulics: which section of a channel sets the water surface, and which engines find it. Version 1.2, 18 October 2026 [S80](../sources/S80-control-section-lab-summary.md).
 
@@ -28,7 +29,7 @@ Bob's app on one question of open-channel hydraulics: which section of a channel
 | F8 | OpenSWMM 6 dynamic wave matches SWMM 5.2.4 at the nodes on three cases; on a fourth, where neither engine settles, they differ by up to 1.4249 ft |
 | F9 | OpenSWMM 6 finite volume finds the choke (5.47 ft against 5.47) and holds the crest nearer critical depth (2.59 ft against 2.32) |
 
-F6 is the explanation the page offers for F2 and F3: a profile integrated from the damped momentum equation lands on SWMM 5's depths, not the reference's. Inertial damping is described on [Dynamic wave routing](../concepts/dynamic-wave-routing.md). F8 and F9 are on [OpenSWMM 6 solvers, measured](../concepts/openswmm6-solvers-measured.md).
+F6 is the explanation the page offers for F2 and F3: a profile integrated from the damped momentum equation lands on SWMM 5's depths, not the reference's [S80](../sources/S80-control-section-lab-summary.md). Inertial damping is described on [Dynamic wave routing](../concepts/dynamic-wave-routing.md). F8 and F9 are on [OpenSWMM 6 solvers, measured](../concepts/openswmm6-solvers-measured.md).
 
 **The ICM line.** Drawn from documented rules: a free outfall at the lesser of normal and critical depth, inertia phased out between a Lower Froude number of 0.8 and an Upper of 1.0, one water level per node. The essay calls it "a prediction waiting for a test in ICM" [S80](../sources/S80-control-section-lab-summary.md). See [SWMM 5 versus ICM InfoWorks](../concepts/swmm5-versus-icm-infoworks.md).
 

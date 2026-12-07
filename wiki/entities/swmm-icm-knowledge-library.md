@@ -1,10 +1,11 @@
 ---
 title: SWMM & ICM Knowledge Library (app)
 type: entity
-updated: 2026-12-01
+updated: 2026-12-04
 sources: [S09, S22, S84, S85, S354, S394]
 tags: [apps, publishing, catalog, linkedin, openswmm]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S84 added to the 163 articles and 66 editions"
 ---
 Bob's catalog of his own published work in one searchable HTML file: newsletter editions, LinkedIn articles, posts and reposts, apps, tools, GitHub repositories, gists, blog posts, papers, OpenSWMM.org threads and LinkedIn comments. It answers "has Robert written or built something on X, and where is it?" Artifact v70, 14 November 2026 [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md).
 
@@ -40,7 +41,7 @@ The twelve rows sum to 2,533 (our arithmetic). The rest of the 9,964 are not ite
 
 **Its link to this wiki.** Version 68 added this repository as a record, and v70 put a one-line link to it under the title. The summary says the library "links to it rather than copying it" [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md). The two do different jobs: the library says where a piece of work is; this wiki says what the work claims and which source backs it.
 
-**A use for it here.** Its 163 dated articles and 66 editions are the list this wiki's LinkedIn queue can be checked against. That check has not been made.
+**A use for it here.** Its 163 dated articles and 66 editions [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md) are the list this wiki's LinkedIn queue can be checked against. That check has not been made.
 
 **Scored by.** [Bob Usefulness Index (app)](bob-usefulness-index.md), which reads the library as evidence [S85](../sources/S85-bob-usefulness-index-app-md.md).
 

@@ -42,7 +42,7 @@ Counted by `tools/state.py` on <!-- state:date -->2026-12-06<!-- /state:date -->
 
 - <!-- state:ingested -->428 of 676 raw files ingested, 3 of them in part; 240 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
 - <!-- state:oq -->103 open and 32 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
-- Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->34 pages say `reviewed: no` and 46 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
+- Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->34 pages say `reviewed: no` and 64 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
 - The ontology draft has Relations tables on 3 pages: 89 statements, each filed under the source it cites, with conditions and a `verification` status on the rows that need them. `ontology/queries/5-comparable-fields.txt` answers "which fields can I compare across InfoWorks and ICM SWMM networks, under what conditions, and on what evidence?" for the fields the wiki has so far.
 
 ## What is not here

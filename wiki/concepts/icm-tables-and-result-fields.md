@@ -1,12 +1,13 @@
 ---
 title: ICM network tables and result fields
 type: concept
-updated: 2026-11-17
+updated: 2026-12-04
 sources: [S162, S163, S17, S166, S178, S179, S243]
 tags: [icm, ruby, data-model, results, comparison]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
 ---
-InfoWorks ICM keeps its two network types in different tables and reports their results under different names. Two notes Bob supplied on 16 November 2026 map the first few. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
+InfoWorks ICM keeps its two network types in different tables and reports their results under different names. Two notes Bob supplied on 16 November 2026 map the first few. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 
 **Two network types.** An InfoWorks network, solved by ICM's own St. Venant scheme, and an ICM SWMM network, which runs the SWMM5 dynamic wave [S17](../sources/S17-li-routing-options.md). See [InfoWorks ICM](../entities/infoworks-icm.md).
 

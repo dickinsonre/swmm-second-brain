@@ -1,10 +1,11 @@
 ---
 title: Reading SWMM output
 type: concept
-updated: 2026-11-18
-sources: [S03, S10, S22, S60, S69, S72, S76, S77, S78, S157, S199, S200, S81, S215, S216, S211, S231, S228, S286, S274, S288, S325, S342, S328]
+updated: 2026-12-04
+sources: [S03, S10, S22, S60, S69, S72, S76, S77, S78, S157, S199, S81, S215, S216, S211, S231, S228, S286, S274, S288, S325, S342, S328]
 tags: [swmm5, output, reporting]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-04 (lint): S200 taken off the sources list, since no sentence here rests on it"
 ---
 A large share of "SWMM is wrong" questions come from comparing two honest numbers that measure different things [S22](../sources/S22-li-ten-problems.md).
 

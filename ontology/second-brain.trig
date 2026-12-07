@@ -266,8 +266,8 @@
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <http://purl.org/dc/terms/date> "2023-09-22" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <http://purl.org/dc/terms/creator> "Robert Dickinson" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#sourceKind> "linkedin-article" .
-<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#draftedBy> "unknown" .
-<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#aiDrafted> "unknown" .
+<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#draftedBy> "Robert Dickinson (the article states no AI use)" .
+<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#aiDrafted> "no" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S177-li-curve-number-approximations-icm-2d.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#reviewed> "12/1/2026" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <http://purl.org/dc/terms/identifier> "S178" .
@@ -275,8 +275,8 @@
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <http://purl.org/dc/terms/date> "2024-05-28" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <http://purl.org/dc/terms/creator> "Robert Dickinson" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#sourceKind> "linkedin-article" .
-<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#draftedBy> "unknown" .
-<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#aiDrafted> "unknown" .
+<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#draftedBy> "Robert Dickinson, quoting Autodesk's ICM 2025 online help for most of it (the article states no AI use)" .
+<https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#aiDrafted> "no" .
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S178-li-cnswmm-on-the-icm-2d-mesh.md> <https://github.com/dickinsonre/swmm-second-brain/ontology#reviewed> "12/1/2026" .
 
 <https://github.com/dickinsonre/swmm-second-brain/blob/main/wiki/sources/S159-note-icm-ruby-ui-vs-exchange.md> {
