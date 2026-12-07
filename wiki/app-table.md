@@ -6,7 +6,7 @@ reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 274 apps; 18 have more than one summary (versions). Live address: 194, of which 41 from the summary's own `links:` line and 153 by an exact name match in Bob's Netlify site list. Repository named: 26. Back end or framework named on a `stack:` line: 50. A Checks section: 261. A "What this does not show" section: 274. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 274 apps; 19 have more than one summary (versions). Live address: 194, of which 41 from the summary's own `links:` line and 153 by an exact name match in Bob's Netlify site list. Repository named: 26. Back end or framework named on a `stack:` line: 50. A Checks section: 261. A "What this does not show" section: 274. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 
@@ -104,7 +104,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | ITM_SWMM Repository Map | 1.0 | 2026-10 |  | [S314](sources/S314-itm-swmm-repository-map-summary.md) |
 | JWMM Finder | 1.0.0 | 2026-11-06 |  | [S343](sources/S343-jwmm-finder-summary.md) |
 | Kinematic Wave Router | 2026.11.15 | 2026-11-15 |  | [S125](sources/S125-kinematic-wave-router-replit-summary.md) |
-| Kleinian SWMM | 1.6.1 | 2026-11-03 | [kleinian-swmm.netlify.app](https://kleinian-swmm.netlify.app) (name match) | [S227](sources/S227-kleinian-swmm-summary.md) |
+| Kleinian SWMM | 1.7.0 | 2026-12-04 | [kleinian-swmm.netlify.app](https://kleinian-swmm.netlify.app) (name match) | [S227](sources/S227-kleinian-swmm-summary.md) (older version; newest queued) |
 | Lead Pump Pointer | 1.1 | 2026-11-03 | [lead-pump-pointer.netlify.app](https://lead-pump-pointer.netlify.app) (name match) | [S214](sources/S214-lead-pump-pointer-summary.md) |
 | Legacy SWMM Converter | 1.0.0 | 2026-10 | [legacy-swmm-converter.netlify.app](https://legacy-swmm-converter.netlify.app) (name match) | [S322](sources/S322-legacy-swmm-converter-summary.md) |
 | LEGO Water Flow Lab | 1.0 | 2026-10 | [lego-water-flow-lab.netlify.app](https://lego-water-flow-lab.netlify.app) (name match) | [S364](sources/S364-lego-water-flow-lab-summary.md) |

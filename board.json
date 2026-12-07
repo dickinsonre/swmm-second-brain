@@ -33,7 +33,7 @@
   },
   "manifest": {
    "ingested": 428,
-   "queued": 240,
+   "queued": 241,
    "superseded": 4,
    "duplicate": 4
   }
@@ -3099,7 +3099,7 @@
   {
    "id": "I:apps",
    "kind": "ingest",
-   "title": "Ingest the 10 queued apps sources",
+   "title": "Ingest the 11 queued apps sources",
    "list": "nice",
    "area": "Ingest backlog",
    "added": "",
@@ -3109,7 +3109,7 @@
     "raw/MANIFEST.csv",
     "raw/apps"
    ],
-   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; Modeling Docs Library; The Rational Limit; Replit App Catalog; SWMM Model Comparison Tool; SWMM Second Brain; swmm5-cplus; …",
+   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; Kleinian SWMM; Modeling Docs Library; The Rational Limit; Replit App Catalog; SWMM Model Comparison Tool; SWMM Second Brain; …",
    "idle": null,
    "stale": false,
    "score": 100
