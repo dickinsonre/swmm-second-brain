@@ -1,11 +1,11 @@
 ---
 title: OpenSWMM 6 and HydroCouple
 type: entity
-updated: 2026-12-01
-sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401]
+updated: 2026-12-08
+sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429]
 tags: [swmm6, engine, hydrocouple]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401)"
+changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429)"
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 
@@ -66,3 +66,5 @@ OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten
 **Added 19 November 2026: the release ladder.** Measured with git on a full-history fetch on 18 November 2026: v5.2.4, then 335 commits to alpha.1 (74ef6e27), 208 to alpha.2 (0df29948, which was 241ffc8e before a history rewrite), 184 to the alpha.3 tag (86c28a88, cut 2026-08-11) and 1,108 to head f297e9b0 [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md). These tags match the ones [Seven SWMM Engines](seven-swmm-engines.md) names [S199](../sources/S199-seven-swmm-engines-summary.md). The 2026-08-11 rewrite orphaned 142 commits, among them 1610516, the alpha.3 pre-tag the [SWMM5 to SWMM6 EXTRAN Features Upgrader](swmm5-to-swmm6-extran-upgrader.md) is pinned to and which still builds [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md). The two sources differ on when finite volume arrived: Seven SWMM Engines marks alpha.3 as the tag where the finite-volume router arrives [S199](../sources/S199-seven-swmm-engines-summary.md), and the Upgrader says FLOW_ROUTING FV shipped in the alpha.4 era [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md) (Q124).
 
 **Added 1 December 2026: Caleb's browser workbench.** Caleb Buahin published a browser workbench for OpenSWMM at https://www.hydrocouple.org/openswmm/; a run at site commit 3d00869 found its Bellinge example rains 30 times the recorded storm, a startup bug, and dark-mode depth colors that hide deep water [S396](../sources/S396-note-openswmm-workbench-findings.md). See [OpenSWMM workbench (Caleb Buahin's app)](openswmm-workbench.md).
+
+**Added 8 December 2026 (S429).** HydroCouple has announced a teaching plugin for its desktop workspace: [Openswmm-mentor (SWMMVis plugin)](openswmm-mentor.md), which guides without changing the model, explains where Open-Source SWMM 6 differs from SWMM 5, flags settings such as a time step that fails the Courant condition, and answers questions in an "Ask Bob" mode that draws on this second brain. Announced by Corinne Wiesner-Friedman on 8 December 2026 as "Coming soon" [S429](../sources/S429-press-openswmm-mentor-post.md).
