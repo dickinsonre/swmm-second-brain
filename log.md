@@ -1226,3 +1226,7 @@ Bob asked what the second brain must hold so that another AI (DeepSeek, for exam
 ## [2026-12-08] ingest | S429: Corinne Wiesner-Friedman's LinkedIn post on openswmm-mentor
 
 Bob sent a phone screenshot of the post with "Add this to the second brain". New raw file raw/press/2026-12-08-openswmm-mentor-linkedin-post.md, typed by Claude from the screenshot (the screenshot is not kept: it shows other people's profile photos), and raw/press/_SOURCE.md recording both press files and Bob's say. Source page S429. New entity page Openswmm-mentor (SWMMVis plugin). Added paragraphs on OpenSWMM 6 and HydroCouple (reviewed page, marked changed_after_review), AI agents that drive SWMM, and the overview, section 6. Q136: where the post's three lnkd.in links lead (not opened); Bob to send them. No contradiction with other pages.
+
+## [2026-12-08] query | S429 checked against Bob's pasted copy of the post
+
+Bob pasted the post text with its links. Same words as the raw file typed from his screenshot (🔹 bullets where the raw file has "-"; the tag on his name links to his LinkedIn profile). The three links are still lnkd.in short links, and lnkd.in refuses automated reading (WebFetch: robots disallowed), so Q136 stays open: Bob to open each link and send the address it lands on. The raw file is unchanged; S429 and Q136 say this.
