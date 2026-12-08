@@ -1222,3 +1222,15 @@ Schema changed with it: the layout lists apps.csv and app-table.md, the tools li
 ## [2026-12-07] schema | BUILD.md and tools/pack.py: what another AI needs to rebuild an app
 
 Bob asked what the second brain must hold so that another AI (DeepSeek, for example) can understand and recreate his apps, then: "add this", pointing at the house rules, and "Add tools/pack.py <app>". New `BUILD.md` at the root: his build rules for apps, written by Claude from his Claude skills (swmm-vibe-coding-apps, dark-mode-default, asimov-doc-tab, app-md, ai-use-disclosure, corinne-testing, swmm-wasm-build, model-set-loading, swmm-results-parser, swmm6-attribution) and his stated preferences. Two later preferences override the skills and are noted in the file: SI units (5 December 2026) and the Heinlein voice for Doc tabs (20 October 2026). Bob to read it. New `tools/pack.py <app>` writes `build/packs/<app>.md` (not committed): the task, BUILD.md, the app's row, its versions, its current summary verbatim, an acceptance list from the summary's Checks and How to reproduce sections, the files those name, open questions that cite it, and where its source and engines are. Tried on kleinian-swmm (12 acceptance items, about 6,100 tokens) and swmm-qa-report-bench (15 items). Schema layout and index name both.
+
+## [2026-12-08] ingest | S429: Corinne Wiesner-Friedman's LinkedIn post on openswmm-mentor
+
+Bob sent a phone screenshot of the post with "Add this to the second brain". New raw file raw/press/2026-12-08-openswmm-mentor-linkedin-post.md, typed by Claude from the screenshot (the screenshot is not kept: it shows other people's profile photos), and raw/press/_SOURCE.md recording both press files and Bob's say. Source page S429. New entity page Openswmm-mentor (SWMMVis plugin). Added paragraphs on OpenSWMM 6 and HydroCouple (reviewed page, marked changed_after_review), AI agents that drive SWMM, and the overview, section 6. Q136: where the post's three lnkd.in links lead (not opened); Bob to send them. No contradiction with other pages.
+
+## [2026-12-08] query | S429 checked against Bob's pasted copy of the post
+
+Bob pasted the post text with its links. Same words as the raw file typed from his screenshot (🔹 bullets where the raw file has "-"; the tag on his name links to his LinkedIn profile). The three links are still lnkd.in short links, and lnkd.in refuses automated reading (WebFetch: robots disallowed), so Q136 stays open: Bob to open each link and send the address it lands on. The raw file is unchanged; S429 and Q136 say this.
+
+## [2026-12-08] ingest | S430: Bob's answer to Q136, and merge of corinne-mentor-post
+
+Bob: "the links do not work for me either,  i left her a note so go ahead and merge". Filed as a Template A note, raw/notes/openswmm-mentor-links-do-not-work-2026-12-08.md, typed in by Claude, and ingested as S430. Q136 stays open, reworded: it now waits on Corinne's answer, not on Bob. Openswmm-mentor page and S429 point to S430. Branch corinne-mentor-post (S429 and S430) merged into main on his word.

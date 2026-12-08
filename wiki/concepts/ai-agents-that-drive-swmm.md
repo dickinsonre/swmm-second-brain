@@ -1,8 +1,8 @@
 ---
 title: AI agents that drive SWMM (published work, 2026)
 type: concept
-updated: 2026-12-05
-sources: [S426, S427]
+updated: 2026-12-08
+sources: [S426, S427, S429]
 tags: [ai, ai-agents, mcp, swmm5, calibration]
 reviewed: no
 ---
@@ -22,3 +22,5 @@ All rows from [S426](../sources/S426-note-formal-proofs-citations-checked.md). A
 **One rule they share with Bob's apps.** In Agentic SWMM the numbers come from the deterministic engine, not from the language model [S426](../sources/S426-note-formal-proofs-citations-checked.md). Bob's apps on the same layer: [Socratic Engine Chat (app)](../entities/socratic-engine-chat.md) and [OpenSWMM MCP Repo Viewer (app)](../entities/openswmm-mcp-repo-viewer.md).
 
 See [What the AI raised that Bob did not have in mind](ai-raised-findings.md), [Calibration, validation and uncertainty](calibration-validation-uncertainty.md).
+
+**A guide rather than a driver.** [Openswmm-mentor (SWMMVis plugin)](../entities/openswmm-mentor.md), announced by HydroCouple on 8 December 2026, puts an assistant beside the SWMMVis workspace that "only guides" and "never touches your model"; it explains, answers questions (its "Ask Bob" mode draws on this second brain), flags doubtful settings before a run and records the session as an SOP [S429](../sources/S429-press-openswmm-mentor-post.md). The four works above have the model run SWMM; this one leaves the running to the person.

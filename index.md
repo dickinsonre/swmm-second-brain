@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->103 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->104 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -143,6 +143,7 @@ Engines and programs
 - [InfoSWMM and InfoSewer](wiki/entities/infoswmm-and-infosewer.md): the two Innovyze products Bob led from 2008.
 - [OpenSWMM 6 and HydroCouple](wiki/entities/openswmm-6-and-hydrocouple.md): the commit the translations start from, licence, modules, and four findings.
 - [OpenSWMM workbench (Caleb Buahin's app)](wiki/entities/openswmm-workbench.md): Caleb's browser workbench at hydrocouple.org/openswmm; its Bellinge example rains 30 times the recorded storm.
+- [Openswmm-mentor (SWMMVis plugin)](wiki/entities/openswmm-mentor.md): HydroCouple's teaching plugin for SWMMVis, announced 8 December 2026: guides without touching the model; "Ask Bob" draws on this second brain.
 - [SWMM6 language translations (swmm6-*)](wiki/entities/swmm6-language-ports.md): thirteen languages, results table, how each was made and rechecked.
 - [SWMM5 language translations (swmm5-*)](wiki/entities/swmm5-language-ports.md): EPA SWMM 5.2.4 in 19 languages, results and speeds as published, how the back ends descend from each other.
 - [swmm6-rust](wiki/entities/swmm6-rust.md): OpenSWMM 6 in safe Rust, 1D on 932 decks and 2D on 1,315 of 1,415, with state-level gates.
@@ -773,6 +774,8 @@ App summaries
 - [S426](wiki/sources/S426-note-formal-proofs-citations-checked.md) (2026-12-05): note (run), the formal-proofs answer checked: Lean findings rerun on the v5.2.4 tag; five of eight outside citations confirmed.
 - [S427](wiki/sources/S427-note-formal-proofs-claude-answer.md) (2026-12-04): note, formal proofs for SWMM, a Claude answer Bob filed: six ideas and three limits (AI-written).
 - [S428](wiki/sources/S428-note-comparing-models-assumptions.md) (2026-12-06): note, Bob: people do not know how to compare models; too many assumptions and wishful thinking.
+- [S429](wiki/sources/S429-press-openswmm-mentor-post.md) (2026-12-08): LinkedIn post, Corinne Wiesner-Friedman announces openswmm-mentor for SWMMVis, with an "Ask Bob" mode on this second brain.
+- [S430](wiki/sources/S430-note-openswmm-mentor-links.md) (2026-12-08): note, Bob: the openswmm-mentor post's links do not work for him either; he left Corinne a note.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
