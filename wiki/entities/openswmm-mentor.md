@@ -2,7 +2,7 @@
 title: "Openswmm-mentor (SWMMVis plugin)"
 type: entity
 updated: 2026-12-08
-sources: [S429, S284]
+sources: [S429, S430, S284]
 tags: [swmm6, hydrocouple, teaching, ai, gui]
 reviewed: no
 ---
@@ -20,6 +20,6 @@ Openswmm-mentor is a "mentor" plugin for Open-Source SWMM, announced by Corinne 
 
 **Status.** "Coming soon. Feedback welcome.", on 8 December 2026. A YouTube video, "Openswmm-mentor, Open-Source SWMM6 (SWMM2D)", shows it [S429](../sources/S429-press-openswmm-mentor-post.md).
 
-**Not in the sources yet.** Its code, its repository and license, how "Ask Bob" reads this wiki (whole pages, the index, or a search), which AI model answers, and where the post's three short links lead (Q136).
+**Not in the sources yet.** Its code, its repository and license, how "Ask Bob" reads this wiki (whole pages, the index, or a search), which AI model answers, and where the post's three short links lead (Q136). The links do not open for Bob either; he has asked Corinne [S430](../sources/S430-note-openswmm-mentor-links.md).
 
 **Related pages.** [AI agents that drive SWMM (published work, 2026)](../concepts/ai-agents-that-drive-swmm.md) for language models in front of SWMM; [Network Mentor AI (app)](network-mentor-ai.md), Bob's onboarding studio for drainage modeling software.

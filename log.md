@@ -1230,3 +1230,7 @@ Bob sent a phone screenshot of the post with "Add this to the second brain". New
 ## [2026-12-08] query | S429 checked against Bob's pasted copy of the post
 
 Bob pasted the post text with its links. Same words as the raw file typed from his screenshot (🔹 bullets where the raw file has "-"; the tag on his name links to his LinkedIn profile). The three links are still lnkd.in short links, and lnkd.in refuses automated reading (WebFetch: robots disallowed), so Q136 stays open: Bob to open each link and send the address it lands on. The raw file is unchanged; S429 and Q136 say this.
+
+## [2026-12-08] ingest | S430: Bob's answer to Q136, and merge of corinne-mentor-post
+
+Bob: "the links do not work for me either,  i left her a note so go ahead and merge". Filed as a Template A note, raw/notes/openswmm-mentor-links-do-not-work-2026-12-08.md, typed in by Claude, and ingested as S430. Q136 stays open, reworded: it now waits on Corinne's answer, not on Bob. Openswmm-mentor page and S429 point to S430. Branch corinne-mentor-post (S429 and S430) merged into main on his word.

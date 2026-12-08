@@ -23,7 +23,7 @@
   "unsorted": 104,
   "done": 3,
   "ranked": 178,
-  "waiting_bob": 106,
+  "waiting_bob": 105,
   "stale": 31,
   "by_kind": {
    "task": 6,
@@ -32,7 +32,7 @@
    "ingest": 5
   },
   "manifest": {
-   "ingested": 429,
+   "ingested": 430,
    "queued": 241,
    "superseded": 4,
    "duplicate": 4
@@ -1952,14 +1952,14 @@
    "area": "Open questions: Gaps to decide",
    "added": "2026-12-08",
    "updated": "2026-12-08",
-   "waiting_on": "bob",
+   "waiting_on": "agent",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "Where do the three short links in Corinne Wiesner-Friedman's openswmm-mentor post lead (https://lnkd.in/dq3KzWEc after \"mentor\" plugin, https://lnkd.in/de3Xx4Uj after \"public SWMM second brain\", https://lnkd.in/dv-ttxia after the line on SOPs)? Bob's pasted copy of the post (8 December 2026) carries the same short links, and lnkd.in refuses automated reading, so the plugin's repository and the address \"Ask Bob\" reads are not on record S429. Bob to open each link and send the address it lands on.",
+   "body": "Where do the three short links in Corinne Wiesner-Friedman's openswmm-mentor post lead (https://lnkd.in/dq3KzWEc after \"mentor\" plugin, https://lnkd.in/de3Xx4Uj after \"public SWMM second brain\", https://lnkd.in/dv-ttxia after the line on SOPs)? Bob's pasted copy of the post (8 December 2026) carries the same short links, and lnkd.in refuses automated reading, so the plugin's repository and the address \"Ask Bob\" reads are not on record S429. Bob reports (8 December 2026) that the links do not open for him either, and that he has left Corinne a note about them S430. Waiting on Corinne's answer.",
    "idle": 0,
    "stale": false,
-   "score": 90
+   "score": 50
   },
   {
    "id": "R:ai-raised-findings",
@@ -3052,7 +3052,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 36 wiki pages you have never reviewed",
+   "title": "Read the 37 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -3072,7 +3072,7 @@
     "wiki/sources/S404-note-q38-drop-unattributed-grades.md",
     "wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/openswmm-mentor.md, wiki/entities/swmm5-xsect-lean.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/openswmm-mentor.md, wiki/entities/swmm5-xsect-lean.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md",
    "idle": null,
    "stale": false,
    "score": 140

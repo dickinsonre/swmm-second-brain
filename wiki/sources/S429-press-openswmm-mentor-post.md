@@ -26,4 +26,4 @@ reviewed: no
 - Intended for HydroCouple's upcoming workshops, and for consultants who train people with SOPs.
 - Status on 8 December 2026: "Coming soon. Feedback welcome."
 
-**Feeds:** [Openswmm-mentor (SWMMVis plugin)](../entities/openswmm-mentor.md), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md), [AI agents that drive SWMM (published work, 2026)](../concepts/ai-agents-that-drive-swmm.md), [Overview](../overview.md), [Open questions](../open-questions.md) (Q136).
+**Feeds:** [Openswmm-mentor (SWMMVis plugin)](../entities/openswmm-mentor.md), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md), [AI agents that drive SWMM (published work, 2026)](../concepts/ai-agents-that-drive-swmm.md), [Overview](../overview.md), [Open questions](../open-questions.md) (Q136). Bob's answer on the links: [S430](S430-note-openswmm-mentor-links.md).

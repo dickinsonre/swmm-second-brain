@@ -775,6 +775,7 @@ App summaries
 - [S427](wiki/sources/S427-note-formal-proofs-claude-answer.md) (2026-12-04): note, formal proofs for SWMM, a Claude answer Bob filed: six ideas and three limits (AI-written).
 - [S428](wiki/sources/S428-note-comparing-models-assumptions.md) (2026-12-06): note, Bob: people do not know how to compare models; too many assumptions and wishful thinking.
 - [S429](wiki/sources/S429-press-openswmm-mentor-post.md) (2026-12-08): LinkedIn post, Corinne Wiesner-Friedman announces openswmm-mentor for SWMMVis, with an "Ask Bob" mode on this second brain.
+- [S430](wiki/sources/S430-note-openswmm-mentor-links.md) (2026-12-08): note, Bob: the openswmm-mentor post's links do not work for him either; he left Corinne a note.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
