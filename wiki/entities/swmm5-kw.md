@@ -1,11 +1,11 @@
 ---
 title: swmm5-kw
 type: entity
-updated: 2026-12-04
-sources: [S195, S227, S229]
+updated: 2026-12-08
+sources: [S195, S227, S229, S431]
 tags: [swmm5, engine, kinematic-wave, steady-flow, graph]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence"
+changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. Version 1.1, repository SWMMBobSWMM6/swmm5-kw, no license stated; a page runs it beside stock 5.2.4 in WebAssembly [S195](../sources/S195-swmm5-kw-summary.md).
 
@@ -31,5 +31,7 @@ Dynamic wave drives 5.73 cfs through the 1.5 ft pipe, about 9 % beyond its full 
 **What it does not show.** Kinematic wave still has no backwater, surcharge or reverse flow. A loop pipe that would run backwards is wrong in direction. Five small networks were compared with dynamic wave. No person has reviewed the C line by line [S195](../sources/S195-swmm5-kw-summary.md).
 
 **Added 17 November 2026, second batch.** Two apps run the swmm5-kw build: [Kleinian SWMM (app)](kleinian-swmm.md), where the networks are trees so the results are stock 5.2.4's [S227](../sources/S227-kleinian-swmm-summary.md), and [Rule 110 in SWMM5 (app)](rule110-swmm5.md), which runs stock 5.2.4 from the same repository [S229](../sources/S229-rule110-swmm5-summary.md).
+
+**Added 8 December 2026: v1.2 in Quiet Failure.** [Quiet Failure (app)](quiet-failure.md) used swmm5-kw main at 074276c (engine v1.2) as its kinematic wave and steady flow engine on six networks, with conduits reversed on OWA user2 and user5, which otherwise stop at ERROR 115 [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). With reversal, user2 has 6 split junctions and a 15.415 % continuity error; user5 has 63 split junctions, 1 loop-closing link and 7 of 28,798 loop steps unconverged, largest residual 0.0205 cfs [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). On user2 and user5 it ran slower than EPA dynamic wave, 3.56 s against 1.25 s and 21.25 s against 8.69 s [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). It refuses Bellinge, where two pumps leave one wet well: it splits conduits and regulators, not pumps [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 
 **Related.** [Kinematic wave and steady flow routing](../concepts/kinematic-wave-and-steady-flow.md), [Cycles and trees](../concepts/graph-cycles-and-trees.md), [Wrap, translate or extend](../concepts/wrap-translate-or-extend.md).

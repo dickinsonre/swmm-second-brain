@@ -1,8 +1,8 @@
 ---
 title: "Comparing models: what the comparison assumes"
 type: concept
-updated: 2026-12-06
-sources: [S428, S424, S425, S426, S273, S399, S185, S192, S41]
+updated: 2026-12-08
+sources: [S428, S424, S425, S426, S273, S399, S185, S192, S41, S431]
 tags: [model-comparison, verification, validation, swmm5, ai]
 reviewed: no
 ---
@@ -25,5 +25,7 @@ Bob's claim, in paraphrase: people do not know how to compare models, because th
 **What a comparison needs** (Claude's list, from the cases above): the expected answer written before the run; every option named, defaults included; a null control and a positive control; `.out` compared, not only `.rpt`; differences put on one scale, such as the equivalent change in Manning's n; the worst element as well as the median; a statement of what it does not show. Validation needs observations [S273](../sources/S273-agreement-is-the-null-summary.md).
 
 **Where the argument stops.** It has been done properly: Rossman's 2006 report ran twenty networks with equivalent options, judged them on flow balances, scatter plots and time series, and traced each difference to its assumption [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md). See [SWMM 4 against SWMM 5: the 2006 quality assurance tests](swmm4-versus-swmm5-qa-2006.md).
+
+**Added 8 December 2026.** Quiet Failure 1.2.0 tests the assumption that one engine is the truth. Against an analytical channel, EPA and OpenSWMM 6 dynamic wave are within 0.02 in (0.4 mm; conversion ours) and kinematic wave is 3.60 ft (1.097 m) off; against a second code, EXTRAN 4.4H, the ranking of methods holds but the two codes part on pumps [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). Its own limit: "All of this is agreement with EPA dynamic wave, not accuracy" [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). See [How far each routing method gets you](routing-methods-how-far-each-gets-you.md).
 
 See [Continuity is not validation](continuity-is-not-validation.md), [Formal proofs for SWMM](formal-proofs-for-swmm.md).

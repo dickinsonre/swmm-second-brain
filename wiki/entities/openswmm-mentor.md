@@ -2,7 +2,7 @@
 title: "Openswmm-mentor (SWMMVis plugin)"
 type: entity
 updated: 2026-12-08
-sources: [S429, S430, S284]
+sources: [S429, S430, S284, S433]
 tags: [swmm6, hydrocouple, teaching, ai, gui]
 reviewed: no
 ---
@@ -19,6 +19,8 @@ Openswmm-mentor is a "mentor" plugin for Open-Source SWMM, announced by Corinne 
 **Who it is for.** HydroCouple's upcoming workshops, and consultants who train staff with SOPs [S429](../sources/S429-press-openswmm-mentor-post.md).
 
 **Status.** "Coming soon. Feedback welcome.", on 8 December 2026. A YouTube video, "Openswmm-mentor, Open-Source SWMM6 (SWMM2D)", shows it [S429](../sources/S429-press-openswmm-mentor-post.md).
+
+**Another SWMMVis plugin.** SWMMVis Automation, Caleb Buahin's Python scripting plugin, lends the engine to scripts one block at a time; Bob's [SWMMVis Automation Explorer (app)](swmmvis-automation-explorer.md) explains it [S433](../sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md).
 
 **Not in the sources yet.** Its code, its repository and license, how "Ask Bob" reads this wiki (whole pages, the index, or a search), which AI model answers, and where the post's three short links lead (Q136). The links do not open for Bob either; he has asked Corinne [S430](../sources/S430-note-openswmm-mentor-links.md).
 

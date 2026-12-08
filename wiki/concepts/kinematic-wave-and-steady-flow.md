@@ -1,10 +1,11 @@
 ---
 title: Kinematic wave and steady flow routing
 type: concept
-updated: 2026-11-17
-sources: [S01, S08, S10, S17, S60, S117, S125, S195]
+updated: 2026-12-08
+sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 
@@ -40,3 +41,5 @@ SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.m
 - On one split of 20 cfs into a 3.0 ft and a 1.5 ft outlet, HEAD sends 73.8 % down the big pipe, dynamic wave 71.3 % and CAPACITY 86.4 %. On two other small networks every peak is within 1.8 % of dynamic wave.
 - Switched to KINWAVE, 925 of 3,218 dynamic-wave corpus models stop stock 5.2.4 at ERROR 133 or 131; swmm5-kw ran 234 of them to the end, with a median continuity error of 0.17 % and 60 past 1 %.
 - It still cannot represent backwater, surcharge or reverse flow, and a loop pipe that would run backwards is wrong in direction [S195](../sources/S195-swmm5-kw-summary.md).
+
+**Added 8 December 2026: measured against dynamic wave.** On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low at the downstream end and miss the analytical profile at 30 of 60 stations, while reporting -0.591 % and 0.000 % continuity with no warnings [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). On four of six networks kinematic wave floods the same wrong manholes as steady flow, and where it needs split junctions and loops it ran slower than EPA dynamic wave [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). Details on [How far each routing method gets you](routing-methods-how-far-each-gets-you.md).

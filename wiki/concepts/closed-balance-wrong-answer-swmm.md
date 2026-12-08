@@ -1,10 +1,11 @@
 ---
 title: "Closed balance, wrong answer: SWMM cases"
 type: concept
-updated: 2026-12-01
-sources: [S04, S67, S75, S81, S196, S300, S399, S398]
+updated: 2026-12-08
+sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431]
 tags: [verification, method, continuity]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
 ---
 Cases from the SWMM findings register and from runs of SWMM engines in which the mass balance closed and the answer was wrong. Part of [Continuity is not validation](continuity-is-not-validation.md).
 
@@ -21,3 +22,7 @@ Cases from the SWMM findings register and from runs of SWMM engines in which the
 - In the 2D Flood Lab the engine's default tier setting brings the flood to one survey point between 400 and 500 s instead of between 200 and 300 s, and every run closes its volume balance, so the continuity line shows none of it [S300](../sources/S300-swmm6-2d-flood-lab-summary.md).
 
 **Added 1 December 2026: a case built to measure it.** [Quiet Failure (app)](../entities/quiet-failure.md) ran one correct model and five faulty ones on EPA SWMM 5.2.4. All six reported continuity errors between -0.027 and -0.062 percent with no warnings, while up to 88.24 percent of conduits moved past a tenth of their own peak [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md). Halving the RDII gave the error closest to zero, -0.027 percent against the correct -0.052 [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md). Bob's reading: the inflow changed, so the change in the error makes sense [S398](../sources/S398-note-ai-findings-new-to-bob.md). The app adds that the report's volume table does show the change, from 5.016 to 2.508 ac-ft, though nothing flags it [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md).
+
+**Added 8 December 2026: two more cases** [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
+- Session 80, a training network exported from InfoWorks ICM, runs without an error at +0.133 % continuity. It receives 0.257 in of rain instead of 1.283 in, and its outfall peaks at 30.25 cfs instead of 172.10. The export wrote GAGE1's recording interval as 1 minute against a 5-minute series. EPA SWMM 5.2.4 says so once, as WARNING 09. With the interval set to 00:05 the export gives 1.283 in, 172.11 cfs and +0.056 %.
+- On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low and report -0.591 % and 0.000 % continuity, with no warnings.

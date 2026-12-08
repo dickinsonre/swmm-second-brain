@@ -6,7 +6,7 @@ reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 274 apps; 19 have more than one summary (versions). Live address: 194, of which 41 from the summary's own `links:` line and 153 by an exact name match in Bob's Netlify site list. Repository named: 26. Back end or framework named on a `stack:` line: 50. A Checks section: 261. A "What this does not show" section: 274. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 275 apps; 20 have more than one summary (versions). Live address: 194, of which 42 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 26. Back end or framework named on a `stack:` line: 50. A Checks section: 262. A "What this does not show" section: 275. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 
@@ -146,7 +146,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Quantile Mapping to SWMM5 / SWMM6 | 1.2 | 2026-10-20 | [quantile-mapping-swmm.netlify.app](https://quantile-mapping-swmm.netlify.app) (name match) | [S237](sources/S237-quantile-mapping-swmm-summary.md) |
 | Quasi-2D Mesh Maker for SWMM5 | 1.0 | 2026-10-04 | [quasi-2d-mesh-maker.netlify.app](https://quasi-2d-mesh-maker.netlify.app) (name match) | [S241](sources/S241-quasi-2d-mesh-maker-summary.md) |
 | Qubit Workbench | 1.0 | 2026-10-09 | [qubit-workbench.netlify.app](https://qubit-workbench.netlify.app) (name match) | [S373](sources/S373-qubit-workbench-summary.md) |
-| Quiet Failure | 1.1.0 | 2026-12-01 | [quiet-failure.netlify.app](https://quiet-failure.netlify.app) (name match) | [S399](sources/S399-quiet-failure-app-md-v1-1-0.md) |
+| Quiet Failure | 1.2.0 | 2026-12-03 | [quiet-failure.netlify.app](https://quiet-failure.netlify.app) | [S431](sources/S431-quiet-failure-app-md-v1-2-0.md) |
 | Rain-on-Grid Workbench | 1.0 | 2026-10-06 | [rain-on-grid-workbench.netlify.app](https://rain-on-grid-workbench.netlify.app) (name match) | [S253](sources/S253-rain-on-grid-workbench-summary.md) |
 | RDII Rosetta Stone | 1.0 | 2026-10-21 | [rdii-rosetta-stone.netlify.app](https://rdii-rosetta-stone.netlify.app) (name match) | [S332](sources/S332-rdii-rosetta-stone-summary.md) |
 | Replit App Catalog | 1.0.0 | 2026-11-20 |  | [raw](../raw/apps/replit-app-catalog-v1.0.0.md) (queued) |
@@ -173,7 +173,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | St. Venant Water Flow for Grandkids | 2.1 | 2026-10-22 | [st-venant-water-flow.netlify.app](https://st-venant-water-flow.netlify.app) (name match) | [S362](sources/S362-st-venant-water-flow-summary.md) |
 | Storm Sewer Manhole | 2026-10-20 | 2026-10-20 | [storm-sewer-manhole.netlify.app](https://storm-sewer-manhole.netlify.app) (name match) | [S269](sources/S269-storm-sewer-manhole-summary.md) |
 | Surcell | 2026-10-28 | 2026-10-28 | [surcell-fly-inside-4d.netlify.app](https://surcell-fly-inside-4d.netlify.app) | [S296](sources/S296-surcell-summary.md) |
-| SWMM & ICM Knowledge Library | artifact v87 | 2026-11-20 |  | [S394](sources/S394-swmm-icm-knowledge-library-app-md-v87.md) |
+| SWMM & ICM Knowledge Library | artifact v101 | 2026-12-07 |  | [S432](sources/S432-swmm-icm-knowledge-library-app-md-v101.md) |
 | SWMM 1 Engine | 3.15 | 2026-11-19 | [swmm1-engine-imports-swmm5.netlify.app](https://swmm1-engine-imports-swmm5.netlify.app) | [S391](sources/S391-swmm1-engine-app-md-v3-15.md) |
 | SWMM 1 Engine Mograph | 1.0 | 2026-11-16 | [swmm1-engine-mograph.netlify.app](https://swmm1-engine-mograph.netlify.app) (name match) | [S324](sources/S324-swmm1-engine-mograph-app-md.md) |
 | SWMM 3 Runoff & Transport | 2026-10-23 | 2026-10-23 | [swmm3-runoff-engine.netlify.app](https://swmm3-runoff-engine.netlify.app) (name match) | [S193](sources/S193-swmm3-runoff-transport-summary.md) |
@@ -260,6 +260,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | SWMManywhere Explorer | 1.0.0 | 2026-05-13 |  | [S122](sources/S122-swmmanywhere-explorer-replit-summary.md) |
 | SWMMCRAFT | 1.0.0 | 2025-12-25 |  | [S139](sources/S139-swmmcraft-infiltration-replit-summary.md) |
 | SWMMCRAFT Ultimate | 2.7 | 2026-11-14 | [swmmcraft-ultimate.netlify.app](https://swmmcraft-ultimate.netlify.app) (name match) | [S231](sources/S231-swmmcraft-ultimate-app-md.md) |
+| SWMMVis Automation Explorer | 1.0.0 | 2026-12-06 |  | [S433](sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md) |
 | Teacher-Forced SWMM | 1.0 | 2026-10-25 | [teacher-forced-swmm.netlify.app](https://teacher-forced-swmm.netlify.app) | [S79](sources/S79-teacher-forced-swmm-summary.md) |
 | Thaw on the Thoth | 2026-10-21 | 2026-10-21 | [thaw-on-the-thoth.netlify.app](https://thaw-on-the-thoth.netlify.app) (name match) | [S308](sources/S308-thaw-on-the-thoth-summary.md) |
 | The Monday Test | 1.1 | 2026-10-20 | [the-monday-test.netlify.app](https://the-monday-test.netlify.app) (name match) | [S356](sources/S356-the-monday-test-summary.md) |

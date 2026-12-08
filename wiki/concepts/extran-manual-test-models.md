@@ -1,11 +1,11 @@
 ---
 title: The EXTRAN manual test models
 type: concept
-updated: 2026-12-04
-sources: [S75, S180, S181, S182, S183, S185, S186, S192, S272, S273]
+updated: 2026-12-08
+sources: [S75, S180, S181, S182, S183, S185, S186, S192, S272, S273, S431]
 tags: [extran, test-models, verification, swmm4, swmm5, swmm6, icm]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table"
+changed_after_review: "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
 ---
 The example networks of the EXTRAN manual are the oldest test models still run against every new SWMM engine. Most are one small network, Example 1, with one device added, so a difference in results points at the device.
 
@@ -48,3 +48,5 @@ Examples 3 and 4 are described from the Rosetta Stone's conversion, because thei
 - EXTRAN1: link 1602 peaks at 71.991 cfs read from the .out and 71.99 in the report file; node 82309's maximum depth 21.834 against 21.83 ft [S192](../sources/S192-swmm-qa-report-bench-app-md.md).
 
 **Added 18 November 2026.** Two more apps use the OpenWaterAnalytics copies of the EXTRAN examples. SWMM5 Walks Downhill embeds extran1 to 7, 9 and 10 verbatim from swmm-nrtestsuite commit e609fdbb and fits an inflow factor and a roughness factor on each [S272](../sources/S272-swmm5-walks-downhill-app-md.md). Agreement Is the Null runs examples 1 to 10 without 8b and prices each option difference on example 1 in Manning's n [S273](../sources/S273-agreement-is-the-null-summary.md).
+
+**Added 8 December 2026: EXTRAN 4.4H as a second reference.** [Quiet Failure (app)](../entities/quiet-failure.md) built EXTRAN 4.4H with gfortran 13.3 from WCH_2004_SWMM44H and ran it on the original decks [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). It agrees with EPA SWMM 5.2.4 on 8 of the 11 OWA examples, median link-flow NSE 0.985 to 0.999. The two part on the pumps: example 6, the off-line pump station, 6 of 11 links, with heads upstream of the wet well up to 13 ft apart; example 10, three-point pump curves, 3 of 6, median 0.477 [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). The 2006 QA report also put its doubts about SWMM 4 at the pumps, Example 7 pumping and Example 10 pump flows [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md). Rerun on Example 1, 4.4H reproduces the 1988 manual's maximum depths within 0.15 ft at ten junctions and its maximum flows within 5 % at eight of nine conduits; EPA 5.2.4 is within 0.64 ft and 12 % [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). The exception is conduit 8060: 67.6 cfs from 4.4H, 44.2 in the manual, a reading the source marks as doubtful, and 43.7 from EPA 5.2.4 (Q138).

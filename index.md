@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->104 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->107 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -30,6 +30,7 @@ Hydraulics
 - [EXTRAN's three solvers: XROUTE, YROUTE, ZROUTE](wiki/concepts/extran-solvers-xroute-yroute-zroute.md): SWMM 4.4H's three dynamic-wave solvers, what SWMM 5 kept, and how they compare on EXTRAN Example 1.
 - [The crown cap at mid-pipe](wiki/concepts/crown-cap-at-mid-pipe.md): why a pipe surcharged at one end is treated as partly full at mid-length, worth 17,497 to 20,560 ft³ of flooding on one example.
 - [OpenSWMM 6 solvers, measured](wiki/concepts/openswmm6-solvers-measured.md): the dynamic wave and finite-volume solvers beside SWMM 5.2.4 on an example, a channel and the Bellinge sewer.
+- [How far each routing method gets you](wiki/concepts/routing-methods-how-far-each-gets-you.md): steady, kinematic, diffusion, OpenSWMM 6 dynamic wave and finite volume scored against EPA dynamic wave, EXTRAN 4.4H and an analytical channel.
 - [Hot start: what a restart loses](wiki/concepts/hot-start-restart-state.md): 0 of 282 stock restarts reproduce the run that wrote them; five pieces of state named.
 - [Run duration floored to whole seconds](wiki/concepts/run-duration-floor.md): one line of `project.c` that ends some runs a second early, met independently by two apps.
 
@@ -48,6 +49,7 @@ Hydrology
 Reading and trusting results
 - [Reading SWMM output](wiki/concepts/reading-swmm-output.md): why the summary table says 73.9 cfs and the .out file 71.18 cfs for the same conduit.
 - [Continuity is not validation](wiki/concepts/continuity-is-not-validation.md): a closed mass balance shows water was not lost, not that the answer is right; the rule, the EPA manual's claim and what to check instead.
+- [Flow is the forgiving variable: fit scores on SWMM runs](wiki/concepts/flow-is-the-forgiving-variable.md): NSE and KGE on flow pass faults that depth, velocity and flooding catch; null controls score 1.000.
 - [Closed balance, wrong answer: SWMM cases](wiki/concepts/closed-balance-wrong-answer-swmm.md): eight SWMM cases where continuity closed and the answer was wrong, from a sign error to Quiet Failure's five faults.
 - [Closed balance, wrong answer: other models](wiki/concepts/closed-balance-wrong-answer-other-models.md): four cases outside SWMM: rainfall patterns, EPANET tanks, a flood raster and a lattice-Boltzmann solver.
 - [The continuity error as a measurement](wiki/concepts/continuity-error-as-a-measurement.md): twelve cases where the continuity number itself was wrong, or caught a real fault, and its typical band by engine.
@@ -181,7 +183,7 @@ Apps
 - [Bellinge (app)](wiki/entities/bellinge-app.md): an open Danish sewer model through seven SWMM engines, 1981 to 2026.
 - [Mirab Test Bench (app)](wiki/entities/mirab-test-bench.md): Mirab's results against EPA SWMM 5.2.4; a first-pattern defect in SWMM5+.
 - [People as Pollutants (app)](wiki/entities/people-as-pollutants.md): a transit station as a SWMM 5 model, and two SWMM defaults it ran into.
-- [SWMM & ICM Knowledge Library (app)](wiki/entities/swmm-icm-knowledge-library.md): 9,964 records of Bob's published work in one searchable file.
+- [SWMM & ICM Knowledge Library (app)](wiki/entities/swmm-icm-knowledge-library.md): 10,123 records of Bob's published work in one searchable file (artifact v101).
 - [Bob Usefulness Index (app)](wiki/entities/bob-usefulness-index.md): a 100-point scorecard read from the library; baseline 66.
 - [Master SWMM PDF (app)](wiki/entities/master-swmm-pdf.md): 38 SWMM and rainfall-runoff documents, each tied to its citation by a file fingerprint.
 - [Speak 100 (app)](wiki/entities/speak-100.md): an eight-language speaking trainer; not a SWMM app.
@@ -282,7 +284,7 @@ Apps
 - [The Narrow Band (app)](wiki/entities/narrow-band.md): GEV against MEVD on synthetic rain with a known answer; the narrower MEVD band held the truth in 28.8 % of records.
 - [Hard Meters, Soft Models (app)](wiki/entities/hard-meters-soft-models.md): PyBME's network Bayesian Maximum Entropy in the browser: meters as hard data, a model as soft data; 116 parity checks.
 - [Non-Prismatic Channel Lab (app)](wiki/entities/non-prismatic-channel-lab.md): A shaped channel in 5.2.4 against a standard-step solution; prismatic links show 44 % of a constriction's rise, losses bring 92 %.
-- [Quiet Failure (app)](wiki/entities/quiet-failure.md): eight SWMM models, five wrong on purpose; every one reports a clean continuity error, and halving the RDII looks best.
+- [Quiet Failure (app)](wiki/entities/quiet-failure.md): eight SWMM models, five wrong on purpose, each with a clean continuity error; v1.2.0 adds fit scores and five routing methods on six networks.
 - [Fluid DNA Flow (app)](wiki/entities/fluid-dna-flow.md): 2D lattice-Boltzmann flow past obstacles in one file; St 0.3001 on the Schafer-Turek cylinder, peak drag 6.0 % high; seven defects of the Replit original quoted.
 - [Quasi-2D Mesh Maker for SWMM5 (app)](wiki/entities/quasi-2d-mesh-maker.md): A PCSWMM-style quasi-2D overland mesh written as a SWMM5 .inp; its half-width links store exactly the cell area.
 - [Walk the Mesh (app)](wiki/entities/walk-the-mesh.md): A surge walk inside a SWMM quasi-2D mesh; the obvious mesh stores twice the water and waves arrive 1.414 times too late.
@@ -328,6 +330,7 @@ Apps
 - [Forma × SWMM6 (app)](wiki/entities/forma-swmm6.md): Four versions of one SWMM model kept like drawings; the still-pool check found the slot booking water as storage.
 - [Cymatic Synapse Generator (app)](wiki/entities/cymatic-synapse-generator.md): A SWMM5 network generated from a picture; storage hubs cut the outfall peak from 812.1 to 717.1 cfs.
 - [SWMM6 UX Explorer (app)](wiki/entities/swmm6-ux-explorer.md): The SWMMVis alpha.4 workspace in one file; three 4.82 in storms give 315.7, 296.9 and 47.1 cfs.
+- [SWMMVis Automation Explorer (app)](wiki/entities/swmmvis-automation-explorer.md): Caleb Buahin's Python plugin for SWMMVis, modelled from its source; tool rules match its scanner on 46 of 47 cases.
 - [SWMM6 Shoebox (app)](wiki/entities/swmm6-shoebox.md): A one-site desk solved by OpenSWMM 6 and EPA 5.2.4; Green-Ampt in alpha.4 gave 0.99 against 19.54 cfs.
 - [Exam-First SWMM Harness (app)](wiki/entities/exam-first-swmm-harness.md): Exam first, harness second: held-out 0.496 to 0.807, sealed only 0.637 to 0.715; two OpenSWMM 6 defects.
 - [OpenHydro Bench Review (app)](wiki/entities/openhydro-bench-review.md): A review of a 1D-2D benchmark: the machinery holds, the scoring does not yet; a forged file wins one test.
@@ -776,6 +779,9 @@ App summaries
 - [S428](wiki/sources/S428-note-comparing-models-assumptions.md) (2026-12-06): note, Bob: people do not know how to compare models; too many assumptions and wishful thinking.
 - [S429](wiki/sources/S429-press-openswmm-mentor-post.md) (2026-12-08): LinkedIn post, Corinne Wiesner-Friedman announces openswmm-mentor for SWMMVis, with an "Ask Bob" mode on this second brain.
 - [S430](wiki/sources/S430-note-openswmm-mentor-links.md) (2026-12-08): note, Bob: the openswmm-mentor post's links do not work for him either; he left Corinne a note.
+- [S431](wiki/sources/S431-quiet-failure-app-md-v1-2-0.md) (2026-12-03): Quiet Failure v1.2.0, app .md; fit scores, OWA networks, solver tradeoffs, EXTRAN 4.4H, Bellinge gauges; replaces S399.
+- [S432](wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md) (2026-12-07): SWMM & ICM Knowledge Library, technical summary, artifact v101; replaces S394.
+- [S433](wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md) (2026-12-06): SWMMVis Automation Explorer v1.0.0, app .md.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

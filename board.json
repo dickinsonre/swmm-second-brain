@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 65,
+  "should": 71,
   "nice": 7,
-  "unsorted": 104,
+  "unsorted": 107,
   "done": 3,
-  "ranked": 178,
-  "waiting_bob": 105,
+  "ranked": 187,
+  "waiting_bob": 111,
   "stale": 31,
   "by_kind": {
    "task": 6,
-   "question": 102,
-   "review": 65,
+   "question": 105,
+   "review": 71,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 430,
+   "ingested": 433,
    "queued": 241,
    "superseded": 4,
    "duplicate": 4
@@ -1962,6 +1962,57 @@
    "score": 50
   },
   {
+   "id": "Q137",
+   "kind": "question",
+   "title": "Q137: Two counts in Quiet Failure 1.2.0 disagree with its own tables.",
+   "list": "unsorted",
+   "area": "Open questions: Gaps to decide",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Two counts in Quiet Failure 1.2.0 disagree with its own tables. user4 is called \"the 209-conduit network\" while every table scores 204 links, and user5 under roughness × 1.25 has 185 of 257 links at flow NSE 0.9 or better in one table and \"73 of 258 links fall below 0.9\" in another. Were five user4 links left out under the 1 L/s floor, and is user5 257 links or 258? Sources: S431.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
+   "id": "Q138",
+   "kind": "question",
+   "title": "Q138: On EXTRAN Example 1, conduit 8060 peaks at 67.6 cfs in the rebuilt EXTRAN 4.4H, against 44.2 cfs in the 1988 manual's Table 3-2 (an OCR reading the…",
+   "list": "unsorted",
+   "area": "Open questions: Gaps to decide",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "On EXTRAN Example 1, conduit 8060 peaks at 67.6 cfs in the rebuilt EXTRAN 4.4H, against 44.2 cfs in the 1988 manual's Table 3-2 (an OCR reading the source marks as doubtful) and 43.7 cfs from EPA SWMM 5.2.4. Is the 4.4H figure a spike in the rebuild, or is the manual reading wrong? A check of the scanned page would settle the manual's number. Sources: S431.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
+   "id": "Q139",
+   "kind": "question",
+   "title": "Q139: OpenSWMM 6.0.0-alpha.4 refuses Greenville SI with ERROR 119 (link 1307, a vertical ellipse, has a zero second dimension), while EPA SWMM 5.2.4 runs…",
+   "list": "unsorted",
+   "area": "Open questions: Gaps to decide",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "OpenSWMM 6.0.0-alpha.4 refuses Greenville SI with ERROR 119 (link 1307, a vertical ellipse, has a zero second dimension), while EPA SWMM 5.2.4 runs the same file. Is that a fault in the deck that 5.2.4 lets through, or a difference in how the two engines read an elliptical section? Sources: S431.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
    "id": "R:ai-raised-findings",
    "kind": "review",
    "title": "Read what changed on \"What the AI raised that Bob did not have in mind\"",
@@ -2011,6 +2062,23 @@
    "idle": 7,
    "stale": false,
    "score": 247
+  },
+  {
+   "id": "R:closed-balance-wrong-answer-swmm",
+   "kind": "review",
+   "title": "Read what changed on \"Closed balance, wrong answer: SWMM cases\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/closed-balance-wrong-answer-swmm.md"
+   ],
+   "body": "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:conduit-cross-sections",
@@ -2138,15 +2206,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-08",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/extran-manual-test-models.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table",
-   "idle": 4,
+   "body": "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
    "stale": false,
-   "score": 244
+   "score": 240
   },
   {
    "id": "R:findings-register",
@@ -2198,6 +2266,40 @@
    "idle": 4,
    "stale": false,
    "score": 244
+  },
+  {
+   "id": "R:kinematic-wave-and-steady-flow",
+   "kind": "review",
+   "title": "Read what changed on \"Kinematic wave and steady flow routing\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/kinematic-wave-and-steady-flow.md"
+   ],
+   "body": "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:openswmm6-solvers-measured",
+   "kind": "review",
+   "title": "Read what changed on \"OpenSWMM 6 solvers, measured\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/openswmm6-solvers-measured.md"
+   ],
+   "body": "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:reading-swmm-output",
@@ -2370,6 +2472,23 @@
    "score": 242
   },
   {
+   "id": "R:bellinge-app",
+   "kind": "review",
+   "title": "Read what changed on \"Bellinge (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/bellinge-app.md"
+   ],
+   "body": "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:bobs-github-repositories",
    "kind": "review",
    "title": "Read what changed on \"Bob's GitHub repositories (where the rest of the material lives)\"",
@@ -2540,6 +2659,23 @@
    "score": 244
   },
   {
+   "id": "R:quiet-failure",
+   "kind": "review",
+   "title": "Read what changed on \"Quiet Failure (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/quiet-failure.md"
+   ],
+   "body": "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026 on version 1.2.0",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:robert-dickinson-career-notes",
    "kind": "review",
    "title": "Read what changed on \"Robert (Bob) Dickinson: career notes from the sources\"",
@@ -2665,15 +2801,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-08",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/swmm-icm-knowledge-library.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S84 added to the 163 articles and 66 editions",
-   "idle": 4,
+   "body": "2026-12-04 (lint): a citation to S84 added to the 163 articles and 66 editions; 2026-12-08 (S432 ingest): a paragraph headed Added 8 December 2026 on artifact v101",
+   "idle": 0,
    "stale": false,
-   "score": 244
+   "score": 240
   },
   {
    "id": "R:swmm-qa-report-bench",
@@ -2699,15 +2835,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-08",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/swmm5-kw.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence",
-   "idle": 4,
+   "body": "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
+   "idle": 0,
    "stale": false,
-   "score": 244
+   "score": 240
   },
   {
    "id": "R:swmm5-language-ports",
@@ -2759,6 +2895,23 @@
    "idle": 7,
    "stale": false,
    "score": 247
+  },
+  {
+   "id": "R:swmm6-ux-explorer",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM6 UX Explorer (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm6-ux-explorer.md"
+   ],
+   "body": "2026-12-08 (S433 ingest): a one-line paragraph headed Added 8 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:teacher-forced-swmm",
@@ -2818,15 +2971,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "waiting_on": "bob",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added",
-   "idle": 3,
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added",
+   "idle": 0,
    "stale": false,
-   "score": 243
+   "score": 240
   },
   {
    "id": "R:overview",
@@ -2840,7 +2993,7 @@
    "links": [
     "wiki/overview.md"
    ],
-   "body": "2026-12-04 (lint): citations to S04, S63, S64, S66, S68, S69, S71 and S72 added to the lines in section 6 they back; S187 taken off the sources list, since no sentence here rests on it; 2026-12-05 (S425 to S427 ingest): a line added at the end of section 6, headed Added 5 December 2026; 2026-12-08 (S429 ingest): a line added at the end of section 6, headed Added 8 December 2026",
+   "body": "2026-12-04 (lint): citations to S04, S63, S64, S66, S68, S69, S71 and S72 added to the lines in section 6 they back; S187 taken off the sources list, since no sentence here rests on it; 2026-12-05 (S425 to S427 ingest): a line added at the end of section 6, headed Added 5 December 2026; 2026-12-08 (S429 ingest): a line added at the end of section 6, headed Added 8 December 2026; 2026-12-08 (S431 to S433 ingest): a line added at the end of section 6, headed Added 8 December 2026 (second)",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -3052,7 +3205,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 37 wiki pages you have never reviewed",
+   "title": "Read the 43 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -3062,17 +3215,17 @@
     "wiki/app-table.md",
     "wiki/concepts/ai-agents-that-drive-swmm.md",
     "wiki/concepts/comparing-models-assumptions.md",
+    "wiki/concepts/flow-is-the-forgiving-variable.md",
     "wiki/concepts/formal-proofs-for-swmm.md",
+    "wiki/concepts/routing-methods-how-far-each-gets-you.md",
     "wiki/concepts/swmm1-listing-faults.md",
     "wiki/entities/openswmm-mentor.md",
     "wiki/entities/swmm5-xsect-lean.md",
+    "wiki/entities/swmmvis-automation-explorer.md",
     "wiki/sources/S401-note-q20-common-test-models.md",
-    "wiki/sources/S402-note-q22-python-port-unrun-models.md",
-    "wiki/sources/S403-note-q06-start-dates.md",
-    "wiki/sources/S404-note-q38-drop-unattributed-grades.md",
-    "wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md"
+    "wiki/sources/S402-note-q22-python-port-unrun-models.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/openswmm-mentor.md, wiki/entities/swmm5-xsect-lean.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/openswmm-mentor.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md",
    "idle": null,
    "stale": false,
    "score": 140

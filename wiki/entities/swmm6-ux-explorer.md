@@ -1,10 +1,11 @@
 ---
 title: "SWMM6 UX Explorer (app)"
 type: entity
-updated: 2026-11-18
-sources: [S284]
+updated: 2026-12-08
+sources: [S284, S433]
 tags: [apps, swmm6, user-interface, design-storms, atlas-14, usgs]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-08 (S433 ingest): a one-line paragraph headed Added 8 December 2026"
 ---
 Bob's app SWMM6 UX Explorer: a single-file browser copy of the SWMMVis desktop workspace for OpenSWMM 6 alpha.4 around a small live model (59 junctions, 59 conduits, 58 subcatchments on 222 ac), with NOAA Atlas 14, USGS and 3DEP data tools and three candidate design storms; it also reads and writes a SWMM5 file. Version and date 2026-11-03 [S284](../sources/S284-swmm6-ux-explorer-summary.md). Netlify address, from its `links:` line: https://swmm6-ux-explorer.netlify.app [S284](../sources/S284-swmm6-ux-explorer-summary.md).
 
@@ -22,3 +23,5 @@ Bob's app SWMM6 UX Explorer: a single-file browser copy of the SWMMVis desktop w
 **Noted at ingest.** 4.82 x 25.4 = 122.4 mm (our arithmetic, as the Doc states).
 
 See [Apps summarized on 17 and 18 November 2026: SWMM6, benchmarks and ICM results](../concepts/apps-from-pages-swmm6-and-benchmarks.md), [Design storms and temporal patterns](../concepts/design-storm-patterns.md), [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md), [Subcatchment width](../concepts/subcatchment-width.md).
+
+**Added 8 December 2026.** A second app on SWMMVis, [SWMMVis Automation Explorer (app)](swmmvis-automation-explorer.md), explains its Python scripting plugin and writes a starter workspace for it [S433](../sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md).
