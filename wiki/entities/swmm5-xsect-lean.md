@@ -1,8 +1,8 @@
 ---
 title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections)"
 type: entity
-updated: 2026-12-05
-sources: [S425, S426, S427, S366]
+updated: 2026-12-09
+sources: [S425, S426, S427, S366, S434]
 tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
 reviewed: no
 ---
@@ -36,5 +36,7 @@ Finding 4 is the third sighting of the same line: the [SWMM QA Report Bench](swm
 **Limits it states.** Rationals, not doubles; "`lookup` is monotone on [0,1]" not yet proved; circular, force-main, parabolic, power, mod-basket, rect-round, irregular, custom and street sections not covered, for want of Mathlib [S425](../sources/S425-swmm5-xsect-lean-readme.md). The proofs were not rebuilt for this wiki (Q134) [S426](../sources/S426-note-formal-proofs-citations-checked.md).
 
 **What a Claude answer made of it.** Proof of concept for writing engine properties down once, for specifications from hydraulics, and for proofs as references for the ports (AI-written passage) [S427](../sources/S427-note-formal-proofs-claude-answer.md). See [Formal proofs for SWMM](../concepts/formal-proofs-for-swmm.md).
+
+**A target from the corpus census.** The census of the 1729 corpus found the cross-section lines EPA 5.2.4 reads differently from what they say, all inside `xsect_setParams`: 450 ellipse or arch lines whose Geom2 = 0 makes Geom1 a size code, 222 where a Geom3 code overrides the dimensions, 101 raised radii [S434](../sources/S434-note-corpus-1729-census-epa524.md). The census note suggests stating that function's accept set here, with positive full area and an arc that fits for every accepted section (AI-written passage, not checked against the code) [S434](../sources/S434-note-corpus-1729-census-epa524.md).
 
 See [The SWMM findings register](../concepts/findings-register.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).

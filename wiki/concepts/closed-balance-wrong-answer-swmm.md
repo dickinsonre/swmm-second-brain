@@ -1,11 +1,11 @@
 ---
 title: "Closed balance, wrong answer: SWMM cases"
 type: concept
-updated: 2026-12-08
-sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431]
+updated: 2026-12-09
+sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431, S434]
 tags: [verification, method, continuity]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026"
 ---
 Cases from the SWMM findings register and from runs of SWMM engines in which the mass balance closed and the answer was wrong. Part of [Continuity is not validation](continuity-is-not-validation.md).
 
@@ -26,3 +26,5 @@ Cases from the SWMM findings register and from runs of SWMM engines in which the
 **Added 8 December 2026: two more cases** [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 - Session 80, a training network exported from InfoWorks ICM, runs without an error at +0.133 % continuity. It receives 0.257 in of rain instead of 1.283 in, and its outfall peaks at 30.25 cfs instead of 172.10. The export wrote GAGE1's recording interval as 1 minute against a 5-minute series. EPA SWMM 5.2.4 says so once, as WARNING 09. With the interval set to 00:05 the export gives 1.283 in, 172.11 cfs and +0.056 %.
 - On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low and report -0.591 % and 0.000 % continuity, with no warnings.
+
+**Added 9 December 2026: how common the Session 80 case is.** In the 1729 corpus 67 used rain gages record faster than their series step; EPA 5.2.4 warns (WARNING 09) and runs, and the 49 with intensity data keep from under 1 % to 50 % of the series' rain [S434](../sources/S434-note-corpus-1729-census-epa524.md). Measured: a 15-minute gage on an hourly series received 1.000 in of 4.0 in [S434](../sources/S434-note-corpus-1729-census-epa524.md). 44 of the 49 are in the OpenSWMM review and engine test folders [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [What EPA SWMM 5.2.4 reads differently from what a line says](epa-524-silent-readings.md).

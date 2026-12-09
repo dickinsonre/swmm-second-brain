@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->107 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->109 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -21,6 +21,7 @@ Hydraulics
 - [How SWMM 5 is organized: objects, state and the time loop](wiki/concepts/swmm5-objects-state-time-loop.md): compartments, objects, the 21 state variables, the runoff and routing loop, interpolation and units, from the EPA hydraulics manual.
 - [Conduit cross-sections: the built-in shapes](wiki/concepts/conduit-cross-sections.md): the 20 standard shapes, their lookup tables, area at maximum flow (0.92 to 0.9756 of full) and critical and normal depth
 - [Shape curves, transects and storage curves](wiki/concepts/shape-curves-transects-storage-curves.md): geometry the user supplies: custom closed shapes, irregular channels with overbanks and meander, storage units
+- [What EPA SWMM 5.2.4 reads differently from what a line says](wiki/concepts/epa-524-silent-readings.md): an outfall gate dropped by a route-to, FLOW_EXPANSION read as FLOW, Geom2 = 0 ellipses built as standard pipes, barrels in a char, gages that lose rain; each with its line of code.
 - [Pumps and pump curves](wiki/concepts/pumps-and-pump-curves.md): five pump kinds, how a curve is read, and the rule that keeps an inlet node from going dry.
 - [Orifices](wiki/concepts/orifices.md): side and bottom orifices, coefficient 0.6, weir behavior when not submerged, and the surface area kept from the equivalent pipe.
 - [Weirs and outlets](wiki/concepts/weirs-and-outlets.md): weir kinds and coefficients (3.33, 2.5, 2.34 to 3.32), the corrected side weir exponent, submergence, surcharge, and rating-curve outlets.
@@ -132,6 +133,7 @@ Vocabulary
 - [Flow Systems Ontology (FSO)](wiki/concepts/flow-systems-ontology.md): a published vocabulary for flow-system topology, from building HVAC; a proposed alignment of SWMM 5 objects waits in ONTOLOGY.md (Q98).
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
 - [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
+- [The 1729 corpus census against EPA SWMM 5.2.4's reader](wiki/concepts/corpus-census-against-epa-reader.md): 4,540 decks read by EPA's own rules and checked on 619 in EPA; 618,462 references to nowhere, 15,503 refused cross-section lines, 16 SI twins with US numbers.
 - [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
 - [Comparing models: what the comparison assumes](wiki/concepts/comparing-models-assumptions.md): Bob's claim that comparisons rest on assumptions and wishful thinking, argued in seven habits with a case each, and what a comparison needs.
 
@@ -782,6 +784,7 @@ App summaries
 - [S431](wiki/sources/S431-quiet-failure-app-md-v1-2-0.md) (2026-12-03): Quiet Failure v1.2.0, app .md; fit scores, OWA networks, solver tradeoffs, EXTRAN 4.4H, Bellinge gauges; replaces S399.
 - [S432](wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md) (2026-12-07): SWMM & ICM Knowledge Library, technical summary, artifact v101; replaces S394.
 - [S433](wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md) (2026-12-06): SWMMVis Automation Explorer v1.0.0, app .md.
+- [S434](wiki/sources/S434-note-corpus-1729-census-epa524.md) (2026-12-09): note (run), the 1729 corpus read by EPA SWMM 5.2.4's reader rules and checked in EPA; every line EPA reached refused as predicted.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

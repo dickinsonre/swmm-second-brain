@@ -1,11 +1,11 @@
 ---
 title: "Conduit cross-sections: the built-in shapes"
 type: concept
-updated: 2026-12-05
-sources: [S60, S262, S425, S426]
+updated: 2026-12-09
+sources: [S60, S262, S425, S426, S434]
 tags: [hydraulics, swmm5, primary-document, geometry]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026"
+changed_after_review: "2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026"
 ---
 Every routing method in SWMM 5 needs the geometry of a partly full conduit. This page is section 5.1 and section 5.5 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Shapes the user draws are on [Shape curves, transects and storage curves](shape-curves-transects-storage-curves.md).
 
@@ -50,3 +50,5 @@ For open shapes the area at maximum flow is the full area [S60](../sources/S60-e
 **Added 17 November 2026, fourth batch.** [SWMM5 · SWMM6 Curve Sections (app)](../entities/swmm5-swmm6-curve-sections.md) replaces the lookup tables with arcs and lines. In a Gothic sewer in dry weather the tables make the last conduit ring between about 0.46 and 0.98 cfs and hand the outfall a peak 29 % bigger than the 0.76 cfs that ever entered; with curves it climbs to 0.760. The Horseshoe's width table describes another outline than its other four, about 12 % apart at y/H = 0.08 [S262](../sources/S262-swmm5-swmm6-curve-sections-summary.md). A summary Claude wrote from the page (Q108).
 
 **Added 5 December 2026.** Lean 4 proofs over `xsect.dat` and `xsect.c` find that all 15 area and depth tables increase strictly, that the egg-shaped section-factor table jumps near empty, that RECT_TRIANGULAR accepts a triangle taller than the section with too small a full area, and that the `sMax` multipliers for egg, horseshoe and semi-elliptical (1.065, 1.077, 1.045) differ from the table peaks (1.06517, 1.07694, 1.05) [S425](../sources/S425-swmm5-xsect-lean-readme.md); rerun on the v5.2.4 tag [S426](../sources/S426-note-formal-proofs-citations-checked.md). See [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md).
+
+**Added 9 December 2026.** EPA 5.2.4 turns an ellipse or arch with Geom2 = 0 into a standard pipe: `xsect.c:553` copies Geom1 into the size-code slot, so Greenville's 9.84 ft vertical ellipse runs as standard size 9, 60 in by 38 in [S434](../sources/S434-note-corpus-1729-census-epa524.md). The 1729 corpus has 450 such lines in 75 decks, and 101 rect-round or baskethandle radii below half the width that EPA raises to half [S434](../sources/S434-note-corpus-1729-census-epa524.md). A shape `xsect_setParams` refuses is reported as ERROR 211 "invalid number" with no number shown (`link.c:247`); 15,503 corpus lines are refused, 12,540 of them with Geom1 0 or less [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [What EPA SWMM 5.2.4 reads differently from what a line says](epa-524-silent-readings.md).

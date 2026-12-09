@@ -1,8 +1,8 @@
 ---
 title: How far each routing method gets you
 type: concept
-updated: 2026-12-08
-sources: [S431, S17, S195]
+updated: 2026-12-09
+sources: [S431, S17, S195, S434]
 tags: [hydraulics, routing, kinematic-wave, dynamic-wave, swmm6, extran, model-comparison]
 reviewed: no
 ---
@@ -23,6 +23,8 @@ Five routing methods ran the same files in [Quiet Failure (app)](../entities/qui
 **On real networks** [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md)
 - Greenville SI: diffusion wave matches 95.9 % of links, kinematic wave 43.3 %, steady flow 22.7 %, against a reference that itself loses 5.71 %. OpenSWMM 6 refuses the file (Q139).
 - Bellinge, 31 August 2015: kinematic wave and steady flow are refused, because two pumps leave one wet well; see [Bellinge (app)](../entities/bellinge-app.md) for the gauges.
+
+**The Greenville SI deck.** The source does not name the file it scored. The corpus deck of that name, with the same 235 links [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md), has [JUNCTIONS], [CONDUITS], [XSECTIONS] and [STORAGE] lines identical to the CFS deck's under FLOW_UNITS LPS, so it is the US network with feet read as meters [S434](../sources/S434-note-corpus-1729-census-epa524.md). Its link 1307 is the Geom2 = 0 ellipse EPA reads as a standard size code and OpenSWMM 6 refuses [S434](../sources/S434-note-corpus-1729-census-epa524.md). See Q139 and Q140.
 
 **The source's limit.** "All of this is agreement with EPA dynamic wave, not accuracy." Only the analytical channels and the Bellinge gauges are references outside the engines [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 

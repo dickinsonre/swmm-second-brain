@@ -1,11 +1,11 @@
 ---
 title: 1729-SWMM5-Models-2030 (the corpus)
 type: entity
-updated: 2026-12-01
-sources: [S23, S29, S30, S35, S41, S42, S43, S45, S52, S54, S74, S87, S89, S75, S79, S193, S195, S196, S197, S208, S211, S212, S215, S216, S230, S231, S260, S271, S290, S270, S274, S424]
+updated: 2026-12-09
+sources: [S23, S29, S30, S35, S41, S42, S43, S45, S52, S54, S74, S87, S89, S75, S79, S193, S195, S196, S197, S208, S211, S212, S215, S216, S230, S231, S260, S271, S290, S270, S274, S424, S434]
 tags: [corpus, verification, swmm5, swmm6]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S424 ingest): a paragraph added after Size and the gate set, headed Added 1 December 2026 (S424)"
+changed_after_review: "2026-12-01 (S424 ingest): a paragraph added after Size and the gate set, headed Added 1 December 2026 (S424); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434)"
 ---
 Bob's public repository of SWMM5 models, https://github.com/SWMMBobSWMM6/1729-SWMM5-Models-2030 [S23](../sources/S23-swmm6-csharp-readme.md).
 
@@ -48,3 +48,5 @@ See [Byte-for-byte gate](../concepts/byte-for-byte-gate.md), [SWMM6 language tra
 **Added 17 November 2026, fourth batch.** From the fourth batch: the importer of Pablo Martinez's UK Flood Sandbox, run on 4,530 corpus files, would stop 3,451 on US flow units alone [S260](../sources/S260-sandbox-companion-summary.md).
 
 **Added 18 November 2026.** From the 18 November batch: the SWMM 4.4H Workbench translated 300 corpus models to SWMM4 [S271](../sources/S271-swmm44h-workbench-summary.md); the SWMM Evidence Board builds its planted-fault cases from corpus models [S290](../sources/S290-swmm-evidence-board-app-md.md); How Many Languages ran 440 models from six folders [S270](../sources/S270-how-many-languages-swmm5-summary.md). Tri-Pyramid says its parsers have not been run on the 3,813-model corpus the page can reach [S274](../sources/S274-tri-pyramid-summary.md).
+
+**Added 9 December 2026 (S434).** A census read all 4,540 decks by EPA SWMM 5.2.4's own reader rules and had EPA check the result on 619 of them: 3,816 distinct contents, 22,604,257 references, 618,462 of them pointing at nothing in 114 decks, 1,053 duplicate names in 29 decks, and 15,503 cross-section lines EPA refuses [S434](../sources/S434-note-corpus-1729-census-epa524.md). In 16 pairs of the same network that differ in unit system, [JUNCTIONS] and [CONDUITS] are identical, so feet are read as meters; `Greenville/Greenville_all_SWMM5_Features_SI_Units.inp` is one (Q140) [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [The 1729 corpus census against EPA SWMM 5.2.4's reader](../concepts/corpus-census-against-epa-reader.md).

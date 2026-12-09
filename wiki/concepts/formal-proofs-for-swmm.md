@@ -1,8 +1,8 @@
 ---
 title: Formal proofs for SWMM
 type: concept
-updated: 2026-12-05
-sources: [S427, S425, S426, S424, S22]
+updated: 2026-12-09
+sources: [S427, S425, S426, S424, S22, S434]
 tags: [verification, formal-proofs, swmm5, swmm6, ai]
 reviewed: no
 ---
@@ -29,5 +29,7 @@ A formal proof states a property of the engine code once and has a checker confi
 - Proofs stop at the engine. Whether a model matches a real sewer is calibration and judgment; "no proof covers Manning's n". See [Calibration, validation and uncertainty](calibration-validation-uncertainty.md).
 
 **Not in the sources.** Lean is a proof assistant: a program that checks every step of a proof against a small trusted core, its kernel. A "kernel-checked" theorem is one that core accepted.
+
+**A census before a proof.** The 1729 corpus census applied the Lean-law idea without Lean: EPA 5.2.4's reader rules, checked against EPA on 4,690 lines with none wrong [S434](../sources/S434-note-corpus-1729-census-epa524.md). Its note suggests that what is left for a proof is the cross-section routine, the outfall token rule and the gage interval, not the lookups (AI-written passage) [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [The 1729 corpus census](corpus-census-against-epa-reader.md).
 
 See [Continuity is not validation](continuity-is-not-validation.md), [The byte-for-byte gate](byte-for-byte-gate.md), [The SWMM findings register](findings-register.md).
