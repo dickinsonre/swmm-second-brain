@@ -18,22 +18,22 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 71,
+  "should": 76,
   "nice": 7,
-  "unsorted": 109,
+  "unsorted": 111,
   "done": 3,
-  "ranked": 189,
-  "waiting_bob": 113,
+  "ranked": 196,
+  "waiting_bob": 119,
   "stale": 72,
   "by_kind": {
    "task": 6,
-   "question": 107,
-   "review": 71,
+   "question": 109,
+   "review": 76,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 434,
-   "queued": 251,
+   "ingested": 444,
+   "queued": 241,
    "superseded": 4,
    "duplicate": 4
   }
@@ -634,6 +634,23 @@
    "idle": 21,
    "stale": false,
    "score": 71
+  },
+  {
+   "id": "Q142",
+   "kind": "question",
+   "title": "Q142: The license of openswmm.engine at the develop commit 8dd7387.",
+   "list": "unsorted",
+   "area": "Open questions: Sources that disagree",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "The license of openswmm.engine at the develop commit 8dd7387. Mesh Bridge's summary says the LICENSE file there is MIT while the engine documentation and the openswmm wheel's metadata say Apache 2.0 S441; the finite-volume explainer's summary gives the engine as Apache-2.0 at the same commit S440. Both are AI-written passages. Reading LICENSE at 8dd7387 would settle it. Sources: S440, S441.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
   },
   {
    "id": "Q25",
@@ -2047,6 +2064,23 @@
    "score": 91
   },
   {
+   "id": "Q143",
+   "kind": "question",
+   "title": "Q143: Three app summaries written by Claude from the published page under app rule 6, with nothing rerun: Streets to SWMM 0.9.4, How SWMM6 Works and…",
+   "list": "unsorted",
+   "area": "Open questions: Gaps to decide",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Three app summaries written by Claude from the published page under app rule 6, with nothing rerun: Streets to SWMM 0.9.4, How SWMM6 Works and Master SWMM PDF. Bob to read them. Sources: S442, S443, S444.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
+  },
+  {
    "id": "R:ai-raised-findings",
    "kind": "review",
    "title": "Read what changed on \"What the AI raised that Bob did not have in mind\"",
@@ -2353,6 +2387,23 @@
    "score": 246
   },
   {
+   "id": "R:shape-curves-transects-storage-curves",
+   "kind": "review",
+   "title": "Read what changed on \"Shape curves, transects and storage curves\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/shape-curves-transects-storage-curves.md"
+   ],
+   "body": "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:swmm-version-history",
    "kind": "review",
    "title": "Read what changed on \"SWMM version history, 1969 to 2026\"",
@@ -2470,6 +2521,40 @@
    "idle": 5,
    "stale": false,
    "score": 245
+  },
+  {
+   "id": "R:wasm-against-native-builds",
+   "kind": "review",
+   "title": "Read what changed on \"WebAssembly builds against native builds\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/wasm-against-native-builds.md"
+   ],
+   "body": "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:weirs-and-outlets",
+   "kind": "review",
+   "title": "Read what changed on \"Weirs and outlets\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/weirs-and-outlets.md"
+   ],
+   "body": "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:where-languages-part-from-c",
@@ -2642,6 +2727,40 @@
    "score": 246
   },
   {
+   "id": "R:master-swmm-pdf",
+   "kind": "review",
+   "title": "Read what changed on \"Master SWMM PDF (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/master-swmm-pdf.md"
+   ],
+   "body": "2026-12-10 (S444 ingest): a paragraph added at the end, headed Added 10 December 2026 (S444)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:meshing-field-guide",
+   "kind": "review",
+   "title": "Read what changed on \"Meshing Field Guide (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/meshing-field-guide.md"
+   ],
+   "body": "2026-12-10 (S439 to S441 ingest): a paragraph added at the end, headed Added 10 December 2026 (S439, S441)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:mirab-test-bench",
    "kind": "review",
    "title": "Read what changed on \"Mirab Test Bench (app)\"",
@@ -2665,15 +2784,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/openswmm-6-and-hydrocouple.md"
    ],
-   "body": "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434)",
-   "idle": 1,
+   "body": "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443)",
+   "idle": 0,
    "stale": false,
-   "score": 241
+   "score": 240
   },
   {
    "id": "R:openswmm-forum",
@@ -3005,15 +3124,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "waiting_on": "bob",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added",
-   "idle": 1,
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added",
+   "idle": 0,
    "stale": false,
-   "score": 241
+   "score": 240
   },
   {
    "id": "R:overview",
@@ -3022,15 +3141,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "waiting_on": "bob",
    "links": [
     "wiki/overview.md"
    ],
-   "body": "2026-12-04 (lint): citations to S04, S63, S64, S66, S68, S69, S71 and S72 added to the lines in section 6 they back; S187 taken off the sources list, since no sentence here rests on it; 2026-12-05 (S425 to S427 ingest): a line added at the end of section 6, headed Added 5 December 2026; 2026-12-08 (S429 ingest): a line added at the end of section 6, headed Added 8 December 2026; 2026-12-08 (S431 to S433 ingest): a line added at the end of section 6, headed Added 8 December 2026 (second); 2026-12-09 (S434 ingest): a line added at the end of section 2, headed Added 9 December 2026",
-   "idle": 1,
+   "body": "2026-12-04 (lint): citations to S04, S63, S64, S66, S68, S69, S71 and S72 added to the lines in section 6 they back; S187 taken off the sources list, since no sentence here rests on it; 2026-12-05 (S425 to S427 ingest): a line added at the end of section 6, headed Added 5 December 2026; 2026-12-08 (S429 ingest): a line added at the end of section 6, headed Added 8 December 2026; 2026-12-08 (S431 to S433 ingest): a line added at the end of section 6, headed Added 8 December 2026 (second); 2026-12-09 (S434 ingest): a line added at the end of section 2, headed Added 9 December 2026; 2026-12-10 (S435 to S444 ingest): a line added at the end of section 6, headed Added 10 December 2026; app counts in What is missing from raw raised by ten",
+   "idle": 0,
    "stale": false,
-   "score": 241
+   "score": 240
   },
   {
    "id": "R:S19-li-edition-29-engine-speed",
@@ -3239,7 +3358,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 46 wiki pages you have never reviewed",
+   "title": "Read the 66 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -3248,6 +3367,7 @@
    "links": [
     "wiki/app-table.md",
     "wiki/concepts/ai-agents-that-drive-swmm.md",
+    "wiki/concepts/apps-from-triage-2026-12-10.md",
     "wiki/concepts/comparing-models-assumptions.md",
     "wiki/concepts/corpus-census-against-epa-reader.md",
     "wiki/concepts/epa-524-silent-readings.md",
@@ -3255,11 +3375,10 @@
     "wiki/concepts/formal-proofs-for-swmm.md",
     "wiki/concepts/routing-methods-how-far-each-gets-you.md",
     "wiki/concepts/swmm1-listing-faults.md",
-    "wiki/entities/openswmm-mentor.md",
-    "wiki/entities/swmm5-xsect-lean.md",
-    "wiki/entities/swmmvis-automation-explorer.md"
+    "wiki/entities/flow-calculator-guide.md",
+    "wiki/entities/gaussian-splat-mesh.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/openswmm-mentor.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md",
    "idle": null,
    "stale": false,
    "score": 140
@@ -3283,24 +3402,6 @@
    "score": 100
   },
   {
-   "id": "I:apps",
-   "kind": "ingest",
-   "title": "Ingest the 21 queued apps sources",
-   "list": "nice",
-   "area": "Ingest backlog",
-   "added": "",
-   "updated": "",
-   "waiting_on": "agent",
-   "links": [
-    "raw/MANIFEST.csv",
-    "raw/apps"
-   ],
-   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; flow-calculator-guide; Gaussian Splat Mesh; How SWMM6 Works; Kleinian SWMM; Master SWMM PDF; Mesh Bridge; …",
-   "idle": null,
-   "stale": false,
-   "score": 100
-  },
-  {
    "id": "I:manuals",
    "kind": "ingest",
    "title": "Ingest the 18 queued manuals sources",
@@ -3314,6 +3415,24 @@
     "raw/manuals"
    ],
    "body": "Say \"ingest the next batch\" to start. Queued: EPA/600/R-16/093; EPA-600/2-84-109a; 29. See the text for full explanation of buildup-washoff equation options and interpretation of parameters.; EPA 600-R-14-428 September 2014; a30193; <table>; <img src=\"./media/image1.jpg\" style=\"width:8.5in;height:11in\" />**EPA/600/R*-*14/413b Revised September 2015**; This file documents changes made to swmm44gu by Wayne Huber or others; …",
+   "idle": null,
+   "stale": false,
+   "score": 100
+  },
+  {
+   "id": "I:apps",
+   "kind": "ingest",
+   "title": "Ingest the 11 queued apps sources",
+   "list": "nice",
+   "area": "Ingest backlog",
+   "added": "",
+   "updated": "",
+   "waiting_on": "agent",
+   "links": [
+    "raw/MANIFEST.csv",
+    "raw/apps"
+   ],
+   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; Kleinian SWMM; Modeling Docs Library; The Rational Limit; Replit App Catalog; SWMM Model Comparison Tool; SWMM Second Brain; …",
    "idle": null,
    "stale": false,
    "score": 100

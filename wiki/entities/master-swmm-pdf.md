@@ -1,10 +1,11 @@
 ---
 title: Master SWMM PDF (app)
 type: entity
-updated: 2026-11-15
-sources: [S19, S86]
+updated: 2026-12-10
+sources: [S19, S86, S444]
 tags: [apps, literature, citations, swmm-history]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-10 (S444 ingest): a paragraph added at the end, headed Added 10 December 2026 (S444)"
 ---
 Bob's cited library of SWMM and rainfall-runoff literature: a page where no PDF sits on the shelf without a complete citation. Made in one session on 25 October 2026 [S86](../sources/S86-master-swmm-pdf-page-text.md).
 
@@ -31,3 +32,5 @@ The 1988 manual is the one by Huber and Dickinson; its EXTRAN addendum is cited 
 **What no person has checked.** "The 38 citations themselves, the license calls and the summaries." They are Claude's work until Bob or another reader confirms them [S86](../sources/S86-master-swmm-pdf-page-text.md).
 
 **For this wiki.** The page stores a PDF for others only when it is a U.S. government or Creative Commons document [S86](../sources/S86-master-swmm-pdf-page-text.md). This repository's schema likewise keeps third-party papers out of `raw/` without Bob's say. Which of the 38 documents are hosted is not in the source.
+
+**Added 10 December 2026 (S444).** A technical summary written from the page adds counts S86 did not give: 38 documents (5 manuals and reports, 24 journal articles, 8 conference papers and chapters, 1 thesis) dated 1983 to 2022 plus one undated; 32 with a page map; 25 DOIs resolved and 25 Academia.edu pages matched; page offsets agreed in 12 of 14 cases. No person has checked the citations, license calls or card summaries. The summary was written by Claude and Bob has not read it (Q143) [S444](../sources/S444-master-swmm-pdf-summary.md).

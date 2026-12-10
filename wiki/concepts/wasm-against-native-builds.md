@@ -1,10 +1,11 @@
 ---
 title: WebAssembly builds against native builds
 type: concept
-updated: 2026-12-01
-sources: [S68, S73, S74, S76, S77, S78, S79, S80, S81, S82, S83, S157, S193, S194, S195, S196, S197, S199, S206, S210, S211, S212, S214, S222, S224, S229, S228, S242, S231, S227, S270, S274, S275, S283, S291, S285, S271, S377, S397]
+updated: 2026-12-10
+sources: [S68, S73, S74, S76, S77, S78, S79, S80, S81, S82, S83, S157, S193, S194, S195, S196, S197, S199, S206, S210, S211, S212, S214, S222, S224, S229, S228, S242, S231, S227, S270, S274, S275, S283, S291, S285, S271, S377, S397, S435, S437]
 tags: [wasm, verification, swmm5, math-library, apps]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437)"
 ---
 Most of Bob's engine apps run EPA SWMM 5.2.4 compiled to WebAssembly inside the page. Does that build give the same answers as a native build of the same C? Several apps tested it, and they do not all report the same thing. One of them found the cause [S82](../sources/S82-mirab-test-bench-summary.md).
 
@@ -75,3 +76,5 @@ Two more builds: Engine Race's stock and fast builds, Emscripten 3.1.51, wasm SH
 **Added 19 November 2026.** [FV Link Lab](../entities/fv-link-lab.md) compared its two WebAssembly engines with native over the 73 EPA regression models. Stock and finite-volume builds each gave 65 identical, 1 `.rpt` with round-off only, 6 `.out` files that differ and 1 with the same error; the largest difference is 16.2 cfs in 1,962 cfs (0.83 %, user5), and the source says it follows the math library, musl against glibc [S377](../sources/S377-fv-link-lab-app-md.md). The null effect of the `[FV_LINKS]` patch still holds exactly inside WebAssembly on all 73 [S377](../sources/S377-fv-link-lab-app-md.md). In the page, 9 samples run through its own engines and native gave 18 `.out` files byte-identical [S377](../sources/S377-fv-link-lab-app-md.md).
 
 **Added 1 December 2026: an eleventh build, and a large difference.** A browser build of 5.2.4 made with Emscripten 3.1.6 (`swmm5.wasm` 458,824 bytes, SHA-256 `05a08940`) gave `.out` files byte-identical to a native gcc build on three models and different on the fourth, `Hydraulics_380_nodes.inp` (380 junctions, 382 warnings): flow routing continuity -0.516 percent in the browser against -0.078 native, and 280 of 382 links differing by more than 10 percent of their own peak at some instant [S397](../sources/S397-note-wasm-vs-native-380-nodes.md). Native `-O0` and Release builds agree exactly there, so the difference comes with the WebAssembly build [S397](../sources/S397-note-wasm-vs-native-380-nodes.md). No native build linked against musl was made, so whether this is the Mirab bench's math-library effect is untested (Q129).
+
+**Added 10 December 2026 (S435, S437).** Two more apps compared their WebAssembly engine with a native build of the same EPA 5.2.4 source. Weirs & Transects: largest difference 5.00e-7 ft over 26 weir and transect cases [S435](../sources/S435-weirs-and-transects-app-md-v1-0-0.md). SWMM5 Rain Cast, built with Zig as a wasm32-wasi reactor: 0 differing report lines of 1,372 on six storms, clock-time lines excluded [S437](../sources/S437-swmm5-rain-cast-app-md-v1-0-0.md). Both are single small models, not the EPA test suite.

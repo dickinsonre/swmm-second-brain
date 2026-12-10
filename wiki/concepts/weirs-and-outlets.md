@@ -1,10 +1,11 @@
 ---
 title: Weirs and outlets
 type: concept
-updated: 2026-11-17
-sources: [S60, S192]
+updated: 2026-12-10
+sources: [S60, S192, S435]
 tags: [hydraulics, swmm5, regulators, primary-document]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)"
 ---
 Weirs and outlets are, with [orifices](orifices.md), SWMM 5's flow regulator links [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). This page is sections 6.3 and 6.4 of the EPA hydraulics manual, a primary document, in digest. The equations did not survive the conversion of the raw file, so they are given in words [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
 
@@ -38,3 +39,5 @@ A broad crest acts as sharp-crested, 3.32, once the head is more than about twic
 **Not in the sources yet.** Section 6.3.6 and steps 3 to 6 of the weir summary are missing from the raw file (Q60 in [Open questions](../open-questions.md)).
 
 **Added 17 November 2026: the weir's surcharge flag on EXTRAN4.** In EPA SWMM 5.2.4 a weir's canSurcharge defaults to 1 (`link.c:2046`). On EXTRAN4, node 82309 peaks at 12.03 ft with the flag YES and 20.28 ft with NO, and the weir's peak flow is 28.11 against 12.47 cfs; EPA's 2006 figure shows 14.21 ft [S192](../sources/S192-swmm-qa-report-bench-app-md.md). The app that measured it files this as an observation, O1, not a defect.
+
+**Added 10 December 2026 (S435).** Bob's app [Weirs & Transects](../entities/weirs-and-transects.md) ports the five weir types from EPA SWMM 5.2.4's link.c and roadway.c and checks them against the engine: 14 weir cases (free, submerged, surcharged, gated, roadway) agree with a native build within 4.67e-7 ft of head. On a bare junction with a TRANSVERSE weir at a 1 s step, runs settled at a ratio dt (dQ/dh) / A of 7.8 or below and went unstable at 10.5 or above, worst continuity -247.667% [S435](../sources/S435-weirs-and-transects-app-md-v1-0-0.md).

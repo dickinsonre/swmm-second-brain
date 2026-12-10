@@ -1,11 +1,11 @@
 ---
 title: OpenSWMM 6 and HydroCouple
 type: entity
-updated: 2026-12-09
-sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434]
+updated: 2026-12-10
+sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443]
 tags: [swmm6, engine, hydrocouple]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434)"
+changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443)"
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 
@@ -70,3 +70,5 @@ OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten
 **Added 8 December 2026 (S429).** HydroCouple has announced a teaching plugin for its desktop workspace: [Openswmm-mentor (SWMMVis plugin)](openswmm-mentor.md), which guides without changing the model, explains where Open-Source SWMM 6 differs from SWMM 5, flags settings such as a time step that fails the Courant condition, and answers questions in an "Ask Bob" mode that draws on this second brain. Announced by Corinne Wiesner-Friedman on 8 December 2026 as "Coming soon" [S429](../sources/S429-press-openswmm-mentor-post.md).
 
 **Added 9 December 2026 (S434).** The 1729 corpus census opened the OpenSWMM test and review decks in EPA 5.2.4. The engine test decks write `*` for "no snow pack", which EPA looks up as a name (ERROR 209), and some write six tokens for a FREE outfall, so EPA reads neither its gate nor its route-to [S434](../sources/S434-note-corpus-1729-census-epa524.md). 44 of the 49 corpus rain gages that keep only part of their series' rain in EPA 5.2.4 are in these folders [S434](../sources/S434-note-corpus-1729-census-epa524.md) (Q141). The SWMM6-only sections ([2D_OPTIONS] and others) stop EPA in its first pass, as expected [S434](../sources/S434-note-corpus-1729-census-epa524.md).
+
+**Added 10 December 2026 (S440, S441, S443).** Three of Bob's apps read or ran the engine. [How SWMM6 Works](how-swmm6-works.md) counts 231,919 lines of C++ in src/engine against 60,304 of C in src/legacy at swmm6_rel 93421ef [S443](../sources/S443-how-swmm6-works-summary.md). [How OpenSWMM Solves Finite Volume](openswmm-fv-explained.md) ports the finite-volume kernels at develop 8dd7387c and finds the engine's Chapter 8 and CHANGELOG behind the code [S440](../sources/S440-openswmm-fv-explained-app-md-v2-0-0.md). [Mesh Bridge](mesh-bridge.md) ran 12 meshes in the 6.0.0a4.dev1 wheel and found that a mesh's units depend on a `;; UNITS: SI (m)` comment line, and that duplicated seams and duplicated cells pass without a warning [S441](../sources/S441-mesh-bridge-app-md-v1-1-0.md). The two disagree on the license at develop 8dd7387: MIT by the LICENSE file (S441) or Apache-2.0 (S440) (Q142).

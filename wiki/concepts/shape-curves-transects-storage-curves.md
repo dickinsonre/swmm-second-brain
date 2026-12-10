@@ -1,10 +1,11 @@
 ---
 title: Shape curves, transects and storage curves
 type: concept
-updated: 2026-11-16
-sources: [S60]
+updated: 2026-12-10
+sources: [S60, S435]
 tags: [hydraulics, swmm5, primary-document, geometry]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)"
 ---
 Three kinds of geometry in SWMM 5 come from the user rather than from the catalog of [built-in conduit shapes](conduit-cross-sections.md). This page is sections 5.2 to 5.4 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
 
@@ -27,3 +28,5 @@ Three kinds of geometry in SWMM 5 come from the user rather than from the catalo
 - Tabular: pairs of depth and area joined by straight lines. Volume is the area under the curve by the trapezoidal rule (Atkinson, 1989). Depth from volume adds segment volumes until they pass the target, then solves inside that segment.
 
 **Equations.** The manual gives each procedure in words and equations. The equations did not survive the conversion to markdown, so none is copied here until someone checks it against the PDF; Equation 5-26 is missing altogether (Q92).
+
+**Added 10 December 2026 (S435).** Bob's app [Weirs & Transects](../entities/weirs-and-transects.md) ports transect.c and checks 12 transect cases against EPA SWMM 5.2.4: normal depths agree within 5.00e-7 ft. Its summary says transect.c builds the hydraulic radius table with 1.49 where the rest of the engine uses PHI = 1.486, so an irregular channel carries 0.27% less than the sum of its subsections; AI-written passage, not checked against the code. The meander factor matters: CREEK-B carries 4,365.27 cfs full with Lfactor 1.2 against 4,290.88 cfs with 1.0 [S435](../sources/S435-weirs-and-transects-app-md-v1-0-0.md).

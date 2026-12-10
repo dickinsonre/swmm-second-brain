@@ -1,10 +1,11 @@
 ---
 title: "Meshing Field Guide (app)"
 type: entity
-updated: 2026-11-17
-sources: [S205, S247]
+updated: 2026-12-10
+sources: [S205, S247, S439, S441]
 tags: [apps, icm, 2d, mesh, teaching]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-10 (S439 to S441 ingest): a paragraph added at the end, headed Added 10 December 2026 (S439, S441)"
 ---
 Bob's app Meshing Field Guide: a 2026 edition of Innovyze's January 2014 note Tips for a Good Meshing Experience for InfoWorks ICM, each tip summarized (not reproduced) with what has changed by November 2026, plus a browser teaching mesher on cdt2d. ICM's mesher is not run. Version 1.0, 2026-11-02 [S247](../sources/S247-meshing-field-guide-summary.md). Netlify address: https://meshing-field-guide.netlify.app [S205](../sources/S205-note-netlify-addresses.md).
 
@@ -22,3 +23,5 @@ Bob's app Meshing Field Guide: a 2026 edition of Innovyze's January 2014 note Ti
 **Noted at ingest.** 104,000 less 407.4 and 20.4 is 103,572.2 ft2; the page's 87,012.9 ft2 also subtracts building footprints, whose area the summary does not give, so the hand figure cannot be rebuilt from it. 5.09 / 10 = 0.509.
 
 See [Apps summarized on 17 November 2026: ICM, data and the tools around models](../concepts/apps-from-pages-icm-and-data.md), [ICM 2D: terrain, mesh and subgrid sampling](../concepts/icm-2d-mesh-and-subgrid.md), [InfoWorks ICM](infoworks-icm.md), [ICM 2D Table Atlas (app)](icm-2d-table-atlas.md).
+
+**Added 10 December 2026 (S439, S441).** Two later meshing apps: [Gaussian Splat Mesh](gaussian-splat-mesh.md), which fits mesh density to terrain slope by gradient descent [S439](../sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md), and [Mesh Bridge](mesh-bridge.md), which converts meshes from ten 2D-model formats into OpenSWMM 6 2D input [S441](../sources/S441-mesh-bridge-app-md-v1-1-0.md).

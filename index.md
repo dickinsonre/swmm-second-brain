@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->109 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->111 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -109,6 +109,7 @@ Measurement and method
 - [Apps summarized on 18 November 2026: ICM, InfoSewer and sanitary flow](wiki/concepts/apps-from-pages-icm-infosewer-and-sanitary-flow.md): twelve apps: ICM beside SWMM5, Ruby for ICM, InfoSewer, sanitary peaks and vacuum sewers.
 - [Apps summarized on 18 November 2026: papers, AI and films about the work](wiki/concepts/apps-from-pages-papers-ai-and-films.md): seventeen apps: the JWMM and ICWMM literature, AI tools that check themselves, films and a hub page.
 - [Apps summarized on 18 November 2026: calculators, toys and apps that are not about water](wiki/concepts/apps-from-pages-calculators-toys-and-not-water.md): sixteen apps: rebuilt calculators, teaching toys, and eight that are not about water.
+- [Apps summarized on 10 December 2026: from the app triage](wiki/concepts/apps-from-triage-2026-12-10.md): ten apps from Bob's sort of 520: weirs, ICM design flow, Rain Cast, QA/QC output, meshes, OpenSWMM finite volume, Streets to SWMM.
 - [LinkedIn posts that were well received](wiki/concepts/linkedin-post-reception.md): which of 50 posts were most seen, most reacted to and most answered on 15 November 2026, and where the two posts Bob named stand.
 
 Economics
@@ -333,6 +334,15 @@ Apps
 - [Cymatic Synapse Generator (app)](wiki/entities/cymatic-synapse-generator.md): A SWMM5 network generated from a picture; storage hubs cut the outfall peak from 812.1 to 717.1 cfs.
 - [SWMM6 UX Explorer (app)](wiki/entities/swmm6-ux-explorer.md): The SWMMVis alpha.4 workspace in one file; three 4.82 in storms give 315.7, 296.9 and 47.1 cfs.
 - [SWMMVis Automation Explorer (app)](wiki/entities/swmmvis-automation-explorer.md): Caleb Buahin's Python plugin for SWMMVis, modelled from its source; tool rules match its scanner on 46 of 47 cases.
+- [Weirs & Transects (app)](wiki/entities/weirs-and-transects.md): SWMM5 weir and transect hydraulics ported from EPA 5.2.4; 26 cases agree within 5.00e-7 ft.
+- [Flow Calculator Guide (app)](wiki/entities/flow-calculator-guide.md): sanitary design flow as the ICM Design Flow Calculator script computes it; its presets read people with thousands constants.
+- [SWMM5 Rain Cast (app)](wiki/entities/swmm5-rain-cast.md): EPA 5.2.4 in a Farcaster mini app; 50 mm in an hour floods 142 m³ even and 587 m³ peaked.
+- [SWMM5 QA/QC Explorer (app)](wiki/entities/swmm5-qaqc-explorer.md): 130 dynamic wave solver variables written to the .out; standard values bit-identical on 103 of 103 models.
+- [Gaussian Splat Mesh (app)](wiki/entities/gaussian-splat-mesh.md): mesh density as differentiable Gaussians fitted to terrain slope; grading the sum cut the loss 74.3%.
+- [How OpenSWMM Solves Finite Volume (app)](wiki/entities/openswmm-fv-explained.md): OpenSWMM 6 finite-volume kernels run in the browser; Ritter 1.180%, Stoker 0.446% against a 3% gate.
+- [Mesh Bridge (app)](wiki/entities/mesh-bridge.md): ten 2D mesh formats into OpenSWMM 6 input; 20 of 20 files agree with pyramids-mesh; two silent engine faults.
+- [Streets to SWMM (app)](wiki/entities/streets-to-swmm.md): storm drains laid under OpenStreetMap streets and run on EPA 5.2.4 in SI; summary written from the page.
+- [How SWMM6 Works (page)](wiki/entities/how-swmm6-works.md): an eleven-scene film of the OpenSWMM Engine from its source; 89 of 89 cited lines re-read.
 - [SWMM6 Shoebox (app)](wiki/entities/swmm6-shoebox.md): A one-site desk solved by OpenSWMM 6 and EPA 5.2.4; Green-Ampt in alpha.4 gave 0.99 against 19.54 cfs.
 - [Exam-First SWMM Harness (app)](wiki/entities/exam-first-swmm-harness.md): Exam first, harness second: held-out 0.496 to 0.807, sealed only 0.637 to 0.715; two OpenSWMM 6 defects.
 - [OpenHydro Bench Review (app)](wiki/entities/openhydro-bench-review.md): A review of a 1D-2D benchmark: the machinery holds, the scoring does not yet; a forged file wins one test.
@@ -785,6 +795,16 @@ App summaries
 - [S432](wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md) (2026-12-07): SWMM & ICM Knowledge Library, technical summary, artifact v101; replaces S394.
 - [S433](wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md) (2026-12-06): SWMMVis Automation Explorer v1.0.0, app .md.
 - [S434](wiki/sources/S434-note-corpus-1729-census-epa524.md) (2026-12-09): note (run), the 1729 corpus read by EPA SWMM 5.2.4's reader rules and checked in EPA; every line EPA reached refused as predicted.
+- [S435](wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md) (2026-11-21): Weirs & Transects v1.0.0, app .md.
+- [S436](wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md) (2026-11-21): Flow Calculator Guide v1.0.0, app .md.
+- [S437](wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md) (2026-12-09): SWMM5 Rain Cast v1.0.0, app .md.
+- [S438](wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md) (2026-11-20): SWMM5 QA/QC Explorer v1.0.0, app .md.
+- [S439](wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md) (2026-11-19): Gaussian Splat Mesh v2.2.0, app .md.
+- [S440](wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md) (2026-11-18): How OpenSWMM Solves Finite Volume v2.0.0, app .md.
+- [S441](wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md) (2026-11-18): Mesh Bridge v1.1.0, app .md.
+- [S442](wiki/sources/S442-streets-to-swmm-summary.md) (2026-12-05): Streets to SWMM v0.9.4, summary written from the page.
+- [S443](wiki/sources/S443-how-swmm6-works-summary.md) (2026-10-20): How SWMM6 Works, summary written from the page.
+- [S444](wiki/sources/S444-master-swmm-pdf-summary.md) (2026-10-25): Master SWMM PDF, summary written from the page.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
