@@ -1,12 +1,12 @@
 ---
 title: App table
 type: synthesis
-updated: 2026-12-09
+updated: 2026-12-10
 reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 275 apps; 20 have more than one summary (versions). Live address: 194, of which 42 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 26. Back end or framework named on a `stack:` line: 50. A Checks section: 262. A "What this does not show" section: 275. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 285 apps; 20 have more than one summary (versions). Live address: 196, of which 44 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 
@@ -54,6 +54,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Flood Pipeline Audit Bench | 1.0.0 | 2026-11-18 |  | [S380](sources/S380-flood-audit-bench-app-md.md) |
 | Flow Factor Wizard | 1.0 | 2026-10-21 | [flow-factor-wizard.netlify.app](https://flow-factor-wizard.netlify.app) (name match) | [S336](sources/S336-flow-factor-wizard-summary.md) |
 | Flow Solver Forge | 1.0 | 2026-10-25 | [flow-solver-forge.netlify.app](https://flow-solver-forge.netlify.app) (name match) | [S313](sources/S313-flow-solver-forge-summary.md) |
+| flow-calculator-guide | 1.0.0 | 2026-11-21 |  | [raw](../raw/apps/flow-calculator-guide-v1.0.0.md) (queued) |
 | Fluid DNA Flow | 2.0.1 | 2026-11-21 | [fluid-dna-flow.netlify.app](https://fluid-dna-flow.netlify.app) (name match) | [S400](sources/S400-fluid-dna-flow-app-md-v2-0-1.md) |
 | ForceMain SWMM5 EPANET Comparison | 1.0 | 2026-11-15 |  | [S120](sources/S120-forcemain-swmm5-epanet-comparison-replit-summary.md) |
 | Forma × SWMM6 | 1.2 | 2026-11-01 | [forma-swmm6.netlify.app](https://forma-swmm6.netlify.app) | [S282](sources/S282-forma-swmm6-summary.md) |
@@ -62,6 +63,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Four-Engine Pipe Comparator | 1.5.1 | 2026-11-21 |  | [S392](sources/S392-four-engine-pipe-comparator-app-md-v1-5-1.md) |
 | Fractal SWMM5/SWMM6 Network Generator | 2.3 | 2026-11-12 |  | [S78](sources/S78-fractal-swmm-generator-app-md.md) |
 | FV Link Lab | 1.1.0 | 2026-11-18 |  | [S377](sources/S377-fv-link-lab-app-md.md) |
+| Gaussian Splat Mesh | 2.2.0 | 2026-11-19 |  | [raw](../raw/apps/gaussian-splat-2d-mesh-v2.2.0.md) (queued) |
 | Geo Flow Population Calculator | 2 | 2026-10-25 | [geo-flow-population-calculator.netlify.app](https://geo-flow-population-calculator.netlify.app) (name match) | [S338](sources/S338-geo-flow-population-calculator-summary.md) |
 | Geo Flow Ruby | 2026-10-21 | 2026-10-21 | [geo-flow-ruby.netlify.app](https://geo-flow-ruby.netlify.app) (name match) | [S337](sources/S337-geo-flow-ruby-summary.md) |
 | GeoAI Flood Impact | 2.4.1_b | 2026-11-15 |  | [S113](sources/S113-geoai-flood-impact-replit-summary.md) |
@@ -72,6 +74,8 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Hindsight Prophet | 1.0.0 | 2025-11-22 |  | [S121](sources/S121-hindsight-prophet-replit-summary.md) |
 | Historical Water Inventions | 1.0.0 | 2026-11-15 |  | [S129](sources/S129-historical-water-inventions-replit-summary.md) |
 | How Many Languages Can the SWMM5 Engine Live In? | 2026-10-28 | 2026-10-28 | [how-many-languages-swmm5.netlify.app](https://how-many-languages-swmm5.netlify.app) (name match) | [S270](sources/S270-how-many-languages-swmm5-summary.md) |
+| How OpenSWMM Solves Finite Volume | 2.0.0 | 2026-11-18 |  | [raw](../raw/apps/openswmm-finite-volume-explained-v2.0.0.md) (queued) |
+| How SWMM6 Works | 2026-10-20 | 2026-10-20 |  | [raw](../raw/apps/how-swmm6-works-v2026-10-20.md) (queued) |
 | Hydro City Craft | 1.1 | 2026-10-26 | [hydro-city-craft.netlify.app](https://hydro-city-craft.netlify.app) (name match) | [S363](sources/S363-hydro-city-craft-summary.md) |
 | HydroCalc Studio | 1.0 | 2026-10-24 | [hydrocalc-studio.netlify.app](https://hydrocalc-studio.netlify.app) (name match) | [S360](sources/S360-hydrocalc-studio-summary.md) |
 | HydroCouple Interactive | 1.0.0 | 2026-11-13 | [hydrocouple-interactive.netlify.app](https://hydrocouple-interactive.netlify.app) (name match) | [S258](sources/S258-hydrocouple-interactive-app-md.md) |
@@ -115,6 +119,8 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | LSTM + SWMM5 | 2.0 | 2026-10-18 | [lstm-swmm5-amin-talei.netlify.app](https://lstm-swmm5-amin-talei.netlify.app) | [S157](sources/S157-lstm-swmm5-summary.md) |
 | Manning's n Explorer | 3.1 | 2026-10-24 | [mannings-n-explorer.netlify.app](https://mannings-n-explorer.netlify.app) (name match) | [S320](sources/S320-mannings-n-explorer-summary.md) |
 | MapSWMMSewer - Code Repository | 1.0.0 | 2026-03-09 |  | [S111](sources/S111-mapswmmsewer-code-repository-replit-summary.md) |
+| Master SWMM PDF | 2026-10-25 | 2026-10-25 |  | [raw](../raw/apps/master-swmm-pdf-v2026-10-25.md) (queued) |
+| Mesh Bridge | 1.1.0 | 2026-11-18 |  | [raw](../raw/apps/mesh-bridge-v1.1.0.md) (queued) |
 | Meshing Field Guide | 1.0 | 2026-11-02 | [meshing-field-guide.netlify.app](https://meshing-field-guide.netlify.app) (name match) | [S247](sources/S247-meshing-field-guide-summary.md) |
 | Mirab Test Bench | 1.0 | 2026-10-24 | [mirab-testing-companion.netlify.app](https://mirab-testing-companion.netlify.app) | [S82](sources/S82-mirab-test-bench-summary.md) |
 | Modeling Confluence Mograph | 1.0 | 2026-11-18 |  | [S382](sources/S382-modeling-confluence-mograph-app-md.md) |
@@ -172,6 +178,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | St. Venant Term Budget | 1.0 | 2026-10-05 | [st-venant-term-budget.netlify.app](https://st-venant-term-budget.netlify.app) (name match) | [S301](sources/S301-st-venant-term-budget-summary.md) |
 | St. Venant Water Flow for Grandkids | 2.1 | 2026-10-22 | [st-venant-water-flow.netlify.app](https://st-venant-water-flow.netlify.app) (name match) | [S362](sources/S362-st-venant-water-flow-summary.md) |
 | Storm Sewer Manhole | 2026-10-20 | 2026-10-20 | [storm-sewer-manhole.netlify.app](https://storm-sewer-manhole.netlify.app) (name match) | [S269](sources/S269-storm-sewer-manhole-summary.md) |
+| Streets to SWMM | 0.9.4 | 2026-12-05 | [streets-to-swmm5-swmm6.netlify.app](https://streets-to-swmm5-swmm6.netlify.app) | [raw](../raw/apps/streets-to-swmm-v0.9.4.md) (queued) |
 | Surcell | 2026-10-28 | 2026-10-28 | [surcell-fly-inside-4d.netlify.app](https://surcell-fly-inside-4d.netlify.app) | [S296](sources/S296-surcell-summary.md) |
 | SWMM & ICM Knowledge Library | artifact v101 | 2026-12-07 |  | [S432](sources/S432-swmm-icm-knowledge-library-app-md-v101.md) |
 | SWMM 1 Engine | 3.15 | 2026-11-19 | [swmm1-engine-imports-swmm5.netlify.app](https://swmm1-engine-imports-swmm5.netlify.app) | [S391](sources/S391-swmm1-engine-app-md-v3-15.md) |
@@ -226,7 +233,9 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | SWMM5 Modeler | 0.0.0 | 2026-11-15 |  | [S123](sources/S123-swmm5-modeler-replit-summary.md) |
 | SWMM5 Network Miner | 1.0.0 | 2026-11-15 |  | [S97](sources/S97-swmm5-network-miner-replit-summary.md) |
 | SWMM5 Network Miner (single-file edition) | 2.0 | 2026-10 | [swmm5-network-miner.netlify.app](https://swmm5-network-miner.netlify.app) (name match) | [S326](sources/S326-swmm5-network-miner-summary.md) |
+| SWMM5 QA/QC Explorer | 1.0.0 | 2026-11-20 |  | [raw](../raw/apps/swmm5-qaqc-explorer-v1.0.0.md) (queued) |
 | SWMM5 Quizzer | 1.0.0 | 2026-11-15 |  | [S138](sources/S138-swmm5-quizzer-replit-summary.md) |
+| SWMM5 Rain Cast | 1.0.0 | 2026-12-09 | [swmm5-rain-cast.netlify.app](https://swmm5-rain-cast.netlify.app) | [raw](../raw/apps/swmm5-rain-cast-v1.0.0.md) (queued) |
 | SWMM5 RASPIPE | 1.3 | 2026-11-05 | [swmm5-raspipe.netlify.app](https://swmm5-raspipe.netlify.app) (name match) | [S196](sources/S196-swmm5-raspipe-summary.md) |
 | SWMM5 Residual Walk | 1.0 | 2026-11-04 | [swmm5-residual-walk.netlify.app](https://swmm5-residual-walk.netlify.app) (name match) | [S212](sources/S212-swmm5-residual-walk-summary.md) |
 | SWMM5 Rosetta Stone | 1.0.0 | 2026-11-15 |  | [S119](sources/S119-code-rosetta-stone-replit-summary.md) |
@@ -283,6 +292,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Walk the Mesh | 1.0 | 2026-10-19 |  | [S242](sources/S242-walk-the-mesh-summary.md) |
 | Water Modeling to 3000 | 2.6 | 2026-10-14 | [water-modellng-in-year-3000.netlify.app](https://water-modellng-in-year-3000.netlify.app) | [S295](sources/S295-water-modeling-to-3000-summary.md) |
 | Water on the Road | 1.1 | 2026-10-15 | [water-on-the-road.netlify.app](https://water-on-the-road.netlify.app) (name match) | [S236](sources/S236-water-on-the-road-summary.md) |
+| Weirs & Transects | 1.0.0 | 2026-11-21 |  | [raw](../raw/apps/weirs-and-transects-v1.0.0.md) (queued) |
 | WNTR Toolkit | 1.0.0 | 2026-10-25 | [wntr-toolkit.netlify.app](https://wntr-toolkit.netlify.app) (name match) | [S318](sources/S318-wntr-toolkit-summary.md) |
 | World Rainfall Pattern Painter | 3.2.0 | 2026-11-14 |  | [S65](sources/S65-world-rainfall-pattern-painter-app-md.md) |
 | XPSWMM to SWMM5 Converter | 1.0.0 | 2026-10-25 | [xpswmm-to-swmm5-converter.netlify.app](https://xpswmm-to-swmm5-converter.netlify.app) (name match) | [S321](sources/S321-xpswmm-to-swmm5-converter-summary.md) |

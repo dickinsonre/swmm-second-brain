@@ -8,7 +8,7 @@ It is not a search index. Each source is read once and compiled into pages; a qu
 
 | Path | What |
 |---|---|
-| `raw/` | Sources. <!-- state:raw_files -->683 files, about 1,662,000 words<!-- /state:raw_files -->. Never edited. `raw/MANIFEST.csv` has a hash, a word count and a status for each |
+| `raw/` | Sources. <!-- state:raw_files -->693 files, about 1,678,000 words<!-- /state:raw_files -->. Never edited. `raw/MANIFEST.csv` has a hash, a word count and a status for each |
 | `wiki/` | <!-- state:wiki_pages -->848 pages, about 410,000 words: 434 sources, 108 concepts, 302 entities and 4 synthesis pages (the overview, the open-questions list, the start-here guide and the app table)<!-- /state:wiki_pages --> |
 | `wiki/start-here.md` | For a new reader: how to read a claim, and four first tasks that end in something done |
 | `index.md` | Catalog of every page |
@@ -40,7 +40,7 @@ To read the wiki yourself, open the folder in Obsidian (the graph view shows hub
 
 Counted by `tools/state.py` on <!-- state:date -->2026-12-09<!-- /state:date -->.
 
-- <!-- state:ingested -->434 of 683 raw files ingested, 3 of them in part; 241 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
+- <!-- state:ingested -->434 of 693 raw files ingested, 3 of them in part; 251 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
 - <!-- state:oq -->109 open and 32 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
 - Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->46 pages say `reviewed: no` and 70 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
 - The ontology draft has Relations tables on 3 pages: 89 statements, each filed under the source it cites, with conditions and a `verification` status on the rows that need them. `ontology/queries/5-comparable-fields.txt` answers "which fields can I compare across InfoWorks and ICM SWMM networks, under what conditions, and on what evidence?" for the fields the wiki has so far.
