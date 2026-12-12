@@ -1,10 +1,11 @@
 ---
 title: Pumps and pump curves
 type: concept
-updated: 2026-11-17
-sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216]
+updated: 2026-12-12
+sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216, S448]
 tags: [hydraulics, swmm5, pumps, primary-document]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448)"
 ---
 SWMM 5 treats a pump as a link whose flow comes from a user-supplied pump curve [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Everything on this page is from sections 2.1.6 and 6.1 of the EPA hydraulics manual unless another source is cited.
 
@@ -47,3 +48,5 @@ The manual does not say which rule holds when that inflow is larger than the hig
 **Added 17 November 2026: InfoSewer's pump stations.** [swmm5-infosewer](../entities/swmm5-infosewer.md) copies InfoSewer's rules: a pump curve `H = H0 - a Q^b`; a station runs where pump head equals static lift plus force main loss; in extended period each wet well runs on a 1-minute pump step, pumps on at the maximum level and off at the minimum. On a 2009 network of five stations the steady flows run from 68 gpm at 46.65 ft of head to 10,960 gpm at 283.63 ft [S201](../sources/S201-infosewer-2009-app-md.md).
 
 **Added 17 November 2026.** [Lead Pump Pointer (app)](../entities/lead-pump-pointer.md) runs a three-pump station through 5.2.4: with P3 at 70 % of its curve, rotating the lead by cycle gives 223/223/221 starts but 20.2/19.3/29.3 run hours [S214](../sources/S214-lead-pump-pointer-summary.md). [SWMM Rhythm Detector (app)](../entities/swmm-rhythm-detector.md) shows a pump EPA counted starting 237 times in four hours appearing as 11 starts and a false 25-minute beat in a .out reported every five minutes [S216](../sources/S216-swmm-rhythm-detector-summary.md).
+
+**Added 12 December 2026: two pumps on one wet well.** For type 2, 3 and 4 pumps on a non-storage node, each pump sees the earlier pumps' flow in `Node[j].outflow`, and when the well would run dry each returns the node's whole inflow (`dynwave.c` 487-493) [S448](../sources/S448-swmmdynwave-lean-readme.md). In a 4-hour test with two pumps able to run at an empty well, flow routing continuity was -99.95% against -0.013% with one pump: the model pumped out twice what came in. Startup and shutoff depths brought it to -1.60%. A storage-unit wet well gave -55.7% in a one-off run [S448](../sources/S448-swmmdynwave-lean-readme.md). Engine runs by Claude (AI-written passage, not checked here).

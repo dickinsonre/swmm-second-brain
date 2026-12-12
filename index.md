@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->111 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->113 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -134,6 +134,7 @@ Vocabulary
 - [Flow Systems Ontology (FSO)](wiki/concepts/flow-systems-ontology.md): a published vocabulary for flow-system topology, from building HVAC; a proposed alignment of SWMM 5 objects waits in ONTOLOGY.md (Q98).
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
 - [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
+- [Lean findings in EPA SWMM 5.2.4](wiki/concepts/lean-findings-swmm524.md): one list of the 22 numbered findings plus R1 to R3 from the Lean work, by file and line; mostly Claude runs, not rerun.
 - [The 1729 corpus census against EPA SWMM 5.2.4's reader](wiki/concepts/corpus-census-against-epa-reader.md): 4,540 decks read by EPA's own rules and checked on 619 in EPA; 618,462 references to nowhere, 15,503 refused cross-section lines, 16 SI twins with US numbers.
 - [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
 - [Comparing models: what the comparison assumes](wiki/concepts/comparing-models-assumptions.md): Bob's claim that comparisons rest on assumptions and wishful thinking, argued in seven habits with a case each, and what a comparison needs.
@@ -322,6 +323,8 @@ Apps
 - [SWMM5 Walks Downhill (app)](wiki/entities/swmm5-walks-downhill.md): Gradient descent on two SWMM5 knobs with the engine in the loop; extran10 shows a good fit with the wrong knobs.
 - [Agreement Is the Null (app)](wiki/entities/agreement-is-the-null.md): Engine comparison rethought: option differences in one engine priced in Manning's n; no AI-use note on the page.
 - [swmm5-xsect-lean](wiki/entities/swmm5-xsect-lean.md): 78 Lean 4 theorems on SWMM 5.2.4 cross-sections; four findings (egg jump, rect-triangular full area, sMax against table peaks, realpath), three rerun on the v5.2.4 tag.
+- [SwmmDynwave](wiki/entities/swmmdynwave-lean.md): Lean 4 model of SWMM 5.2.4 routing and runoff, checked against the engine call by call; order independence, signs, findings 5 to 22.
+- [Swmm5Plus Lean](wiki/entities/swmm5plus-lean.md): 206 Lean 4 theorems on SWMM5+ kernels at afd44de; 22 code defects, 15 seen in gfortran runs.
 - [Tri-Pyramid (app)](wiki/entities/tri-pyramid.md): Nodes and links binned like a population pyramid; the report step caught 31% of one link's peak.
 - [Des Moines Sewer to SWMM5 (app)](wiki/entities/des-moines-sewer-swmm5.md): A city's open sewer GIS to SWMM5; as published the sanitary sample's continuity is 6.184%.
 - [Brick City Water Cycle (app)](wiki/entities/brick-city-water-cycle.md): A town's three water routes on a brick board; the orifice, not the gardens, sets the release.
@@ -805,6 +808,11 @@ App summaries
 - [S442](wiki/sources/S442-streets-to-swmm-summary.md) (2026-12-05): Streets to SWMM v0.9.4, summary written from the page.
 - [S443](wiki/sources/S443-how-swmm6-works-summary.md) (2026-10-20): How SWMM6 Works, summary written from the page.
 - [S444](wiki/sources/S444-master-swmm-pdf-summary.md) (2026-10-25): Master SWMM PDF, summary written from the page.
+- [S445](wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md) (2026-12-08): SwmmRdii README; RTK ordinates sum to R × S in 5.2.4 and OpenSWMM 6; 68 theorems.
+- [S446](wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md) (2026-12-08): README of the OpenSWMM 6 RDII_UH_METHOD patch; not proposed upstream.
+- [S447](wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) (2026-12-09): OpenSWMM 6 fast table lookup proved equal and measured; masonry tables regenerated; egg jump gone.
+- [S448](wiki/sources/S448-swmmdynwave-lean-readme.md) (2026-12-12): SwmmDynwave README; Lean model of 5.2.4 routing and runoff run against the engine; findings 5 to 22.
+- [S449](wiki/sources/S449-swmm5plus-lean-readme.md) (2026-12-12): Swmm5Plus README; 206 theorems on SWMM5+ kernels, 22 defects.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

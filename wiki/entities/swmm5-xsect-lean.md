@@ -1,8 +1,8 @@
 ---
-title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections)"
+title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections, RTK and routing)"
 type: entity
-updated: 2026-12-09
-sources: [S425, S426, S427, S366, S434]
+updated: 2026-12-12
+sources: [S425, S426, S427, S366, S434, S445, S447, S448]
 tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
 reviewed: no
 ---
@@ -40,3 +40,10 @@ Finding 4 is the third sighting of the same line: the [SWMM QA Report Bench](swm
 **A target from the corpus census.** The census of the 1729 corpus found the cross-section lines EPA 5.2.4 reads differently from what they say, all inside `xsect_setParams`: 450 ellipse or arch lines whose Geom2 = 0 makes Geom1 a size code, 222 where a Geom3 code overrides the dimensions, 101 raised radii [S434](../sources/S434-note-corpus-1729-census-epa524.md). The census note suggests stating that function's accept set here, with positive full area and an arc that fits for every accepted section (AI-written passage, not checked against the code) [S434](../sources/S434-note-corpus-1729-census-epa524.md).
 
 See [The SWMM findings register](../concepts/findings-register.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md).
+
+**Added since 25 November.** The repository has grown past cross-sections:
+- `rdii/` on main (3d7bfa8, 8 December): 68 theorems; RTK ordinates sum to R × S, not R, in 5.2.4 and OpenSWMM 6 [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md). See [RDII unit hydrographs (RTK)](../concepts/rdii-unit-hydrographs.md).
+- Branch `v6-fast-lookup` (609a8ce, 9 December): 29 theorems on OpenSWMM 6's table lookups; finding 1 does not occur there [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md). See [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md).
+- Branch `stage1-dynwave-order-independence` (f07d95f, 12 December): [SwmmDynwave](swmmdynwave-lean.md) [S448](../sources/S448-swmmdynwave-lean-readme.md).
+
+Neither branch is merged into main [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) [S448](../sources/S448-swmmdynwave-lean-readme.md). All findings in one list: [Lean findings in EPA SWMM 5.2.4](../concepts/lean-findings-swmm524.md).

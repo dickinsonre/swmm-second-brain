@@ -1,0 +1,1408 @@
+*Updated 9 December 2026. 185 in the routing, runoff, RDII, groundwater, water quality, LID, snow, regulator, culvert, control-rule, inlet and climate model (SwmmDynwave) plus 78 in the cross-section work (SwmmXsect) and 68 in the RTK unit hydrograph work (rdii/).*
+
+# Summary
+
+EPA SWMM 5.2.4 is being written down in Lean, a program that checks proofs step by step, and every Lean function is run against the compiled engine on recorded inputs. So far that covers one full dynamic wave routing step (every loop, every node type, both surcharge methods), the variable time step, the kinematic wave and steady flow loop, subcatchment runoff with Horton, Green-Ampt and curve number infiltration, RDII, groundwater fluxes, water quality routing and washoff, LID rooftop disconnection, snowmelt, orifices, weirs, culverts, force main friction, control rule timing, street inlets and the cross-section geometry. The work has found thirty-six defects, and a check of the USEPA issue list reproduced eighteen open engine bugs reported by others. Several can be large: an on-sag street inlet under dynamic wave can capture water that is not there (−37% to −45% continuity error); a kinematic wave conduit at capacity passes its whole inflow on while the node also floods the excess (−2%); two pumps on one wet well can pump out twice what comes in (−99.95% continuity error; three pumps, three times), and Green-Ampt seepage from a storage unit can come out 24% low at a 10 s routing step while the continuity error reads 0.002%. A third hides in a ratio: a one-hour storm on an hourly gage can make 1.5 times the RDII the R values call for while the report's RDII ratio still reads R exactly. A fourth hides on a roof: a rooftop disconnection LID with surface roughness 0 never drains or overflows, and ten days of rain pile up 1.6 m deep with a 0.00% continuity error. The model also proves what a modeller relies on, such as that loop order and thread count do not change results except in two stated cases, that no depth goes negative, and that no infiltration method takes more water than is there.
+
+# What the proofs cover, and what they do not
+
+What is proved. Each theorem is about a Lean transcription of a piece of the C source, over exact rational numbers. It says what that transcription does for every input that meets the stated conditions. Where a theorem is a counterexample, it shows one input on which the transcription does the wrong thing.
+
+What ties the Lean to the engine. Nothing formal. The link is reading the source line by line and running each Lean function on inputs recorded from the compiled engine (most of them call for call), or comparing whole-run results. Floating-point behaviour, the ODE solvers, exp, pow and log are measured, not proved.
+
+What a finding means. A finding is a place where the code does something a modeller would not expect from the manual or the method it cites, shown in Lean and then shown in the engine on a small SI test deck. Where a fix is offered, it was built and run on the same deck, and decks that do not reach the code path were checked to be unchanged. A tested patch is evidence that the fix closes this case. It is not a proof that it is safe everywhere.
+
+What is not covered. Hotstart files, the report writer, the kinematic wave per-link Newton solve, flow dividers in Lean, snow redistribution and areal depletion, pollutant buildup functions and treatment, and the pavement, trench and green roof layers in Lean. The table that follows marks, finding by finding, which of the three kinds of evidence exist.
+
+# Progress
+
+| **Stage**                                           | **Status**        | **Covers**                                                                                                                                                                                                                                         |
+|-----------------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Cross-section geometry (SwmmXsect)                  | Done              | xsect.c and xsect.dat tables, monotonicity, SWMM6 table lookup                                                                                                                                                                                     |
+| 1\. One dynamic wave routing step                   | Done              | All five loops, junctions, storage, outfalls, ponding, EXTRAN and SLOT, local losses, pumps                                                                                                                                                        |
+| 2\. Time step and other routing methods             | Done              | Variable step; kinematic wave and steady flow link order                                                                                                                                                                                           |
+| 3\. Runoff                                          | Done              | Nonlinear reservoir step, Horton, curve number, subcatchment order                                                                                                                                                                                 |
+| 4\. Green-Ampt in full, RDII, groundwater           | Done              | Green-Ampt and getF2; RTK convolution, IA, rain sampling, the whole RDII loop; groundwater fluxes and their booking                                                                                                                                |
+| 5\. LID, snow, water quality                        | Done (first pass) | Quality mixing, decay and washoff; rooftop disconnection; cold content and melt routing. Engine continuity scans of all eight LID types, snow with plowing, and quality with evaporation, seepage and decay                                        |
+| 6a. Orifices, weirs, force mains                    | Done              | Side orifice and surcharging weir through the crown; Darcy-Weisbach friction factor; outlet read                                                                                                                                                   |
+| 6b. Culverts and control rules                      | Done              | Culvert slope term (submerged); TIME premise against the rule step                                                                                                                                                                                 |
+| 6c. Street inlets, LID layers                       | Done (first pass) | Grate and curb capture; bio-retention full-layer balance                                                                                                                                                                                           |
+| 6d. PID timing, V-notch weirs                       | Done              | PID time step against RULE_STEP; partly open V-notch submergence                                                                                                                                                                                   |
+| 6e. The rest of stage 6                             | Done              | Bottom orifices, side-flow and roadway weirs, flap gates, culvert transition, on-sag curb inlets, trench storage limits                                                                                                                            |
+| 7\. Gages, inflows, climate, KW solve, mass balance | Done (first pass) | Rain gage entries and runoff step alignment; DWF patterns; evaporation adjustments and Hargreaves; KW solve and dividers read; massbal.c error test                                                                                                |
+| Second review list                                  | Done              | Proportional pump sharing built in; hotstart restart; report against binary output; Lean linkFlow and initNode against the engine; DW benchmark; KW Newton and dividers; snow redistribution; buildup and treatment; inlet designs; findings 28-31 |
+| Review tests                                        | Done              | Independent checks asked for in two outside reviews: pumps, slot, RDII volumes, culvert hand check, deep-loss cap, PID kd, CLOCKTIME, ledgers                                                                                                      |
+| 8\. Hotstart and the report                         | Done (engine)     | Restart against a continuous run; every report time series cell and summary maximum against the .out; not in Lean                                                                                                                                  |
+
+# Findings at a glance
+
+| **\#** | **Finding**                                                                                                                              | **Severity**                                                                   | **Where**                                                                                                                          |
+|--------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| 36     | Curve number infiltration never starts a new event while depression storage holds water, so a later storm can infiltrate nothing         | High where evaporation is zero or small (USEPA \#206)                          | infil.c 966-976 (curvenum_getInfil, rain-free branch)                                                                              |
+| 35     | A custom-size ellipse uses only its minor axis: every horizontal width, and every vertical height, gets the same full area and full flow | High for custom ellipses not in the standard 1 : 1.56 proportion (USEPA \#144) | xsect.c 572-573 (HORIZ_ELLIPSE custom size) and 600-601 (VERT_ELLIPSE custom size)                                                 |
+| 34     | A hotstart restart loses half a runoff step of groundwater inflow, and forgets the surface area that steers surcharged nodes             | Medium: water lost at every restart, more with long runoff steps               | gwater.c 452 (gwater_setState), 585-586 (gwater_getGroundwater); dynwave.c 140, 700, 728 (Xnode oldSurfArea); unchanged on develop |
+| 33     | A vegetative swale's outflow is not tied to its storage change, so a long runoff step can release several times the rain                 | High for swales at wet steps of 5 minutes or more                              | lidproc.c 1125-1165 (swaleFluxRates), 314-321 (modpuls_solve call)                                                                 |
+| 32     | A Type 3 pump curve that rises with head gives a negative dq/dh, which can reverse a surcharged node's depth step                        | High where it occurs (Type 3 or 5 curves rising with head)                     | link.c 1595-1607 (link_getInflow), dynwave.c updateNodeFlows and setNodeDepth                                                      |
+| 31     | An on-sag inlet under dynamic wave can capture water that is not there                                                                   | High (on-sag inlets, dynamic wave)                                             | inlet.c 633-645 (inlet_findCapturedFlows)                                                                                          |
+| 28     | A kinematic wave conduit above full flow passes its whole inflow on while the node also floods the excess                                | High (KW models that flood)                                                    | kinwave.c 112, 128-136, 153 (kinwave_execute)                                                                                      |
+| 29     | Snow plowed to another subcatchment is scaled by area fractions only, so it grows or shrinks with the area ratio                         | Medium (plowing to a subcatchment of a different size)                         | snow.c 436-446 (snow_plowSnow)                                                                                                     |
+| 30     | A concentration-type treatment expression at a storage unit is reapplied every routing step                                              | Medium (C = ... treatment at storage units)                                    | treatmnt.c (treatmnt_treat), qualrout.c 137                                                                                        |
+| 23     | RDII tags rain with the month of the RDII step, not the month it fell in                                                                 | Low to medium (monthly unit hydrographs, storms across a month end)            | rdii.c 1182, 1219 (getRainfall)                                                                                                    |
+| 24     | A CLOCKTIME premise at midnight can be skipped: its window does not wrap                                                                 | Low to medium (time-of-day rules near 00:00)                                   | controls.c 511, 1273, 1405-1411 (compareTimes)                                                                                     |
+| 25     | The RTK unit hydrograph ordinates do not sum to R unless the rain interval divides both limbs                                            | Medium to high (short limbs, coarse wet steps)                                 | rdii.c 1393-1398 (getUnitHydRdii), 1024 and 1386 (ordinate count)                                                                  |
+| 26     | RTK tBase is truncated to the second and loses one in 17% of a T, K grid                                                                 | Low                                                                            | rdii.c 376-378                                                                                                                     |
+| 27     | RTK accepts K = 0 and K \< 0 without a warning                                                                                           | Low                                                                            | rdii.c 836-852 (validateRdii)                                                                                                      |
+| 6      | Two pumps on one wet well can pump twice the inflow, and pump order changes results                                                      | High                                                                           | dynwave.c 487-493 (getModPumpFlow)                                                                                                 |
+| 22     | Any continuity imbalance under 1 ft3 is reported as 0.000%, whatever the model's size                                                    | High for small and laboratory models                                           | massbal.c 732, 840, 888 (getRunoffError, getGwaterError, getFlowError)                                                             |
+| 21     | Hargreaves evaporation is NaN above the Arctic Circle near the solstices                                                                 | High (latitudes above about 66.5°)                                             | climate.c 998 (getTempEvap)                                                                                                        |
+| 20     | A monthly evaporation adjustment can make evaporation negative, adding water                                                             | Medium                                                                         | climate.c 910 (setEvap)                                                                                                            |
+| 19     | A submerged bottom orifice counts the tailwater twice, and its head chatters at hCrit                                                    | Medium                                                                         | link.c 1859-1867 and 1928-1932 (orifice_getInflow)                                                                                 |
+| 17     | PID control runs on the routing step when rules run every RULE_STEP                                                                      | Medium to high (PID with RULE_STEP set)                                        | routing.c 279-283; controls.c 1105, 1111-1165 (getPIDSetting)                                                                      |
+| 18     | A partly open V-notch weir corrects its rectangular centre for submergence with the triangle's exponent                                  | Low                                                                            | link.c 2309 (weir_getInflow); 2360-2361 (weir_getFlow)                                                                             |
+| 16     | A grate inlet can capture negative flow on steep streets                                                                                 | Low (steep streets, low splash velocity)                                       | inlet.c 1462 (getGrateInletCapture)                                                                                                |
+| 14     | Mitered culverts use ten times HDS-5's slope correction                                                                                  | Medium                                                                         | culvert.c 207-210 (culvert_getInflow)                                                                                              |
+| 15     | A TIME = control premise between rule evaluations never fires, and nothing says so                                                       | Medium                                                                         | controls.c 1273 (evaluatePremise); routing.c 279-283                                                                               |
+| 13     | Orifices and surcharging weirs drop the submergence factor at the crown, and the level chatters there                                    | Medium                                                                         | link.c 1896-1932 (orifice_getInflow); 2280-2306 (weir_getInflow); 2147-2161 (weir_validate)                                        |
+| 12     | Rooftop disconnection with surface roughness 0 never drains or overflows                                                                 | High (when roughness is 0)                                                     | lidproc.c 481-485 (roofFluxRates); lid.c 1053, 1084                                                                                |
+| 9      | Green-Ampt seepage and infiltration drop the suction term when a step's increment is under 0.00001 ft                                    | High (narrow window)                                                           | infil.c 846-856 (grnampt_getF2)                                                                                                    |
+| 10     | RDII resamples rain on a grid set by the shortest RTK limb, and the RDII ratio hides it                                                  | Medium to high                                                                 | rdii.c 982-996 (getRainInterval), 1200 (getRainfall), 1338-1341 (getUnitHydRdii)                                                   |
+| 5      | The Preissmann slot's area falls while the head rises, and slot area adds conveyance                                                     | Medium                                                                         | dwflow.c 575-590, 618-619, 143-152, 267                                                                                            |
+| 1      | Egg-shaped section factor jumps near empty                                                                                               | Medium                                                                         | xsect.c 1499-1504, xsect.dat S_Egg                                                                                                 |
+| 2      | Rect-triangular: a triangle taller than the section is accepted                                                                          | Medium                                                                         | xsect.c 392, 407                                                                                                                   |
+| 8      | Evaporation and infiltration can both be charged for the same ponded water                                                               | Low to medium                                                                  | subcatch.c 938-962; infil.c 419                                                                                                    |
+| 11     | Groundwater books end-of-step fluxes, not what the ODE solver moved                                                                      | Medium (shown in the report)                                                   | gwater.c 566-584 and 620-624 (gwater_getGroundwater, updateMassBal)                                                                |
+| 7      | The first variable step can be below MINIMUM_STEP                                                                                        | Low                                                                            | dynwave.c 213-226                                                                                                                  |
+| 3      | invLookup comment is wrong for semi-elliptical; three sMax constants differ from their tables                                            | Low                                                                            | xsect.c 300, 310, 340, 1520-1522                                                                                                   |
+| 4      | Linux Release build aborts on every run                                                                                                  | Build                                                                          | swmm5.c 1593                                                                                                                       |
+
+# Evidence for each finding
+
+Lean proof: a theorem about the transcribed code. Engine reproduction: the effect seen in the compiled EPA SWMM 5.2.4. Tested patch: a fix built from the same source and run on the same decks.
+
+| **\#** | **Lean proof**                                      | **Engine reproduction**                          | **Tested patch**               |
+|--------|-----------------------------------------------------|--------------------------------------------------|--------------------------------|
+| 1      | Yes                                                 | Yes (every digit)                                | No                             |
+| 2      | Yes                                                 | Yes                                              | No                             |
+| 3      | Yes                                                 | Read only                                        | No                             |
+| 4      | No                                                  | Yes (build)                                      | Build flags                    |
+| 5      | Yes                                                 | Yes (network)                                    | Two variants                   |
+| 6      | Yes (counterexample; proportional rule for n pumps) | Yes (2 and 3 pumps, junction and storage, order) | Yes (first come; proportional) |
+| 7      | Yes                                                 | Yes                                              | No                             |
+| 8      | Yes                                                 | Yes (ledger)                                     | Yes                            |
+| 9      | Yes                                                 | Yes                                              | Yes                            |
+| 10     | Yes                                                 | Yes (three volumes)                              | No                             |
+| 11     | Yes (structural)                                    | Yes (ledger)                                     | No                             |
+| 12     | Yes                                                 | Yes (ledger)                                     | Yes                            |
+| 13     | Yes                                                 | Yes                                              | No                             |
+| 14     | Yes                                                 | Yes (hand check)                                 | Yes                            |
+| 15     | Yes                                                 | Yes                                              | No                             |
+| 16     | Yes                                                 | Yes                                              | Yes                            |
+| 17     | Yes                                                 | Yes (kp, ki, kd)                                 | Yes                            |
+| 18     | Yes (structural)                                    | Yes (V-notch; side-flow reversed)                | Yes                            |
+| 19     | Yes                                                 | Yes                                              | Yes                            |
+| 20     | Yes                                                 | Yes                                              | No                             |
+| 21     | Yes                                                 | Yes                                              | No                             |
+| 22     | Yes                                                 | Yes                                              | No                             |
+| 23     | Yes                                                 | Yes                                              | Yes                            |
+| 24     | Yes                                                 | Yes                                              | No                             |
+| 28     | Yes                                                 | Yes (ledger per conduit)                         | Yes                            |
+| 32     | Yes                                                 | Yes (OWA deck, corpus)                           | Yes                            |
+| 29     | Yes                                                 | Yes                                              | Yes                            |
+| 30     | Yes (steady state)                                  | Yes                                              | No                             |
+| 31     | Yes                                                 | Yes (12 designs and streets)                     | Yes                            |
+| 33     | Yes                                                 | Yes (SI decks, corpus LID decks)                 | Yes                            |
+| 34     | Yes                                                 | Yes (restart vs continuous)                      | Yes                            |
+| 35     | Yes                                                 | Yes (SI deck)                                    | Yes                            |
+| 36     | Yes                                                 | Yes (SI deck)                                    | Yes                            |
+| 25     | Yes (68 theorems)                                   | Yes (13 decks, two engines)                      | SWMM6 option                   |
+| 26     | No (doubles)                                        | Yes (one deck)                                   | No                             |
+| 27     | Yes (deck values)                                   | Yes                                              | No                             |
+
+# How to reproduce the priority findings
+
+Engine: EPA SWMM tag v5.2.4 (commit 7952ca8), gcc, -O2 -fopenmp -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=0 (the finding 4 workaround). S is the path to src/solver. Each command builds stock and patched engines, writes its own SI deck and prints the results. Decks, scripts and expected output are listed in docs/REPRODUCE.md and engine/\*/results.txt.
+
+| **\#** | **Command**                                                                | **Expected: stock / patched / control**                                           |
+|--------|----------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| 6      | sh engine/pumps/run.sh \$S                                                 | Two pumps: −99.951% / imbalance 0.000 m3 / one pump −0.011%                       |
+| 9      | sh engine/greenampt/run.sh \$S                                             | Seepage at 10 s: 1.237 / 1.626 / reference 1.626 ×10^6 L                          |
+| 10, 23 | sh engine/rdii/run.sh \$S                                                  | Month edge: 550 / 600 / hand 600 m3; control 500 = 500                            |
+| 11     | sh engine/ledger/run.sh \$S                                                | 32,261 m3 = 6.463% (1-min step 0.218%)                                            |
+| 12     | sh engine/ledger/run.sh \$S                                                | Runoff 47.7 / 825.8 m3, both −0.285%; roughness 0.1: 40.2 mm stored               |
+| 14     | sh engine/culvert/run.sh \$S                                               | Code 5 at 2%: 1.646 / 1.532 / hand 1.532 m; code 1: 1.320 all                     |
+| 22     | sh engine/massbal/run.sh \$S                                               | Flume: actual 7.2%, reported 0.000%; ×100 reports 7.2%                            |
+| 28     | sh engine/kinwave/run.sh \$S                                               | Peak 0.8: −2.033% / 0.077%; peak 0.5 control 0.226% both                          |
+| 29     | sh engine/snow/run.sh \$S                                                  | S3 at 20 ha: −1.331% / −0.004%; equal areas −0.005%                               |
+| 30     | sh engine/quality/bt_run.sh \$S                                            | C = 0.25 TSS: 0.073 mg/L at 5 s, 0.431 at 30 s; R = 0.6: 40.000                   |
+| 31     | sh engine/inlets/run.sh \$S                                                | Sag grate: −37.185% / −0.128%; KW control −0.016%                                 |
+| 32     | sh engine/corpus/run.sh \$S \<corpus\> /tmp/corp                           | extran7_type3_high_pump_rate: −220.034% / −0.106%                                 |
+| 33     | sh engine/swale/run.sh \$S                                                 | Side slope 1, 5-min step: −203.249% / −0.077%                                     |
+| 34     | sh engine/hotstart/run.sh \$S                                              | 15-min wet step: −43.29 / 0.00 m3 at the outfall                                  |
+| 35, 36 | sh engine/usepa/run.sh \$S /tmp/usrun                                      | Ellipse W = 2 m: 4.44 / 6.16 m3/s; CN 90 storm 2: 0.00 / 28.22 mm                 |
+| USEPA  | sh engine/usepa/run.sh \$S /tmp/usrun                                      | \#236 final routing time 361000.999999973 ms; \#247 −22.657%; see the issue table |
+| 25     | cd rdii/engine && python3 gen_decks.py . && python3 run_check.py ./swmm524 | Deck B: S 1.1111116; control A 1.0000004; CONSERVING 1.0000004                    |
+| 5      | sh engine/slot/run.sh \$S \<objects\> \<dir\>                              | Q 0.35, 5 s: J0 12.52 / 12.24 / 12.64 m; EXTRAN 12.56                             |
+| 17     | sh engine/controls/run.sh \$S                                              | RULE_STEP 15 min, 12 h: 1.131 / 1.999 m (setpoint 2 m)                            |
+| 24     | sh engine/controls/run.sh \$S                                              | Start 00:00:04: 0 actions; start 00:00:01: 1                                      |
+
+# Findings in detail
+
+## 36. Curve number infiltration never starts a new event while depression storage holds water, so a later storm can infiltrate nothing
+
+*Severity: High where evaporation is zero or small (USEPA \#206). Status: Proved in Lean; reproduced (SI deck); fixed in a test build.*
+
+On a rain-free step the inter-event time T advances only when no water is ponded on the subcatchment. If the storm used up the soil's capacity, the last infiltration rate is 0, so water left in depression storage is not infiltrated and leaves only by evaporation. With no evaporation T never reaches the drying time, and the next storm, days later, is treated as the end of the old one: cumulative rainfall, infiltration and Se are not reset.
+
+Lean: stock_stuck shows T does not move while water stays ponded, however many dry steps pass; fix_counts shows the fix counts every dry step.
+
+/\* infil.c 966-976, curvenum_getInfil \*/
+
+else
+
+{
+
+// --- if there is ponded water then use previous infil. rate
+
+if ( depth \> MIN_TOTAL_DEPTH && infil-\>S \> 0.0 )
+
+{
+
+f1 = infil-\>f;
+
+if ( f1\*tstep \> infil-\>S ) f1 = infil-\>S / tstep;
+
+}
+
+// --- otherwise update inter-event time
+
+else infil-\>T += tstep;
+
+}
+
+| **SI deck: CN 90, 2-day drying time, 5 mm depression storage, two 150 mm storms 6 days apart** | **Storm 1 / storm 2 infiltration** |
+|------------------------------------------------------------------------------------------------|------------------------------------|
+| Stock, no evaporation                                                                          | 28.22 / 0.00 mm                    |
+| Fix, no evaporation                                                                            | 28.22 / 28.22 mm                   |
+| Stock, 3 mm/day evaporation (depression storage dries)                                         | 28.22 / 28.22 mm                   |
+| CN 80 (capacity not used up), stock                                                            | 53.73 / 53.73 mm                   |
+
+The test fix (engine/usepa/patch_cn206.py) advances T on every rain-free step, as the issue proposes and the Hydrology Manual describes. It changes none of the 20 small corpus models that use curve numbers.
+
+## 35. A custom-size ellipse uses only its minor axis: every horizontal width, and every vertical height, gets the same full area and full flow
+
+*Severity: High for custom ellipses not in the standard 1 : 1.56 proportion (USEPA \#144). Status: Proved in Lean; reproduced (SI deck); fixed in a test build.*
+
+For a standard size code the full area and hydraulic radius come from tables. For a custom size, given as minor and major axes, both come from the minor axis alone. The major axis is stored and used for the shape's top width or depth, but not for the area, the hydraulic radius or the full flow. The vertical ellipse has the same fault the other way round: its area comes from the width alone.
+
+The constants fit the standard sizes, which are all about 1.56 times as wide as they are high: 1.2692 H² equals 0.8117 H W when W = 1.5636 H. Other proportions are wrong in proportion to how far they are from it. This is the cross-section error the cross-section stage should have caught: it checked the tables and the standard sizes, not this branch.
+
+/\* xsect.c 566-573, HORIZ_ELLIPSE, custom size \*/
+
+// --- length of minor axis
+
+xsect-\>yFull = p\[0\]/ucf;
+
+// --- length of major axis
+
+if ( p\[1\] \< 0.0 ) return FALSE;
+
+xsect-\>wMax = p\[1\]/ucf;
+
+xsect-\>aFull = 1.2692 \* xsect-\>yFull \* xsect-\>yFull;
+
+xsect-\>rFull = 0.3061 \* xsect-\>yFull;
+
+/\* xsect.c 600-601, VERT_ELLIPSE, custom size: the minor axis is the width \*/
+
+xsect-\>aFull = 1.2692 \* xsect-\>wMax \* xsect-\>wMax;
+
+xsect-\>rFull = 0.3061 \* xsect-\>wMax;
+
+| **Custom ellipse, H = 1.0 m (SI deck)**                | **Stock / fixed: full area, full flow**                                  |
+|--------------------------------------------------------|--------------------------------------------------------------------------|
+| W = 1.2 m                                              | 1.27 / 0.97 m2; 4.44 / 3.12 m3/s (stock +42%)                            |
+| W = 1.5636 m (standard proportion)                     | 1.27 / 1.27 m2; 4.44 / 4.44 m3/s                                         |
+| W = 2.0 m                                              | 1.27 / 1.62 m2; 4.44 / 6.16 m3/s (stock −28%)                            |
+| Vertical ellipses, W = 1.0 m, H = 1.2 / 1.5636 / 2.0 m | Stock 1.27 m2 and 4.44 m3/s for all three; fixed 3.12 / 4.44 / 6.16 m3/s |
+| Standard size code 12 (control)                        | 2.30 / 2.30 m2; 9.82 / 9.82 m3/s                                         |
+
+The test fix (engine/usepa/patch_ellipse.py) is the one USEPA \#144 proposes, from Table 4 of the ACPA Concrete Pipe Design Manual, applied at both places the issue names: aFull = 0.8117·H·W and rFull = 0.2448·√(H·W); both equal the old values at the standard proportion (Lean: fix_agrees_at_standard), and standard size codes are untouched. None of the 288 small corpus models uses a custom ellipse. A smaller inconsistency remains for every ellipse: the width table integrates to 0.779·H·W while the full area is about 0.81·H·W.
+
+## 34. A hotstart restart loses half a runoff step of groundwater inflow, and forgets the surface area that steers surcharged nodes
+
+*Severity: Medium: water lost at every restart, more with long runoff steps. Status: Proved in Lean; reproduced; both states carried in a test build and the restart then matches the continuous run to float precision.*
+
+This is the cause of the restart differences that earlier stages left open. A state dump after the first routing step of the restarted run showed one number wrong: junction J3's lateral inflow, 5.36 cfs against 8.78 in the continuous run. J3 receives the aquifer's flow.
+
+The hotstart file does hold the groundwater flow, but gwater_setState restores it into oldFlow only. The first groundwater step after the restart copies newFlow, still 0, over it, and routing interpolates the node's groundwater inflow from 0 up to the flow across the first runoff step. The aquifer drains at the full rate while the node receives half of it: q·Δt/2 is lost each restart (Lean: restart_deficit).
+
+The second lost state is dynwave's memory of a node's surface area from the last time it was not surcharged (Xnode oldSurfArea). It feeds the surcharge depth update near the crown, starts at 0 after a restart, and is not in the hotstart file. It moves J1 by up to 12 mm as it leaves surcharge 6 hours after the restart; no water is lost by it.
+
+/\* gwater.c 452, gwater_setState: the saved flow goes to oldFlow only \*/
+
+gw-\>oldFlow = x\[2\];
+
+/\* gwater.c 585-586, gwater_getGroundwater: the first step after the restart overwrites it \*/
+
+GW-\>oldFlow = GW-\>newFlow;
+
+GW-\>newFlow = GWFlow;
+
+/\* dynwave.c 140 (dynwave_init) and 728 (setNodeDepth): area remembered, not saved \*/
+
+Xnode\[i\].oldSurfArea = 0.0;
+
+denom += (Xnode\[i\].oldSurfArea/dt -
+
+Xnode\[i\].sumdqdh) \* exp(-15.0 \* f);
+
+| **SI test deck, restart at 24:00 mid-storm**            | **Stock / gw fix / gw fix + oldSurfArea** |
+|---------------------------------------------------------|-------------------------------------------|
+| Pond volume, largest difference from the continuous run | 3.153 / 0.065 / 0.000 m3                  |
+| Node depth, largest difference                          | 12.0 / 12.0 / 0.0001 mm                   |
+| Day-2 outfall volume, 1-min wet step                    | −3.07 / +0.46 m3 of 36,427.5              |
+| Day-2 outfall volume, 15-min wet step                   | −43.29 / 0.00 m3 of 36,503.2              |
+
+The loss scales with the runoff step: at the default 1-hour dry step and this deck's 0.097 m3/s of groundwater it would be about 175 m3 per restart. The test fix adds gw-\>newFlow = x\[2\]; to gwater_setState (engine/hotstart/patch_hs_gwflow.py). Carrying oldSurfArea needs a hotstart format change; the test build passes it through a side file (patch_hs_oldsurf.py). The same suite shows that USEPA \#140, closed and fixed on develop, is still in the 5.2.4 release: with two pollutants the restart reads a misaligned file and the pond restarts at 0.06 m instead of 2.47 m, with no message.
+
+## 33. A vegetative swale's outflow is not tied to its storage change, so a long runoff step can release several times the rain
+
+*Severity: High for swales at wet steps of 5 minutes or more. Status: Proved in Lean; reproduced on SI decks and in a corpus LID deck; fixed in a test build.*
+
+swaleFluxRates sets SurfaceOutflow from Manning's equation at the depth of the solver's last trial, and that rate is booked for the whole step. The new volume comes from the modified Puls solve, so nothing makes the booked outflow equal inflow minus losses minus the storage change. At a 1-minute step the two agree; at 5 minutes or more the Manning rate at a deep trial depth, held for the step, releases far more than the swale held.
+
+Lean (closing_balances, steep_example): an outflow set to inflow − losses + (V0 − V1)/Δt closes the balance exactly for any step; the steep corpus example gives the reported surface runoff several times the rain under the stock rule.
+
+/\* lidproc.c 1142-1149, swaleFluxRates \*/
+
+//... use Manning Eqn. to find outflow rate in cfs
+
+SurfaceOutflow = theLidProc-\>surface.alpha \* flowArea \*
+
+pow(hydRadius, 2./3.);
+
+}
+
+}
+
+//... net flux rate (dV/dt) in cfs
+
+dVdT = surfInflow - SurfaceEvap - StorageExfil - SurfaceOutflow;
+
+| **SI swale deck, 50 mm rain, side slope 1** | **Stock / balanced outflow**      |
+|---------------------------------------------|-----------------------------------|
+| Runoff continuity, 1-min wet step           | 0.000% / −0.006%                  |
+| Runoff continuity, 5-min wet step           | −203.249% / −0.077%               |
+| Runoff continuity, 30-min wet step          | −634.340% / −4.224%               |
+| Surface runoff, 30-min wet step             | 341.449 / 26.392 mm of 50 mm rain |
+| Corpus LID/lid2_vs_steep_slope.inp          | −946.807% / −0.398%               |
+
+The test fix (engine/swale/patch_swale.py) saves the swale volume before the solve and, after it, sets the outflow to the step's balance, never below zero. Side slopes 4 and 8 give the same picture (engine/swale/results.txt). The remaining few percent at 30 minutes is the solve itself, not the booking. USEPA \#243 and \#244 (LID final storage, LID drain continuity) are next to this but are different faults; no USEPA issue covers it.
+
+## 32. A Type 3 pump curve that rises with head gives a negative dq/dh, which can reverse a surcharged node's depth step
+
+*Severity: High where it occurs (Type 3 or 5 curves rising with head). Status: Proved in Lean; found in an OWA test deck; fixed in a test build.*
+
+link.c computes a Type 3 pump's dq/dh as the curve's slope with the sign reversed, on the stated assumption that flow falls as head rises, and dynwave.c adds it to the sum of dq/dh at both of the pump's nodes. Nothing in the input checks makes the curve fall. When it rises, the pump's dq/dh is negative; at a surcharged node it can outweigh the conduits and make the sum negative, and the node's depth step (net inflow / sum of dq/dh) then goes the wrong way.
+
+Lean (step_reverses, owa_example, clamp_keeps_positive): with a negative sum, more inflow gives a lower head; at the OWA node the conduits give 2.116 and 2.497 ft2/s and the pump −11.765, a negative sum; with the pump term kept at 0 or above the sum stays positive.
+
+/\* link.c 1595-1607 \*/
+
+case PUMP3_CURVE:
+
+case PUMP5_CURVE:
+
+...
+
+qIn = table_lookup(&Curve\[m\], head) / UCF(FLOW);
+
+// --- compute dQ/dh (slope of pump curve) and
+
+// reverse sign since flow decreases with increasing head
+
+Link\[j\].dqdh = -table_getSlope(&Curve\[m\], head) \*
+
+UCF(LENGTH) / UCF(FLOW) / s;
+
+| **OWA EXTRAN extran7_type3_high_pump_rate (curve 211 cfs at 8 ft to 811 at 100 ft)** | **Stock / pump dq/dh not below 0**                           |
+|--------------------------------------------------------------------------------------|--------------------------------------------------------------|
+| Flow routing continuity                                                              | −220.034% / −0.106%                                          |
+| External outflow (inflow 33.470 acre-ft)                                             | 98.843 / 33.419 acre-ft                                      |
+| Steps with a negative dq/dh sum at discharge node 15009                              | 1,436 of 1,439 / none                                        |
+| Other corpus models changed by the test fix                                          | exam1 −0.053 → 0.005%; extran7_rules no change at 3 decimals |
+
+Found by the corpus run, not by reading the code: the proportional pump rule happened to avoid it, and the one-line change above isolates the cause. Six of the 288 small models have a Type 3 curve that rises with head. A curve that rises with head is unusual for a real pump, so rejecting or warning about it at input may be the better fix. No matching USEPA issue was found; a draft is in docs/issues/pump3-rising-curve-dqdh.md.
+
+## 31. An on-sag inlet under dynamic wave can capture water that is not there
+
+*Severity: High (on-sag inlets, dynamic wave). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+An on-sag inlet's capture is computed from the depth at the bypass node alone (HEC-22 weir and orifice equations). The limit that keeps it to the node's inflow plus stored water is applied only when the routing is not dynamic wave. Under dynamic wave the capture is subtracted from the bypass node as negative lateral flow and added to the sewer node in full; when it is more than the bypass node has, that node's depth is clamped at zero and the difference is created.
+
+Lean (limited_le, dw_creates): with the limit, capture never exceeds what is available; without it, 2 m3/s captured from a node receiving 1 m3/s creates 1 m3/s.
+
+/\* inlet.c 607-611 \*/
+
+q = Node\[j\].inflow;
+
+inlet-\>flowCapture = getOnSagCapturedFlow(inlet, q, Node\[j\].newDepth);
+
+/\* inlet.c 633-638 \*/
+
+if (RouteModel != DW && getInletPlacement(inlet, j) == ON_SAG)
+
+{
+
+q = Node\[j\].newVolume / tStep;
+
+q += MAX(Node\[j\].inflow, 0.0);
+
+if (InletFlow\[j\] \> q)
+
+inlet-\>flowCapture \*= q / InletFlow\[j\];
+
+| **Street ramped to 1.0 m3/s into a sag, 1 s steps, 2 h** | **Captured at most / continuity: stock** | **Limit applied under DW too** |
+|----------------------------------------------------------|------------------------------------------|--------------------------------|
+| Grate (P_BAR-50), two-sided street                       | 2.027 m3/s / −37.185%                    | 1.000 m3/s / −0.128%           |
+| Combination grate + curb, one-sided street               | 2.903 m3/s / −44.685%                    | 1.000 m3/s / −0.103%           |
+| Curb opening, two-sided street                           | 0.870 m3/s / −2.380%                     | 0.870 m3/s / −0.110%           |
+| Slotted drain, two-sided street                          | 0.501 m3/s / 0.057%                      | 0.501 m3/s / −0.051%           |
+| Same grate deck under kinematic wave (limit applies)     | 0.274 m3/s / −0.016%                     |                                |
+| Grate with ALLOW_PONDING and 100 m2 ponded area          | 2.027 m3/s / −36.912%                    |                                |
+
+On-grade inlets are limited by the approach flow and were clean in every design and street tested (continuity −0.11% to −0.18%). The same line is on develop (commit 07c371f). The test fix removes the RouteModel != DW condition and, for a junction under dynamic wave, takes its stored water as depth × surface area. Sources: engine/inlets/run.sh, results.txt.
+
+## 28. A kinematic wave conduit above full flow passes its whole inflow on while the node also floods the excess
+
+*Severity: High (KW models that flood). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+When the inflow reaches full flow, kinwave_execute sets the inlet area to full but solves the continuity equation with the uncapped inflow; only afterwards does it cap the inflow it books for the conduit. flowrout.c floods the excess at the upstream node based on that capped value, so above full flow the excess is both flooded and sent down the conduit.
+
+Lean (kw_steady_outflow, kw_steady_excess, kw_steady_capped): at a steady state the outflow is WX·qin + (1 − WX)·q1, so with the booked inflow capped at 1 the conduit puts out WX·(qin − 1) more than it takes in; capped before the solve, it puts out exactly 1. With WX = 0.6 and qin = 1.0575 that is 1.0345 Qfull; the engine gives 1.0344.
+
+/\* kinwave.c 111-115 \*/
+
+// --- use full area when inlet flow \>= full flow
+
+if ( qin \>= 1.0 ) ain = 1.0;
+
+/\* kinwave.c 130-136: qin enters C2 uncapped \*/
+
+C2 = C2 + (1.0 - WX) / WX \* dq - qin;
+
+/\* kinwave.c 152-153 \*/
+
+qout = Beta1 \* xsect_getSofA(pXsect, aout\*Afull);
+
+if ( qin \> 1.0 ) qin = 1.0;
+
+| **Five-shape KW chain, pulse peak (m3/s)** | **Routing continuity: stock / inflow capped before the solve** |
+|--------------------------------------------|----------------------------------------------------------------|
+| 0.5 (no conduit full, control)             | 0.226% / 0.226%                                                |
+| 0.8 (egg conduit at capacity)              | −2.033% / 0.077%                                               |
+| 1.8 (first conduit at capacity)            | −2.000% / −0.056%                                              |
+
+The per-conduit ledger at peak 0.8 shows the egg conduit putting out 189 m3 more than it took in (370 m3 at peak 1.8), and every other conduit within 6 m3. The Newton solve did not fail once in 73,189 calls over 16 runs (at most 14 evaluations), and all four divider types conserve flow and follow their rules exactly at every step; the OVERFLOW divider never diverted in these decks, because flow above the main branch's capacity was already flooded upstream. The line is unchanged on develop.
+
+## 29. Snow plowed to another subcatchment is scaled by area fractions only, so it grows or shrinks with the area ratio
+
+*Severity: Medium (plowing to a subcatchment of a different size). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+The snow sent to another subcatchment is added to that subcatchment's pervious depth as sfrac × excess × (this subcatchment's plowable fraction ÷ the other's pervious fraction). The two subcatchments' areas never enter, so the volume that arrives is the volume that left times A_other / A_this.
+
+Lean (plow_created): the water created is the moved volume times (A_m − A_j)/A_j; plow_example: 5 ha to 20 ha arrives four times over.
+
+/\* snow.c 436-446 \*/
+
+if ( Subcatch\[m\].snowpack )
+
+{
+
+f = Subcatch\[m\].snowpack-\>fArea\[SNOW_PERV\];
+
+}
+
+else f = 0.0;
+
+if ( f \> 0.0 )
+
+{
+
+f = snowpack-\>fArea\[SNOW_PLOWABLE\] / f;
+
+Subcatch\[m\].snowpack-\>wsnow\[SNOW_PERV\] +=
+
+Snowmelt\[k\].sfrac\[4\] \* exc \* f;
+
+| **Four subcatchments, 20 days of snow and thaw** | **Runoff continuity: stock / volume moved** |
+|--------------------------------------------------|---------------------------------------------|
+| Plowing within each subcatchment (control)       | −0.005% / −0.005%                           |
+| 0.3 of plowed snow to S3, all 5 ha               | −0.005% / −0.005%                           |
+| Same, S3 at 20 ha                                | −1.331% (531 m3 created) / −0.004%          |
+| Same, with areal depletion curves                | −1.331% / −0.004%                           |
+
+Areal depletion curves changed nothing in the balance, and the Lean cold-content and melt routing still match every engine call with plowing on. The line is unchanged on develop.
+
+## 30. A concentration-type treatment expression at a storage unit is reapplied every routing step
+
+*Severity: Medium (C = ... treatment at storage units). Status: Proved in Lean (steady state); confirmed in the engine.*
+
+A removal-type expression (R = ...) is applied to the inflow concentration. A concentration-type expression (C = ...) is applied to the node's mixed concentration, every routing step. At a storage unit the mixed concentration already holds last step's treated water, so C = 0.25 TSS compounds: the pond does not settle at a quarter of the inflow concentration but near zero, at a value that depends on the routing step.
+
+Lean (concen_steady): the steady concentration solves c (V + Q dt − r V) = r cin Q dt. For the test pond (456 m3, 0.2 m3/s, 100 mg/L) that is 25/343 = 0.073 mg/L at a 5 s step and 25/58 = 0.431 mg/L at 30 s, which is what the engine gives at each step (concen_example).
+
+/\* treatmnt.c (treatmnt_treat) \*/
+
+// --- concentration-type equations get applied to nodal concentration
+
+else
+
+{
+
+cOut = (1.0 - R\[p\]) \* Node\[j\].newQual\[p\];
+
+}
+
+| **Pond, 0.2 m3/s at 100 mg/L, 2 days** | **Outfall TSS at the end: 5 s / 30 s routing step**        |
+|----------------------------------------|------------------------------------------------------------|
+| R = 0.6 (removal type)                 | 40.000 / 40.000 mg/L (hand 40)                             |
+| C = 0.25 \* TSS (concentration type)   | 0.073 / 0.431 mg/L (formula 0.073 / 0.431; as written, 25) |
+| R = 1 - EXP(-0.5 \* HRT)               | 72.882 / 72.882 mg/L (hand at the final depth 72.857)      |
+
+Quality continuity closes in every case (0.006% to 0.042%), so the report shows nothing. Whether C = ... at a storage unit is meant to act on the pond or on the inflow is a documentation question as much as a code one; as written it depends on the routing step by a factor of six here. (An earlier run gave 0.219 mg/L at a nominal 30 s because VARIABLE_STEP was on and the step had fallen to about 15 s; the decks now fix the step.) Buildup, checked in the same suite, is exact: POW, EXP and SAT give 126.491, 475.106 and 384.615 kg after 10 dry days at 1 h, 6 h and 1 day dry steps, the analytic values; Lean proves the SAT round trip exact (sat_roundtrip).
+
+## 23. RDII tags rain with the month of the RDII step, not the month it fell in
+
+*Severity: Low to medium (monthly unit hydrographs, storms across a month end). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+getRainfall sets month from the current RDII date once, then catches the gage up interval by interval. Each interval's rain is stored with that month, which later picks the month's R, T and K. When the catch-up crosses a month boundary, the last intervals of the old month get the new month's hydrograph. applyIA, two lines earlier, already uses the gage date.
+
+Lean (month_tag_ratio): with R = 0.10 in January and 0.05 in February, four 2 mm blocks each side of midnight and one January block read in the February step, the made depth is 11/12 of the hand depth.
+
+/\* rdii.c 1182 \*/
+
+month = datetime_monthOfYear(currentDate) - 1;
+
+/\* rdii.c 1219 \*/
+
+UHGroup\[j\].uh\[k\].pastMonth\[i\] = (char)month;
+
+| **8 mm/h, 23:00 31 Jan to 01:00 1 Feb, 15-min gage** | **RDII made / hand R × rain (m3)** |
+|------------------------------------------------------|------------------------------------|
+| Stock                                                | 550 / 600 (0.917)                  |
+| Month taken from the gage date (rdii_m.c)            | 600 / 600 (1.000)                  |
+| Same R both months (control)                         | equal (month_tag_harmless)         |
+
+The fix is one line: datetime_monthOfYear(gageDate) - 1 inside the loop. The size of the error is one gage interval's rain times the difference in R between the two months.
+
+## 24. A CLOCKTIME premise at midnight can be skipped: its window does not wrap
+
+*Severity: Low to medium (time-of-day rules near 00:00). Status: Proved in Lean; confirmed in the engine.*
+
+CurrentTime is the fraction of the day, in \[0, 1). A CLOCKTIME = 00:00:00 premise is true when it lies in \[−h/2, +h/2). Values just before midnight are near 1, not near 0, so only a step that lands in \[0, h/2) after midnight can fire the rule. A step that straddles midnight with less than h/2 on the far side skips it.
+
+Lean (clock_before_midnight_never): no time of day from h/2 up to midnight matches a 00:00:00 rule. With a 7 s step at clock 86,398 s then 5 s, neither matches (clock_7s_example); measured round the day, 86,398 does (clock_7s_wrapped).
+
+/\* controls.c 511 \*/
+
+CurrentTime = currentTime - floor(currentTime);
+
+/\* controls.c 1405-1411 (compareTimes) \*/
+
+if ( relation == EQ )
+
+{
+
+if ( lhsValue \>= rhsValue - halfStep
+
+&& lhsValue \< rhsValue + halfStep ) return TRUE;
+
+return FALSE;
+
+}
+
+| **Pond and orifice, 7 s fixed routing step, about 25 h**                                                       | **Actions taken** |
+|----------------------------------------------------------------------------------------------------------------|-------------------|
+| Start 00:00:04, CLOCKTIME = 00:00:00 (first step at clock 4 s; next midnight crossed between 86,398 s and 5 s) | 0                 |
+| Start 00:00:01, CLOCKTIME = 00:00:00 (control)                                                                 | 1                 |
+| Start 00:00:04, CLOCKTIME = 12:00:00 (control)                                                                 | 1                 |
+| Start 00:00:01, CLOCKTIME = 12:00:00 (control)                                                                 | 1                 |
+
+Comparing the distance round the day would close it. The same half-routing-step window is the cause of finding 15.
+
+## 25. The RTK unit hydrograph ordinates do not sum to R unless the rain interval divides both limbs
+
+*Severity: Medium to high (short limbs, coarse wet steps). Status: Proved in Lean (68 theorems, rdii/); confirmed in EPA 5.2.4 and OpenSWMM 6.0.0-alpha.4; a conserving option tested in SWMM6.*
+
+The engine samples each triangle at the mid-point of each rain interval and stops after tBase / interval whole intervals. For one unit of excess rain it returns R × S with S = 1 + d²/(tPeak·t2) − e²/(tBase·t2), t2 = tBase − tPeak, where d is the distance from the peak to the nearest interval boundary and e = tBase mod interval. The first term is a mid-point sample of the peak interval, which overestimates its mean. The second is the sliver past the last whole interval, which is never sampled.
+
+Lean (uhSum_closed, engine_sum, engine_exact_of_dvd, exact_iff, engine_bounds): S = 1 exactly when the interval divides tPeak and tBase, and more generally exactly when d²·tBase = e²·tPeak. OpenSWMM 6's uhOrdinate is proved equal to 5.2.4's at every t (uhOrd6_eq), and the two engines write byte-identical RDII files on all 13 decks.
+
+/\* rdii.c 1393-1398 (getUnitHydRdii) \*/
+
+// --- find mid-point time of UH period in seconds
+
+t = ((double)(p) - 0.5) \* (double)rainInterval;
+
+// --- convolute rain volume with UH ordinate
+
+u = getUnitHydOrd(j, m, k, t) \* UnitHyd\[j\].r\[m\]\[k\];
+
+rdii += u \* v;
+
+/\* rdii.c 1024 \*/
+
+n = (UnitHyd\[i\].tBase\[m\]\[k\] / rainInterval) + 1;
+
+| **1000 ha, 10 mm/h for 1 h, R 0.1, one triangle** | **Exact S (Lean) / engine S** | **CONSERVING (SWMM6)** |
+|---------------------------------------------------|-------------------------------|------------------------|
+| T 1 h, K 2, 5 min (control)                       | 1 / 1.0000004                 | 1.0000004              |
+| T 0.125 h, K 1, 5 min                             | 10/9 / 1.1111116              | 1.0000004              |
+| T 1 h, K 1.9, 1 h                                 | 470/551 / 0.8529949           | 1.0000004              |
+| T 0.658 h, K 0.506, 20 min                        | 6400/9401 / 0.6807789         | 1.0000004              |
+| T 1.2 h, K 2, 5 min (typical)                     | 1.000355 / 1.0003552          | 1.0000004              |
+
+Routing continuity stays within ±0.54% on all 13 decks, so it cannot see this. The report's RDII Ratio does show it (0.111 for R = 0.100) if the reader knows R. On a grid of 6,496 T, K pairs, a 5-minute wet step puts 25 more than 1% out and a 1-hour step 1,515. The fix is a SWMM6 option, RDII_UH_METHOD CONSERVING, off by default. It gives each period the triangle's area over its interval, and Lean proves it sums to exactly 1 (v6_conserving_exact). With the option absent, the patched engine's files are byte-identical to the unpatched engine's. It is a patch file in rdii/swmm6-option, not proposed upstream. Full write-up: rdii/README.md.
+
+## 26. RTK tBase is truncated to the second and loses one in 17% of a T, K grid
+
+*Severity: Low. Status: Measured in doubles; one deck in the engine.*
+
+0.15 × (1 + 2) × 3600 is 1619.9999999999998 in doubles, so (long) gives 1619, not 1620. On the 6,496-pair grid tBase comes out a second short in 1,134 pairs. Where it lands on an interval boundary, the last ordinate drops out: deck H loses 1.83% of R (engine S 0.9816588; with 1620 it is exact). Rounding would remove it.
+
+/\* rdii.c 376-378 \*/
+
+tBase = t \* (1.0 + k); // hours
+
+UnitHyd\[j\].tPeak\[m\]\[i\] = (long)(t \* 3600.); // seconds
+
+UnitHyd\[j\].tBase\[m\]\[i\] = (long)(tBase \* 3600.); // seconds
+
+## 27. RTK accepts K = 0 and K \< 0 without a warning
+
+*Severity: Low. Status: Proved for the deck values in Lean; confirmed in the engine.*
+
+validateRdii checks only that tPeak and R are not negative. K = 0 runs clean and returns 31% of R (25/81, uhSum_K0); K = −0.5 runs clean and returns 50% (ex_negK). OpenSWMM 6 accepts K \< 0 knowingly, for parity, and cites a model that uses it.
+
+/\* rdii.c 836-852 (validateRdii) \*/
+
+if ( UnitHyd\[j\].tPeak\[m\]\[k\] \< 0.0 )
+
+...
+
+if ( UnitHyd\[j\].r\[m\]\[k\] \< 0.0 )
+
+## 6. Two pumps on one wet well can pump twice the inflow, and pump order changes results
+
+*Severity: High. Status: Proved by counterexample in Lean; confirmed in the engine.*
+
+When a wet well would run dry, each type 2, 3 or 4 pump returns the node's whole inflow, without counting what other pumps on the same node already take. The non-conduit loop also adds each pump's flow into the node before the next pump looks, so the result depends on the order of the \[PUMPS\] lines.
+
+Lean (exact arithmetic): an empty wet well gets 0.10 m3/s; pumps want 0.08 and 0.05. One order gives (0.08, 0.10), the other (0.10, 0.05). Both total more than the 0.10 coming in.
+
+/\* dynwave.c 490-493 \*/
+
+newNetInflow = Node\[j\].inflow - Node\[j\].outflow - q;
+
+netFlowVolume = 0.5 \* (Node\[j\].oldNetInflow + newNetInflow ) \* dt;
+
+y = Node\[j\].oldDepth + netFlowVolume / Xnode\[j\].newSurfArea;
+
+if ( y \<= 0.0 ) return Node\[j\].inflow;
+
+| **Wet well, pumps (SI, 4 h, 800.4 m3 in)**                            | **Pumped out / continuity: stock** | **Fixed (first come, first served)**      |
+|-----------------------------------------------------------------------|------------------------------------|-------------------------------------------|
+| Junction, one pump (control)                                          | 735.5 m3 + 64.9 flooded / −0.011%  | identical                                 |
+| Junction, two pumps, either order                                     | 1,600.8 m3 / −99.951%              | 800.4 m3 / −0.008%                        |
+| Junction, two pumps, type 3 head curves                               | 1,600.8 m3 / −99.951%              | 800.4 m3 / −0.008%                        |
+| Junction, three pumps, with or without a gravity weir                 | 2,401.2 m3 / −199.895%             | 800.4 m3 / −0.008%                        |
+| Junction, three pumps of 0.03, 0.02, 0.01 m3/s, gravity weir spilling | 2,401.2 m3 / −199.895%             | imbalance 0.088 m3 in 465 steps / −0.025% |
+| Storage unit, one pump (control)                                      | imbalance −0.065 m3 / −0.060%      | identical                                 |
+| Storage unit, two pumps, either order                                 | 1,246.3 m3 / −55.690%              | 800.4 m3 / −0.008%                        |
+| Storage unit, three pumps                                             | 1,703.5 m3 / −112.777%             | 800.4 m3 / −0.008%                        |
+| Storage unit, three small pumps, gravity weir spilling                | 949.8 m3 / −18.672%                | imbalance 0.012 m3 / −0.038%              |
+
+The per-step ledger (pump_main.c) adds up inflow, every outflow, flooding and the change in stored volume at every routing step: the stock engine overdraws at every step with two or more pumps on a junction, and a 0.01 m3/s pump on a junction that would run dry returns the node's whole inflow, whatever its curve. Two fixes were built. The first lets a pump take only what is left at its wet well after the outflows already assigned there (first come, first served): it conserves water, but P1's flow changes with the order of the \[PUMPS\] lines at all 2,879 steps. The second (dynwave_p.c) is the proportional rule proved in Lean for any number of pumps (shareN_le, shareN_perm): every pump's curve flow is found first, and if together they ask for more than the wet well has, each gets the same fraction. It balances every case above to 0.000 m3, leaves the gravity-weir case at 0.020 m3, and P1's flow is identical in either order at every step. The one-pump junction control moves slightly (imbalance 0.204 against 0.366 m3). Earlier runs: swapping the two \[PUMPS\] lines changed pump flows in 117 of 2,881 steps by up to 0.37%. In the corpus run the proportional rule also turned OWA's extran7_type3_high_pump_rate from −220.034% to −0.078%, but a node-by-node ledger showed the wet well itself balances (pump flow equals inflow); the error is at the pump's discharge node and comes from the pump's dq/dh, finding 32.
+
+## 22. Any continuity imbalance under 1 ft3 is reported as 0.000%, whatever the model's size
+
+*Severity: High for small and laboratory models. Status: Proved in Lean; confirmed in the engine.*
+
+The runoff, groundwater and flow routing continuity checks set the error to TINY (printed 0.000) when the absolute imbalance is under 1 ft3 (0.028 m3), before dividing by the inflow. A model whose whole inflow is a few cubic feet can lose a large fraction of it and still report zero.
+
+Lean (pctError_small_model): 5.297 ft3 in and 4.917 ft3 out and stored, a 7.2% imbalance, gives TINY; the same totals a hundred times larger give the 7.2% (pctError_scaled).
+
+/\* massbal.c 888-899 (massbal_getFlowError) \*/
+
+FlowTotals.pctError = 0.0;
+
+if ( fabs(totalInflow - totalOutflow) \< 1.0 )
+
+{
+
+FlowTotals.pctError = TINY;
+
+}
+
+else if ( fabs(totalInflow) \> 0.0 )
+
+{
+
+FlowTotals.pctError = 100.0 \* (1.0 - totalOutflow / totalInflow);
+
+}
+
+| **Lab flume: three 2 m, 50 mm pipes, 0.5 L/s for 5 min** | **Value** |
+|----------------------------------------------------------|-----------|
+| External inflow                                          | 0.1500 m3 |
+| Outflow + storage gained                                 | 0.1392 m3 |
+| Actual imbalance                                         | 7.2%      |
+| Reported continuity error                                | 0.000%    |
+
+The volume table cannot show it either: at this scale every row prints 0.000 hectare-m and 0.000 10^6 ltr. A relative test (or a cut-off scaled to the inflow) would report it.
+
+## 21. Hargreaves evaporation is NaN above the Arctic Circle near the solstices
+
+*Severity: High (latitudes above about 66.5°). Status: Proved in Lean; confirmed in the engine.*
+
+getTempEvap computes the sunset hour angle as acos(-tan(phi)\*tan(del)) without the clamp updateTempTimes applies to the same expression. When the sun does not set (or rise), the argument leaves \[-1, 1\], acos returns NaN, and so does the evaporation rate.
+
+Lean (sunset_arg_out_of_domain): at 70° latitude and the June declination the argument is about -1.19; at 60° it stays inside (sunset_arg_60).
+
+/\* climate.c 996-998 (getTempEvap) \*/
+
+double phi = Temp.anglat\*2.0\*PI/360.0; //latitude angle (rad)
+
+double del = 0.4093\*sin(a\*(284.+(double)day)); //solar declination angle (rad)
+
+double omega = acos(-tan(phi)\*tan(del)); //sunset hour angle (rad)
+
+| **8 subcatchments, 18-21 June, EVAPORATION TEMPERATURE** | **Evaporation / surface runoff / continuity / messages** |
+|----------------------------------------------------------|----------------------------------------------------------|
+| Latitude 60°                                             | 3.201 mm / 35.701 mm / -0.148% / 0                       |
+| Latitude 70°                                             | nan / 0.000 mm / nan / 0                                 |
+
+Tromsø, Murmansk and Alaska's North Slope are inside this band for weeks around each solstice. Clamping the argument as updateTempTimes does fixes it.
+
+## 20. A monthly evaporation adjustment can make evaporation negative, adding water
+
+*Severity: Medium. Status: Proved in Lean; confirmed in the engine.*
+
+setEvap adds the \[ADJUSTMENTS\] EVAPORATION value to the rate with no floor. Storage units and conduits only evaporate when the rate is positive, but subcatchments, LIDs and groundwater use it as it is, so a negative rate condenses water onto the surface.
+
+Lean (negative_evap_adds_water): with a negative rate the surface evaporation is that rate.
+
+/\* climate.c 910 (setEvap) \*/
+
+Evap.rate += Adjust.evap\[mon-1\];
+
+| **8 Horton subcatchments, 3 days, 1 mm/day evaporation** | **Evaporation / surface runoff / continuity** |
+|----------------------------------------------------------|-----------------------------------------------|
+| No adjustment                                            | 1.225 mm / 37.099 mm / -0.144%                |
+| Adjustment -3 mm/day                                     | -6.000 mm / 42.681 mm / -0.128%               |
+
+Runoff rises 15% from evaporation that adds water, and continuity stays clean because the loss is booked as negative.
+
+## 19. A submerged bottom orifice counts the tailwater twice, and its head chatters at hCrit
+
+*Severity: Medium. Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+With the tailwater above the crest, a bottom orifice already takes its head as h1 - h2. Below hCrit it then also multiplies the weir equation by Villemonte's factor, which accounts for the tailwater a second time. At hCrit the orifice equation takes over without the factor, so the flow jumps there, as in finding 13.
+
+Lean: at head = hCrit the flow is exactly cOrif·sqrt(hCrit) (bottomOrifice_at_hCrit); just below it is cWeir·f^1.5·V (bottomOrifice_below_hCrit).
+
+/\* link.c 1859-1867 (orifice_getInflow, bottom orifice) \*/
+
+hcrest = Node\[n1\].invertElev + Link\[j\].offset1;
+
+if (h1 \< hcrest) head = 0.0;
+
+else if (h2 \> hcrest) head = h1 - h2;
+
+else head = h1 - hcrest;
+
+f = head / Orifice\[k\].hCrit;
+
+/\* link.c 1928-1932 \*/
+
+if ( f \< 1.0 && h2 \> hcrest )
+
+{
+
+ratio = (h2 - hcrest) / (h1 - hcrest);
+
+q \*= pow( (1.0 - pow(ratio, 1.5)), 0.385);
+
+}
+
+| **0.3 m bottom orifice, inflow to 0.3 m3/s, 1 s steps** | **Crossings of hCrit / time within 2 mm** |
+|---------------------------------------------------------|-------------------------------------------|
+| Tailwater 0.2 m above crest, stock                      | 305 / 22 min                              |
+| Same, no factor on top of h1 - h2                       | 1 / 3 min                                 |
+
+Skipping Villemonte's factor for bottom orifices (their head already uses h2) removes the chatter.
+
+## 17. PID control runs on the routing step when rules run every RULE_STEP
+
+*Severity: Medium to high (PID with RULE_STEP set). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+Routing passes the routing step to controls_evaluate even when the rules are evaluated only every RULE_STEP, and getPIDSetting uses it as the time since the last update. The integral term per evaluation is then RULE_STEP / routing step times too small, and the derivative term that many times too large.
+
+Lean (pid_dt_scaling): with rule step n·h, the integral term for the elapsed time is n times the one computed, and the derivative term computed is n times the one for the elapsed time. Same root as finding 15.
+
+/\* routing.c 279-283 \*/
+
+if (RuleStep == 0 \|\| fabs(NewRoutingTime - NewRuleTime) \< 1.0)
+
+{
+
+controls_evaluate(currentDate, currentDate - StartDateTime,
+
+routingStep / SECperDAY);
+
+}
+
+/\* controls.c 1146-1150 (getPIDSetting) \*/
+
+p = (e0 - a-\>e1);
+
+if ( a-\>ki == 0.0 ) i = 0.0;
+
+else i = e0 \* dt / a-\>ki;
+
+d = a-\>kd \* (e0 - 2.0\*a-\>e1 + a-\>e2) / dt;
+
+update = a-\>kp \* (p + i + d);
+
+| **PID kp -0.5, ki 10 min, pond setpoint 2 m, 5 s routing** | **Depth at 3 h / 12 h: stock vs rule-step time passed** |
+|------------------------------------------------------------|---------------------------------------------------------|
+| RULE_STEP 0 (every step)                                   | 2.095 / 2.024 m, identical                              |
+| RULE_STEP 1 min                                            | 1.480 / 2.000 m vs 2.061 / 1.997 m                      |
+| RULE_STEP 5 min                                            | 0.839 / 1.533 m vs 2.031 / 1.999 m                      |
+| RULE_STEP 15 min                                           | 0.575 / 1.131 m vs 2.077 / 1.999 m                      |
+
+With the rule-step time passed, the same gains behave the same at every RULE_STEP (settled within 2 cm by 8.2 to 8.8 h). Stock, a 15-minute RULE_STEP leaves the pond 0.87 m short of its setpoint after 12 hours. With a derivative term (kd 0.5 min), from 6 to 12 h: RULE_STEP 5 min stock 0.39 to 0.44 m with the setting swinging 0 to 1, fixed 1.97 to 2.05 m with the setting 0.15 to 0.24; 15 min the same pattern. At RULE_STEP 0 both bang between 0 and 1 (kd is too strong for every step). A second deck sends the inflow (0.3 m3/s, stepping to 0.5 every 4 h) through a 20 m pipe with VARIABLE_STEP 0.75, so the routing step runs from 0.05 to 4.4 s. From 6 to 12 h, with a 5-minute RULE_STEP: stock 0.61 to 1.53 m (kd 0) and 0.41 to 0.70 m (kd 0.5); with the rule-step time passed, 1.80 to 2.21 m in both. The fix holds under a varying step.
+
+## 18. A partly open V-notch weir corrects its rectangular centre for submergence with the triangle's exponent
+
+*Severity: Low. Status: Proved in Lean (structural); confirmed in the engine and fixed in a test build.*
+
+When a V-notch weir's setting is below 1, weir_getFlow treats the opening as a trapezoid: a rectangular centre (q1, h^1.5) plus two triangles (q2, h^2.5). weir_getInflow's Villemonte correction for q1 still uses weirPower\[VNOTCH_WEIR\] = 2.5, so a submerged, partly open V-notch passes too much flow.
+
+Lean (vnotch_exponents): the flow exponent and the submergence exponent for q1 agree exactly when the weir is fully open.
+
+/\* link.c 2360-2361 (weir_getFlow) \*/
+
+if ( wType == VNOTCH_WEIR &&
+
+Link\[j\].setting \< 1.0 ) wType = TRAPEZOIDAL_WEIR;
+
+/\* link.c 2309 (weir_getInflow) \*/
+
+q1 \*= pow( (1.0 - pow(ratio, weirPower\[Weir\[k\].type\])), 0.385);
+
+| **V-notch, upstream at 10.9 m**          | **Flow: stock / 1.5 exponent for q1** |
+|------------------------------------------|---------------------------------------|
+| Fully open, tailwater 0.25 m above crest | 0.1209 / 0.1209 m3/s                  |
+| Setting 0.75, tailwater 0.25 m above     | 0.0421 / 0.0383 m3/s (+9.8%)          |
+| Setting 0.6, tailwater 0.3 m above       | 0.0461 / 0.0413 m3/s (+11.8%)         |
+
+Only partly open, submerged V-notch weirs are affected. The side-flow weir has the same mismatch in reverse flow: its q1 follows the transverse L·h^1.5, but the correction uses 5/3 (sideflow_reverse_mismatch). Run in the engine (engine/regulators/run.sh), a side-flow weir draining backwards passes the same 0.994 m3/s peak with 2.9 mm (tailwater 0.3 m below crest), 6.0 mm (0.2 m above) and 6.8 mm (0.35 m above) less head than with 1.5 in the correction: a small effect.
+
+## 16. A grate inlet can capture negative flow on steep streets
+
+*Severity: Low (steep streets, low splash velocity). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+HEC-22's frontal capture ratio Rf = 1 - 0.09 (V - Vo) is applied without a floor, so when the gutter velocity V exceeds the splash-over velocity Vo by more than about 11 ft/s (3.4 m/s), Rf is negative and the grate's capture Q (Rf Eo + Rs (1 - Eo)) can be too. The curb inlet routine clamps its efficiency to \[0, 1\]; the grate routine does not.
+
+Lean: a curb inlet's capture is always between 0 and the approach flow (curbCapture_bounds); a grate's is never negative while 0.09 (V - Vo) ≤ 1 (grateCapture_nonneg), and with all flow frontal and V - Vo = 20 it is -0.8 of the approach flow (grateCapture_negative).
+
+/\* inlet.c 1462-1468 (getGrateInletCapture) \*/
+
+if (V \> Vo) Rf = 1.0 - 0.09 \* (V - Vo); //HEC-22 Eq(4-18)
+
+if (Eo \< 1.0)
+
+{
+
+Rs = 1.0 / (1.0 + (0.15 \* pow(V, 1.8) /
+
+Sx / pow(Lg, 2.3))); //HEC-22 Eq(4-19)
+
+}
+
+return Q \* (Rf \* Eo + Rs \* (1.0 - Eo)); //HEC-22 Eq(4-21)
+
+| **On-grade grate, street flow to 1.5 m3/s, 2 h, 1 s steps** | **Negative-capture steps / captured volume / flow continuity** |
+|-------------------------------------------------------------|----------------------------------------------------------------|
+| 2% street, P-BAR-50                                         | 0 / 1,766 m3 / -0.18%                                          |
+| 20% street, P-BAR-50                                        | 0 / 1,823 m3 / -0.21%                                          |
+| 20% street, generic grate, splash velocity 0.3 m/s (stock)  | 1,865 / 140 m3 / -0.85%                                        |
+| Same, Rf floored at 0 (fixed)                               | 0 / 207 m3 / -0.17%                                            |
+
+The sewer node loses up to 0.043 m3/s to the street while the grate runs backwards. The standard grate types did not reach the threshold in these runs.
+
+## 14. Mitered culverts use ten times HDS-5's slope correction
+
+*Severity: Medium. Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+FHWA HDS-5's inlet-control equations carry a slope term of -0.5S, and +0.7S for mitered inlets. SWMM moves it to the other side as scf, so HDS-5's mitered value is scf = -0.7S. The code has -7.0S for the three mitered codes (5, 37, 46).
+
+Lean: SWMM's mitered term is exactly ten times HDS-5's (culvertScf_mitered), so a mitered culvert needs 6.3 × S × D more headwater for the same submerged flow (submerged_mitered_shift). The unsubmerged Form 1 equation and the transition limit use the same scf and shift too.
+
+/\* culvert.c 207-210 (culvert_getInflow) \*/
+
+case 5:
+
+case 37:
+
+case 46: culvert.scf = -7.0 \* Conduit\[k\].slope; break;
+
+default: culvert.scf = 0.5 \* Conduit\[k\].slope;
+
+| **Code 5, 0.9 m circular, 30 m, inflow to 2.5 m3/s** | **Headwater at 1.5 m3/s: stock / -0.7S / 6.3 S D** |
+|------------------------------------------------------|----------------------------------------------------|
+| Slope 0.5%                                           | 1.551 / 1.523 / 0.028 m                            |
+| Slope 2%                                             | 1.646 / 1.532 / 0.113 m                            |
+| Slope 5%                                             | 1.835 / 1.551 / 0.284 m                            |
+
+| **Hand check, Q 1.5 m3/s, 0.9 m barrel, S 2%, Q/(A D^0.5) = 4.502** | **HDS-5 by hand / stock / fixed (m)** |
+|---------------------------------------------------------------------|---------------------------------------|
+| Code 1, square edge with headwall (non-mitered control)             | 1.320 / 1.320 / 1.320                 |
+| Code 5, CMP mitered                                                 | 1.532 / 1.646 / 1.532                 |
+| Code 37, pipe arch mitered                                          | 1.532 / 1.646 / 1.532                 |
+| Code 46, arch mitered                                               | 1.550 / 1.664 / 1.551                 |
+
+The hand values use HDS-5 Appendix A directly (engine/culvert/handcheck.py). The develop branch (4 Nov 2026 copy) still has −7.0 with the comment "-7 for mitered inlets". An upstream issue is drafted in docs/issues/mitered-culvert-slope-term.md and not filed. The engine's headwater excess equals 6.3 S D to the millimetre at all three slopes. Peak pond level at 5%: 3.218 m stock against 2.934 m. Build 5.1.013 corrected the C coefficient for these inlets; the slope term was left.
+
+## 15. A TIME = control premise between rule evaluations never fires, and nothing says so
+
+*Severity: Medium. Status: Proved in Lean; confirmed in the engine.*
+
+Rules are evaluated only every RULE_STEP, but routing passes the routing step, and evaluatePremise compares SIMULATION TIME and CLOCK TIME premises within half of that step. A premise time that does not fall within half a routing step of a rule evaluation is never true.
+
+Lean (rule_time_missed): with a 5-minute rule step and a 5 s routing step, SIMULATION TIME = 0.1 (360 s) is tested at 0, 300, 600 s ... against a ±2.5 s window and is false at every evaluation. The same routing step reaches the PID controller; see finding 17.
+
+/\* routing.c 279-283 \*/
+
+if (RuleStep == 0 \|\| fabs(NewRoutingTime - NewRuleTime) \< 1.0)
+
+{
+
+controls_evaluate(currentDate, currentDate - StartDateTime,
+
+routingStep / SECperDAY);
+
+}
+
+/\* controls.c 1273 (evaluatePremise) \*/
+
+return compareTimes(lhsValue, p-\>relation, rhsValue, tStep/2.0);
+
+| **Rule step, premise, 5 s routing step** | **Actions taken / warnings** |
+|------------------------------------------|------------------------------|
+| Every step, TIME = 0.1 h                 | 1 (at 00:06:00) / 0          |
+| 5 min, TIME = 0.1 h                      | 0 / 0                        |
+| 5 min, TIME = 0.25 h                     | 1 (at 00:15:00) / 0          |
+| 1 min, TIME = 0.1 h                      | 1 (at 00:06:00) / 0          |
+| 1 min, TIME = 0.11 h                     | 0 / 0                        |
+
+Using half the rule step as the window when RULE_STEP is set, or warning when a TIME premise is not a multiple of it, would close this.
+
+## 13. Orifices and surcharging weirs drop the submergence factor at the crown, and the level chatters there
+
+*Severity: Medium. Status: Proved in Lean; confirmed in the engine.*
+
+Below the crown a side orifice uses the weir equation and, when the tailwater is above the crest, multiplies it by Villemonte's submergence factor (1 - r^1.5)^0.385. At the crown it switches to the orifice equation, whose coefficient was built to match the unsubmerged weir, and no factor is applied. A transverse weir that can surcharge does the same: cSurcharge is set from the unsubmerged weir flow at full height.
+
+Lean: with the tailwater between the crest and mid-opening, the side orifice gives exactly cWeir at the crown (sideOrifice_crown_jump), while just below it the flow is cWeir × f^1.5 × V (sideOrifice_below_crown); the surcharging weir gives exactly the unsubmerged weir flow at the crown (transWeir_crown). The flow therefore jumps by 1/V as the level crosses the crown.
+
+/\* link.c 1928-1932 (orifice_getInflow) \*/
+
+if ( f \< 1.0 && h2 \> hcrest )
+
+{
+
+ratio = (h2 - hcrest) / (h1 - hcrest);
+
+q \*= pow( (1.0 - pow(ratio, 1.5)), 0.385);
+
+}
+
+/\* link.c 2157-2161 (weir_validate) \*/
+
+head = Link\[j\].xsect.yFull;
+
+weir_getFlow(j, k, head, 1.0, FALSE, &q1, &q2);
+
+q = q1 + q2;
+
+head = head / 2.0;
+
+Weir\[k\].cSurcharge = q / sqrt(head);
+
+| **Level rising through the crown, 1 s steps (SI)** | **Crown crossings / time within 2 mm / flow range there** |
+|----------------------------------------------------|-----------------------------------------------------------|
+| Side orifice, tailwater 0.16 m above crest         | 635 / 37.5 min / 0.454 to 0.518 m3/s                      |
+| Side orifice, tailwater below crest (control)      | 1 / 4.4 min / 0.511 to 0.518 m3/s                         |
+| Surcharging weir, tailwater 0.16 m above crest     | 555 / 32.8 min / 0.412 to 0.468 m3/s                      |
+| Surcharging weir, tailwater below crest (control)  | 1 / 4.0 min / 0.462 to 0.468 m3/s                         |
+
+The upstream level sticks at the crown while the flow flips between the two formulas, about 6% apart here. Continuity is not affected; the hydrograph is. Bottom orifices have the same structure: head = h1 - h2 below hCrit and then the Villemonte factor on top.
+
+## 12. Rooftop disconnection with surface roughness 0 never drains or overflows
+
+*Severity: High (when roughness is 0). Status: Proved in Lean; confirmed in the engine and fixed in a test build.*
+
+With surface roughness 0, lid.c sets the surface flow coefficient alpha to 0. roofFluxRates then calls getSurfaceOverflowRate and throws its result away, so SurfaceOutflow stays at the 0 it was set to before the solver ran, and the roof drain, MIN(capacity, SurfaceOutflow), takes nothing. canOverflow is FALSE for rooftop disconnection, so lidproc_getOutflow does not add the overflow afterwards either (it would only if the LID's width were 0).
+
+Lean (roofFlux_no_roughness): with alpha = 0 the drain and the surface outflow are 0 and the roof's storage rises at inflow less evaporation, at any depth. Every drop that is not evaporated stays on the roof.
+
+/\* lidproc.c 481-485 (roofFluxRates) \*/
+
+if ( theLidProc-\>surface.alpha \> 0.0 )
+
+SurfaceOutflow = getSurfaceOutflowRate(surfaceDepth);
+
+else getSurfaceOverflowRate(&surfaceDepth);
+
+StorageDrain = MIN(theLidProc-\>drain.coeff/UCF(RAINFALL), SurfaceOutflow);
+
+SurfaceOutflow -= StorageDrain;
+
+/\* lid.c 1084 \*/
+
+case ROOF_DISCON: LidProcs\[j\].surface.canOverflow = FALSE; break;
+
+| **Roof, 50 mm surface, 10 days, 1,649 mm in (mm)** | **Surface outflow / drain / final storage** |
+|----------------------------------------------------|---------------------------------------------|
+| Roughness 0.1                                      | 1,553.8 / 16.4 / 40.2                       |
+| Roughness 0.01                                     | 1,556.0 / 14.6 / 39.9                       |
+| Roughness 0 (stock)                                | 0.0 / 0.0 / 1,610.5                         |
+| Roughness 0 (fixed)                                | 1,556.3 / 14.3 / 39.9                       |
+
+The LID continuity error reads 0.00% in all four rows: the water is stored, not lost. The fix assigns the discarded value (SurfaceOutflow = getSurfaceOverflowRate(&surfaceDepth)). Decks with roughness above 0 are byte-identical with and without it. Ledger (500 m2 roof on a 1 ha subcatchment): stock, the subcatchment sends 47.659 m3 to the outfall and holds 805.233 m3 at the end; fixed, 825.789 m3 and 19.943 m3. The runoff continuity error is −0.285% in both, so the report cannot tell a roof that drains from one that keeps 94% of its water.
+
+## 9. Green-Ampt seepage and infiltration drop the suction term when a step's increment is under 0.00001 ft
+
+*Severity: High (narrow window). Status: Proved in Lean for any log function; confirmed in the engine and fixed in a test build.*
+
+grnampt_getF2 solves the integrated Green-Ampt equation by Newton's method from f2 = f1. Its first correction is exactly the explicit Green-Ampt step, ks(1 + c1/f1)ts, because the two log terms cancel whatever log returns. The loop tests that correction against 0.00001 ft before applying it. If the whole step's infiltration is under 0.00001 ft (0.003 mm), the loop exits with f2 still equal to f1 and MAX returns f1 + ks\*ts: saturated conductivity only, with the suction term gone for that step.
+
+This needs Ksat times the step under 0.003 mm with the step at 10 s or more (below 10 s the direct form is used once F \> c1/100). Storage-unit seepage runs at the routing step, so clay-lined ponds at 10 to 20 s steps are the case to watch. Lean: c1 = 0.2 ft, F = 0.04 ft, Ksat 0.1 mm/hr, 10 s: the Green-Ampt increment is six times what getF2 returns.
+
+/\* infil.c 846-856 (grnampt_getF2) \*/
+
+c2 = c1 \* log(f1 + c1) - ks \* ts;
+
+for ( i = 1; i \<= 20; i++ )
+
+{
+
+df2 = (f2 - f1 - c1 \* log(f2 + c1) + c2) / (1.0 - c1 / (f2 + c1) );
+
+if ( fabs(df2) \< 0.00001 )
+
+{
+
+return MAX(f2, f2min);
+
+}
+
+f2 -= df2;
+
+}
+
+return f2min;
+
+| **Clay-lined pond, 2 m deep, 30 days (Ksat 0.5 mm/hr)** | **Seepage, 10^6 L: stock / step before test / 1e-13 reference** |
+|---------------------------------------------------------|-----------------------------------------------------------------|
+| Routing step 5 s                                        | 1.624 / 1.624 / 1.624                                           |
+| 9 s                                                     | 1.626 / 1.625 / 1.625                                           |
+| 10 s                                                    | 1.237 / 1.626 / 1.626                                           |
+| 12 s                                                    | 1.393 / 1.627 / 1.627                                           |
+| 15 s                                                    | 1.628 / 1.628 / 1.628                                           |
+| 30 s                                                    | 1.635 / 1.635 / 1.635                                           |
+
+At 10 s the stock engine seeps 24% less than the reference and the flow routing continuity error is 0.002%. 75% of the saturated seepage calls took the early exit. The fix moves f2 -= df2 above the test. Four clay subcatchments at a 30 s wet step changed by under 0.01%.
+
+## 10. RDII resamples rain on a grid set by the shortest RTK limb, and the RDII ratio hides it
+
+*Severity: Medium to high. Status: Proved in Lean (exact case and counterexample); Lean RDII loop matches the engine on 9 decks.*
+
+The RDII routine samples the rain gage every rainInterval seconds, which is WET_STEP cut down to the shortest rising or falling limb of any triangle. It books intensity × rainInterval for each sample. When rainInterval does not divide the gage interval, the rain it sees is not the gage's rain. It also convolves once per RDII step (WET_STEP) and holds the result, so when rainInterval does not divide WET_STEP the hold times do not match the rain periods.
+
+The report's RDII Ratio divides RDII produced by the resampled rainfall, so the resampling cancels out of the ratio and only the hold-time part can show: in the 15-minute row below the ratio reads 0.092 while the RDII made is 1.47 times R × rain. Lean proves the sampled rain equals the gage rain whenever rainInterval divides the gage interval, and checks by kernel evaluation that an hourly gage with T = 0.75 h, K = 1 books 1.5 times the rain and makes 1.5 times R × rain.
+
+/\* rdii.c 982-996 (getRainInterval) \*/
+
+ri = WetStep;
+
+...
+
+tLimb = UnitHyd\[i\].tPeak\[m\]\[k\];
+
+ri = MIN(ri, tLimb);
+
+tLimb = UnitHyd\[i\].tBase\[m\]\[k\] - tLimb;
+
+if ( tLimb \> 0 ) ri = MIN(ri, tLimb);
+
+/\* rdii.c 1200 (getRainfall) \*/
+
+rainDepth = Gage\[g\].rainfall \* (double)rainInterval / 3600.0;
+
+| **One triangle, R = 0.1, 10 mm/hr storm**          | **RDII / (R × gage rain)** | **Report RDII ratio** |
+|----------------------------------------------------|----------------------------|-----------------------|
+| T 1 h, K 2; 5-min gage and step (control)          | 1.000                      | 0.100                 |
+| T 0.75 h, K 1; hourly gage and step; 1-h storm     | 1.500                      | 0.100                 |
+| T 0.75 h, K 1; hourly; 6-h storm                   | 1.000                      | 0.100                 |
+| T 0.2 h, K 1.5; 15-min gage and step; 15-min storm | 1.467                      | 0.092                 |
+| T 0.05 h, K 1; 5-min; 10-min storm                 | 1.250                      | 0.104                 |
+| T 0.1 h, K 1; 5-min; 1-h storm (peak off the grid) | 0.972                      | 0.097                 |
+
+Long storms average out; short storms on coarse steps do not. The last row is the RTK midpoint-sum result (finding 25), reproduced here by the whole-loop model. Three volumes side by side (engine/rdii/rdii3_check.py, m3): gage rain / rain the RDII routine books / hand R × rain / RDII made. Control 5,000 / 5,000 / 500 / 500. Hourly 1-h storm starting at 02:00: 5,000 / 3,750 / 500 / 250 (made over hand 0.50, against 1.5 for the hourly deck in the table above, so the error depends on where the storm sits against the grid). Three triangles at 15 min: 4,750 / 5,800 / 427.5 / 513.3 (1.20). Three triangles at 5 min: exact. Month boundary: 8,000 / 8,000 / 600 / 550 (0.917), finding 23. Made equals routed in every case.
+
+## 5. The Preissmann slot's area falls while the head rises, and slot area adds conveyance
+
+*Severity: Medium. Status: Proved in Lean (two exp values checked to 15 digits); measured in a network.*
+
+Above the crown the flow area is the slot width at the current depth times the height above the crown, not the integral of the width. The Sjoberg width falls fast, so the area falls from 1.29 to 1.78 full depths and only regains its peak at 3.49 full depths. For a circular pipe it drops from 3.2% to 1.0% of the full area.
+
+This area is used in the momentum equation and in stored conduit volume (Link newVolume). The network test compares three versions: stock; the area integrated from the slot width (the obvious fix); and the integrated area for stored volume only, with the momentum equation's areas capped at the full area, so the slot adds storage but no conveyance. dwflow.c already holds that cap, commented out, at line 267.
+
+/\* dwflow.c 586-589, 618 \*/
+
+if (yNorm \> 1.78) return 0.01 \* xsect-\>wMax;
+
+return xsect-\>wMax \* 0.5423 \* exp(-pow(yNorm, 2.4));
+
+...
+
+if ( y \>= xsect-\>yFull ) return xsect-\>aFull + (y - xsect-\>yFull) \* wSlot;
+
+/\* dwflow.c 266-267 \*/
+
+aMid = (a1 + a2) / 2.0;
+
+// aMid = MIN(aMid, xsect-\>aFull); //Slot can have aMid \> aFull
+
+| **Five-pipe chain (four 0.6 m, one 0.45 m), steady surcharge** | **J0 max head / drop over a 0.6 m pipe / % not converging** |                                     |
+|----------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------|
+| Q 0.35 m3/s, 5 s: EXTRAN                                       | 12.56 m / 0.33 m / 1.06%                                    | hand Manning drop 0.325 m           |
+| SLOT stock                                                     | 12.52 m / 0.30 m / 0.00%                                    | conveyance 8% high                  |
+| SLOT integrated area                                           | 12.24 m / 0.27 m / 0.00%                                    | conveyance 17% high                 |
+| SLOT, integrated area for storage only                         | 12.64 m / 0.33 m / 0.00%                                    | matches hand                        |
+| Q 0.35, 15 s: stock / integrated / storage only                | 60.8% / 60.5% / 61.4% not converging                        | continuity 0.675% / 5.330% / 0.177% |
+| Q 0.5, rims 1.6 m, 5 s: flooding                               | 2.716 / 2.490 / 2.767 ML                                    | EXTRAN 2.699 ML                     |
+
+Related upstream: USEPA \#231 proposes clamping only the momentum velocity to the full area; the storage-only variant here also clamps the area in the gravity term. Integrating the slot width alone makes things worse: it lowers peak heads by up to 0.28 m and flooding by 8% because the extra area is treated as flowing pipe. Using the slot for storage only puts the full-pipe friction drop back on the hand value (0.33 m against 0.325 m per 100 m) and keeps the slot's convergence (0% not converging at 1 and 5 s, against 0.25% to 1.06% for EXTRAN). At a 15 s step all three slot versions fail to converge on about 60% of steps. Sources: engine/slot/run.sh and results.txt.
+
+## 1. Egg-shaped section factor jumps near empty
+
+*Severity: Medium. Status: Proved in Lean; engine matches to every digit.*
+
+The quadratic correction on the first table segments starts negative for the egg table, so the code falls back to the linear value and then jumps. S/Sfull is 6.01e-4 just below A/Afull = 0.0040756 and 1.9e-12 just above it. A discontinuity like this can make an iteration chatter.
+
+/\* xsect.c 1499-1504 \*/
+
+if ( i \< 2 )
+
+{
+
+y2 = y + (x - x0) \* (x - x1) / (delta\*delta) \*
+
+(table\[i\]/2.0 - table\[i+1\] + table\[i+2\]/2.0) ;
+
+if ( y2 \> 0.0 ) y = y2;
+
+}
+
+## 2. Rect-triangular: a triangle taller than the section is accepted
+
+*Severity: Medium. Status: Proved in Lean; engine runs with no warning.*
+
+Nothing checks that the triangle height is at most the full depth. With a 1 ft section and a 1.5 ft triangle, 5.2.4 reports a full area of 0.50 ft2 while its own area at full depth is 0.667 ft2. Errors appear only once the triangle reaches twice the depth.
+
+/\* xsect.c 392, 407 \*/
+
+if ( p\[1\] \<= 0.0 \|\| p\[2\] \<= 0.0 ) return FALSE;
+
+...
+
+xsect-\>aFull = xsect-\>wMax \* (xsect-\>yFull - xsect-\>yBot / 2.0);
+
+## 8. Evaporation and infiltration can both be charged for the same ponded water
+
+*Severity: Low to medium. Status: Proved in Lean (counterexample and bound); counted in the engine and fixed in a test build.*
+
+Evaporation is taken from the ponded depth, and Horton and Green-Ampt infiltration also count the whole ponded depth as available. When a pervious area's last ponded water drains, both are booked in full, the depth is set to zero, and the extra goes into the loss totals. The extra is never more than that step's evaporation.
+
+Lean: 0.003 ft of ponded water, no rain, 1e-5 ft/s evaporation over 300 s books 0.006 ft3 of losses per ft2 against 0.003 ft3 of water.
+
+/\* subcatch.c 938-962 \*/
+
+surfMoisture = subarea-\>depth / tStep;
+
+surfEvap = MIN(surfMoisture, evap);
+
+if ( i == PERV ) infil = getSubareaInfil(j, subarea, precip, tStep);
+
+...
+
+Vevap += surfEvap \* area \* tStep;
+
+...
+
+Vinfil += infil \* area \* tStep;
+
+...
+
+if ( surfEvap + infil \>= surfMoisture )
+
+{
+
+subarea-\>depth = 0.0;
+
+}
+
+/\* infil.c 419 (horton_getInfil) \*/
+
+fa = irate + depth / tstep;
+
+| **8 subcatchments, 3 days (SI)**     | **Runoff continuity error: stock / extra removed** |
+|--------------------------------------|----------------------------------------------------|
+| Horton (16 steps, 3.42 m3 extra)     | −0.153% / −0.130%                                  |
+| Green-Ampt (17 steps, 3.46 m3 extra) | −0.150% / −0.127%                                  |
+| Curve number (0 steps)               | −0.125% / −0.125%                                  |
+
+Ledger (engine/ledger/run.sh, Horton deck): rain 15,102.007 m3 in; out evaporation 621.006, infiltration 8,107.822, runoff 6,396.266, final storage 0 = 15,125.095 m3. In − out = −23.088 m3 = −0.153%, the printed value. Taking back the 3.422 m3 charged twice leaves evaporation 617.584 m3 and −19.666 m3 = −0.130%. So 15% of this run's runoff error is the double charge, always the same sign.
+
+## 11. Groundwater books end-of-step fluxes, not what the ODE solver moved
+
+*Severity: Medium (shown in the report). Status: Proved in Lean (structural); measured in the engine.*
+
+gwater_getGroundwater integrates the upper-zone moisture and lower-zone depth with the ODE solver, then calls getFluxes again at the end state and books those rates times the step (the lateral flow as the average of the last two end-of-step rates). Lean proves the booked volume depends only on the end state and the previous flow, so two steps that end alike from different starts book the same volume, and at least one of them cannot balance.
+
+In the engine the residual shrinks in proportion to the runoff step, so it is the booking rule, not the solver. No state was clamped in any test step.
+
+/\* gwater.c 663 (getFluxes) \*/
+
+LowerLoss = MIN(LowerLoss, lowerDepth/Tstep);
+
+/\* gwater.c 554 \*/
+
+MaxGWFlowPos = x\[LOWERDEPTH\]\*A.porosity / tStep;
+
+/\* gwater.c 566, 584 \*/
+
+odesolve_integrate(x, 2, 0, tStep, GWTOL, tStep, getDxDt);
+
+...
+
+getFluxes(GW-\>theta, GW-\>lowerDepth);
+
+/\* gwater.c 620-624 (updateMassBal) \*/
+
+vInfil = Infil \* ft2sec;
+
+vUpperEvap = UpperEvap \* ft2sec;
+
+vLowerEvap = LowerEvap \* ft2sec;
+
+vLowerPerc = LowerLoss \* ft2sec;
+
+vGwater = 0.5 \* (GW-\>oldFlow + GW-\>newFlow) \* ft2sec;
+
+| **20 ha aquifer, 20 days (SI)**   | **Groundwater continuity error** |
+|-----------------------------------|----------------------------------|
+| a1 0.001, b1 1.5, hourly dry step | 0.013%                           |
+| a1 0.05                           | 0.642%                           |
+| a1 1                              | 6.463%                           |
+| a1 1, 15-min step                 | 2.732%                           |
+| a1 1, 5-min step                  | 1.037%                           |
+| a1 1, 1-min step                  | 0.218%                           |
+
+Unlike findings 9 and 10 this one shows in the report's Groundwater Continuity table. It matters for fast-draining aquifers on hourly dry steps. Ledger (a1 = 1, hourly): in 49,182.594 m3 infiltrated + 450,000.194 m3 initial storage; out 5,322.919 upper ET, 103,898.346 lateral flow, 357,700.046 final storage. In − out = 32,261.477 m3, which is the printed 6.463%. The per-step probe puts all 32,261.477 m3 in steps where nothing was clamped. The storage fell by 92,300 m3, so the water that left the aquifer was about 136,160 m3 against 103,898 m3 booked as lateral flow. The 6.463% looks small because initial storage is in the denominator: the residual is 66% of the infiltration. A second, smaller issue: the deep-loss cap is lowerDepth/Tstep (gwater.c 663), while the lateral-flow cap uses lowerDepth × porosity (line 554). With a deep-loss coefficient of 20,000 mm/h (water table 0.5 m), the cap binds on 192 steps and books 50,777 m3 more than the lower zone held; the error goes from 2.663% to 3.582%. Only absurd coefficients or a \[GWF\] DEEP expression reach it.
+
+## 7. The first variable step can be below MINIMUM_STEP
+
+*Severity: Low. Status: Proved in Lean; engine's first step 0.001 s with MINIMUM_STEP 0.0015.*
+
+The step is rounded down to a whole millisecond after it is raised to MINIMUM_STEP, so a minimum that is not a whole number of milliseconds is undercut. The report's Minimum Time Step line (0.03 s) does not show the 0.001 s step.
+
+/\* dynwave.c 213-226 \*/
+
+if ( VariableStep == 0.0 )
+
+{
+
+VariableStep = MinRouteStep;
+
+}
+
+else VariableStep = getVariableStep(fixedStep);
+
+VariableStep = floor(1000.0 \* VariableStep) / 1000.0;
+
+## 3. invLookup comment is wrong for semi-elliptical; three sMax constants differ from their tables
+
+*Severity: Low. Status: Proved in Lean.*
+
+The code still works. Egg and semi-elliptical cap maximum flow slightly low (0.016% and 0.48%); horseshoe 0.006% high.
+
+/\* xsect.c 300, 310, 340 \*/
+
+xsect-\>sMax = 1.065 \* xsect-\>sFull; // EGGSHAPED: table peak 1.06517
+
+xsect-\>sMax = 1.077 \* xsect-\>sFull; // HORSESHOE: table peak 1.07694
+
+xsect-\>sMax = 1.045 \* xsect-\>sFull; // SEMIELLIPTICAL: table peak 1.05
+
+## 4. Linux Release build aborts on every run
+
+*Severity: Build. Status: Seen while building the engine.*
+
+realpath() needs a PATH_MAX (4096) buffer, but absPath is 260 bytes. With glibc's \_FORTIFY_SOURCE, which CMake Release builds turn on here, runswmm aborts before reading the model.
+
+Workaround used for every engine in this work: compile with -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=0 (full flags in docs/REPRODUCE.md). A 4096-byte buffer for absPath on non-Windows builds would remove the need.
+
+/\* swmm5.c 1593 \*/
+
+realpath(fname, absPath);
+
+# What has been proved
+
+| **Property**                                                                                                                                                                | **Theorem and engine evidence**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Thread count never changes a dynamic wave result                                                                                                                            | fullTrial_parallel_indep; engine bit-identical at 1 and 8 threads in every test                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Junction order in the .inp never changes results                                                                                                                            | fullTrial_parallel_indep; engine bit-identical                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Conduit order changes results only by rounding                                                                                                                              | fullTrial_sched_indep (exact arithmetic); engine differs by up to 8e-10 relative, never more                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| The friction denominator is at least 1 and dqdh is never negative                                                                                                           | denom_ge_one, momentum_dqdh_bounds, local losses included                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| A surcharged junction always moves with its flow imbalance                                                                                                                  | trial_surcharged_direction                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| No node depth, overflow or outfall depth is ever negative                                                                                                                   | setNodeDepth_nonneg, setNodeDepth_overflow_nonneg, outfallDepth_nonneg                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| The variable step is order independent and within its limits                                                                                                                | variableStep_perm, variableStep_bounds                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Kinematic wave and steady flow give the same result for any topological link order (exact)                                                                                  | kwRun_swapEq; engine bit-identical on a shuffled tree                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Subcatchment order never changes runoff (exact)                                                                                                                             | runoffExecute_perm; engine bit-identical under Horton, Green-Ampt and curve number                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Ponded depth, runoff and runoff time are never negative; no division by zero in findSubareaRunoff                                                                           | subareaStep_nonneg, pondedDepth_time_pos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Horton and curve number infiltration never exceed the water available                                                                                                       | hortonRate_bounds, curveNumber_bounds; Lean curve number matches 4,040 engine calls                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Green-Ampt infiltration and seepage never exceed the water available, in every branch, for any log function                                                                 | gaInfil_bounds, getF2_ge_min; Lean matches 112,744 engine calls (subcatchments and storage seepage) to 3e-11                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Initial abstraction passes on exactly the rain it does not absorb, and IA used stays in \[0, IAmax\]                                                                        | applyIA_split, applyIA_used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| When the RDII rain interval divides the gage interval, RDII sees exactly the gage's rain                                                                                    | sampledRain_exact; the whole RDII loop (rdiiRun) matches the engine's RDII file at every step on 9 decks                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| RDII reaches routing exactly as produced and carries no continuity error of its own                                                                                         | Engine: 98,496.0374 m3 produced, 98,496.0373 m3 routed; the same flows as \[INFLOWS\] give the same −0.0095%. Halving R moved the error to −0.0114% here (the Quiet Failure bench moved the other way), because the routing residual stays near 15 to 17 m3 while the inflow it is divided by halves.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Quality mixing is a weighted average that carries exactly the old mass plus the inflow; decay books exactly what it removes; washoff never exceeds buildup and conserves it | mixedQual_average, reactedQual_books, washoffCap_conserves; Lean matches 200,000 engine calls. Pond with evaporation, seepage and decay: quality continuity 0.002%                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Snowmelt pays cold content exactly, and melt routing conserves snow, free water and rain                                                                                    | reduceCold_balance, routeMelt_conserves; Lean matches 898,516 engine calls. Snow runs with plowing: runoff continuity -0.005% or better                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| All eight LID types close their own water balance                                                                                                                           | Engine: LID continuity 0.00% to -0.02% for BC, RG, GR, IT, PP, RB, RD, VS over 10 days (finding 12 apart, which stores rather than loses)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| The Darcy-Weisbach friction factor is continuous at Re = 2000 and Re = 4000                                                                                                 | fricFactor_joins (for any Swamee-Jain value)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| The culvert transition zone joins the unsubmerged and submerged equations; a flap gate never adds flow                                                                      | culvertTransition_ends, flapQ_le                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| An infiltration trench's storage stays between empty and full over every step                                                                                               | trenchLimit_bounds (given evaporation within what is there)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Rain gages deliver each entry for exactly one recording interval, and runoff lands on every rain change                                                                     | Engine: an hourly gage with sparse entries (WARNING 09) gives exactly 3.000 mm; the dense series gives 288.000 mm at a 30 s and a 7-minute wet step                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Dry weather flow patterns integrate to their nominal volume                                                                                                                 | Engine: 80,026.6 m3 over 10 days against 80,028.0 m3 from the patterns (half a routing step at the start)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| A hotstart restart reproduces the continuous run                                                                                                                            | Engine (engine/hotstart): restarting mid-storm, runoff, groundwater and subcatchment quality are identical; node depths differ by up to 9 mm for the first 20 minutes and once by 12 mm when the rain stops 6 h later; TSS in the pond differs by 0.01 mg/L of 23 for 13 hours. Small. Saving the routing states as doubles, adding each node's inflow and outflow, and adding each conduit's q1, q2, a1, a2 and volume changed none of these differences, so they do not come from single precision or from those states. The first day of the split run matches the continuous run exactly. Finding 34 found the cause: two states the restart loses (groundwater flow and the surcharge surface-area memory). With both carried, the restart matches to float precision (1.2e-7). |
+| The report writer prints what the binary output holds                                                                                                                       | Engine (engine/report): 52,128 time-series cells on two decks, every one within half its last printed digit of the .out; Node Depth and Link Flow Summary maxima agree with the .out at report steps (the depth summary also sees routing steps between them); outfall volume 50.346 against 50.339 ML integrated from the .out                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Lean linkFlow and initNode match the engine call for call                                                                                                                   | engine/dynwave/check_li.lean: initNode exact on 139,728 calls; linkFlow's depths within 8e-15 m on 115,993 calls (the C adds the invert before subtracting it), with the slot, capped at full depth and on storage, weir and orifice decks                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Dynamic wave reproduces Manning's normal depth and the M1 backwater curve                                                                                                   | engine/benchmark: 2 km rectangular channel, 3 and 8 m3/s: normal depth within 0.2 mm; backwater within 1.1 mm of the standard step method at two outfall stages each                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Kinematic wave Newton solves and flow dividers                                                                                                                              | engine/kinwave: no failed solve in 73,189 calls over 16 runs (at most 14 evaluations); CUTOFF, OVERFLOW, TABULAR and WEIR dividers conserve flow and follow their rules exactly at every step (finding 28 apart)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Pollutant buildup does not depend on the dry step                                                                                                                           | Engine: POW, EXP and SAT buildup after 10 days equal the analytic values to 0.001 kg at 1 h, 6 h and 1 day dry steps; sat_roundtrip, sat_two_steps                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Observations, proved but not counted as defects                                                                                                                             | roadway_equal_levels: a roadway weir passes 40% (paved) or 24% (gravel) of free flow at equal levels; in the engine dynamic wave's sign-flip reset holds it to ±0.001 cfs, flipping every step. sagCurb_no_blend: an on-sag curb opening with gutter depression over 0.4 h has no weir-orifice blend and steps between the two (about 3% in a typical case).                                                                                                                                                                                                                                                                                                                                                                                                                         |
+
+# What this does not show
+
+- Lean checks the model, not the C. The link between them is reading the source and running each Lean function on inputs recorded from the compiled engine.
+
+- The proofs are over exact rationals; floating-point gaps are measured, not proved.
+
+- Weirs, orifices, outlets, pump curves, the runoff and groundwater ODE solvers, cross-section geometry, exp, pow and log are inputs to the model, not formulas in it.
+
+- The RDII model covers one triangle per group with the same parameters every month; the groundwater fluxes are checked against the engine through the continuity residual, not call by call.
+
+- Stage 5 is a first pass: of LID only the rooftop, of snow the cold content and melt routing, of quality the mixing, decay and washoff cap are in Lean. Bio-retention, pavement and trench layers, snow redistribution and areal depletion, buildup functions and treatment are checked only through the engine's continuity tables.
+
+- Stage 6a covers side orifices, transverse surcharging weirs and the force main friction factor. V-notch, trapezoidal, side-flow and roadway weirs, bottom orifices and flap gates are read but not transcribed. Outlets leave dqdh at 0 (findNonConduitFlow sets it and outlet_getInflow never does), so they add nothing to a surcharged node's sumdqdh. Giving them a dqdh from their rating (link_q.c) did not help: on a surcharged junction it left non-convergence unchanged at coefficient 1 and raised it at 0.5 and 0.3 (for example 3.68% to 5.56% at a 10 s step). Recorded as an observation, not a defect.
+
+- Culverts: the slope term and the submerged equation are in Lean; Form 1 and Form 2 unsubmerged flow and the transition are read, not transcribed. Control rules: only TIME/CLOCKTIME timing is in Lean; premise chaining (OR binds tighter than AND) was read and matches the manual.
+
+- Street inlets: only the final grate and curb capture lines are in Lean; flow spread, Eo and on-sag capture are read, not transcribed. LID: the bio-retention full-layer branch is in Lean (biocellFull_balance); pavement, trench and green roof layers are checked only through the engine's LID continuity table, which closes for all eight types.
+
+- The kinematic wave Newton solve, flow dividers, hotstart files and the report writer are checked in the engine, not transcribed into Lean. The hotstart differences were traced to two lost states (finding 34); the fix for the second needs a hotstart format change and was only tried through a side file.
+
+- Inlets were run on street, rectangular, trapezoidal and irregular (transect) conduits. Grate, curb and slotted inlets are removed with WARNING 12 on anything but a street, drop inlets work only on rectangular and trapezoidal channels, and custom inlets work everywhere, as inlet.c intends; all closed their balance within 0.25%.
+
+- Tested patches are evidence that a fix closes the case shown, on the decks shown, and on the 288 small corpus models that follow. They have not been run on large real models. The proportional pump rule does not count a gravity outlet on the same wet well, and it makes continuity slightly worse on some single-pump OWA decks (extran6: −0.054 to −0.163%).
+
+# The fixes on small models from the 1729 corpus
+
+Every fix was then run, one at a time, against stock EPA SWMM 5.2.4 on the small models of the 1729 corpus: the files under 300 KB in OWA_EXTRAN, OWA_ROUTING, OpenSWMM_Engine_Test_Decks, Orifices, Pumps and LID. Of 577 files, 288 run under 5.2.4; the rest are OpenSWMM 6 decks with keywords 5.2.4 rejects (ERROR 205, 209, 191, 361). Each model was run in its own folder, on one thread. Running stock twice gave byte-identical output for all 288, so any change below comes from the fix.
+
+A fix with nothing to act on leaves the binary output byte-identical. 'Models with the feature' comes from reading each .inp; 'changed' means the .out differs from stock. The largest change is the biggest difference in any node depth, link flow or subcatchment runoff at any report period, relative to that variable's peak over the network.
+
+| **Fix**                                      | **Models with the feature / changed**          | **What changed**                                                                                                                                                                                                                                      |
+|----------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 6 Pumps (proportional rule)                  | 28 with pumps (3 with 2+ on one wet well) / 19 | The extran6 family moves 0.148 → 0.125%, but extran6 itself −0.054 → −0.163% and EXAM7 with three pumps −0.264 → −0.294%. It also turns extran7_type3_high_pump_rate from −220.034% to −0.078%, but that deck's fault is finding 32, not pump sharing |
+| 32 Type 3 pump dq/dh not below 0             | 10 Type 3 curves (6 rising with head) / 3      | extran7_type3_high_pump_rate −220.034 → −0.106%; exam1 −0.053 → 0.005%                                                                                                                                                                                |
+| 5 Slot, integrated area for storage only     | 22 SLOT / 18                                   | Flooding 1.804 → 2.056 (extran1_slot), 0.176 → 0.393 (extran7_slot), 1.261 → 1.463 (slot_surcharge test deck); local flows up to 36% of peak; continuity within ±0.2 points except extran3_RTC (−0.575 → −0.840)                                      |
+| 19 Bottom orifice (no Villemonte on h1 − h2) | 13 / 11                                        | Flows through the bottom orifice up to 20% of peak (extran3_bottom_rect_orifice); continuity within 0.02 points; extran3_RTC swings because its control rules switch at different times                                                               |
+| 28 KW capacity                               | 29 KINWAVE / 7                                 | OWA routing_kinwave: one link's flow 48% of peak, outfall volume 1.454 → 1.445, continuity 0.050 → 0.088%; six engine test decks go from about −0.18% to about 0.00%                                                                                  |
+| 9 Green-Ampt Newton step                     | 35 Green-Ampt (plus LID soils) / 57            | All small: largest 0.30% of peak subcatchment runoff; no printed continuity changes                                                                                                                                                                   |
+| 8 Evaporation charged twice                  | 121 with subcatchments / 2                     | Runoff continuity −2.099 → −2.026% (groundwater_month_horton), −0.053 → −0.031% (w_wo_GR)                                                                                                                                                             |
+| 12 Rooftop roughness 0                       | 2 rooftop disconnection / 1                    | lid2_rd_varied: outflow 0.810 → 1.096 (+35%); runoff continuity −0.168 → −0.206%                                                                                                                                                                      |
+| 14 Mitered culvert                           | 1 mitered / 1                                  | routing_culvert_codes: 0.0025 cfs, because its culverts are hardly ever under inlet control                                                                                                                                                           |
+| 16, 31 Inlets                                | 3 / 0                                          | No grate went negative and no sag inlet took more than was there                                                                                                                                                                                      |
+| 17 PID                                       | 1 / 0                                          |                                                                                                                                                                                                                                                       |
+| 18 V-notch or side-flow weir                 | 0 / 0                                          |                                                                                                                                                                                                                                                       |
+| 23 RDII month                                | 1 / 0                                          | No storm crosses a month end                                                                                                                                                                                                                          |
+| 29 Snow plowing                              | 1 / 0                                          | Its plowing does not move snow between subcatchments of different size                                                                                                                                                                                |
+| 33 Swale outflow balanced                    | 5 LID decks with swales / 5                    | lid2_vs_steep_slope −946.807 → −0.398%; lid2_vs_gentle_slope −271.439 → −0.169%; lid_swale_varied_geometry −241.527 → −0.175%; w_wo_SWALE −19.749 → −0.037%; lid_multi_lids_one_subcatch −3.203 → −0.134%                                             |
+| 34 Hotstart groundwater flow                 | 0 restarts in the corpus run / 0               | The corpus run uses no hotstart pairs; see engine/hotstart                                                                                                                                                                                            |
+| 35 Custom ellipse                            | 0 / 0                                          |                                                                                                                                                                                                                                                       |
+| 36 CN inter-event time                       | 20 curve number / 0                            | No model holds ponded water through a dry spell with its capacity used up                                                                                                                                                                             |
+| Null control: stock run twice                | 288 / 0                                        |                                                                                                                                                                                                                                                       |
+
+So in these small models, six fixes change no results at all. Two change results noticeably (pumps and slot). Two matter in one model each (roof and KW). The run also found a new defect: an OWA pump deck reports −220% continuity because its Type 3 curve rises with head (finding 32). Sources: engine/corpus/run.sh, table.tsv (every model × fix), census.tsv.
+
+# Upstream issues
+
+Drafts ready to paste, in docs/issues: mitered culvert slope term (finding 14), on-sag inlet limit under dynamic wave (31), kinematic wave capacity double count (28), snow plowed to another subcatchment (29), rising Type 3 pump curve (32), hotstart groundwater flow (34). USEPA \#231 (slot area in the momentum velocity) is already open and bears on finding 5. Each was checked against the open and closed USEPA issues (no duplicates; \#211 is related to 29) and against develop at commit 07c371f. None has been filed.
+
+# USEPA issues, one by one
+
+Bob asked whether this work had found every SWMM issue on the USEPA GitHub. It had not. Of the 149 issues (63 open), the engine bugs below were rerun on stock EPA SWMM 5.2.4 with small decks: the issue author's deck where the issue text holds one, otherwise our own, in SI units where the issue allows. Feature requests, GUI and documentation issues are left out.
+
+'Confirmed' means the stock engine shows the reported behaviour on that deck. Every number below is from engine/usepa/results.txt (sh engine/usepa/run.sh).
+
+| **USEPA issue**                                                    | **Result**                                                | **Number**                                                                                                                      | **This work**                           |
+|--------------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
+| \#248 Submerged side orifice flow falls past the crown             | Confirmed (author's deck)                                 | 0.8468 cfs at 0.9978 ft head, 0.7131 at 1.0004                                                                                  | Finding 13                              |
+| \#247 SLOT + VARIABLE_STEP runs past convergence                   | Confirmed (author's deck)                                 | −22.657%, 83.74% of steps not converging                                                                                        | Near finding 7; not covered             |
+| \#244 LID drain to its own subcatchment left out of continuity     | Confirmed (our SI deck)                                   | Runoff continuity 42.595% = the drain volume                                                                                    | Next to findings 8, 12, 33; not covered |
+| \#243 LID Final Storage is the start of the last step              | Confirmed (author's deck)                                 | Inflow 2.00, final 1.75 in, error 12.50% = one 15-min step                                                                      | Next to finding 33; not covered         |
+| \#242 Ponded inlet capture node counts overflow twice              | Confirmed (our SI deck); the issue's suggested fix tested | Aponded 500 m2: Flooding Loss −0.313 ML and 0.311 ML more left stored; continuity still −0.132%; fix gives the Aponded 0 result | Next to finding 31; not covered         |
+| \#240 Adverse conduit reversed twice under DW                      | Confirmed (author's decks)                                | Drawn downhill −0.213%; drawn uphill ERROR 134                                                                                  | Not covered                             |
+| \#238 Outfalls head the nonconverging-node table                   | Confirmed                                                 | \#247 deck: outfall O1 83.74% = all steps                                                                                       | Not covered                             |
+| \#236 Last routing interval overshoots the end                     | Confirmed                                                 | 361000.999999973 ms for a 361000 ms run                                                                                         | Not covered                             |
+| \#231 Slot area in the momentum velocity                           | Code read                                                 |                                                                                                                                 | Finding 5                               |
+| \#230 Land use coverage over 100% accepted                         | Confirmed (our SI deck)                                   | Two uses at 100%, EMC 10 mg/L each: 20.0 mg/L                                                                                   | Not covered                             |
+| \#229 Outfall pollutograph differs from the subcatchment's         | Reproduced as timing (attachment not reachable)           | Up to 28.88 mg/L apart at a 5-min wet step, 6.05 at 30 s; mass in = out                                                         | Not covered                             |
+| \#227 storage_getDepth mixes indices and units                     | Confirmed (our deck)                                      | SI: depth round trip off by 3.138, 3.383, 1.208 m; CFS ~1e-7                                                                    | Not covered                             |
+| \#217, \#218 Zero transect roughness                               | Confirmed for a later transect                            | n = 0 takes the previous transect's n with no message (first transect: ERROR 227)                                               | Not covered                             |
+| \#216 Seepage larger than inflow                                   | Confirmed (author's deck)                                 | Continuity −304.589%; exfiltration 0.241 of 0.063 ML inflow                                                                     | Not covered                             |
+| \#210 Throttled storage outlet under EXTRAN                        | Confirmed (our SI deck)                                   | EXTRAN 1.891%, outflow 3.641 of 7.232 ML; SLOT 0.007%, 5.259 ML                                                                 | Not covered                             |
+| \#207 No max-depth warning for a weir below storage                | Confirmed (author's deck)                                 | WARNING 02 for the junction only                                                                                                | Not covered                             |
+| \#167 Exfiltration bank area assumes area rises with depth         | Code read                                                 | exfil.c 184: MIN(area, bankMaxArea) − btmArea                                                                                   | Not covered                             |
+| \#160 Masonry shape tables                                         | Confirmed (table check)                                   | Area or depth off by up to 2.5% of full (circle control 0.2%)                                                                   | Next to findings 1, 3                   |
+| \#144 Custom horizontal ellipse full area                          | Confirmed (our SI deck); fixed in a test build            | Same 1.27 m2 and 4.44 m3/s for W = 1.2, 1.56 and 2.0 m; vertical ellipses the same                                              | Finding 35                              |
+| \#104 Incompatible conduit and inlet                               | Already handled in 5.2.4                                  | inlet.c 527-531 issues WARNING 12 and drops the inlet                                                                           | Seen while testing finding 31           |
+| \#201 flap gate losses, \#173 loads in reversed flow               | Not tested (deck is an attachment; \#201 is a request)    |                                                                                                                                 | Not covered                             |
+| \#140 (closed) Hotstart writes buildup for every pollutant N times | Fixed on develop, still in 5.2.4: confirmed               | Two pollutants: pond restarts at 0.056 m instead of 2.705 m; develop's one-line fix restores it                                 | Found while tracing finding 34          |
+| \#206 CN inter-event time while water stays ponded                 | Confirmed (our SI deck); fixed in a test build            | CN 90, no evaporation: second storm infiltrates 0.00 mm instead of 28.22                                                        | Finding 36                              |
+
+Two of the open issues are the same faults as findings here (#248 = 13, \#231 bears on 5). \#144 is a cross-section error that the cross-section stage should have caught and did not: it checked the tables, not the custom-size formula. It is now finding 35, and \#206 is finding 36, each with a test fix. Most of the others are outside what this work covered. None of the issue-draft notes in docs/issues duplicates an open issue.
+
+# Where it lives
+
+Repository branch: <https://github.com/dickinsonre/swmm5-xsect-lean/tree/stage1-dynwave-order-independence>
+
+# AI use
+
+Claude (Anthropic: Fable 5.2, then Opus 5.5) read the EPA SWMM 5.2.4 source, wrote the Lean definitions and proofs, the test models, the instrumented engine builds and the comparison scripts, ran them, and drafted this document. The Lean kernel checked every theorem. Bob Dickinson chose the targets and the order of the work. Bob is responsible for what is published.

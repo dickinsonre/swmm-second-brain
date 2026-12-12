@@ -1,11 +1,11 @@
 ---
 title: "Quiet Failure (app)"
 type: entity
-updated: 2026-12-08
-sources: [S399, S398, S431]
+updated: 2026-12-12
+sources: [S399, S398, S431, S448]
 tags: [apps, verification, continuity, rdii, swmm5]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026 on version 1.2.0"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026 on version 1.2.0; 2026-12-12 (S448 ingest): Added paragraph: RDII continuity test (S448)"
 ---
 Bob's app Quiet Failure puts a SWMM report file beside the binary output of the same model, for eight models of one synthetic sanitary system: one correct, five wrong on purpose, two null controls. Version 1.1.0, 1 December 2026; version 1.0.0 was built on 7 November 2026. No Netlify address yet [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md).
 
@@ -29,3 +29,5 @@ Bob's app Quiet Failure puts a SWMM report file beside the binary output of the 
 The complexity index was not remeasured for 1.2.0. No person has reviewed the app [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 
 See [Closed balance, wrong answer: SWMM cases](../concepts/closed-balance-wrong-answer-swmm.md), [Continuity is not validation](../concepts/continuity-is-not-validation.md), [What the AI raised that Bob did not have in mind](../concepts/ai-raised-findings.md), [Reading SWMM output](../concepts/reading-swmm-output.md).
+
+**Added 12 December 2026: the RDII case tested.** On a six-junction trunk with three-triangle RTK, RDII made and routing received the same volume to 0.0035 ft³ (0.0001 m³), and the same flows given as `[INFLOWS]` gave the same -0.0095%. Halving R moved the error to -0.0114% and removing RDII to -0.0184%, while the routing residual stayed between 519 and 597 ft³ (14.7 and 16.9 m³; conversions ours): the percentage moves because the inflow it is divided by changes [S448](../sources/S448-swmmdynwave-lean-readme.md). That agrees with Bob's reading above. The RDII errors that do exist happen before routing, where the continuity error cannot see them [S448](../sources/S448-swmmdynwave-lean-readme.md). AI-written passage; Claude's runs.

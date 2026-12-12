@@ -1,8 +1,8 @@
 ---
 title: Formal proofs for SWMM
 type: concept
-updated: 2026-12-09
-sources: [S427, S425, S426, S424, S22, S434]
+updated: 2026-12-12
+sources: [S427, S425, S426, S424, S22, S434, S445, S447, S448, S449]
 tags: [verification, formal-proofs, swmm5, swmm6, ai]
 reviewed: no
 ---
@@ -33,3 +33,5 @@ A formal proof states a property of the engine code once and has a checker confi
 **A census before a proof.** The 1729 corpus census applied the Lean-law idea without Lean: EPA 5.2.4's reader rules, checked against EPA on 4,690 lines with none wrong [S434](../sources/S434-note-corpus-1729-census-epa524.md). Its note suggests that what is left for a proof is the cross-section routine, the outfall token rule and the gage interval, not the lookups (AI-written passage) [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [The 1729 corpus census](corpus-census-against-epa-reader.md).
 
 See [Continuity is not validation](continuity-is-not-validation.md), [The byte-for-byte gate](byte-for-byte-gate.md), [The SWMM findings register](findings-register.md).
+
+**Added 12 December 2026: what came next.** The Lean work went on in four directions, each described in an AI-drafted README that says Bob chose the target. RTK: 68 theorems that the ordinates sum to R × S [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md). OpenSWMM 6's table lookups: 29 theorems that its fast lookup equals its exact one [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md). [SwmmDynwave](../entities/swmmdynwave-lean.md): routing, runoff and the rest of 5.2.4, transcribed and then run against the engine call by call, with findings 5 to 22 [S448](../sources/S448-swmmdynwave-lean-readme.md). [Swmm5Plus Lean](../entities/swmm5plus-lean.md): 206 theorems on SWMM5+'s kernels, 22 defects [S449](../sources/S449-swmm5plus-lean-readme.md). All of them keep the same trust base, Lean 4.24.0 core with three standard axioms, and all of them state that rationals are not doubles. The SwmmDynwave method adds a second leg: each Lean function is compared with the compiled engine on recorded calls, to 5.3e-16 relative for `momentum` [S448](../sources/S448-swmmdynwave-lean-readme.md). See [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md).

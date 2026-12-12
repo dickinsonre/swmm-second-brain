@@ -1,11 +1,11 @@
 ---
 title: "Closed balance, wrong answer: SWMM cases"
 type: concept
-updated: 2026-12-09
-sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431, S434]
+updated: 2026-12-12
+sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431, S434, S448]
 tags: [verification, method, continuity]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026; 2026-12-12 (S448 ingest): Added paragraph: findings 9, 10, 12, 22 (S448)"
 ---
 Cases from the SWMM findings register and from runs of SWMM engines in which the mass balance closed and the answer was wrong. Part of [Continuity is not validation](continuity-is-not-validation.md).
 
@@ -28,3 +28,5 @@ Cases from the SWMM findings register and from runs of SWMM engines in which the
 - On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low and report -0.591 % and 0.000 % continuity, with no warnings.
 
 **Added 9 December 2026: how common the Session 80 case is.** In the 1729 corpus 67 used rain gages record faster than their series step; EPA 5.2.4 warns (WARNING 09) and runs, and the 49 with intensity data keep from under 1 % to 50 % of the series' rain [S434](../sources/S434-note-corpus-1729-census-epa524.md). Measured: a 15-minute gage on an hourly series received 1.000 in of 4.0 in [S434](../sources/S434-note-corpus-1729-census-epa524.md). 44 of the 49 are in the OpenSWMM review and engine test folders [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [What EPA SWMM 5.2.4 reads differently from what a line says](epa-524-silent-readings.md).
+
+**Added 12 December 2026: four more from the Lean work.** A clay-lined pond seeps 24% less at a 10 s routing step while flow routing continuity reads 0.002% (Green-Ampt, finding 9); a roof with roughness 0 stores 63.4 in of 64.9 in of rain (1,610.5 of 1,649 mm) with LID continuity 0.00% (finding 12); RDII from resampled rain is 1.5 times too large while the RDII Ratio prints 0.100 (finding 10); and any imbalance under 1 ft³ prints as 0.000%, so a lab flume with a 7.2% imbalance reports 0.000% (finding 22) [S448](../sources/S448-swmmdynwave-lean-readme.md) (conversions ours). Claude's runs, AI-written passage. See [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md).
