@@ -184,6 +184,18 @@ for p, t in sorted(texts.items()):
             continue
         warns.append('%s: GitHub link names the branch `%s`, not a commit: %s' % (rel(p), ref, m.group(0).rstrip('.,;:')))
 
+# tools/aliases.tsv: every term of a group appears on the page the group cites
+from common import aliases as _aliases
+for _g, _terms, _page in _aliases():
+    _pp = os.path.join(ROOT, _page)
+    if not os.path.exists(_pp):
+        errors.append('aliases.tsv: group %s cites a missing page %s' % (_g, _page))
+        continue
+    _t = read(_pp).lower()
+    for _term in _terms:
+        if _term.lower() not in _t:
+            errors.append('aliases.tsv: group %s: "%s" does not appear on %s' % (_g, _term, _page))
+
 import subprocess   # counts in README.md and index.md (tools/state.py)
 _st_check = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'state.py'), '--check'], capture_output=True, text=True)
 for line in _st_check.stdout.splitlines():

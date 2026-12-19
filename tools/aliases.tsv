@@ -1,0 +1,16 @@
+# Search aliases for tools/search.py: one physical idea named differently across SWMM eras and programs.
+# group <TAB> terms separated by | <TAB> wiki page where all the terms appear together
+# tools/lint.py checks that every term appears on its page. A term found in a query adds the group's
+# other terms to the search at half weight; `--exact` turns this off. Add a group only from a page.
+dynamic-wave	dynamic wave|EXTRAN|St. Venant	wiki/concepts/dynamic-wave-routing.md
+extran-solvers	XROUTE|YROUTE|ZROUTE|ISOL|St. Venant	wiki/concepts/extran-solvers-xroute-yroute-zroute.md
+surcharge	Preissmann|SLOT|SURCHARGE_METHOD|surcharge	wiki/concepts/preissmann-slot-and-surcharge.md
+kinematic-wave	kinematic wave|KINWAVE|KW	wiki/concepts/kinematic-wave-and-steady-flow.md
+rdii	RDII|RTK|unit hydrograph	wiki/concepts/rdii-unit-hydrographs.md
+infiltration	Horton|MODIFIED_HORTON|Green-Ampt|curve number	wiki/concepts/infiltration-methods.md
+lid	LID|SUDS	wiki/concepts/swmm5-versus-icm-infoworks.md
+subarea	subarea|subcatchment	wiki/concepts/runoff-surfaces-and-subarea-routing.md
+force-main	force main|FORCE_MAIN|Hazen-Williams|Darcy-Weisbach	wiki/concepts/force-main-friction.md
+hot-start	hot start|HOTSTART|restart	wiki/concepts/hot-start-restart-state.md
+continuity	continuity error|mass balance|routing continuity	wiki/concepts/continuity-error-as-a-measurement.md
+junction	junction|manhole	wiki/concepts/swmm5-network-objects.md

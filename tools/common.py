@@ -85,3 +85,18 @@ def ai_drafted(value):
     if not v or v.lower().startswith('unknown'):
         return 'unknown'
     return 'yes' if v.startswith(AI_NAMES) else 'no'
+
+
+def aliases():
+    """Alias groups from tools/aliases.tsv: [(group, [terms], page)]."""
+    path = os.path.join(ROOT, 'tools', 'aliases.tsv')
+    out = []
+    if not os.path.exists(path):
+        return out
+    for line in read(path).split('\n'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.split('\t')
+        if len(parts) == 3:
+            out.append((parts[0].strip(), [t.strip() for t in parts[1].split('|') if t.strip()], parts[2].strip()))
+    return out

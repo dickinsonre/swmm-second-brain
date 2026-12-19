@@ -15,7 +15,7 @@ It is not a search index. Each source is read once and compiled into pages; a qu
 | `log.md` | What was done and when |
 | `LICENSE` | MIT for `tools/`, CC BY 4.0 for the text, and the files in `raw/` that keep their own terms |
 | `CLAUDE.md` | The schema: page rules and the three operations |
-| `tools/` | `manifest.py`, `lint.py`, `search.py`, `li2md.py`; `state.py`, which keeps the counts in this README and in `index.md` current; `build_app.py` and `build_app_docx.js`, which build the reader app (one HTML page of the whole wiki) into `build/`; `ontology.py`, which builds the typed relations into RDF |
+| `tools/` | `manifest.py`, `lint.py`, `search.py` (cross-era aliases in `aliases.tsv`), `triage.py` (ranks the queued raw files by what an ingest would add), `drift.py` (lists source pages whose cited commit upstream has moved past), `li2md.py`; `state.py`, which keeps the counts in this README and in `index.md` current; `build_app.py` and `build_app_docx.js`, which build the reader app (one HTML page of the whole wiki) into `build/`; `ontology.py`, which builds the typed relations into RDF |
 | `ONTOLOGY.md`, `ontology/` | the draft vocabulary of typed relations, and what `tools/ontology.py` builds from the pages' Relations tables: TriG, JSON-LD, a CSV, a Mermaid graph and sample SPARQL queries |
 
 ## How to use it
@@ -38,10 +38,10 @@ To read the wiki yourself, open the folder in Obsidian (the graph view shows hub
 
 ## State
 
-Counted by `tools/state.py` on <!-- state:date -->2026-12-12<!-- /state:date -->.
+Counted by `tools/state.py` on <!-- state:date -->2026-12-19<!-- /state:date -->.
 
 - <!-- state:ingested -->449 of 700 raw files ingested, 3 of them in part; 243 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
-- <!-- state:oq -->113 open and 32 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
+- <!-- state:oq -->114 open and 32 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
 - Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->74 pages say `reviewed: no` and 80 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
 - The ontology draft has Relations tables on 3 pages: 89 statements, each filed under the source it cites, with conditions and a `verification` status on the rows that need them. `ontology/queries/5-comparable-fields.txt` answers "which fields can I compare across InfoWorks and ICM SWMM networks, under what conditions, and on what evidence?" for the fields the wiki has so far.
 

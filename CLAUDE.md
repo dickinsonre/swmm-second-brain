@@ -42,7 +42,7 @@ apps.csv       the app table with all its columns; written by tools/apps.py, nev
 index.md       catalog of every wiki page, one line each. Read this first.
 BUILD.md       Bob's build rules for his apps, for any AI rebuilding one; tools/pack.py <app> writes a rebuild pack to build/packs/
 log.md         append-only record of every ingest, query and lint
-tools/         manifest.py, apps.py, pack.py, lint.py, search.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
+tools/         manifest.py, apps.py, pack.py, lint.py, search.py (with aliases.tsv), triage.py, drift.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
                build_app.py and build_app_docx.js build the reader app into build/ (markdown package; docx and rsvg-convert)
                ontology.py builds the Relations tables into ontology/ (standard library; --check needs rdflib)
 ONTOLOGY.md    the vocabulary of typed relations (draft); ontology/ holds what ontology.py builds
