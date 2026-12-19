@@ -18,22 +18,22 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 81,
+  "should": 85,
   "nice": 7,
-  "unsorted": 114,
+  "unsorted": 118,
   "done": 3,
-  "ranked": 204,
-  "waiting_bob": 126,
-  "stale": 111,
+  "ranked": 212,
+  "waiting_bob": 131,
+  "stale": 106,
   "by_kind": {
    "task": 6,
-   "question": 112,
-   "review": 81,
+   "question": 116,
+   "review": 85,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 449,
-   "queued": 243,
+   "ingested": 453,
+   "queued": 239,
    "superseded": 4,
    "duplicate": 4
   }
@@ -653,6 +653,23 @@
    "score": 59
   },
   {
+   "id": "Q148",
+   "kind": "question",
+   "title": "Q148: OWA user2 under swmm5-kw v1.2, kinematic wave at Head with reversal: routing continuity +15.372 % in Kleinian SWMM 1.7.0 (musl/wasm) S450 and 15.415…",
+   "list": "unsorted",
+   "area": "Open questions: Sources that disagree",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "OWA user2 under swmm5-kw v1.2, kinematic wave at Head with reversal: routing continuity +15.372 % in Kleinian SWMM 1.7.0 (musl/wasm) S450 and 15.415 % in Quiet Failure 1.2.0 S431. Both name engine v1.2. Neither says which build or loop setting gave its number, so the difference is not explained.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
+  },
+  {
    "id": "Q25",
    "kind": "question",
    "title": "Q25: S47, S48, S49, S52 and S53 call the %#g case \"the case every runtime reports\", but the Lua and R runtimes report 0 differences, %#g included (S51,…",
@@ -923,6 +940,23 @@
    "idle": 18,
    "stale": false,
    "score": 68
+  },
+  {
+   "id": "Q149",
+   "kind": "question",
+   "title": "Q149: Edition 26 sets a goal of \"133 or 1719\" articles; 17 × 19 = 323, and 133 = 7 × 19.",
+   "list": "unsorted",
+   "area": "Open questions: Arithmetic and wording to check",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Edition 26 sets a goal of \"133 or 1719\" articles; 17 × 19 = 323, and 133 = 7 × 19. Which was meant? Sources: S452.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
   },
   {
    "id": "Q16",
@@ -1229,6 +1263,23 @@
    "idle": 7,
    "stale": false,
    "score": 57
+  },
+  {
+   "id": "Q147",
+   "kind": "question",
+   "title": "Q147: The Ruby in Bob's 2023 network-statistics article would not run as printed: totalfloodingdischargecoeff = 0.0k, averageinvert = totalinvert /…",
+   "list": "unsorted",
+   "area": "Open questions: Open inside a single source",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "The Ruby in Bob's 2023 network-statistics article would not run as printed: totalfloodingdischargecoeff = 0.0k, averageinvert = totalinvert / numbernode (the others divide by numbernodes), an undefined averagefloodingdischargecoeffs, braces opened at linkshashmap = { and closed after totalculvertcode = 0}, and linksro.each do |link without its closing bar. totalflapgate ||= link.flapgate never adds, because 0 is true in Ruby. Does the copy in ICM-SWMM-Tools-and-Examples/ICM-SWMM-Ruby, folder 0064, have the same lines? Sources: S451.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
   },
   {
    "id": "Q30",
@@ -2132,6 +2183,23 @@
    "score": 90
   },
   {
+   "id": "Q150",
+   "kind": "question",
+   "title": "Q150: Bob to say whether the six SWMM 1 listing findings in the build notes (DPSI 67, the DNORM table, TSTC 45, KFLAG at TRTD566 and STRD402, 28.3 at…",
+   "list": "unsorted",
+   "area": "Open questions: Gaps to decide",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Bob to say whether the six SWMM 1 listing findings in the build notes (DPSI 67, the DNORM table, TSTC 45, KFLAG at TRTD566 and STRD402, 28.3 at TREA776, the pi values) get F numbers in the findings register, as F-0015 to F-0028 did at his word. Sources: S453.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
+  },
+  {
    "id": "R:ai-raised-findings",
    "kind": "review",
    "title": "Read what changed on \"What the AI raised that Bob did not have in mind\"",
@@ -2376,15 +2444,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-19",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/icm-ruby-ui-and-exchange.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes",
-   "idle": 15,
-   "stale": true,
-   "score": 255
+   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 ingest): a paragraph headed Added 19 December 2026 (S451)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:icm-tables-and-result-fields",
@@ -2393,15 +2461,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-19",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/icm-tables-and-result-fields.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes",
-   "idle": 15,
-   "stale": true,
-   "score": 255
+   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 and S452 ingest): a paragraph headed Added 19 December 2026 (field names from S451 and S452)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:kinematic-wave-and-steady-flow",
@@ -2597,15 +2665,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-19",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/swmm5-to-icm-conversion-checks.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes",
-   "idle": 15,
-   "stale": true,
-   "score": 255
+   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 ingest): a paragraph headed Added 19 December 2026 (network statistics, S451)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:swmm5-versus-icm-infoworks",
@@ -2640,6 +2708,23 @@
    "idle": 14,
    "stale": true,
    "score": 254
+  },
+  {
+   "id": "R:verification-against-printed-runs",
+   "kind": "review",
+   "title": "Read what changed on \"Verification against printed runs\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/verification-against-printed-runs.md"
+   ],
+   "body": "2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (the build notes, S453)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:wasm-against-native-builds",
@@ -2812,6 +2897,23 @@
    "score": 255
   },
   {
+   "id": "R:icm-link-results-sql",
+   "kind": "review",
+   "title": "Read what changed on \"ICM Link Results SQL (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/icm-link-results-sql.md"
+   ],
+   "body": "2026-12-19 (S452 ingest): a paragraph headed Added 19 December 2026 (S452)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:inside-the-network-cfd",
    "kind": "review",
    "title": "Read what changed on \"Inside the Network (app)\"",
@@ -2827,6 +2929,23 @@
    "idle": 15,
    "stale": true,
    "score": 255
+  },
+  {
+   "id": "R:kleinian-swmm",
+   "kind": "review",
+   "title": "Read what changed on \"Kleinian SWMM (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/kleinian-swmm.md"
+   ],
+   "body": "2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (version 1.7.0)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:lstm-swmm5-app",
@@ -3039,15 +3158,32 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-19",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/swmm-1-engine-app.md"
    ],
-   "body": "2026-12-01 (S418 ingest): a paragraph added at the end, headed Added 1 December 2026 (S418)",
-   "idle": 18,
-   "stale": true,
-   "score": 258
+   "body": "2026-12-01 (S418 ingest): a paragraph added at the end, headed Added 1 December 2026 (S418); 2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (how the cards were read, S453)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:swmm-1",
+   "kind": "review",
+   "title": "Read what changed on \"SWMM 1 (1971)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-19",
+   "updated": "2026-12-19",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/swmm-1.md"
+   ],
+   "body": "2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (voices on the cards, S453)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:swmm-engines-byte-for-byte",
@@ -3107,15 +3243,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-04",
-   "updated": "2026-12-08",
+   "updated": "2026-12-19",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/swmm5-kw.md"
    ],
-   "body": "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026",
-   "idle": 11,
-   "stale": true,
-   "score": 251
+   "body": "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (v1.2 in Kleinian SWMM 1.7.0)",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:swmm5-language-ports",
@@ -3265,7 +3401,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added; 2026-12-19 (S450 to S453 ingest): Q147 to Q150 added",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -3494,7 +3630,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 74 wiki pages you have never reviewed",
+   "title": "Read the 78 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -3514,7 +3650,7 @@
     "wiki/concepts/swmm1-listing-faults.md",
     "wiki/entities/flow-calculator-guide.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md, wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md, wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md, wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md, wiki/sources/S453-note-swmm1-engine-build-notes.md",
    "idle": null,
    "stale": false,
    "score": 140
@@ -3522,7 +3658,7 @@
   {
    "id": "I:linkedin",
    "kind": "ingest",
-   "title": "Ingest the 206 queued linkedin sources",
+   "title": "Ingest the 204 queued linkedin sources",
    "list": "nice",
    "area": "Ingest backlog",
    "added": "",
@@ -3558,7 +3694,7 @@
   {
    "id": "I:apps",
    "kind": "ingest",
-   "title": "Ingest the 11 queued apps sources",
+   "title": "Ingest the 10 queued apps sources",
    "list": "nice",
    "area": "Ingest backlog",
    "added": "",
@@ -3568,25 +3704,7 @@
     "raw/MANIFEST.csv",
     "raw/apps"
    ],
-   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; Kleinian SWMM; Modeling Docs Library; The Rational Limit; Replit App Catalog; SWMM Model Comparison Tool; SWMM Second Brain; …",
-   "idle": null,
-   "stale": false,
-   "score": 100
-  },
-  {
-   "id": "I:notes",
-   "kind": "ingest",
-   "title": "Ingest the 4 queued notes sources",
-   "list": "nice",
-   "area": "Ingest backlog",
-   "added": "",
-   "updated": "",
-   "waiting_on": "agent",
-   "links": [
-    "raw/MANIFEST.csv",
-    "raw/notes"
-   ],
-   "body": "Say \"ingest the next batch\" to start. Queued: SWMM 1 full reconstruction — working notes (state file; re-read after any context reset); Doubtful readings (page is the authority; these could not be settled from the scan alone); Summary; Where things stand",
+   "body": "Say \"ingest the next batch\" to start. Queued: PyBME issue drafts (commit 034799d); Brain Board; Modeling Docs Library; The Rational Limit; Replit App Catalog; SWMM Model Comparison Tool; SWMM Second Brain; swmm5-cplus; …",
    "idle": null,
    "stale": false,
    "score": 100
@@ -3605,6 +3723,24 @@
     "raw/swmm5org"
    ],
    "body": "Say \"ingest the next batch\" to start. Queued: SWMM5 and ICM InfoWorks; ICM InfoWorks and SWMM6; Inside SWMM6; Comparing Models with AI",
+   "idle": null,
+   "stale": false,
+   "score": 100
+  },
+  {
+   "id": "I:notes",
+   "kind": "ingest",
+   "title": "Ingest the 3 queued notes sources",
+   "list": "nice",
+   "area": "Ingest backlog",
+   "added": "",
+   "updated": "",
+   "waiting_on": "agent",
+   "links": [
+    "raw/MANIFEST.csv",
+    "raw/notes"
+   ],
+   "body": "Say \"ingest the next batch\" to start. Queued: Doubtful readings (page is the authority; these could not be settled from the scan alone); Summary; Where things stand",
    "idle": null,
    "stale": false,
    "score": 100

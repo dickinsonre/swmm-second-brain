@@ -1,7 +1,7 @@
 ---
 title: App table
 type: synthesis
-updated: 2026-12-12
+updated: 2026-12-19
 reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
@@ -108,7 +108,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | ITM_SWMM Repository Map | 1.0 | 2026-10 |  | [S314](sources/S314-itm-swmm-repository-map-summary.md) |
 | JWMM Finder | 1.0.0 | 2026-11-06 |  | [S343](sources/S343-jwmm-finder-summary.md) |
 | Kinematic Wave Router | 2026.11.15 | 2026-11-15 |  | [S125](sources/S125-kinematic-wave-router-replit-summary.md) |
-| Kleinian SWMM | 1.7.0 | 2026-12-04 | [kleinian-swmm.netlify.app](https://kleinian-swmm.netlify.app) (name match) | [S227](sources/S227-kleinian-swmm-summary.md) (older version; newest queued) |
+| Kleinian SWMM | 1.7.0 | 2026-12-04 | [kleinian-swmm.netlify.app](https://kleinian-swmm.netlify.app) (name match) | [S450](sources/S450-kleinian-swmm-app-md-v1-7-0.md) |
 | Lead Pump Pointer | 1.1 | 2026-11-03 | [lead-pump-pointer.netlify.app](https://lead-pump-pointer.netlify.app) (name match) | [S214](sources/S214-lead-pump-pointer-summary.md) |
 | Legacy SWMM Converter | 1.0.0 | 2026-10 | [legacy-swmm-converter.netlify.app](https://legacy-swmm-converter.netlify.app) (name match) | [S322](sources/S322-legacy-swmm-converter-summary.md) |
 | LEGO Water Flow Lab | 1.0 | 2026-10 | [lego-water-flow-lab.netlify.app](https://lego-water-flow-lab.netlify.app) (name match) | [S364](sources/S364-lego-water-flow-lab-summary.md) |

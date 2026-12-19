@@ -1,11 +1,11 @@
 ---
 title: SWMM 1 Engine (app)
 type: entity
-updated: 2026-12-01
-sources: [S01, S06, S07, S73, S324, S391, S418]
+updated: 2026-12-19
+sources: [S01, S06, S07, S73, S324, S391, S418, S453]
 tags: [apps, swmm-history, swmm1]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S418 ingest): a paragraph added at the end, headed Added 1 December 2026 (S418)"
+changed_after_review: "2026-12-01 (S418 ingest): a paragraph added at the end, headed Added 1 December 2026 (S418); 2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (how the cards were read, S453)"
 ---
 Bob's browser app that runs [SWMM 1 (1971)](swmm-1.md) from its own Fortran. File `swmm1-runoff-engine.html`; the name is kept from version 1.4, when the page ran the Runoff Block only [S73](../sources/S73-swmm1-engine-app-md-v3-13.md). Version 3.13; the summary's front matter is dated 13 November 2026 and its change list dates 3.13 to 14 November [S73](../sources/S73-swmm1-engine-app-md-v3-13.md). The earlier source page, for version 3.6, is [S01](../sources/S01-swmm1-engine-app-md.md).
 
@@ -50,3 +50,5 @@ The change list says "No engine change" for each version from 3.1 to 3.10 [S73](
 **Added 19 November 2026.** Version 3.15 is current, at https://swmm1-engine-imports-swmm5.netlify.app/ [S391](../sources/S391-swmm1-engine-app-md-v3-15.md). Its summary opens: "As far as we know, this is the only copy of SWMM Version 1 that runs" [S391](../sources/S391-swmm1-engine-app-md-v3-15.md). Version 3.14 answered an outside review of 3.13 (ChatGPT, 92 of 100) and fixed five faults. The first averaged PctZero by total area, `pzSum+=a.pz*s.area`, so PctZero 0 or 100 on 10 unpaved acres beside one paved acre punched PCTZER 2.273 or 93.18 and Runoff printed 180 or 345 cu ft of gutter flow; the mean is now weighted by paved area. Rain from an external file and parallel barrels now fail their status rows instead of passing [S391](../sources/S391-swmm1-engine-app-md-v3-15.md). 3.15 changed no engine, converter or test model; complexity 72.9, from 72.6 [S391](../sources/S391-swmm1-engine-app-md-v3-15.md). Its related-apps list includes [SWMM 4.4H Workbench (app)](swmm44h-workbench.md), [Water Modeling to 3000 (app)](water-modeling-to-3000.md), at an address that is not a project on Bob's team (Q125), and this wiki's reader [S391](../sources/S391-swmm1-engine-app-md-v3-15.md).
 
 **Added 1 December 2026 (S418).** Bob, on the swmm5.org page that calls it "the 1971 SWMM 1 Runoff engine": "it does all blocks now" [S418](../sources/S418-note-q09-swmm1-engine-all-blocks.md). That page's description is out of date; its Netlify link is the current address [S391](../sources/S391-swmm1-engine-app-md-v3-15.md).
+
+**Added 19 December 2026: how the cards were read.** From page 128 on, a character classifier trained on 154,000 labelled character images from the verified pages did the first reading: about 95 % right alone, 98 to 99.5 % with a character-trigram language model, leaving 6 to 17 cards a page to fix by eye [S453](../sources/S453-note-swmm1-engine-build-notes.md). An ink check compares every typed card with the scan's rows and column occupancy [S453](../sources/S453-note-swmm1-engine-build-notes.md). By version 3.0 Claude had read Volume IV in full and about 150 of the 359 pages of Volume III; Volume II was read for 3.1; Volume I was not read [S453](../sources/S453-note-swmm1-engine-build-notes.md). Not done: the Volume III Storage example, which needs a "Smithville" Transport tape that is not printed; Kingman Tables 4-4 and 4-5; and Cincinnati's April storm [S453](../sources/S453-note-swmm1-engine-build-notes.md).

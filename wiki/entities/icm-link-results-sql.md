@@ -1,10 +1,11 @@
 ---
 title: "ICM Link Results SQL (app)"
 type: entity
-updated: 2026-11-18
-sources: [S288]
+updated: 2026-12-19
+sources: [S288, S452]
 tags: [apps, icm, sql, results, link-variables]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S452 ingest): a paragraph headed Added 19 December 2026 (S452)"
 ---
 Bob's app ICM Link Results SQL: the 2026 edition, as an app, of Bob's article on the link variables of InfoWorks ICM SQL: the tsr. time-series fields for InfoWorks and SWMM networks, a builder that writes the aggregate query, and a synthetic sample run. Version 1.0, 2026-11-02 [S288](../sources/S288-icm-link-results-sql-summary.md). Its `links:` line names no live Netlify address [S288](../sources/S288-icm-link-results-sql-summary.md).
 
@@ -21,3 +22,5 @@ Bob's app ICM Link Results SQL: the 2026 edition, as an app, of Bob's article on
 **Noted at ingest.** The y/D = 0.9382 and 1.0757 figures come from the page's own scan of 10,000 depths; nothing else in the summary can be checked by arithmetic.
 
 See [Apps summarized on 17 and 18 November 2026: SWMM6, benchmarks and ICM results](../concepts/apps-from-pages-swmm6-and-benchmarks.md), [ICM network tables and result fields](../concepts/icm-tables-and-result-fields.md), [InfoWorks ICM](infoworks-icm.md), [Reading SWMM output](../concepts/reading-swmm-output.md).
+
+**Added 19 December 2026.** Bob's Edition 26 (April 2024) lists nine link fields for an InfoWorks network (`oid`, then depth, flow, Froude number and velocity at each end) beside six more SQL grids: nodes, subcatchments, 1D result points, SUDS controls, runoff surfaces and land use [S452](../sources/S452-li-edition-26-sql-icm-results-and-inputs.md).

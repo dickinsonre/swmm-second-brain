@@ -1,11 +1,11 @@
 ---
 title: Checking a SWMM5 model's conversion into ICM
 type: concept
-updated: 2026-12-04
-sources: [S164, S165, S45, S166, S179, S184, S188, S202, S204]
+updated: 2026-12-19
+sources: [S164, S165, S45, S166, S179, S184, S188, S202, S204, S451]
 tags: [icm, swmm5, conversion, verification, benchmark]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
+changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 ingest): a paragraph headed Added 19 December 2026 (network statistics, S451)"
 ---
 When a SWMM5 model and its ICM copy disagree, the difference may come from the engines or from the conversion. Two notes Bob supplied on 16 November 2026 set out how to tell which. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 
@@ -50,3 +50,5 @@ When graphing the two, remember that ICM shows a link's ends and SWMM 5 its midp
 **Added 17 November 2026: why matching flow is not enough.** [One Model, Three Engines (app)](../entities/one-model-three-engines.md) shows it on a teaching pipe: 15 in, 1.2 cfs, 1.00 ft of water at the outlet. At normal depth the pipe runs 0.56 ft deep at 2.25 ft/s; the backwater profile puts 0.76 ft at mid-length at 1.54 ft/s. Both carry exactly 1.2 cfs. On twelve such pipes the flows match while depth misses by up to 0.47 ft and velocity by up to 1.22 ft/s [S202](../sources/S202-one-model-three-engines-summary.md). Its advice after a conversion is to compare depth and velocity as well as flow. These numbers come from the app's teaching solvers; no ICM engine ran [S202](../sources/S202-one-model-three-engines-summary.md).
 
 **Added 17 November 2026: step 1 of the benchmark is run.** EPA SWMM 5.2.4 and swmm5-ruby ran the two-pipe model with dynamic wave at a fixed 1 s step and wrote byte-identical `.out` files. The outfall peaks at 0.9665 cfs at minute 21 on the 1-minute grid and J1 at 0.4356 ft at minute 20; continuity error 0.000 %. At EPA's default 20 s variable step the peaks move to 0.9691 cfs and 0.4324 ft [S204](../sources/S204-note-two-pipe-benchmark-step1-run.md). The run record lists every minute, so it is the reference for steps 2 and 3. Those need ICM, and nobody has run them.
+
+**Added 19 December 2026: network statistics as a first check.** Bob's Ruby script for an imported ICM SWMM network counts nodes, junctions, storage units, outfalls, conduits and subcatchments, and prints the total and average of each numeric field, so an import can be compared with the source model before any run [S451](../sources/S451-li-ruby-icm-network-statistics-qaqc.md). The article says the scripts import and test SWMM5, InfoSewer, InfoSWMM and XPSWMM models into ICM, as an SWMM or an InfoWorks network [S451](../sources/S451-li-ruby-icm-network-statistics-qaqc.md). The code as printed in the article has errors that stop it running; the GitHub copy was not checked (Q147) [S451](../sources/S451-li-ruby-icm-network-statistics-qaqc.md).

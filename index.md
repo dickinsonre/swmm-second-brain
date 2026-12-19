@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->114 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->118 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -813,6 +813,10 @@ App summaries
 - [S447](wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) (2026-12-09): OpenSWMM 6 fast table lookup proved equal and measured; masonry tables regenerated; egg jump gone.
 - [S448](wiki/sources/S448-swmmdynwave-lean-readme.md) (2026-12-12): SwmmDynwave README; Lean model of 5.2.4 routing and runoff run against the engine; findings 5 to 22.
 - [S449](wiki/sources/S449-swmm5plus-lean-readme.md) (2026-12-12): Swmm5Plus README; 206 theorems on SWMM5+ kernels, 22 defects.
+- [S450](wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md) (2026-12-04): Kleinian SWMM 1.7.0 summary; swmm5-kw engine v1.2, reversal switch, 65 of 65 runs byte-identical to native.
+- [S451](wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md) (2023-04-08): Ruby network statistics for an imported ICM SWMM network; sw_ table field names; the code as printed does not run.
+- [S452](wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md) (2024-04-20): Edition 26, SQL grids of ICM link, node and subcatchment results and SUDS, runoff surface and land use inputs.
+- [S453](wiki/sources/S453-note-swmm1-engine-build-notes.md) (2026-11-13): Claude's working notes from the SWMM 1 rebuild; card totals, runs against the 1971 printouts, six unnumbered findings.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

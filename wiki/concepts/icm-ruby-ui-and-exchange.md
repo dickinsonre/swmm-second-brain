@@ -1,11 +1,11 @@
 ---
 title: "ICM Ruby: UI scripts and Exchange scripts"
 type: concept
-updated: 2026-12-04
-sources: [S159, S160, S161, S152, S166, S179, S244, S250]
+updated: 2026-12-19
+sources: [S159, S160, S161, S152, S166, S179, S244, S250, S451]
 tags: [icm, ruby, exchange]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
+changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 ingest): a paragraph headed Added 19 December 2026 (S451)"
 ---
 InfoWorks ICM runs Ruby in two places: inside the desktop interface, against the network open in GeoPlan, and in ICM Exchange, the command-line runner. Three notes Bob supplied on 16 November 2026 set out how a script differs between them and how to test one. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 
@@ -37,6 +37,8 @@ The note's point: a run is finished when the intended results open, not when the
 **Related.** [InfoWorks ICM](../entities/infoworks-icm.md). Bob's queued articles on Ruby and SQL for ICM (queue item 6 in the index) are the next source for this page.
 
 **Added 17 November 2026, third batch.** Through the 2026 releases ICM ran scripts on an embedded Ruby 2.4.0; from 2027.0 it runs Ruby 3.4.6 and can load gems; in 2025.0 the capitalised method names (run_SQL and others) were lowercased and the old spellings still answer. Six of Autodesk's 532 public example scripts contain calls that fail under 3.4 [S244](../sources/S244-icm-exchange-2026-summary.md). [Thirty-One Rubies (app)](../entities/thirty-one-rubies.md) runs 44 scripts on CRuby 3.4.1 in the browser against a strict stand-in for the ICM API; none has run in ICM [S250](../sources/S250-thirty-one-rubies-summary.md).
+
+**Added 19 December 2026.** The network-statistics script is a UI script: it starts from `WSApplication.current_network`, takes the row object collections `_nodes`, `_links` and `_subcatchments`, and stops with an error if any is missing [S451](../sources/S451-li-ruby-icm-network-statistics-qaqc.md). It credits github.com/chaitanyalakeshri/ruby_scripts for the hash tables it uses [S451](../sources/S451-li-ruby-icm-network-statistics-qaqc.md).
 
 **Relations**
 

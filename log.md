@@ -1267,3 +1267,11 @@ An outside review Bob pasted (graded 98 of 100) named three gaps. Checked first 
 - `tools/drift.py` finds the 93 commits recorded on 74 source pages and compares each with its branch upstream, through git mirrors in ~/.cache. First run: 10 current, 33 behind (979 commits on openswmm.engine swmm6_rel since 88329d6 of 31 October), 14 tagged releases (v5.2.4, a pinned build) and 36 not checked, 31 of them because the page does not name OWNER/REPO.
 - Q146 added: Bob to decide whether source pages carry `source_repo:` and `source_commit:`. drift.py already reads them where present.
 - CLAUDE.md and README.md: the tools lists name the new tools. No rule changed.
+
+## [2026-12-19] ingest | S450 to S453: Kleinian SWMM 1.7.0, two ICM articles (Ruby statistics, Edition 26 SQL), the SWMM 1 build notes
+
+Picked with tools/triage.py and lint's warning: the newer Kleinian summary, the top-ranked queued file and its ICM companion, and the SWMM 1 build notes.
+- S450 supersedes S227 (Kleinian SWMM 1.6.1, written from the page). Added paragraphs on kleinian-swmm and swmm5-kw.
+- S451 and S452 add ICM field names: sw_ model tables, link, node and subcatchment results through TSR, SUDS, runoff surface and land use inputs. Added paragraphs on icm-tables-and-result-fields (it had said link and subcatchment result fields were not in the sources), swmm5-to-icm-conversion-checks, icm-ruby-ui-and-exchange and icm-link-results-sql.
+- S453 adds the runs behind the SWMM 1 scores and six findings the summaries leave out. swmm1-listing-faults gains an unnumbered section; Added paragraphs on verification-against-printed-runs, swmm-1-engine-app and swmm-1.
+- Q147: the Ruby in S451 would not run as printed (lines quoted). Q148: user2 continuity 15.372 % (S450) against 15.415 % (S431) on the same engine version. Q149: "133 or 17*19" in S452. Q150: Bob to say whether the six SWMM 1 findings get F numbers.

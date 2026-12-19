@@ -1,10 +1,11 @@
 ---
 title: SWMM 1 (1971)
 type: entity
-updated: 2026-11-15
-sources: [S01, S07, S21, S22, S60, S73]
+updated: 2026-12-19
+sources: [S01, S07, S21, S22, S60, S73, S453]
 tags: [swmm-history, swmm1, engine]
 reviewed: 2026-11-15
+changed_after_review: "2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (voices on the cards, S453)"
 ---
 The first Storm Water Management Model, written from 1969 to 1971 by Metcalf & Eddy (Palo Alto), the University of Florida (Gainesville) and Water Resources Engineers (Walnut Creek) for the EPA Water Quality Office [S01](../sources/S01-swmm1-engine-app-md.md). Published as four volumes, EPA 11024 DOC 07/71 to 10/71: Final Report, Verification and Testing, User's Manual, Program Listing [S01](../sources/S01-swmm1-engine-app-md.md).
 
@@ -37,3 +38,5 @@ All from [S01](../sources/S01-swmm1-engine-app-md.md), and listed again unchange
 **Disagreements**
 - Q02, settled by the EPA reference manual: its development-history table credits SWMM I to Metcalf & Eddy, Water Resources Engineers and the University of Florida [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md), matching [S01](../sources/S01-swmm1-engine-app-md.md) and [S07](../sources/S07-swmm5org-topic-swmm-history.md). Camp Dresser & McKee first appears in that table at SWMM 3 (1981), so [S21](../sources/S21-li-edition-56-swmm-history.md) is the one in error.
 - [S21](../sources/S21-li-edition-56-swmm-history.md) gives SWMM 1 four blocks; the listing has five counting the Executive [S01](../sources/S01-swmm1-engine-app-md.md).
+
+**Added 19 December 2026: voices on the cards.** The 1971 listing carries notes from the people who wrote it. GRAPH prints "THIS ERROR RESULTED IN A SYSTEM BLOW-UP AT STANFORD ON FORTRAN H, JUNE 1970. DAS". Comment cards name EJF (STORAG: "ME TREATMENT MODEL 3, 23 AUG. 1970 (EJF)"; SPRINT: "COPIED BY EJF FROM RUN.AND.TRAN OF 17 AUG 70"), AJB and G.T., and HIGHRF says it is "ONLY VALID FOR DT = 10 MIN." Commented-out cards print debug output for element 115 of the Kingman Lake model [S453](../sources/S453-note-swmm1-engine-build-notes.md).

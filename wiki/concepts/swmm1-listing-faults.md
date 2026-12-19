@@ -1,8 +1,8 @@
 ---
 title: "SWMM 1 listing faults, F-0015 to F-0028"
 type: concept
-updated: 2026-12-01
-sources: [S405, S01, S73, S391, S04]
+updated: 2026-12-19
+sources: [S405, S01, S73, S391, S04, S453]
 tags: [findings, swmm-history, swmm1, verification]
 reviewed: no
 ---
@@ -32,3 +32,11 @@ The faults found by running the October 1971 listing of [SWMM 1 (1971)](../entit
 "Repaired" means the optional engine changes the card: `SROU 17` and `PLUG 21` are removed, `SROU 74` and `PLUG192` become `9999 CONTINUE`, and `COMMON /TBLK/DT,NDT,KDT` is added to TRCHEK. The source adds that the five repaired cards are "a 2026 judgement of what the authors meant", and no person has reviewed them [S391](../sources/S391-swmm1-engine-app-md-v3-15.md).
 
 F-0024 is the case on [The continuity error as a measurement](continuity-error-as-a-measurement.md): 17.76170 % printed on the Cincinnati deck, 0.07075 % with the factor added [S01](../sources/S01-swmm1-engine-app-md.md). How the rebuilt engine is scored is on [Verification against printed runs](verification-against-printed-runs.md).
+
+**Found in the build notes, not numbered.** Claude's working notes from the rebuild list six more things the summaries leave out; each was read from the cards, and none has a status word or an F number yet (Q150) [S453](../sources/S453-note-swmm1-engine-build-notes.md):
+- `DPSI 67` divides by 0.01 for a central difference taken at plus and minus 0.0005; SWMM 4 has 0.001.
+- The circular-pipe depth table `DNORM` is not monotonic in rows 0.02 to 0.34 (0.05273, 0.08574, 0.24194, 0.41581, 0.15280, ...) and differs from SWMM 4.4H's; the manual's Table 4-9 prints the same 1971 values.
+- `TSTC 45` is a computed GO TO with 8 labels, so ISTOUT = 9 falls into the pump section and divides by QPUMP*DT, which is 0 for a weir and orifice unit.
+- `TRTD566` and `STRD402` test KFLAG, which TRTDAT never sets.
+- `TREA776` uses 28.3 where `TREA303`, `TREA307` and `TREA781` use 28.32.
+- Pi is typed 3.1415965 at `DEPT 73` (also in SWMM 4.4H) and 3.1417 and 3.141597 in RADH.
