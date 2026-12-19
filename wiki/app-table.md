@@ -6,7 +6,7 @@ reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 285 apps; 20 have more than one summary (versions). Live address: 196, of which 44 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 285 apps; 22 have more than one summary (versions). Live address: 196, of which 44 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 
@@ -236,7 +236,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | SWMM5 QA/QC Explorer | 1.0.0 | 2026-11-20 |  | [S438](sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md) |
 | SWMM5 Quizzer | 1.0.0 | 2026-11-15 |  | [S138](sources/S138-swmm5-quizzer-replit-summary.md) |
 | SWMM5 Rain Cast | 1.0.0 | 2026-12-09 | [swmm5-rain-cast.netlify.app](https://swmm5-rain-cast.netlify.app) | [S437](sources/S437-swmm5-rain-cast-app-md-v1-0-0.md) |
-| SWMM5 RASPIPE | 1.3 | 2026-11-05 | [swmm5-raspipe.netlify.app](https://swmm5-raspipe.netlify.app) (name match) | [S196](sources/S196-swmm5-raspipe-summary.md) |
+| SWMM5 RASPIPE | 1.4.1 | 2026-12-15 | [swmm5-raspipe.netlify.app](https://swmm5-raspipe.netlify.app) (name match) | [S483](sources/S483-swmm5-raspipe-app-md-v1-4-1.md) |
 | SWMM5 Residual Walk | 1.0 | 2026-11-04 | [swmm5-residual-walk.netlify.app](https://swmm5-residual-walk.netlify.app) (name match) | [S212](sources/S212-swmm5-residual-walk-summary.md) |
 | SWMM5 Rosetta Stone | 1.0.0 | 2026-11-15 |  | [S119](sources/S119-code-rosetta-stone-replit-summary.md) |
 | SWMM5 Runoff and Infiltration App | 1.0.0 | 2026-11-15 |  | [S108](sources/S108-runoff-and-infiltration-replit-summary.md) |
@@ -252,7 +252,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | SWMM5+ Explorer | 1.0.1 | 2026-10-24 | [swmm5plus-explorer.netlify.app](https://swmm5plus-explorer.netlify.app) (name match) | [S309](sources/S309-swmm5plus-explorer-summary.md) |
 | SWMM5+ Repo Explorer | 1.0.0 | 2026-10-25 | [swmm5plus-repo-explorer.netlify.app](https://swmm5plus-repo-explorer.netlify.app) (name match) | [S310](sources/S310-swmm5plus-repo-explorer-summary.md) |
 | swmm5-cplus | 2026.11.21 | 2026-11-21 |  | [raw](../raw/apps/swmm5-cplus-v2026.11.21.md) (queued) |
-| swmm5-kw | 1.1 | 2026-11-10 | [swmm5-kw.netlify.app](https://swmm5-kw.netlify.app) (name match) | [S195](sources/S195-swmm5-kw-summary.md) |
+| swmm5-kw | 1.3.0 | 2026-12-04 | [swmm5-kw.netlify.app](https://swmm5-kw.netlify.app) (name match) | [S481](sources/S481-swmm5-kw-app-md-v1-3-0.md) |
 | swmm5-rs Side by Side | 1.2 | 2026-10-19 | [swmm5-rs-side-by-side.netlify.app](https://swmm5-rs-side-by-side.netlify.app) (name match) | [S220](sources/S220-swmm5-rs-side-by-side-summary.md) |
 | swmm5-rust | 1.0.1 | 2026-11-22 |  | [raw](../raw/apps/swmm5-rust.md) (queued) |
 | swmm5-rust in RustGIS | 0.1.0 | 2026-11-01 | [swmm5-rust-rustgis.netlify.app](https://swmm5-rust-rustgis.netlify.app) (name match) | [S221](sources/S221-swmm5-rust-rustgis-summary.md) |

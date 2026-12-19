@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->123 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->124 open and 34 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -157,13 +157,13 @@ Engines and programs
 - [swmm524-perched](wiki/entities/swmm524-perched.md): EPA 5.2.4 plus SOIL2, van Genuchten and STRUCT lines; byte-identical to 5.2.4 without them.
 - [modpods (Dantzer's method)](wiki/entities/modpods.md): gamma-kernel convolution plus a fitted polynomial ODE; median NSE 0.7406 on SWMM junctions, 0.1358 on 365 real catchments.
 - [swmm5-kw](wiki/entities/swmm5-kw.md): EPA 5.2.4 whose kinematic wave and steady flow split junctions and run loops; byte-identical to stock with the options off.
-- [SWMM5 RASPIPE](wiki/entities/swmm5-raspipe.md): EPA 5.2.4 with a semi-implicit pipe solver written from HEC's manuals; not run against HEC-RAS.
+- [SWMM5 RASPIPE](wiki/entities/swmm5-raspipe.md): EPA 5.2.4 with a semi-implicit pipe solver written from HEC's manuals; app 1.4.1, compared with HEC-RAS 7.0.2 on four EXTRAN plans (0.192 ft against EPA's 0.382 ft on EXTRAN 1).
 - [swmm5-infosewer](wiki/entities/swmm5-infosewer.md): EPA 5.2.4 with InfoSewer's routing rules; bit-identical to InfoSewer's engine on a 2009 network.
 - [SWMM Results Kit](wiki/entities/swmm-results-kit.md): the one .rpt and .out reader of Bob's engine apps, checked on 11,738,268 values.
 - [EPANET](wiki/entities/epanet.md): EPA's water distribution program; versions Bob's apps run, PDA, and six routes that agree.
 - [SWMM5+ (CIMM finite-volume engine)](wiki/entities/swmm5plus.md): the Fortran 2008 finite-volume engine of CIMM-ORG/SWMM5plus; nine branches, explicit, measured beside EPA 5.2.4.
 - [swmm524-fvlink](wiki/entities/swmm524-fvlink.md): EPA 5.2.4 with finite volume on conduits listed in [FV_LINKS]; byte-identical to stock on 72 of 73 EPA models without them; FVL-15 open.
-- [HEC-RAS](wiki/entities/hec-ras.md): the Corps of Engineers' program; Pipe Networks 7.0.1 is one of the four engines compared, never run here.
+- [HEC-RAS](wiki/entities/hec-ras.md): the Corps of Engineers' program; 7.0.2 run by Bob on four EXTRAN plans as the reference for RASPIPE and hecras1d-lean.
 - [swmm5-transport](wiki/entities/swmm5-transport.md): EPA 5.2.4 with FLOW_ROUTING TRANSPORT, the SWMM4 Transport conduit step; NSE 1.0000 against SWMM 4.4H on eleven networks.
 - [swmm5-diffwave](wiki/entities/swmm5-diffwave.md): EPA 5.2.4 with FLOW_ROUTING DIFFWAVE, dynamic wave with the inertia terms removed; README reports no run.
 
@@ -840,6 +840,21 @@ App summaries
 - [S462](wiki/sources/S462-hecras1d-lean-readme.md) (2026-12-14): hecras1d-lean README; 128 theorems, F1 to F3, HEC-RAS 7.0.2 output.
 - [S463](wiki/sources/S463-epanet23-lean-readme.md) (2026-12-14): epanet23-lean README; 170 theorems, F1 to F7.
 - [S464](wiki/sources/S464-swmm6-lean-readme.md) (2026-12-17): Swmm6-lean README; 172 theorems, S6-1 to S6-17, upstream status at 598b907f.
+- [S471](wiki/sources/S471-swmm5-xsect-lean-readme-2026-12-14.md) (2026-12-14): swmm5-xsect-lean README with Start here; 40 findings; replaces S448.
+- [S472](wiki/sources/S472-swmm5-xsect-lean-upstream-check.md) (2026-12-12): the USEPA repository checked branch by branch; a washoff regression on bug_fixes.
+- [S473](wiki/sources/S473-swmm5-xsect-lean-patch-series.md) (2026-12-14): 25 test-fix patches against EPA 5.2.4, with the finding each fixes.
+- [S474](wiki/sources/S474-swmm5-xsect-lean-wider-corpus.md) (2026-12-14): the fixed engine on 3,052 corpus models; 169 better, 12 worse, each explained.
+- [S475](wiki/sources/S475-swmm5-xsect-lean-wasm.md) (2026-12-14): stock and fixed 5.2.4 in WebAssembly, side by side.
+- [S476](wiki/sources/S476-swmm5-xsect-lean-swmm6-check.md) (2026-12-17): which 5.2.4 faults OpenSWMM 6 alpha.4 carries.
+- [S477](wiki/sources/S477-swmm5-xsect-lean-upstream-ranking.md) (2026-12-17): findings ranked for EPA; USEPA #249 to #252 filed, a comment on #235.
+- [S478](wiki/sources/S478-swmm5-xsect-lean-windows-build.md) (2026-12-17): fixed 5.2.4 for Windows, swmm5.dll for the EPA GUI; not yet run on Windows.
+- [S479](wiki/sources/S479-swmm5-kw-readme-2026-12-15.md) (2026-12-15): swmm5-kw README, engine v1.3.1.
+- [S480](wiki/sources/S480-swmm5-kw-findings.md) (2026-12-15): stock 5.2.4 kinematic wave findings F1 to F4, with causes.
+- [S481](wiki/sources/S481-swmm5-kw-app-md-v1-3-0.md) (2026-12-04): swmm5-kw app summary v1.3.0, engine v1.3.1; replaces S195.
+- [S482](wiki/sources/S482-swmm5-raspipe-readme.md) (2026-12-15): SWMM5 RASPIPE README, app 1.4.1, engine 1.3.1.
+- [S483](wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md) (2026-12-15): SWMM5 RASPIPE summary v1.4.1 with the HEC-RAS 7.0.2 comparison; replaces S196.
+- [S484](wiki/sources/S484-corpus-1729-readme-2026-12-12.md) (2026-12-12): corpus readme; one folder renamed (SWMM4_january); replaces S87.
+- [S485](wiki/sources/S485-corpus-1729-census-fixes.md) (2026-12-09): census fixes, 177 decks changed; two more EPA 5.2.4 faults (SI snowmelt, transect sum).
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

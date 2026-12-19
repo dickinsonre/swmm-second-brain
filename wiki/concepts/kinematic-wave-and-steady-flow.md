@@ -2,10 +2,10 @@
 title: Kinematic wave and steady flow routing
 type: concept
 updated: 2026-12-19
-sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458]
+sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458, S480, S473]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back)"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back); 2026-12-19 (S480 and S473 ingest): a second paragraph headed Added 19 December 2026 (stock findings F1 to F4, S480)"
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 
@@ -45,3 +45,11 @@ SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.m
 **Added 8 December 2026: measured against dynamic wave.** On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low at the downstream end and miss the analytical profile at 30 of 60 stations, while reporting -0.591 % and 0.000 % continuity with no warnings [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). On four of six networks kinematic wave floods the same wrong manholes as steady flow, and where it needs split junctions and loops it ran slower than EPA dynamic wave [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). Details on [How far each routing method gets you](routing-methods-how-far-each-gets-you.md).
 
 **Added 19 December 2026: Transport put back.** [swmm5-transport](../entities/swmm5-transport.md) adds `FLOW_ROUTING TRANSPORT` to 5.2.4 [S457](../sources/S457-swmm5-transport-readme.md). It restores the three things SWMM5's kinematic wave dropped from SWMM4's Transport block: the head-slope correction of full flow, surcharge at maximum normal flow, and water held at the upstream manhole. Against SWMM 4.4H on eleven networks it gives NSE 1.0000 where stock KINWAVE gives 0.9087 [S457](../sources/S457-swmm5-transport-readme.md). [swmm5-transport-lean](../entities/swmm5-transport-lean.md) shows that storage units lose water under stock kinematic wave too: 9.179 % on Exercise8_SurchargedWeirs [S458](../sources/S458-swmm5-transport-lean-readme.md).
+
+**Added 19 December 2026: four ways stock kinematic wave misreports its water.** swmm5-kw's findings record four behaviours of unmodified EPA 5.2.4 kinematic wave, each shown on a network with nothing to split [S480](../sources/S480-swmm5-kw-findings.md). A negative continuity error means water made.
+- F1: a pipe at or just above capacity makes water. Three 3 ft pipes with capacity 33.35 cfs give −10.180 % at 37.5 cfs. The cause: the continuity equation is solved with the whole inflow offered, and the conduit is credited with full flow only afterwards (`if ( qin > 1.0 ) qin = 1.0;`).
+- F2: results depend on the maths library. glibc and musl builds part after 241 of 360 report periods, by up to 1.9 %.
+- F3: flat conduits make water. A flat 1,000 ft channel at 0.03 cfs gives −11.01 % in a day. On its first wet step the inlet area holds more water than one step brings, the solver finds no root, and the 285.4 ft³ difference is made.
+- F4: a storage unit with a small plan area loses water, +25.04 % for one 43.56 ft² unit at 50 cfs. [swmm5-transport-lean](../entities/swmm5-transport-lean.md) traced it to the cubic foot [S458](../sources/S458-swmm5-transport-lean-readme.md).
+
+An opt-in option, STRICT_KW, closes F1 and F3 to 0.000 %. The cost is timing: on a 20,000 ft pipe the outflow reaches half the inflow at 230 minutes, against 145 under stock kinematic wave and 160 under dynamic wave [S480](../sources/S480-swmm5-kw-findings.md). The Lean list's finding 28, "kinematic wave capacity counted twice", is also in `kinwave.c` [S473](../sources/S473-swmm5-xsect-lean-patch-series.md). Whether it is F1 under another name, no source says (Q158).

@@ -2,7 +2,7 @@
 title: "swmm6-lean (OpenSWMM 6 in Lean 4)"
 type: entity
 updated: 2026-12-19
-sources: [S464]
+sources: [S464, S476]
 tags: [lean, formal-proofs, swmm6, surcharge, continuity, repositories]
 reviewed: no
 ---
@@ -20,6 +20,6 @@ SWMMBobSWMM6/Swmm6-lean proves properties of OpenSWMM 6.0.0-alpha.4 (`swmm6_rel`
 
 **On the corpus.** 397 dynamic wave decks run five ways, 259 with a result every way: median routing continuity 0.143 % in 5.2.4 and 0.130 % in SWMM6; SWMM6 within 0.05 points of 5.2.4 on 228 [S464](../sources/S464-swmm6-lean-readme.md).
 
-**A SWMM5 finding removed.** OpenSWMM 6's rebuilt egg table (27 November 2026) removes finding 1 of [swmm5-xsect-lean](swmm5-xsect-lean.md), proved both ways (`egg6_fixed`, `egg524_fails`) [S464](../sources/S464-swmm6-lean-readme.md).
+**A SWMM5 finding removed.** OpenSWMM 6's rebuilt egg table (27 November 2026) removes finding 1 of [swmm5-xsect-lean](swmm5-xsect-lean.md), proved both ways (`egg6_fixed`, `egg524_fails`) [S464](../sources/S464-swmm6-lean-readme.md). A check of 17 December reads the same lookup code in OpenSWMM 6 and calls finding 1 carried [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md); the two sources disagree (Q156).
 
 See [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md), [Preissmann slot and surcharge](../concepts/preissmann-slot-and-surcharge.md), [The SWMM-in-Lean set](../concepts/swmm-in-lean-set.md).

@@ -2,10 +2,10 @@
 title: SWMM5 RASPIPE
 type: entity
 updated: 2026-12-19
-sources: [S196, S461, S462]
+sources: [S196, S461, S462, S482, S483]
 tags: [swmm5, swmm6, engine, dynamic-wave, finite-volume, hec-ras]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-19 (S461 and S462 ingest): a paragraph headed Added 19 December 2026 (Lean proofs of the code, fixes merged, HEC-RAS 7.0.2 runs)"
+changed_after_review: "2026-12-19 (S461 and S462 ingest): a paragraph headed Added 19 December 2026 (Lean proofs of the code, fixes merged, HEC-RAS 7.0.2 runs); 2026-12-19 (S482 and S483 ingest): a second paragraph headed Added 19 December 2026 (version 1.4.1 and the HEC-RAS 7.0.2 comparison); the last line of the first changed to point to it"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 with a semi-implicit finite-volume pipe solver written from HEC's public manuals, switched on by `FLOW_ROUTING RASPIPE`. Version 1.3; a page runs it beside EPA 5.2.4 and OpenSWMM 6.0.0-alpha.4 [S196](../sources/S196-swmm5-raspipe-summary.md).
 
@@ -37,4 +37,17 @@ A smaller continuity error is not a better answer; see [Continuity is not valida
 - F2: lost pressure storage at ponding manholes. Fixed.
 - F3: a report line that counted thrown-away solves. Fixed.
 
-Bob merged the F2 and F3 fixes on 15 December 2026; the release is app 1.4.1 with engine 1.3.1 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). That README also says `raspipe.c` was written by Claude in November 2026 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Since S196, Bob has run HEC-RAS 7.0.2 on HEC's EXTRAN examples 1, 2, 4 and 5, and the runs are kept in this repository [S462](../sources/S462-hecras1d-lean-readme.md). No source here yet compares RASPIPE's results with those runs (Q154).
+Bob merged the F2 and F3 fixes on 15 December 2026; the release is app 1.4.1 with engine 1.3.1 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). That README also says `raspipe.c` was written by Claude in November 2026 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Since S196, Bob has run HEC-RAS 7.0.2 on HEC's EXTRAN examples 1, 2, 4 and 5, and the runs are kept in this repository [S462](../sources/S462-hecras1d-lean-readme.md). The comparison itself is in the 1.4.1 summary; see below (Q154, now settled).
+
+**Added 19 December 2026: version 1.4.1, and how it compares with HEC-RAS 7.0.2.** The app is now 1.4.1 with engine 1.3.1 [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md). Its summary and the repository README replace S196 as the current description [S482](../sources/S482-swmm5-raspipe-readme.md).
+
+The README now says its results "have been compared with HEC-RAS 7.0.2 runs of four of HEC's EXTRAN examples, and they differ" [S482](../sources/S482-swmm5-raspipe-readme.md). Mean head difference from HEC-RAS 7.0.2, rim matched [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md):
+
+| Plan | RASPIPE | RASPIPE, 12.566 ft² above the crown | EPA 5.2.4 dynamic wave |
+|---|---|---|---|
+| EXTRAN 1 | 0.192 ft | 0.111 ft | 0.382 ft |
+| EXTRAN 2 | 0.187 ft | 0.113 ft | 0.374 ft |
+| EXTRAN 4, weir | 0.157 ft | 0.157 ft | 0.327 ft |
+| EXTRAN 5, orifice | 0.710 ft | 0.721 ft | 0.894 ft |
+
+Every plan misses the pass band set beforehand (90 % of nodes and pipes within 0.1 ft and 2 % of peak at 90 % of instants). EXTRAN 5's 0.7 ft is open and not traced (RP-19) [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md). The storage value, 12.566 ft², was set on EXTRAN 1 from RAS's own results and not retuned for the other plans [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md). Two runs of HEC-RAS 7.0.2 on Bob's machine matched each other to the last bit in all 1,075 result datasets [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md). No field data [S483](../sources/S483-swmm5-raspipe-app-md-v1-4-1.md).

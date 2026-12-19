@@ -9,6 +9,7 @@ ingested: 2026-12-12
 tags: [lean, formal-proofs, swmm5, dynamic-wave, runoff, rdii, groundwater, lid, controls, findings, continuity]
 drafted_by: Claude (Anthropic), Fable 5.2 and Opus 5.5
 reviewed: no
+superseded_by: S471
 ---
 **What it is.** The root README of dickinsonre/swmm5-xsect-lean on the branch `stage1-dynwave-order-independence`, commit f07d95f (12 December 2026, 46 commits; not merged into main). Its first part repeats the SwmmXsect README already ingested as [S425](S425-swmm5-xsect-lean-readme.md). Its second part, SwmmDynwave, is new: a Lean 4 model of EPA SWMM 5.2.4 routing, runoff, RDII, groundwater, quality, LID, snow, regulators, culverts, controls, inlets and climate, each piece run against the compiled engine. Raw file: [raw/notes/swmm5-xsect-lean-dynwave-readme-2026-12-12.md](../../raw/notes/swmm5-xsect-lean-dynwave-readme-2026-12-12.md).
 

@@ -1291,3 +1291,27 @@ Bob asked whether the second brain had all his new repositories; 19 of his publi
   - Q155: theorem and sample counts in three READMEs.
 - Timeline note: S196 said RASPIPE had not been compared with a run of HEC-RAS; S462 reports HEC-RAS 7.0.2 runs since. The later fact is recorded as such; it is not a contradiction.
 - Arithmetic checked: the five-run balance table of S458 adds up, as do extran3-lean's theorem table (173), its corpus counts and HEC-RAS F3's 12.57 ft². swmm6-lean's file table sums to 151 of 172 (Q155).
+
+## [2026-12-19] ingest | Four repositories refreshed: swmm5-xsect-lean, swmm5-kw, swmm5-raspipe, the 1729 corpus (S471 to S485)
+Bob: "Refresh them". These four repositories had moved on since they were ingested. Their newer documents were copied into raw/ as new dated files; no raw file was edited.
+- swmm5-xsect-lean (main 31ff1e9, 17 December), S471 to S478: the 14 December README, which supersedes S448, and seven documents:
+  - the USEPA branch check;
+  - the 25-patch series and its 3,052-model corpus run;
+  - the WebAssembly and Windows builds;
+  - the OpenSWMM 6 carry-over check;
+  - the upstream ranking, which records USEPA #249 to #252 filed on 17 December.
+  Left out: the issue drafts and the draft finding-37 post, which say they were not posted.
+- swmm5-kw (main 3af4437, v1.3.1), S479 to S481: the README, docs/FINDINGS.md and the app summary v1.3.0, which supersedes S195.
+- swmm5-raspipe (main 8db890e, app 1.4.1), S482 and S483: the README and the app summary v1.4.1 with the HEC-RAS 7.0.2 comparison, which supersedes S196.
+- 1729 corpus (master 4792699), S484 and S485: the readme, which supersedes S87 (one folder renamed), and CENSUS_FIXES.md (177 decks changed).
+- Pages changed:
+  - Lean findings in EPA SWMM 5.2.4 (findings 23 to 40, upstream status);
+  - swmm5-xsect-lean, swmm6-lean, swmm5-kw, swmm5-raspipe, hec-ras;
+  - kinematic-wave-and-steady-flow (F1 to F4);
+  - corpus-1729, the corpus census, openswmm-6-and-hydrocouple, findings-register, pumps-and-pump-curves, overview.
+- Open questions:
+  - Q152 and Q154 ticked, settled by S479, S481, S482 and S483.
+  - Q139, Q140, Q141 and Q148 extended.
+  - New: Q156 (finding 1 in OpenSWMM 6: carried or gone), Q157 (three small mismatches), Q158 (Lean finding 28 and swmm5-kw F1).
+- Disagreement recorded: S476 calls finding 1 carried into OpenSWMM 6; S447 and S464 say gone.
+- Not ingested: the SWMM5 Lean findings document (raw/notes/swmm5-lean-findings-docx-2026-12-12.md, 16,897 words) stays queued as a long document. Two corpus branches are not in master: greenville-ellipse-size-codes and merge-greenville-ellipse-codes.

@@ -1,8 +1,8 @@
 ---
 title: The 1729 corpus census against EPA SWMM 5.2.4's reader
 type: concept
-updated: 2026-12-09
-sources: [S434]
+updated: 2026-12-19
+sources: [S434, S485]
 tags: [corpus, verification, swmm5, lean, units]
 reviewed: no
 ---
@@ -30,3 +30,16 @@ Counting each distinct deck once, 10 decks hold 91.5 % of the dangling reference
 **What it suggests for Lean.** Claude's view in the note (AI-written passage, not checked against the code): the reference and duplicate rules are table lookups that the run already settles, while `xsect_setParams` holds the silent cross-section readings and fits [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md); the outfall token rule and the gage interval are each one lemma [S434](../sources/S434-note-corpus-1729-census-epa524.md). See [Formal proofs for SWMM](formal-proofs-for-swmm.md).
 
 **Limits.** It does not check every number, keywords inside data lines, control rule grammar beyond object names, or results. Counts are of decks, and the corpus holds stress decks and defect reproducers beside real models [S434](../sources/S434-note-corpus-1729-census-epa524.md).
+
+**Added 19 December 2026: what was fixed.** A fix pass on branch `census-fixes-2026-12-09`, now in master, changed 177 decks so that EPA 5.2.4 reads them as they say [S485](../sources/S485-corpus-1729-census-fixes.md). It left alone the three folders Bob asked to keep as they are: `OpenSWMM_Code_Review_2026/`, `OpenSWMM_Engine_Test_Decks/` and `EPA_PYSWMM_Additions/`.
+- The ellipse and arch size codes were rewritten so the dimensions are explicit: 440 rows in 72 decks.
+- 11 SI-labeled decks holding US numbers were converted.
+- 17 rain gage intervals were set to their series' shortest step.
+- 18 decks with leftover merge conflicts were mended.
+- Map lines for undefined objects were dropped.
+
+Results change in 30 decks, whose `.rpt` and `.out` need regenerating [S485](../sources/S485-corpus-1729-census-fixes.md). The rest needs "a modeler's answer, not a rule" and is listed: missing objects, refused cross sections, unknown keywords such as CROWN_CUTOFF in 16 decks, and five SI decks not converted [S485](../sources/S485-corpus-1729-census-fixes.md).
+
+The pass found two more EPA 5.2.4 faults [S485](../sources/S485-corpus-1729-census-fixes.md):
+- SI snowmelt coefficients are read 3.24 times too strong. `snow.c` 305-306 multiplies by the temperature factor, 1.8 in SI, where a per-degree conversion divides.
+- A transect's full-depth geometry depends on the last bit of a 50-step sum. The same transect gives full flow 14,632.69 cfs in feet and 14,025 cfs (397,159.45 L/s) in meters.

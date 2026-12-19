@@ -2,10 +2,10 @@
 title: swmm5-kw
 type: entity
 updated: 2026-12-19
-sources: [S195, S227, S229, S431, S450, S457, S458]
+sources: [S195, S227, S229, S431, S450, S457, S458, S479, S480, S481]
 tags: [swmm5, engine, kinematic-wave, steady-flow, graph]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (v1.2 in Kleinian SWMM 1.7.0); 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (v1.3, swmm5-transport, T-L3)"
+changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (v1.2 in Kleinian SWMM 1.7.0); 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (v1.3, swmm5-transport, T-L3); 2026-12-19 (S479 and S480 and S481 ingest): a second paragraph headed Added 19 December 2026 (the repository README, v1.3 and v1.3.1; S479 to S481); the last line of the first changed to point to it"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. Version 1.1, repository SWMMBobSWMM6/swmm5-kw, no license stated; a page runs it beside stock 5.2.4 in WebAssembly [S195](../sources/S195-swmm5-kw-summary.md).
 
@@ -42,4 +42,19 @@ Dynamic wave drives 5.73 cfs through the 1.5 ft pipe, about 9 % beyond its full 
 - v1.3 has an ENVELOPE option that calls `circ_getAofS` above full, where it returns the full area.
 - Storage units lose water under kinematic wave because the volume uses one outflow and the outlet books another. In Exercise8_SurchargedWeirs that is the run's whole 7.81 %, and stock 5.2.4 loses 9.179 %. The README calls this "swmm5-kw's finding F4, now measured exactly".
 
-No source in this wiki yet describes v1.3 itself (Q152).
+The repository's own README, ingested later the same day, describes v1.3 and v1.3.1; see below (Q152, now settled).
+
+**Added 19 December 2026: the repository's own README, v1.3 and v1.3.1.** These are the first sources here from the repository itself; earlier ones are app summaries [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md).
+- v1.3 (4 December 2026) adds eleven opt-in options and a `;;KW_OPTIONS` comment line in `[OPTIONS]`, which stock EPA reads as a comment. Bob chose a comment line over a keyword because a real keyword stops stock 5.2.4 with ERROR 205 [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md).
+- STRICT_KW with KW_STORAGE closes kinematic wave's own mass balance: 0.000 % on 18 of 20 test networks, largest |error| 0.003 % [S481](../sources/S481-swmm5-kw-app-md-v1-3-0.md).
+- v1.3.1 (15 December 2026) puts ENVELOPE's inlet area on the rising limb, after swmm5-transport-lean's F-T1. On the chain at 33.5 cfs, v1.3 sent 35.69 cfs out, "6.5% more than ever went in"; v1.3.1 sends 33.56 cfs [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md).
+- With every option off it is still stock 5.2.4 byte for byte. On the corpus at 9ee63bd, 3,737 of 3,759 models are identical, and none is different [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md).
+
+The four stock findings, F1 to F4, now have causes for F1 and F3 and a trace for F4. They are on [Kinematic wave and steady flow routing](../concepts/kinematic-wave-and-steady-flow.md) [S480](../sources/S480-swmm5-kw-findings.md). The README gives OWA user2 under HEAD, loops and reversal as +15.41 %; see Q148 [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md).
+
+Decisions still open for Bob, as the README lists them [S479](../sources/S479-swmm5-kw-readme-2026-12-15.md):
+- a version stamp;
+- HEAD or AREA as the default rule;
+- whether apps start with the extension on;
+- how high a regulator junction's level may rise;
+- FLAT's defaults of 10 ft and 0.001.
