@@ -1,11 +1,11 @@
 ---
 title: The SWMM findings register
 type: concept
-updated: 2026-12-12
-sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426, S445, S448, S449]
+updated: 2026-12-19
+sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426, S445, S448, S449, S454, S455, S458, S461, S462, S463, S464]
 tags: [findings, verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426); 2026-12-12 (S445 to S449 ingest): Added paragraph: pointers to the Lean finding lists (S445, S448, S449)"
+changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426); 2026-12-12 (S445 to S449 ingest): Added paragraph: pointers to the Lean finding lists (S445, S448, S449); 2026-12-19 (S454 and S455 and S458 and S461 and S462 and S463 and S464 ingest): Added paragraph: pointers to seven more finding lists (S454 to S464)"
 ---
 A numbered, dated record of what was checked and what came back, proposed in October 2026 because Bob's apps are safe on Netlify and GitHub while the findings exist only inside chat transcripts [S03](../sources/S03-findings-register-format.md).
 
@@ -70,3 +70,14 @@ A numbered, dated record of what was checked and what came back, proposed in Oct
 **Added 5 December 2026 (S425, S426).** [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md) reports four findings in EPA SWMM 5.2.4 under its own numbers, from Lean proofs and an engine probe, in an AI-written README [S425](../sources/S425-swmm5-xsect-lean-readme.md): (1) the egg-shaped section factor jumps from 6.01e-4 to about 1e-12 of full near A/Afull 0.0040756; (2) RECT_TRIANGULAR accepts a triangle taller than the section and reports too small a full area, 0.50 against 0.667 ft2, with no warning; (3) three `sMax` multipliers differ from their table peaks, capping flow 0.016 % and 0.48 % low and 0.006 % high; (4) `swmm5.c` 1593, the `realpath` buffer, which is B1 of the SWMM QA Report Bench and P-1 of the Mirab Test Bench above. Findings 1 to 3 were rerun on the v5.2.4 tag with the same results [S426](../sources/S426-note-formal-proofs-citations-checked.md). None has a register ID (Q47).
 
 **Added 12 December 2026.** The Lean work now reports findings of its own, numbered by repository rather than by this register: 1 to 22 plus R1 to R3 in EPA SWMM 5.2.4, on [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md) [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md) [S448](../sources/S448-swmmdynwave-lean-readme.md), and 1 to 22 in SWMM5+, on [Swmm5Plus Lean](../entities/swmm5plus-lean.md) [S449](../sources/S449-swmm5plus-lean-readme.md). None has a register ID yet.
+
+**Added 19 December 2026: more finding lists outside the register.** Seven more projects keep their own numbered findings:
+- EXTRAN III: X3-1 to X3-20 [S455](../sources/S455-extran3-lean-readme.md).
+- Transport in SWMM5: T-L1 to T-L4 and F-T1 [S458](../sources/S458-swmm5-transport-lean-readme.md).
+- RASPIPE: F1 to F3, also RP-20 to RP-22 in its own register [S461](../sources/S461-swmm5-raspipe-lean-readme.md).
+- The HEC-RAS method: F1 to F3 [S462](../sources/S462-hecras1d-lean-readme.md).
+- EPANET 2.3: F1 to F7 [S463](../sources/S463-epanet23-lean-readme.md).
+- OpenSWMM 6: S6-1 to S6-17 [S464](../sources/S464-swmm6-lean-readme.md).
+- SWMM 1: numbered in a `FINDINGS.md` not in raw/ [S454](../sources/S454-swmm1-lean-readme.md).
+
+None has register IDs. See [The SWMM-in-Lean set](swmm-in-lean-set.md) and Q153.

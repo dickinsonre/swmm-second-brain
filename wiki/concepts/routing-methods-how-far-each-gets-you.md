@@ -1,8 +1,8 @@
 ---
 title: How far each routing method gets you
 type: concept
-updated: 2026-12-09
-sources: [S431, S17, S195, S434]
+updated: 2026-12-19
+sources: [S431, S17, S195, S434, S457, S459]
 tags: [hydraulics, routing, kinematic-wave, dynamic-wave, swmm6, extran, model-comparison]
 reviewed: no
 ---
@@ -31,3 +31,5 @@ Five routing methods ran the same files in [Quiet Failure (app)](../entities/qui
 **Earlier, without numbers.** The routing options article says steady flow suits only preliminary analysis, and that neither steady flow nor kinematic wave can represent backwater [S17](../sources/S17-li-routing-options.md). The swmm5-kw summary says the same of its own kinematic wave [S195](../sources/S195-swmm5-kw-summary.md). The measurements above put numbers on both.
 
 See [Kinematic wave and steady flow routing](kinematic-wave-and-steady-flow.md), [OpenSWMM 6 solvers, measured](openswmm6-solvers-measured.md), [Flow is the forgiving variable](flow-is-the-forgiving-variable.md), [The EXTRAN manual test models](extran-manual-test-models.md).
+
+**Added 19 December 2026: two more methods.** On the 1,009 corpus models where dynamic wave, kinematic wave and [swmm5-transport](../entities/swmm5-transport.md)'s TRANSPORT all finished with flow to an outfall, TRANSPORT kept routing continuity within 1 % in 770, against 699 for kinematic wave and 618 for dynamic wave. It flooded in 75 models against kinematic wave's 394. It came nearer dynamic wave on outfall volume but not on peaks [S457](../sources/S457-swmm5-transport-readme.md). Like the numbers above, that is agreement, not accuracy. [swmm5-diffwave](../entities/swmm5-diffwave.md) adds a DIFFWAVE keyword to 5.2.4, but its README reports no run, and it is not the `INERTIAL_DAMPING FULL` diffusion wave scored above [S459](../sources/S459-swmm5-diffwave-readme.md), [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md) (Q151).

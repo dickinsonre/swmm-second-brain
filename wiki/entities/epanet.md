@@ -1,10 +1,11 @@
 ---
 title: EPANET
 type: entity
-updated: 2026-11-18
-sources: [S21, S11, S198, S115, S120, S277, S315, S316, S318, S317]
+updated: 2026-12-19
+sources: [S21, S11, S198, S115, S120, S277, S315, S316, S318, S317, S463]
 tags: [epanet, engine, water-distribution]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S463 ingest): a paragraph headed Added 19 December 2026 (epanet23-lean)"
 ---
 EPA's program for pressurized water distribution networks. [Lewis A. (Lew) Rossman](lew-rossman.md) is its author [S21](../sources/S21-li-edition-56-swmm-history.md). Bob calls him "a brilliant programmer, developer and explainer of EPANET and SWMM for decades" [S11](../sources/S11-li-my-history-with-swmm.md).
 
@@ -24,3 +25,5 @@ EPA's program for pressurized water distribution networks. [Lewis A. (Lew) Rossm
 **Added 18 November 2026.** From the 18 November uploads: EPANET for SWMM5 Experts 2.0 compares EPANET 2.2 and 2.3.5 with EPA SWMM 5.2.4 on one pipe at six flows; 2.3.5's heads equal 2.2's at 6 of 6, and a 2.3.5 [LEAKAGE] line gives 28.485 gpm against 28.484 gpm from the formula [S315](../sources/S315-epanet-for-swmm5-experts-app-md.md). EPANET Web runs OWA EPANET 2.3.5 in a Web Worker, bit-identical on 2,751 of 2,781 Net1 hydraulic values [S316](../sources/S316-epanet-web-summary.md). WNTR Toolkit traces EPANET 2.2's tank errors on Net3 to a 0.0005-ft dead band in its head comparison, which EPANET 2.3 replaces [S318](../sources/S318-wntr-toolkit-summary.md). SWMM vs EPANET runs one pressurized network in both engines [S317](../sources/S317-swmm-vs-epanet-summary.md).
 
 **Related.** [Force main friction](../concepts/force-main-friction.md), where SWMM's and EPANET's friction formulas meet.
+
+**Added 19 December 2026: EPANET 2.3 in Lean.** [epanet23-lean](epanet23-lean.md) proves 170 theorems and lemmas about EPANET 2.3's hydraulic core and lists seven findings, checked against every 2.3 release, the dev branch and the epanet-js code review [S463](../sources/S463-epanet23-lean-readme.md). Three are new and still in dev: the pump low-flow branch (F1), rules never evaluated at the start time (F5), and swapped tolerances in rule comparisons (F6), unchanged since the 2014 first commit [S463](../sources/S463-epanet23-lean-readme.md). They have not been raised with the maintainers [S463](../sources/S463-epanet23-lean-readme.md).

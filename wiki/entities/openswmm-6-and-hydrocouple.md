@@ -1,11 +1,11 @@
 ---
 title: OpenSWMM 6 and HydroCouple
 type: entity
-updated: 2026-12-12
-sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443, S445, S446, S447]
+updated: 2026-12-19
+sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443, S445, S446, S447, S464, S460]
 tags: [swmm6, engine, hydrocouple]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443); 2026-12-12 (S445 to S447 ingest): Added paragraph: RDII, fast lookup and tables (S445 to S447)"
+changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443); 2026-12-12 (S445 to S447 ingest): Added paragraph: RDII, fast lookup and tables (S445 to S447); 2026-12-19 (S464 and S460 ingest): Added paragraph: swmm6-lean and an unchecked cast (S464, S460)"
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 
@@ -74,3 +74,10 @@ OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten
 **Added 10 December 2026 (S440, S441, S443).** Three of Bob's apps read or ran the engine. [How SWMM6 Works](how-swmm6-works.md) counts 231,919 lines of C++ in src/engine against 60,304 of C in src/legacy at swmm6_rel 93421ef [S443](../sources/S443-how-swmm6-works-summary.md). [How OpenSWMM Solves Finite Volume](openswmm-fv-explained.md) ports the finite-volume kernels at develop 8dd7387c and finds the engine's Chapter 8 and CHANGELOG behind the code [S440](../sources/S440-openswmm-fv-explained-app-md-v2-0-0.md). [Mesh Bridge](mesh-bridge.md) ran 12 meshes in the 6.0.0a4.dev1 wheel and found that a mesh's units depend on a `;; UNITS: SI (m)` comment line, and that duplicated seams and duplicated cells pass without a warning [S441](../sources/S441-mesh-bridge-app-md-v1-1-0.md). The two disagree on the license at develop 8dd7387: MIT by the LICENSE file (S441) or Apache-2.0 (S440) (Q142).
 
 **Added 12 December 2026: three checks from the Lean work.** OpenSWMM 6 (swmm6_rel 03becde) computes RTK ordinates with the same three expressions as 5.2.4 and writes byte-identical RDII files on 13 decks; a conserving option, off by default, is a patch only, Apache-2.0, not proposed to the maintainers [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md) [S446](../sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md). Its opt-in `lookup_fast` equals the shipped `lookup_exact` for every x ≥ 0 in Lean, differs by at most 6.1e-16 compiled, and runs whole models about 3% faster; all 41 of its geometry tables pass the low-end slope test, so 5.2.4's egg jump is gone, and 22 of the 41 differ from 5.2.4 because the masonry tables were regenerated (issue #27) [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md). The same source saw Greenville stop in 6.0.0-alpha.4 with ERROR 119 for link 1307, as Q139 records [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md). AI-written passages.
+
+**Added 19 December 2026: swmm6-lean, and an unchecked cast.** [swmm6-lean](swmm6-lean.md) proves 172 theorems about 6.0.0-alpha.4 at `ec9f139f` and tracked its findings to `598b907f` (15 December 2026) [S464](../sources/S464-swmm6-lean-readme.md).
+- Fixed upstream: S6-3 (fixed on 11 December, with thanks to Caleb Buahin and the team) and S6-7 (issue #268 cites the repository).
+- Open: S6-10, the MIN_SURFAREA floor under SLOT. It gives Small_Pump_FM a 45.854 % continuity error; the same code in 5.2.4 gives 44.091 %.
+- The rebuilt egg table of 27 November removes SWMM5 Lean finding 1.
+
+Separately, OpenSWMM 6 guards its own cross-section `lookup()` against the CRASH-07 fault, but its `getYcrit()` and `tabular_getdSdA()` still convert unchecked values [S460](../sources/S460-swmm5-xsect-rattle-readme.md).

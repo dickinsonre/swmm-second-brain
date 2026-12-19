@@ -1,10 +1,11 @@
 ---
 title: EXTRAN III Workbench (app)
 type: entity
-updated: 2026-11-18
-sources: [S05, S74, S81, S199, S323]
+updated: 2026-12-19
+sources: [S05, S74, S81, S199, S323, S455]
 tags: [apps, swmm-history, extran, verification, hydraulics]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S455 ingest): a paragraph headed Added 19 December 2026 (extran3-lean)"
 ---
 Bob's browser app that runs EXTRAN III, the 1981 Extended Transport block of SWMM 3, from the FORTRAN listing printed in its user's manual, beside EPA SWMM 5.2.4. Version 1.6.0, 11 November 2026 [S74](../sources/S74-extran3-workbench-app-md.md). The program itself is on [EXTRAN](extran.md).
 
@@ -48,3 +49,7 @@ The HYDRAD 45 fault is the one the [Bellinge (app)](bellinge-app.md) essay blame
 **Added 17 November 2026.** Its two builds run again inside [Seven SWMM Engines](seven-swmm-engines.md): as printed, and with the ten 1981 fixes plus three tape-path fixes and one ground cap on free-surface junction heads. On a Bellinge branch the fixed build finishes a 13.8-hour window at a 0.5 s step and the as-printed build diverges [S199](../sources/S199-seven-swmm-engines-summary.md).
 
 **Added 18 November 2026.** A 60-second film of the Workbench, EXTRAN III Mograph, traces every number it shows to its facts file: three repair grades of 1,289, 133 and 3 that add to 1,425, and four corpus counts that add to 257 [S323](../sources/S323-extran3-mograph-app-md.md).
+
+**Added 19 December 2026: extran3-lean.** [extran3-lean](extran3-lean.md) proves 173 theorems about the listing this app transcribes and confirms eight of the ten defects the app fixes [S455](../sources/S455-extran3-lean-readme.md). It adds findings X3-1 to X3-20, two of them High [S455](../sources/S455-extran3-lean-readme.md):
+- X3-10: the reversal rule replaces a reversing flow of any size by 0.001 cfs.
+- X3-19: the surcharge iteration's answer depends on where the pass limit stops it. SWMM 5.2.4 does the same.

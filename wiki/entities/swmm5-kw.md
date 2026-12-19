@@ -2,10 +2,10 @@
 title: swmm5-kw
 type: entity
 updated: 2026-12-19
-sources: [S195, S227, S229, S431, S450]
+sources: [S195, S227, S229, S431, S450, S457, S458]
 tags: [swmm5, engine, kinematic-wave, steady-flow, graph]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (v1.2 in Kleinian SWMM 1.7.0)"
+changed_after_review: "2026-12-04 (lint): a citation to S195 added to the 5.73 cfs sentence; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S450 ingest): a paragraph headed Added 19 December 2026 (v1.2 in Kleinian SWMM 1.7.0); 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (v1.3, swmm5-transport, T-L3)"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 whose kinematic wave and steady flow routing split a junction among several outlets instead of stopping at ERROR 133, and run directed loops instead of stopping at ERROR 131. Version 1.1, repository SWMMBobSWMM6/swmm5-kw, no license stated; a page runs it beside stock 5.2.4 in WebAssembly [S195](../sources/S195-swmm5-kw-summary.md).
 
@@ -37,3 +37,9 @@ Dynamic wave drives 5.73 cfs through the 1.5 ft pipe, about 9 % beyond its full 
 **Related.** [Kinematic wave and steady flow routing](../concepts/kinematic-wave-and-steady-flow.md), [Cycles and trees](../concepts/graph-cycles-and-trees.md), [Wrap, translate or extend](../concepts/wrap-translate-or-extend.md).
 
 **Added 19 December 2026: v1.2 in Kleinian SWMM 1.7.0.** [Kleinian SWMM (app)](kleinian-swmm.md) now carries engine v1.2 (commit 074276c) with a reversal switch for conduits drawn uphill [S450](../sources/S450-kleinian-swmm-app-md-v1-7-0.md). Forced to kinematic wave, OWA user2 at Head with loops and reversal loses 15.372 % (routing continuity +15.372 %) with a peak system outflow of 1,670.5 cfs; user5 gives -0.51 % and 2,653.2 cfs; at Capacity, user5 gives -0.396 % and 2,901.8 cfs [S450](../sources/S450-kleinian-swmm-app-md-v1-7-0.md). These are musl/wasm numbers. Quiet Failure reported 15.415 % for user2 on the same engine version [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md); the two sources do not say why they differ (Q148). The user2 loss is stock 5.2.4 behaviour at small storage units, finding F4 [S450](../sources/S450-kleinian-swmm-app-md-v1-7-0.md).
+
+**Added 19 December 2026: v1.3, and two engines built on it.** [swmm5-transport](swmm5-transport.md) is built on swmm5-kw v1.3 (main 8bdb3c0); with Transport off it matches v1.3 byte for byte in 160 of 160 runs [S457](../sources/S457-swmm5-transport-readme.md). [swmm5-transport-lean](swmm5-transport-lean.md) says two things about this engine [S458](../sources/S458-swmm5-transport-lean-readme.md):
+- v1.3 has an ENVELOPE option that calls `circ_getAofS` above full, where it returns the full area.
+- Storage units lose water under kinematic wave because the volume uses one outflow and the outlet books another. In Exercise8_SurchargedWeirs that is the run's whole 7.81 %, and stock 5.2.4 loses 9.179 %. The README calls this "swmm5-kw's finding F4, now measured exactly".
+
+No source in this wiki yet describes v1.3 itself (Q152).

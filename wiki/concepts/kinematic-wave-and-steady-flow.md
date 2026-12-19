@@ -1,11 +1,11 @@
 ---
 title: Kinematic wave and steady flow routing
 type: concept
-updated: 2026-12-08
-sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431]
+updated: 2026-12-19
+sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back)"
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 
@@ -43,3 +43,5 @@ SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.m
 - It still cannot represent backwater, surcharge or reverse flow, and a loop pipe that would run backwards is wrong in direction [S195](../sources/S195-swmm5-kw-summary.md).
 
 **Added 8 December 2026: measured against dynamic wave.** On a channel with water held at the downstream end, kinematic wave and steady flow are 3.60 ft (1.097 m; conversion ours) low at the downstream end and miss the analytical profile at 30 of 60 stations, while reporting -0.591 % and 0.000 % continuity with no warnings [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). On four of six networks kinematic wave floods the same wrong manholes as steady flow, and where it needs split junctions and loops it ran slower than EPA dynamic wave [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md). Details on [How far each routing method gets you](routing-methods-how-far-each-gets-you.md).
+
+**Added 19 December 2026: Transport put back.** [swmm5-transport](../entities/swmm5-transport.md) adds `FLOW_ROUTING TRANSPORT` to 5.2.4 [S457](../sources/S457-swmm5-transport-readme.md). It restores the three things SWMM5's kinematic wave dropped from SWMM4's Transport block: the head-slope correction of full flow, surcharge at maximum normal flow, and water held at the upstream manhole. Against SWMM 4.4H on eleven networks it gives NSE 1.0000 where stock KINWAVE gives 0.9087 [S457](../sources/S457-swmm5-transport-readme.md). [swmm5-transport-lean](../entities/swmm5-transport-lean.md) shows that storage units lose water under stock kinematic wave too: 9.179 % on Exercise8_SurchargedWeirs [S458](../sources/S458-swmm5-transport-lean-readme.md).

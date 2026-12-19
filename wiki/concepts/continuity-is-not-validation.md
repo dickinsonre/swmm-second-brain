@@ -1,11 +1,11 @@
 ---
 title: Continuity is not validation
 type: concept
-updated: 2026-12-06
-sources: [S04, S60, S05, S59, S62, S273, S295, S428]
+updated: 2026-12-19
+sources: [S04, S60, S05, S59, S62, S273, S295, S428, S458, S461]
 tags: [verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026"
+changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026; 2026-12-19 (S458 and S461 ingest): a paragraph headed Added 19 December 2026 (printed error not the solver's)"
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 
@@ -26,3 +26,5 @@ The cases are on three pages: [Closed balance, wrong answer: SWMM cases](closed-
 See also [Verification against printed runs](verification-against-printed-runs.md) and [The SWMM findings register](findings-register.md).
 
 **Added 6 December 2026.** Bob's wider claim, that people do not know how to compare models because of assumptions and wishful thinking, is argued case by case in [Comparing models: what the comparison assumes](comparing-models-assumptions.md) [S428](../sources/S428-note-comparing-models-assumptions.md).
+
+**Added 19 December 2026.** The reverse case also happens: a printed continuity error that is not the solver's error. For a RASPIPE run the error is a booking term between SWMM's books and the solver's, proved and matched on 39 decks [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Under TRANSPORT it is the water made or lost by the no-root rules [S458](../sources/S458-swmm5-transport-lean-readme.md).

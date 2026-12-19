@@ -1,11 +1,11 @@
 ---
 title: SWMM6 language translations (swmm6-*)
 type: entity
-updated: 2026-12-01
-sources: [S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S70, S71, S119, S402]
+updated: 2026-12-19
+sources: [S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S70, S71, S119, S402, S465, S466, S467, S468, S469, S470, S460]
 tags: [swmm6, translation, verification]
 reviewed: 11/16/2026
-changed_after_review: "2026-12-01 (S402 ingest): a sentence added after the Python shortfall, headed Added 1 December 2026 (S402)"
+changed_after_review: "2026-12-01 (S402 ingest): a sentence added after the Python shortfall, headed Added 1 December 2026 (S402); 2026-12-19 (S465 and S466 and S467 and S468 and S469 and S470 and S460 ingest): a paragraph headed Added 19 December 2026 (six more ports, S465 to S470, and S460)"
 ---
 Thirteen public repositories under SWMMBobSWMM6, each a translation of the OpenSWMM 6 1D engine (HydroCouple/openswmm.engine, branch `swmm6_rel`, commit 88329d6) into one language, held to the same `.out` and `.rpt` as the C++ engine [S23](../sources/S23-swmm6-csharp-readme.md). Each README says it is "not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6" [S23](../sources/S23-swmm6-csharp-readme.md). How a model passes is on [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 
@@ -42,3 +42,22 @@ No port reports a model that ran to the end and differed. Every shortfall in the
 **Added 15 November 2026: ten of them inside an app.** [SWMM5 Rosetta Stone, also called Code Rosetta Stone (app)](code-rosetta-stone.md) imports ten of these at exact commits (Groovy as source only) and compares their results with one another, not with an original OpenSWMM build [S119](../sources/S119-code-rosetta-stone-replit-summary.md). Replit Agent wrote that summary; Bob has not read it (Q74).
 
 See [Matching glibc math in a translation](../concepts/glibc-math-in-translation.md), [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md), [1729-SWMM5-Models-2030 (the corpus)](corpus-1729.md).
+
+**Added 19 December 2026: six more, ingested from their READMEs.** Perl, PHP, Zig, Free Pascal, Lua and Mojo were translated the same way, from the gated C# at commit 88329d6, and gated on the same 480 corpus models and 452 extra decks [S465](../sources/S465-swmm6-perl-readme.md), [S466](../sources/S466-swmm6-php-readme.md), [S467](../sources/S467-swmm6-zig-readme.md), [S468](../sources/S468-swmm6-pascal-readme.md), [S469](../sources/S469-swmm6-lua-readme.md), [S470](../sources/S470-swmm6-mojo-readme.md).
+
+| Port | Corpus | Extra | Median s | Source |
+|---|---|---|---|---|
+| Perl | 471 | 450 | 7.40 | [S465](../sources/S465-swmm6-perl-readme.md) |
+| PHP | 480 | 450 | 1.99 | [S466](../sources/S466-swmm6-php-readme.md) |
+| Zig | 480 | 452 | 0.12 | [S467](../sources/S467-swmm6-zig-readme.md) |
+| Free Pascal | 480 | 452 | 0.12 | [S468](../sources/S468-swmm6-pascal-readme.md) |
+| Lua | 478 | 450 | 1.68 | [S469](../sources/S469-swmm6-lua-readme.md) |
+| Mojo | 480 | 452 | 0.11 | [S470](../sources/S470-swmm6-mojo-readme.md) |
+
+Every shortfall is again a run stopped at 1,800 s, "untested, not failed", and the part of each `.out` written by then matches the reference. PHP finished `SCANLON.inp` and `72_H&H_Elements(2).inp`, the two corpus models Ruby could not [S466](../sources/S466-swmm6-php-readme.md). Zig, Pascal and Mojo also pass in builds with bounds and overflow checks on [S467](../sources/S467-swmm6-zig-readme.md), [S468](../sources/S468-swmm6-pascal-readme.md), [S470](../sources/S470-swmm6-mojo-readme.md).
+
+Two compilers rewrote a NaN test into one that is wrong for a NaN:
+- PHP's OPcache turned `!($x > 0.0)` into `$x <= 0.0` [S466](../sources/S466-swmm6-php-readme.md).
+- Free Pascal folded `not (a > b)` into `a <= b` [S468](../sources/S468-swmm6-pascal-readme.md).
+
+The same comparison is the guard CRASH-07 adds to SWMM 5.2.4's `lookup()` [S460](../sources/S460-swmm5-xsect-rattle-readme.md).

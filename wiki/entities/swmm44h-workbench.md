@@ -1,10 +1,11 @@
 ---
 title: "SWMM 4.4H Workbench (app)"
 type: entity
-updated: 2026-11-19
-sources: [S271, S391]
+updated: 2026-12-19
+sources: [S271, S391, S456]
 tags: [apps, swmm4, fortran, wasm, conversion, swmm5, history]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S456 ingest): a paragraph headed Added 19 December 2026 (swmm4-lean)"
 ---
 Bob's app SWMM 4.4H Workbench: the 2004 SWMM 4.4H Fortran engine (the CDM/OSU release by Moore, Dickinson and Huber) translated by f2c and compiled to WebAssembly, carried as distributed and with 121 marked corrections, beside EPA SWMM 5.2.4 and a SWMM5-to-SWMM4 deck converter. Version and date 2026-10-17 [S271](../sources/S271-swmm44h-workbench-summary.md). Netlify address, from its `links:` line: https://swmm44h-engine-swmm5-import.netlify.app [S271](../sources/S271-swmm44h-workbench-summary.md).
 
@@ -24,3 +25,5 @@ Bob's app SWMM 4.4H Workbench: the 2004 SWMM 4.4H Fortran engine (the CDM/OSU re
 **Its address.** The SWMM 1 Engine lists it among its related apps as "SWMM 4.4H Engine" at https://swmm44h-engine-swmm5-import.netlify.app/, the name its own summary file carries [S391](../sources/S391-swmm1-engine-app-md-v3-15.md).
 
 See [Apps summarized on 17 and 18 November 2026: SWMM5, EPANET and the checks on them](../concepts/apps-from-pages-swmm5-epanet-checks.md), [Converting SWMM 5 models for older engines](../concepts/converting-swmm5-models-for-older-engines.md), [SWMM 4 against SWMM 5: the 2006 quality assurance tests](../concepts/swmm4-versus-swmm5-qa-2006.md), [SWMM 4 Twin Engines (app)](swmm4-twin-engines.md), [1729-SWMM5-Models-2030 (the corpus)](corpus-1729.md), [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md), [EXTRAN](extran.md).
+
+**Added 19 December 2026: swmm4-lean.** [swmm4-lean](swmm4-lean.md) writes the SWMM 4.4H Fortran this app runs in Lean 4, piece by piece. Each piece is run against the compiled Fortran, with engine checks through stage 39 on shipped, made-up and Bob's January 2003 decks [S456](../sources/S456-swmm4-lean-readme.md).

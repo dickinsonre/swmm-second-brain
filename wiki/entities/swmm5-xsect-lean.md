@@ -1,8 +1,8 @@
 ---
 title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections, RTK and routing)"
 type: entity
-updated: 2026-12-12
-sources: [S425, S426, S427, S366, S434, S445, S447, S448]
+updated: 2026-12-19
+sources: [S425, S426, S427, S366, S434, S445, S447, S448, S460, S464]
 tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
 reviewed: no
 ---
@@ -47,3 +47,5 @@ See [The SWMM findings register](../concepts/findings-register.md), [What the AI
 - Branch `stage1-dynwave-order-independence` (f07d95f, 12 December): [SwmmDynwave](swmmdynwave-lean.md) [S448](../sources/S448-swmmdynwave-lean-readme.md).
 
 Neither branch is merged into main [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) [S448](../sources/S448-swmmdynwave-lean-readme.md). All findings in one list: [Lean findings in EPA SWMM 5.2.4](../concepts/lean-findings-swmm524.md).
+
+**Added 19 December 2026: what followed.** OpenSWMM 6's rebuilt egg table removes this project's finding 1, proved both ways in [swmm6-lean](swmm6-lean.md) [S464](../sources/S464-swmm6-lean-readme.md). [swmm5-xsect-rattle](swmm5-xsect-rattle.md) takes the same `lookup()` into Rattle. Its AnTT specification matches EPA's doubles bit for bit, and it names monotonicity over floats, the float form of these theorems, as a later step [S460](../sources/S460-swmm5-xsect-rattle-readme.md).

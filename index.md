@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->118 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->123 open and 32 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -135,6 +135,7 @@ Vocabulary
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
 - [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
 - [Lean findings in EPA SWMM 5.2.4](wiki/concepts/lean-findings-swmm524.md): one list of the 22 numbered findings plus R1 to R3 from the Lean work, by file and line; mostly Claude runs, not rerun.
+- [The SWMM-in-Lean set](wiki/concepts/swmm-in-lean-set.md): eleven proof projects, SWMM 1 to EPANET 2.3, with theorem counts, how each ties to its program, and what reached the engines' owners.
 - [The 1729 corpus census against EPA SWMM 5.2.4's reader](wiki/concepts/corpus-census-against-epa-reader.md): 4,540 decks read by EPA's own rules and checked on 619 in EPA; 618,462 references to nowhere, 15,503 refused cross-section lines, 16 SI twins with US numbers.
 - [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
 - [Comparing models: what the comparison assumes](wiki/concepts/comparing-models-assumptions.md): Bob's claim that comparisons rest on assumptions and wishful thinking, argued in seven habits with a case each, and what a comparison needs.
@@ -163,6 +164,8 @@ Engines and programs
 - [SWMM5+ (CIMM finite-volume engine)](wiki/entities/swmm5plus.md): the Fortran 2008 finite-volume engine of CIMM-ORG/SWMM5plus; nine branches, explicit, measured beside EPA 5.2.4.
 - [swmm524-fvlink](wiki/entities/swmm524-fvlink.md): EPA 5.2.4 with finite volume on conduits listed in [FV_LINKS]; byte-identical to stock on 72 of 73 EPA models without them; FVL-15 open.
 - [HEC-RAS](wiki/entities/hec-ras.md): the Corps of Engineers' program; Pipe Networks 7.0.1 is one of the four engines compared, never run here.
+- [swmm5-transport](wiki/entities/swmm5-transport.md): EPA 5.2.4 with FLOW_ROUTING TRANSPORT, the SWMM4 Transport conduit step; NSE 1.0000 against SWMM 4.4H on eleven networks.
+- [swmm5-diffwave](wiki/entities/swmm5-diffwave.md): EPA 5.2.4 with FLOW_ROUTING DIFFWAVE, dynamic wave with the inertia terms removed; README reports no run.
 
 Apps
 - [SWMM 1 Engine (app)](wiki/entities/swmm-1-engine-app.md): three engines in one page, version 3.15; as far as its authors know, the only copy of SWMM Version 1 that runs.
@@ -325,6 +328,15 @@ Apps
 - [swmm5-xsect-lean](wiki/entities/swmm5-xsect-lean.md): 78 Lean 4 theorems on SWMM 5.2.4 cross-sections; four findings (egg jump, rect-triangular full area, sMax against table peaks, realpath), three rerun on the v5.2.4 tag.
 - [SwmmDynwave](wiki/entities/swmmdynwave-lean.md): Lean 4 model of SWMM 5.2.4 routing and runoff, checked against the engine call by call; order independence, signs, findings 5 to 22.
 - [Swmm5Plus Lean](wiki/entities/swmm5plus-lean.md): 206 Lean 4 theorems on SWMM5+ kernels at afd44de; 22 code defects, 15 seen in gfortran runs.
+- [swmm1-lean](wiki/entities/swmm1-lean.md): 476 Lean 4 theorems on all four blocks of SWMM 1 (1971), tied to the cards and the C engine.
+- [extran3-lean](wiki/entities/extran3-lean.md): 173 Lean 4 theorems on EXTRAN III (1981); X3-10 reversal rule and X3-19 surcharge iteration, the latter shared by SWMM 5.2.4.
+- [swmm4-lean](wiki/entities/swmm4-lean.md): SWMM 4.4H in Lean 4, every piece run against the compiled Fortran; findings to at least 79.
+- [swmm5-transport-lean](wiki/entities/swmm5-transport-lean.md): 60 theorems; 3,756,781 Transport conduit steps checked; storage units lose water under stock kinematic wave.
+- [swmm5-raspipe-lean](wiki/entities/swmm5-raspipe-lean.md): 174 theorems on RASPIPE's C; continuity line is a booking term; two faults fixed and merged.
+- [hecras1d-lean](wiki/entities/hecras1d-lean.md): 128 theorems on HEC's published pipe method; HEC-RAS 7.0.2 keeps 12.57 ft² per full cell per ft above the crown.
+- [epanet23-lean](wiki/entities/epanet23-lean.md): 170 theorems on EPANET 2.3; seven findings, three new and still in dev.
+- [swmm6-lean](wiki/entities/swmm6-lean.md): 172 theorems on OpenSWMM 6.0.0-alpha.4; S6-3 and S6-7 fixed upstream, S6-10 open.
+- [swmm5-xsect-rattle](wiki/entities/swmm5-xsect-rattle.md): SWMM 5.2.4's lookup in Rattle; AnTT spec matches EPA's doubles bit for bit; port not yet compiled; CRASH-07.
 - [Tri-Pyramid (app)](wiki/entities/tri-pyramid.md): Nodes and links binned like a population pyramid; the report step caught 31% of one link's peak.
 - [Des Moines Sewer to SWMM5 (app)](wiki/entities/des-moines-sewer-swmm5.md): A city's open sewer GIS to SWMM5; as published the sanitary sample's continuity is 6.184%.
 - [Brick City Water Cycle (app)](wiki/entities/brick-city-water-cycle.md): A town's three water routes on a brick board; the orifice, not the gardens, sets the release.
@@ -817,6 +829,17 @@ App summaries
 - [S451](wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md) (2023-04-08): Ruby network statistics for an imported ICM SWMM network; sw_ table field names; the code as printed does not run.
 - [S452](wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md) (2024-04-20): Edition 26, SQL grids of ICM link, node and subcatchment results and SUDS, runoff surface and land use inputs.
 - [S453](wiki/sources/S453-note-swmm1-engine-build-notes.md) (2026-11-13): Claude's working notes from the SWMM 1 rebuild; card totals, runs against the 1971 printouts, six unnumbered findings.
+- [S454](wiki/sources/S454-swmm1-lean-readme.md) (2026-12-14): swmm1-lean README; 476 theorems on SWMM 1 (1971).
+- [S455](wiki/sources/S455-extran3-lean-readme.md) (2026-12-14): extran3-lean README, v0.9.1; 173 theorems on EXTRAN III, findings X3-1 to X3-20.
+- [S456](wiki/sources/S456-swmm4-lean-readme.md) (2026-12-14): Swmm4-lean README; SWMM 4.4H in Lean 4 against the compiled Fortran.
+- [S457](wiki/sources/S457-swmm5-transport-readme.md) (2026-12-15): swmm5-transport README, v0.1; FLOW_ROUTING TRANSPORT in SWMM 5.2.4.
+- [S458](wiki/sources/S458-swmm5-transport-lean-readme.md) (2026-12-15): swmm5-transport-lean README; 60 theorems, findings T-L1 to T-L4 and F-T1.
+- [S459](wiki/sources/S459-swmm5-diffwave-readme.md) (2026-11-18): swmm5-diffwave README; FLOW_ROUTING DIFFWAVE, no run reported.
+- [S460](wiki/sources/S460-swmm5-xsect-rattle-readme.md) (2026-12-19): swmm5-xsect-rattle README; Rattle step 1, CRASH-07.
+- [S461](wiki/sources/S461-swmm5-raspipe-lean-readme.md) (2026-12-15): swmm5-raspipe-lean README; 174 theorems, F1 to F3.
+- [S462](wiki/sources/S462-hecras1d-lean-readme.md) (2026-12-14): hecras1d-lean README; 128 theorems, F1 to F3, HEC-RAS 7.0.2 output.
+- [S463](wiki/sources/S463-epanet23-lean-readme.md) (2026-12-14): epanet23-lean README; 170 theorems, F1 to F7.
+- [S464](wiki/sources/S464-swmm6-lean-readme.md) (2026-12-17): Swmm6-lean README; 172 theorems, S6-1 to S6-17, upstream status at 598b907f.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
@@ -919,6 +942,12 @@ Repository READMEs (SWMM6 translations)
 - [S33](wiki/sources/S33-swmm6-fsharp-readme.md) (2026-11-10): swmm6-fsharp, the OpenSWMM 6 engine in F#; 480 of 480, 452 of 452.
 - [S34](wiki/sources/S34-swmm6-hy-readme.md) (2026-11-10): swmm6-hy, the OpenSWMM 6 engine in Hy; 478 of 480, 450 of 452.
 - [S35](wiki/sources/S35-swmm6-ruby-readme.md) (2026-11-12): swmm6-ruby, the OpenSWMM 6 engine in Ruby; 478 of 480, 450 of 452.
+- [S465](wiki/sources/S465-swmm6-perl-readme.md) (2026-11-15): swmm6-perl, the OpenSWMM 6 engine in Perl; 471 of 480, 450 of 452.
+- [S466](wiki/sources/S466-swmm6-php-readme.md) (2026-11-15): swmm6-php, the OpenSWMM 6 engine in PHP; 480 of 480, 450 of 452.
+- [S467](wiki/sources/S467-swmm6-zig-readme.md) (2026-11-18): swmm6-zig, the OpenSWMM 6 engine in Zig; 480 of 480, 452 of 452.
+- [S468](wiki/sources/S468-swmm6-pascal-readme.md) (2026-11-19): swmm6-pascal, the OpenSWMM 6 engine in Free Pascal; 480 of 480, 452 of 452.
+- [S469](wiki/sources/S469-swmm6-lua-readme.md) (2026-11-20): swmm6-lua, the OpenSWMM 6 engine in Lua; 478 of 480, 450 of 452.
+- [S470](wiki/sources/S470-swmm6-mojo-readme.md) (2026-11-20): swmm6-mojo, the OpenSWMM 6 engine in Mojo; 480 of 480, 452 of 452.
 
 Repository READMEs (SWMM5 translations)
 - [S36](wiki/sources/S36-swmm5-fortran-readme.md) (2026-11-06): swmm5-fortran, EPA SWMM 5.2.4 in Fortran; 480 of 480.

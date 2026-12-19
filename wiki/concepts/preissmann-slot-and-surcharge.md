@@ -1,11 +1,11 @@
 ---
 title: Preissmann slot and surcharge
 type: concept
-updated: 2026-12-12
-sources: [S01, S04, S05, S08, S20, S21, S22, S55, S60, S75, S79, S188, S209, S280, S281, S282, S377, S378, S379, S448]
+updated: 2026-12-19
+sources: [S01, S04, S05, S08, S20, S21, S22, S55, S60, S75, S79, S188, S209, S280, S281, S282, S377, S378, S379, S448, S455, S461, S462, S464]
 tags: [hydraulics, swmm5, icm, surcharge]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: SLOT area finding (S448)"
+changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: SLOT area finding (S448); 2026-12-19 (S455 and S461 and S462 and S464 ingest): Added paragraph: storage above the crown in four engines (S455, S461, S462, S464)"
 ---
 When a closed pipe fills, the free-surface equations stop applying. The Preissmann slot keeps them valid by putting a narrow virtual slot above the crown: the water level rises into the slot, and the slot width sets the wave speed. A narrower slot gives a faster wave, closer to real pressurized behavior, and needs a smaller time step [S20](../sources/S20-li-edition-54-two-solvers.md).
 
@@ -45,3 +45,9 @@ When a closed pipe fills, the free-surface equations stop applying. The Preissma
 **Added 19 November 2026.** Three more apps put numbers on the slot. In [swmm524-fvlink](../entities/swmm524-fvlink.md)'s finite-volume links the slot is static, with a celerity of 100 ft/s and a width capped at 5 % of the maximum width, and its area is left out of friction [S377](../sources/S377-fv-link-lab-app-md.md). The [Four-Engine Pipe Comparator](../entities/four-engine-pipe-comparator.md) uses c_slot = sqrt(g*A_full/(f*D)) for a slot of width f*D. On a 3 ft pipe a 1 percent slot gives 87.07 ft/s, against a half-full open-channel celerity of 6.16 ft/s; on a 330 ft pipe at 3 ft/s and Cr 0.75 that is a SWMM5 SLOT step of 2.75 s, against 14.72 s under EXTRAN [S378](../sources/S378-four-engine-pipe-comparator-app-md.md). On OpenSWMM 6.0.0-alpha.3, SURCHARGE_METHOD DYNAMIC_SLOT alone raised the peak of the [EXTRAN Features Upgrader](../entities/swmm5-to-swmm6-extran-upgrader.md)'s demo chain from 14.38 to 16.32 cfs [S379](../sources/S379-swmm5-to-swmm6-extran-upgrader-app-md.md).
 
 **Added 12 December 2026: the slot's area falls as the head rises.** In EPA SWMM 5.2.4 the area above the crown under SLOT is the slot width at the current depth times the height above the crown (`dwflow.c` 575-590, 618-619), not the integral of the width. The Sjoberg width falls fast, so the area falls from 1.29 to 1.78 full depths; stored conduit volume falls by about 2% of a full pipe as surcharge rises from 0.3 to 0.8 pipe depths [S448](../sources/S448-swmmdynwave-lean-readme.md). How much this moves results is not measured. A Lean proof and engine runs by Claude (AI-written passage, not checked here). See [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md).
+
+**Added 19 December 2026: storage above the crown, in four engines.** Four December sources turn on the plan area a junction or cell is given once it is full.
+- SWMM 5.2.4 and OpenSWMM 6, SLOT. A junction above its crown rises on the MIN_SURFAREA floor, but only the slot books the water. Small_Pump_FM loses 44.091 % and 45.854 % [S464](../sources/S464-swmm6-lean-readme.md).
+- EXTRAN III and SWMM 5.2.4. A trial 12.566 ft² manhole at surcharged junctions settles EXAM59 at every step and trial limit tried. The README says a release "would need the manhole as its own option, not MIN_SURFAREA" [S455](../sources/S455-extran3-lean-readme.md).
+- HEC-RAS 7.0.2. The mass balance implies 12.57 ft² per full cell per ft of head above the crown on EXTRAN 1, "close to 4π ft² (12.566 ft²)", but nothing shows RAS sets it that way [S462](../sources/S462-hecras1d-lean-readme.md).
+- RASPIPE. `RASPIPE_PRESSURE_AREA 12.566` was the test value for a ponding fault that is now fixed [S461](../sources/S461-swmm5-raspipe-lean-readme.md).

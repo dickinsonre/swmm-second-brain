@@ -1,10 +1,11 @@
 ---
 title: SWMM5 RASPIPE
 type: entity
-updated: 2026-11-17
-sources: [S196]
+updated: 2026-12-19
+sources: [S196, S461, S462]
 tags: [swmm5, swmm6, engine, dynamic-wave, finite-volume, hec-ras]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S461 and S462 ingest): a paragraph headed Added 19 December 2026 (Lean proofs of the code, fixes merged, HEC-RAS 7.0.2 runs)"
 ---
 One of Bob's variants of [EPA SWMM 5](swmm-5.md): 5.2.4 with a semi-implicit finite-volume pipe solver written from HEC's public manuals, switched on by `FLOW_ROUTING RASPIPE`. Version 1.3; a page runs it beside EPA 5.2.4 and OpenSWMM 6.0.0-alpha.4 [S196](../sources/S196-swmm5-raspipe-summary.md).
 
@@ -30,3 +31,10 @@ A smaller continuity error is not a better answer; see [Continuity is not valida
 **What it does not show.** No field data. Not run against HEC-RAS. Where the engines disagree in the corpus, nobody has sorted out which is right. Hot-start files carry no cell states. No person has reviewed the code [S196](../sources/S196-swmm5-raspipe-summary.md).
 
 **Related.** [Dynamic wave routing](../concepts/dynamic-wave-routing.md), [Wrap, translate or extend](../concepts/wrap-translate-or-extend.md).
+
+**Added 19 December 2026: proofs of the code, and real HEC-RAS runs.** [swmm5-raspipe-lean](swmm5-raspipe-lean.md) proves properties of `raspipe.c` (engine 1.3) in 174 theorems and lemmas and ties four of its functions to the compiled C [S461](../sources/S461-swmm5-raspipe-lean-readme.md). It found three faults [S461](../sources/S461-swmm5-raspipe-lean-readme.md):
+- F1: SWMM's continuity line for a RASPIPE run is a booking term, not the solver's error. It is not changed.
+- F2: lost pressure storage at ponding manholes. Fixed.
+- F3: a report line that counted thrown-away solves. Fixed.
+
+Bob merged the F2 and F3 fixes on 15 December 2026; the release is app 1.4.1 with engine 1.3.1 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). That README also says `raspipe.c` was written by Claude in November 2026 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Since S196, Bob has run HEC-RAS 7.0.2 on HEC's EXTRAN examples 1, 2, 4 and 5, and the runs are kept in this repository [S462](../sources/S462-hecras1d-lean-readme.md). No source here yet compares RASPIPE's results with those runs (Q154).

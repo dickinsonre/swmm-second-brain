@@ -1,10 +1,11 @@
 ---
 title: Lewis A. (Lew) Rossman
 type: entity
-updated: 2026-11-16
-sources: [S09, S11, S19, S21, S22, S41, S60, S68, S185]
+updated: 2026-12-19
+sources: [S09, S11, S19, S21, S22, S41, S60, S68, S185, S463]
 tags: [people, swmm5, epa]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-19 (S463 ingest): a paragraph headed Added 19 December 2026 (EPANET 2.3 leakage fix)"
 ---
 Of EPA's Office of Research and Development. Author of EPANET, and architect and author of the SWMM 5 engine [S21](../sources/S21-li-edition-56-swmm-history.md).
 
@@ -25,3 +26,5 @@ Of EPA's Office of Research and Development. Author of EPANET, and architect and
 See [EPA SWMM 5](swmm-5.md), [The missing specification](../concepts/the-missing-specification.md).
 
 **Added 16 November 2026, from the EXTRAN and QA ingest.** Author of EPA's 2006 quality assurance report on dynamic wave routing, which compared SWMM 4.4h with SWMM 5.0.006 on twenty examples [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md); see [SWMM 4 against SWMM 5: the 2006 quality assurance tests](../concepts/swmm4-versus-swmm5-qa-2006.md).
+
+**Added 19 December 2026.** [epanet23-lean](epanet23-lean.md) records that Lew Rossman fixed the EPANET 2.3 leakage convergence check (its F2) in commit d345541 on 10 September 2025, released in v2.3.3; the Lean work found the same fault independently [S463](../sources/S463-epanet23-lean-readme.md).

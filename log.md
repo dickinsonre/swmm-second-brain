@@ -1275,3 +1275,19 @@ Picked with tools/triage.py and lint's warning: the newer Kleinian summary, the 
 - S451 and S452 add ICM field names: sw_ model tables, link, node and subcatchment results through TSR, SUDS, runoff surface and land use inputs. Added paragraphs on icm-tables-and-result-fields (it had said link and subcatchment result fields were not in the sources), swmm5-to-icm-conversion-checks, icm-ruby-ui-and-exchange and icm-link-results-sql.
 - S453 adds the runs behind the SWMM 1 scores and six findings the summaries leave out. swmm1-listing-faults gains an unnumbered section; Added paragraphs on verification-against-printed-runs, swmm-1-engine-app and swmm-1.
 - Q147: the Ruby in S451 would not run as printed (lines quoted). Q148: user2 continuity 15.372 % (S450) against 15.415 % (S431) on the same engine version. Q149: "133 or 17*19" in S452. Q150: Bob to say whether the six SWMM 1 findings get F numbers.
+
+## [2026-12-19] ingest | 17 repository READMEs: the Lean set, Transport, DIFFWAVE, Rattle, six SWMM6 ports (S454 to S470)
+Bob asked whether the second brain had all his new repositories; 19 of his public ones were missing. Their READMEs were copied into raw/ at each repository's last commit: eleven into raw/notes (Lean and engine repositories) and six into raw/ports. Two repositories, swmm5plus-native and swmm6-r, have no commits yet, so there was nothing to copy. The private repositories stay out.
+- Batch 1, S454 to S464: swmm1-lean, extran3-lean, Swmm4-lean, swmm5-transport, swmm5-transport-lean, swmm5-diffwave, swmm5-xsect-rattle, swmm5-raspipe-lean, hecras1d-lean, epanet23-lean, Swmm6-lean.
+- Batch 2, S465 to S470: swmm6-perl, swmm6-php, swmm6-zig, swmm6-pascal, swmm6-lua, swmm6-mojo.
+- New pages: one concept page, The SWMM-in-Lean set; eleven entity pages, one per new repository.
+- Changed (an Added 19 December 2026 paragraph on reviewed pages): swmm5-raspipe, hec-ras, epanet, swmm5-kw, openswmm-6-and-hydrocouple, extran-iii-workbench, swmm-1, swmm44h-workbench, lew-rossman, swmm6-language-ports, kinematic-wave-and-steady-flow, preissmann-slot-and-surcharge, findings-register, dynamic-wave-other-schemes, continuity-is-not-validation, gate-blind-spots, overview.
+- Changed (pages Bob has not reviewed): formal-proofs-for-swmm, routing-methods-how-far-each-gets-you, swmm5-xsect-lean.
+- Open questions Q151 to Q155:
+  - Q151: DIFFWAVE against INERTIAL_DAMPING FULL.
+  - Q152: swmm5-kw v1.3 is not documented here.
+  - Q153: Bob to say whether the Lean findings documents come in.
+  - Q154: RASPIPE against the HEC-RAS 7.0.2 runs.
+  - Q155: theorem and sample counts in three READMEs.
+- Timeline note: S196 said RASPIPE had not been compared with a run of HEC-RAS; S462 reports HEC-RAS 7.0.2 runs since. The later fact is recorded as such; it is not a contradiction.
+- Arithmetic checked: the five-run balance table of S458 adds up, as do extran3-lean's theorem table (173), its corpus counts and HEC-RAS F3's 12.57 ft². swmm6-lean's file table sums to 151 of 172 (Q155).

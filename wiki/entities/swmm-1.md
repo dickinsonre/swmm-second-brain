@@ -2,10 +2,10 @@
 title: SWMM 1 (1971)
 type: entity
 updated: 2026-12-19
-sources: [S01, S07, S21, S22, S60, S73, S453]
+sources: [S01, S07, S21, S22, S60, S73, S453, S454]
 tags: [swmm-history, swmm1, engine]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (voices on the cards, S453)"
+changed_after_review: "2026-12-19 (S453 ingest): a paragraph headed Added 19 December 2026 (voices on the cards, S453); 2026-12-19 (S454 ingest): a paragraph headed Added 19 December 2026 (swmm1-lean)"
 ---
 The first Storm Water Management Model, written from 1969 to 1971 by Metcalf & Eddy (Palo Alto), the University of Florida (Gainesville) and Water Resources Engineers (Walnut Creek) for the EPA Water Quality Office [S01](../sources/S01-swmm1-engine-app-md.md). Published as four volumes, EPA 11024 DOC 07/71 to 10/71: Final Report, Verification and Testing, User's Manual, Program Listing [S01](../sources/S01-swmm1-engine-app-md.md).
 
@@ -40,3 +40,5 @@ All from [S01](../sources/S01-swmm1-engine-app-md.md), and listed again unchange
 - [S21](../sources/S21-li-edition-56-swmm-history.md) gives SWMM 1 four blocks; the listing has five counting the Executive [S01](../sources/S01-swmm1-engine-app-md.md).
 
 **Added 19 December 2026: voices on the cards.** The 1971 listing carries notes from the people who wrote it. GRAPH prints "THIS ERROR RESULTED IN A SYSTEM BLOW-UP AT STANFORD ON FORTRAN H, JUNE 1970. DAS". Comment cards name EJF (STORAG: "ME TREATMENT MODEL 3, 23 AUG. 1970 (EJF)"; SPRINT: "COPIED BY EJF FROM RUN.AND.TRAN OF 17 AUG 70"), AJB and G.T., and HIGHRF says it is "ONLY VALID FOR DT = 10 MIN." Commented-out cards print debug output for element 115 of the Kingman Lake model [S453](../sources/S453-note-swmm1-engine-build-notes.md).
+
+**Added 19 December 2026: swmm1-lean.** [swmm1-lean](swmm1-lean.md) states 476 theorems about all four blocks of the 1971 program in Lean 4. It ties them to the listing card by card and to the C of the [SWMM 1 Engine (app)](swmm-1-engine-app.md) by experiments, including a rebuild of the whole program from the archive's 67 C files [S454](../sources/S454-swmm1-lean-readme.md).
