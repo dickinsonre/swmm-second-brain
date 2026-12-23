@@ -5,7 +5,6 @@ updated: 2026-12-04
 sources: [S09, S10, S22, S59, S85]
 tags: [openswmm, forum]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-04 (lint): a citation to S10, the top 25 tally, added to the What was asked line; 2026-12-04 (lint): a citation to S09 added to the 20 MB export"
 ---
 The SWMM users' forum at openswmm.org. Bob has posted there since 1995 [S09](../sources/S09-openswmm-thread-list.md).
 

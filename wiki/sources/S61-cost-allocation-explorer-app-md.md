@@ -9,7 +9,6 @@ ingested: 2026-11-14
 tags: [apps, cost-allocation, game-theory, verification, lovable]
 drafted_by: Lovable (an AI app builder)
 reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so"
 ---
 **What it is.** The technical summary that ships with the Cost Allocation Game Theory Explorer, version 1.0.1, a Lovable app at https://heaneywrr1982.lovable.app. The app compares five ways of sharing the cost of a joint water project among 3 or 4 partners. Raw file: [raw/apps/cost-allocation-explorer-v1.0.1.md](../../raw/apps/cost-allocation-explorer-v1.0.1.md).
 

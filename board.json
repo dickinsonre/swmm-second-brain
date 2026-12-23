@@ -18,21 +18,21 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 93,
+  "should": 65,
   "nice": 7,
-  "unsorted": 124,
+  "unsorted": 77,
   "done": 3,
-  "ranked": 226,
-  "waiting_bob": 143,
-  "stale": 105,
+  "ranked": 151,
+  "waiting_bob": 94,
+  "stale": 57,
   "by_kind": {
    "task": 6,
-   "question": 122,
-   "review": 93,
+   "question": 75,
+   "review": 65,
    "ingest": 5
   },
   "manifest": {
-   "ingested": 487,
+   "ingested": 488,
    "queued": 239,
    "superseded": 4,
    "duplicate": 4
@@ -212,9 +212,9 @@
    "list": "unsorted",
    "area": "Engines",
    "added": "2026-12-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-23",
    "waiting_on": "agent",
-   "question": "Q28",
+   "question": "",
    "done": "",
    "links": [
     "tasks/T0009-run-python-port-other-15.md",
@@ -222,27 +222,10 @@
     "wiki/entities/swmm5-language-ports.md",
     "raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md"
    ],
-   "body": "Done when swmm5-python has run its other 15 slow models through the gate, each counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"Run Python's other 15? yes\" and \"q26 and q28 redo\" (S407).",
-   "idle": 22,
+   "body": "Done when swmm5-python has run its other 15 slow models through the gate, each counted as passed, failed, or untested (not finished within the limit), and the results are filed as a source and ingested. Bob's word: \"Run Python's other 15? yes\" and \"q26 and q28 redo\" (S407).\n\n2026-12-23: Q28 asked only whether to run them, and is ticked at Bob's word (S488). The run is still to do and stays here.",
+   "idle": 0,
    "stale": false,
-   "score": 72
-  },
-  {
-   "id": "Q01",
-   "kind": "question",
-   "title": "Q01: When did SWMM 5 get the Preissmann slot?",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-16",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "When did SWMM 5 get the Preissmann slot? S20 says build 5.1.013 was \"released around 2012\". S22 cites EPA's update notes: 5.1.013 is dated 10 May 2018 and added the SLOT option. S21 also lists 5.1.013 under 2018. The primary document supports 2018; S20 looks like the error. A queued article of 1 March 2019, New Engine and GUI Features in InfoSWMM 14.7 which is based on EPA SWMM 5.1.013, shows the Slot option and fits 2018. Added 16 November 2026: in a webinar of 2021 Bob says Lew Rossman added the slot \"two years ago\", about 2019 S188; a recollection, against the update notes.",
-   "idle": 37,
-   "stale": false,
-   "score": 87
+   "score": 50
   },
   {
    "id": "Q05",
@@ -279,23 +262,6 @@
    "score": 112
   },
   {
-   "id": "Q13",
-   "kind": "question",
-   "title": "Q13: S20 calls SWMM 5 \"the only platform with built in LID and water quality modeling\".",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-16",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S20 calls SWMM 5 \"the only platform with built in LID and water quality modeling\". Queued articles by Bob have titles on SUDS and LID usage in ICM InfoWorks, and on buildup and washoff in ICM InfoWorks. Ingest those and correct the comparison table. Added 16 November 2026: in a 2021 webinar Bob says ICM contains SWMM 5 water quality and SWMM 5 LIDs, called SUDS in ICM S188. Spoken, not a run; it disagrees with S20, and the queued articles remain the way to settle it.",
-   "idle": 37,
-   "stale": false,
-   "score": 87
-  },
-  {
    "id": "Q29",
    "kind": "question",
    "title": "Q29: Bob's years at Innovyze.",
@@ -313,40 +279,6 @@
    "score": 87
   },
   {
-   "id": "Q31",
-   "kind": "question",
-   "title": "Q31: When did SWMM reach the PC?",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "When did SWMM reach the PC? S21 says SWMM 4 (1988) \"freed the model from mainframes, put it on PCs\". EPA's table lists SWMM 3.3 (1983, US EPA) as the \"first PC version\" S60. Added 2026-11-14: S63 has PCSWMM available in 1983, with Bob among its first users, which fits EPA's 1983 and not the 1988 of S21.",
-   "idle": 39,
-   "stale": false,
-   "score": 89
-  },
-  {
-   "id": "Q32",
-   "kind": "question",
-   "title": "Q32: EPA's table dates SWMM 5 to 2005 S60.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-16",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "EPA's table dates SWMM 5 to 2005 S60. S22, citing EPA's update log, dates build 5.0.001 to 29 October 2004. Probably first build against first general release; one line from Bob would settle the wording. Added 2026-11-16: EPA's 2006 quality assurance report says \"the new SWMM 5 software was released to the public in October of 2004\" S185.",
-   "idle": 37,
-   "stale": true,
-   "score": 127
-  },
-  {
    "id": "Q41",
    "kind": "question",
    "title": "Q41: S64 has Jim Heaney and Wayne Huber \"starting at the University of Florida in 1967\".",
@@ -362,40 +294,6 @@
    "idle": 39,
    "stale": false,
    "score": 89
-  },
-  {
-   "id": "Q42",
-   "kind": "question",
-   "title": "Q42: S66, published 25 February 2026, lists HEC-HMS export among features still to come.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S66, published 25 February 2026, lists HEC-HMS export among features still to come. The change list in S65 dates \"HEC-HMS gage export\" to version 1.2.0, 3 December 2025. The change list is the project's own record; the article reads as AI-drafted. Either the article was out of date when published or the two mean different exports.",
-   "idle": 39,
-   "stale": false,
-   "score": 89
-  },
-  {
-   "id": "Q48",
-   "kind": "question",
-   "title": "Q48: S70, read from the repositories on 11 November 2026, lists swmm5-r and swmm6-ruby among empty repositories and counts 20 and 12 translations.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-14",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S70, read from the repositories on 11 November 2026, lists swmm5-r and swmm6-ruby among empty repositories and counts 20 and 12 translations. This wiki holds a swmm5-r README dated 12 November (S54) and a swmm6-ruby README (S35), and counts 19 and 13. The READMEs are later, so the app is behind by those two. The next version of the app should say so. Added 2026-11-15: the Bob Usefulness Index repeats the older state, 15 repositories empty on 9 November 2026 S85.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
   },
   {
    "id": "Q50",
@@ -432,23 +330,6 @@
    "score": 88
   },
   {
-   "id": "Q54",
-   "kind": "question",
-   "title": "Q54: How many posts are on swmm5.org?",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "How many posts are on swmm5.org? S22: 1,700 or more. S84: 1,327 swmm5.org post records in the Knowledge Library, with S85 adding that they date from 2009. The library may hold only part of the site, or the 1,700 may count something else.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
-  },
-  {
    "id": "Q57",
    "kind": "question",
    "title": "Q57: Which SWMM 5 file is EXTRAN Example 1?",
@@ -466,21 +347,21 @@
    "score": 88
   },
   {
-   "id": "Q61",
+   "id": "Q159",
    "kind": "question",
-   "title": "Q61: Does kinematic wave routing attenuate a hydrograph?",
+   "title": "Q159: Is 1 to 5 minutes a stable time step for kinematic wave routing?",
    "list": "unsorted",
    "area": "Open questions: Sources that disagree",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
+   "added": "2026-12-23",
+   "updated": "2026-12-23",
    "waiting_on": "agent",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "Does kinematic wave routing attenuate a hydrograph? Bob's article says kinematic wave hydrographs are delayed and attenuated S17. The EPA hydraulics manual, a primary document, says in section 2.2 that kinematic wave solutions \"show no attenuation, no dispersion, and some distortion\", and Table 2-1 answers \"no\" for hydrograph attenuation; but its section 4.4 reports \"a very modest attenuation\" of the peak on its own 2,000 ft example and names numerical diffusion from the grid as the cause S60. So the manual holds both statements: none in theory, a little in the computed result. The SWMM 5.1 User's Manual, queued in raw/manuals/, may hold the wording the article used. Also to check there: the article's stable time step of 1 to 5 minutes S17 against the manual's example at 120 s S60.",
-   "idle": 38,
+   "body": "Is 1 to 5 minutes a stable time step for kinematic wave routing? Split from Q61. Bob's article gives that range S17; the EPA hydraulics manual's own example runs at 120 s S60. The SWMM 5.1 User's Manual, queued in raw/manuals/, may hold the wording the article used.",
+   "idle": 0,
    "stale": false,
-   "score": 88
+   "score": 50
   },
   {
    "id": "Q86",
@@ -568,40 +449,6 @@
    "score": 86
   },
   {
-   "id": "Q109",
-   "kind": "question",
-   "title": "Q109: How many methods does Autodesk's rubyicmhelp.md hold?",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-17",
-   "updated": "2026-11-17",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "How many methods does Autodesk's rubyicmhelp.md hold? ICM Exchange 2026 counts 335 methods in 24 classes in the file at commit c580601 of innovyze/Open-Source-Support S244; Thirty-One Rubies counts 336 methods in the same file S250. Neither summary names the revision the other read. Both are summaries Claude wrote from the pages (Q108).",
-   "idle": 36,
-   "stale": false,
-   "score": 86
-  },
-  {
-   "id": "Q110",
-   "kind": "question",
-   "title": "Q110: Five SWMM5 release dates.",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-17",
-   "updated": "2026-11-17",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Five SWMM5 release dates. The OpenSWMM Code atlas follows the OpenSWMM catalogue and gives 5.1.004 as 2014-04-18, 5.1.013 as 2018-07-31, 5.1.014 as 2020-03-16, 5.1.015 as 2020-07-20 and 5.2.4 as 2023-08-07; EPA's update history gives 2014-04-14, 2018-05-10, 2020-03-01, 2020-05-01 and 2023-07-15 S257. EPA's history is the primary record of EPA's dates; the summary is Claude's, written from the page (Q108). For 5.1.013 the wiki already cites EPA's 10 May 2018 S22.",
-   "idle": 36,
-   "stale": false,
-   "score": 86
-  },
-  {
    "id": "Q115",
    "kind": "question",
    "title": "Q115: Where does SWMM6's SWMM5 path part from EPA 5.2.4?",
@@ -617,23 +464,6 @@
    "idle": 35,
    "stale": false,
    "score": 85
-  },
-  {
-   "id": "Q124",
-   "kind": "question",
-   "title": "Q124: When did FLOWROUTING FV arrive in OpenSWMM 6?",
-   "list": "unsorted",
-   "area": "Open questions: Sources that disagree",
-   "added": "2026-11-19",
-   "updated": "2026-12-23",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "When did FLOWROUTING FV arrive in OpenSWMM 6? Seven SWMM Engines marks alpha.3 (86c28a886e, 11 August 2026) as the tag where the finite-volume router arrives S199; the SWMM5 to SWMM6 EXTRAN Features Upgrader says FLOWROUTING FV shipped in the alpha.4 era S379. Both are AI-written app summaries. The engine source at the alpha.3 tag would settle it. Added 23 December 2026: read in the source. At the alpha.3 tag OptionsHandler.cpp accepts FV and the solver folder is there, while the CHANGELOG lists the feature under alpha.4 S486. Each source matches one of the two. Bob to say if that settles it.",
-   "idle": 0,
-   "stale": false,
-   "score": 90
   },
   {
    "id": "Q142",
@@ -685,74 +515,6 @@
    "idle": 0,
    "stale": false,
    "score": 90
-  },
-  {
-   "id": "Q25",
-   "kind": "question",
-   "title": "Q25: S47, S48, S49, S52 and S53 call the %#g case \"the case every runtime reports\", but the Lua and R runtimes report 0 differences, %#g included (S51,…",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S47, S48, S49, S52 and S53 call the %#g case \"the case every runtime reports\", but the Lua and R runtimes report 0 differences, %#g included (S51, S54). Later ports overtook the wording.",
-   "idle": 39,
-   "stale": false,
-   "score": 89
-  },
-  {
-   "id": "Q36",
-   "kind": "question",
-   "title": "Q36: S61 gives 0.00421052631579 $M as the largest difference in 47 comparisons with the 1982 paper.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-12-01",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S61 gives 0.00421052631579 $M as the largest difference in 47 comparisons with the 1982 paper. Its own table lists 0.00428571428571 $M for deployment-check.test.ts, \"against 2-decimal displays\", with the paper's page 479 as the reference. Is that row outside the 47, or is the stated largest too small? Added 2026-12-01: Bob, \"q36 is okay for now\" (S410); left open.",
-   "idle": 22,
-   "stale": false,
-   "score": 72
-  },
-  {
-   "id": "Q37",
-   "kind": "question",
-   "title": "Q37: S64 says Jim Heaney's Google Scholar page \"lists 253 citations\" and that his most-cited paper alone has 144.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "S64 says Jim Heaney's Google Scholar page \"lists 253 citations\" and that his most-cited paper alone has 144. A page total of 253 with one paper at 144 is unlikely for the career the article describes; 253 may be a count of publications. AI-written passage, not checked.",
-   "idle": 39,
-   "stale": false,
-   "score": 89
-  },
-  {
-   "id": "Q46",
-   "kind": "question",
-   "title": "Q46: How big is the EPA SWMM 5.2.4 solver?",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-14",
-   "updated": "2026-11-14",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "How big is the EPA SWMM 5.2.4 solver? S68 gives 51,080 lines, 54 files and 969 functions for the house and 962 functions for its door census. S71 gives 50,788 lines, 54 files and 968 functions from the translator's front end. S72 says OpenSWMM's comments name \"61 of the 76 SWMM 5 files\". And EPA's mutable state is 415 variables in S70 and 626 \"globals and static locals\" in the same source's Mojo row and in S71. The counts probably differ by what each tool counts (headers, static functions, static locals); none of the sources says.",
-   "idle": 39,
-   "stale": false,
-   "score": 89
   },
   {
    "id": "Q63",
@@ -823,91 +585,6 @@
    "score": 86
   },
   {
-   "id": "Q101",
-   "kind": "question",
-   "title": "Q101: Two counts that do not close.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-17",
-   "updated": "2026-11-17",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Two counts that do not close. InfoSewer2009's mass balance: 2,310,736 - 1,579,256 - 385,715 - (16,962 - 10,492) = 339,295 ft3 unaccounted, as printed, but 339,295 / 2,310,736 is 14.68 percent, where the summary prints 14.6 S201. swmm5-kw's what-if pass: of 3,218 models, 925 refused by stock, 1,412 run by stock and 874 stopped on an input check in both make 3,211, leaving 7 unaccounted for S195.",
-   "idle": 36,
-   "stale": false,
-   "score": 86
-  },
-  {
-   "id": "Q113",
-   "kind": "question",
-   "title": "Q113: Two printed hand checks in Brick City Water Cycle do not multiply out (our arithmetic).",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-18",
-   "updated": "2026-11-18",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Two printed hand checks in Brick City Water Cycle do not multiply out (our arithmetic). 2.5 in x 33.7 ac / 12 = 7.021 ac-ft, where the page prints 7.018 (SWMM's value, which implies 33.69 ac); 70,000 ft2 x 2.44 ft = 170,800 ft3, where the page prints 171,100 S276. Neither changes the page's point, a 1.1% gap from five-minute sampling.",
-   "idle": 35,
-   "stale": false,
-   "score": 85
-  },
-  {
-   "id": "Q120",
-   "kind": "question",
-   "title": "Q120: Bob Dickinson's SWMM Universe gives 189 repositories in its stats strip, and its five organizations' counts (54, 90, 15, 30 and 4) add to 193 (our…",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-18",
-   "updated": "2026-11-18",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Bob Dickinson's SWMM Universe gives 189 repositories in its stats strip, and its five organizations' counts (54, 90, 15, 30 and 4) add to 193 (our arithmetic) S358. The page dates neither count.",
-   "idle": 35,
-   "stale": false,
-   "score": 85
-  },
-  {
-   "id": "Q121",
-   "kind": "question",
-   "title": "Q121: FV Link Lab gives four hours at which the Thoth basin reaches its levee: 40.33 in the story's Mars runs (Earth handbook n kept on the culvert,…",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-19",
-   "updated": "2026-11-19",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "FV Link Lab gives four hours at which the Thoth basin reaches its levee: 40.33 in the story's Mars runs (Earth handbook n kept on the culvert, Chute, intake channel and Old Canal), 40.50 with every n scaled, and in its own Mars tab 40.49 for the nospill stock run (the native scaled run agrees) and 40.41 for the nospill FV run S377. Thaw on the Thoth gives 40.3 in its text and 40.4 in a chart legend (Q118) S308. The file does not say which n the tab's Earth models carry, or whether nospill is the gate-shut case. The run files in examples/thoth-mars/runs/ on the swmm524-fvlink branch would settle it.",
-   "idle": 34,
-   "stale": false,
-   "score": 84
-  },
-  {
-   "id": "Q122",
-   "kind": "question",
-   "title": "Q122: Flood Pipeline Audit Bench gives 92.2 % for two different measurements: the share of wet cells that passed Froude 1, and the share of stored volume…",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-19",
-   "updated": "2026-11-19",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Flood Pipeline Audit Bench gives 92.2 % for two different measurements: the share of wet cells that passed Froude 1, and the share of stored volume that ends in nodata voids on the clipped raster (92.223 %) S380. The Froude share is given to one decimal only. The bench's tools/measure.js output would show whether the match is a coincidence.",
-   "idle": 34,
-   "stale": false,
-   "score": 84
-  },
-  {
    "id": "Q125",
    "kind": "question",
    "title": "Q125: Water Modeling to 3000's address.",
@@ -920,23 +597,6 @@
     "wiki/open-questions.md"
    ],
    "body": "Water Modeling to 3000's address. Its own summary gives https://water-modellng-in-year-3000.netlify.app S295, and the SWMM 1 Engine's related-apps list links the same S391. Read through Bob's Netlify connector at the S384 to S391 ingest, his team has a project named water-modeling-in-year-3000 and none named water-modellng-in-year-3000. Does the misspelled address answer, or is the link broken?",
-   "idle": 34,
-   "stale": false,
-   "score": 84
-  },
-  {
-   "id": "Q126",
-   "kind": "question",
-   "title": "Q126: Ponce Hydrology Lab's test count.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-11-19",
-   "updated": "2026-11-19",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Ponce Hydrology Lab's test count. Version 1.2 passes 208 unit tests S361; version 1.3 counts 216 in 23 files, though it \"changed no calculation\" and its change line names no new tests S390. Which eight tests were added, and in which version?",
    "idle": 34,
    "stale": false,
    "score": 84
@@ -957,23 +617,6 @@
    "idle": 22,
    "stale": false,
    "score": 72
-  },
-  {
-   "id": "Q149",
-   "kind": "question",
-   "title": "Q149: Edition 26 sets a goal of \"133 or 1719\" articles; 17 × 19 = 323, and 133 = 7 × 19.",
-   "list": "unsorted",
-   "area": "Open questions: Arithmetic and wording to check",
-   "added": "2026-12-19",
-   "updated": "2026-12-19",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Edition 26 sets a goal of \"133 or 1719\" articles; 17 × 19 = 323, and 133 = 7 × 19. Which was meant? Sources: S452.",
-   "idle": 4,
-   "stale": false,
-   "score": 54
   },
   {
    "id": "Q155",
@@ -1129,23 +772,6 @@
    "score": 87
   },
   {
-   "id": "Q87",
-   "kind": "question",
-   "title": "Q87: An engine finding with no register ID.",
-   "list": "unsorted",
-   "area": "Open questions: Open inside a single source",
-   "added": "2026-11-16",
-   "updated": "2026-11-16",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "An engine finding with no register ID. The LSTM + SWMM5 app reports, as F-9, that SWMM 5.2.4 applies a monthly RAINFALL adjustment one value late (gage.c): the first value of a run gets no adjustment, and the first value of each month gets the previous month's factor. The page says its own gage reader copies the behavior and matches SWMM to 9 × 10^-8 in/hr in its test R-3b S157. Status on the page: a finding, not checked by a person. Bob to say whether it goes into the findings register, and to whom it is reported. Its F-1 (.out rainfall leads by one report period) was in the same position. Added 2026-11-16: the EPA hydraulics manual, section 1.5, describes F-1's timing as the design: precipitation and infiltration rates are not interpolated, and a reported rainfall intensity is the value at the start of the runoff time step S60. So F-1 is documented behavior, not a defect; F-9 stays open.",
-   "idle": 37,
-   "stale": true,
-   "score": 127
-  },
-  {
    "id": "Q93",
    "kind": "question",
    "title": "Q93: Four EXTRAN test-file articles of April 2025 each date the same steps two ways.",
@@ -1195,40 +821,6 @@
    "idle": 35,
    "stale": true,
    "score": 125
-  },
-  {
-   "id": "Q114",
-   "kind": "question",
-   "title": "Q114: How many automated checks does SWMM Bookend Recorder 1.1.0 run?",
-   "list": "unsorted",
-   "area": "Open questions: Open inside a single source",
-   "added": "2026-11-18",
-   "updated": "2026-11-18",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "How many automated checks does SWMM Bookend Recorder 1.1.0 run? Its Doc reports 23 of 23 checks passed; its About tab says Claude wrote 40 automated checks; the page does not reconcile the two S292.",
-   "idle": 35,
-   "stale": false,
-   "score": 85
-  },
-  {
-   "id": "Q118",
-   "kind": "question",
-   "title": "Q118: Thaw on the Thoth gives the hour the basin reaches the top of its levee two ways: the text says hour 40.3, and the legend of its chart \"The forecast…",
-   "list": "unsorted",
-   "area": "Open questions: Open inside a single source",
-   "added": "2026-11-18",
-   "updated": "2026-11-19",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Thaw on the Thoth gives the hour the basin reaches the top of its levee two ways: the text says hour 40.3, and the legend of its chart \"The forecast at the levee\" says \"at the crest by hour 40.4\" S308. The run output would settle it. Added 19 November 2026: S377 gives four more levee hours; see Q121.",
-   "idle": 34,
-   "stale": false,
-   "score": 84
   },
   {
    "id": "Q123",
@@ -1369,7 +961,7 @@
   {
    "id": "Q33",
    "kind": "question",
-   "title": "Q33: S59 numbers two engine defects D1 (Modified Horton with MaxInfil, EPA 5.2.4 infil.c line 545) and D2 (a drain on a bio-retention cell with no…",
+   "title": "Q33: Which findings get register numbers, from F-0029 on, and under what numbering?",
    "list": "unsorted",
    "area": "Open questions: Gaps to decide",
    "added": "2026-11-14",
@@ -1378,7 +970,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "S59 numbers two engine defects D1 (Modified Horton with MaxInfil, EPA 5.2.4 infil.c line 545) and D2 (a drain on a bio-retention cell with no storage layer makes water, in EPA 5.2.4 and both OpenSWMM engines). D1 matches the confirmed MODIFIEDHORTON candidate in S03. Bob to say whether they get register IDs from F-0015 on (see Q18). Added 2026-11-17: S203 adds a third app-local finding with no number, EPA 5.2.4 reading a SOIL2 line as a second SOIL line with no error or warning; the same question applies to it.",
+   "body": "Which findings get register numbers, from F-0029 on, and under what numbering? Bob to say. F-0015 to F-0028 are taken S405. This now stands for Q47, Q87, Q145 and Q150 too, whose lines keep their lists, merged at his word S488. As first filed: S59 numbers two engine defects D1 (Modified Horton with MaxInfil, EPA 5.2.4 infil.c line 545) and D2 (a drain on a bio-retention cell with no storage layer makes water, in EPA 5.2.4 and both OpenSWMM engines). D1 matches the confirmed MODIFIEDHORTON candidate in S03. Bob to say whether they get register IDs from F-0015 on (see Q18). Added 2026-11-17: S203 adds a third app-local finding with no number, EPA 5.2.4 reading a SOIL2 line as a second SOIL line with no error or warning; the same question applies to it.",
    "idle": 36,
    "stale": true,
    "score": 126
@@ -1418,26 +1010,9 @@
    "score": 89
   },
   {
-   "id": "Q47",
-   "kind": "question",
-   "title": "Q47: Findings from the apps with no register ID: the five EPA 5.2.4 defects numbered 1 to 5 in S71; the possible culvert.c Form 1 defect and the 20…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-14",
-   "updated": "2026-11-17",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Findings from the apps with no register ID: the five EPA 5.2.4 defects numbered 1 to 5 in S71; the possible culvert.c Form 1 defect and the 20 OpenSWMM reading notes in S72, which rest on source reading and JavaScript copies only. With Q18, Q33 and Q44 this makes four groups waiting on IDs from F-0015 on. The reading notes should stay out of the register until one has an engine run. Added 2026-11-15: six more sets, each under its app's own IDs: thirty solver items S75; R-1 to R-5 and D-1 S79; F1 to F9 S80; S-1 to P-2 S82; D-1 to D-3 S83; the ten 1981 EXTRAN fixes S74. The labels now collide: D-1 names three unrelated findings (S79, S83, and D1 in S59), and F1 to F9 look like the register's own F-0001 series. Bob to decide whether the register takes them in, and under what numbering, before the collisions spread to articles. Added 2026-11-17: more under the apps' own labels: E1, B1, O1 and A1 S192; F-1, in gage.c, which has the form of the register's own F-0001 series S197; SNOW-1, TRANS-1 and TRANS-2 in the SWMM 3 code S193; the SWMM 4.4 Transport QO1/QO2 fix, unlabelled S194; RASPIPE's stock bookkeeping gap for a fixed outfall that feeds the network, and its deck \"Peter\", where SWMM6's modified dynamic wave sends none of 0.26 ac-ft out the outfall S196.",
-   "idle": 36,
-   "stale": true,
-   "score": 126
-  },
-  {
    "id": "Q52",
    "kind": "question",
-   "title": "Q52: Five more summaries written by Claude from app pages, not by the apps: Teacher-Forced SWMM S79, Control Section Lab S80, Bellinge S81, Mirab Test…",
+   "title": "Q52: Which of the app summaries written by an AI will Bob read?",
    "list": "unsorted",
    "area": "Open questions: Gaps to decide",
    "added": "2026-11-15",
@@ -1446,7 +1021,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "Five more summaries written by Claude from app pages, not by the apps: Teacher-Forced SWMM S79, Control Section Lab S80, Bellinge S81, Mirab Test Bench S82, People as Pollutants S83. Nothing was rerun to write them. As with Q49, Bob to read each, then embed it in the app or replace it. The note on the corpus name S89 was also typed in by Claude from Bob's message and waits for his read. Bellinge's version 2.4 ships its own summary, written by Claude with the app S389.",
+   "body": "Which of the app summaries written by an AI will Bob read? Nothing was rerun to write them. Bob to read each he wants to keep, then embed it in the app or replace it. This now stands for Q67, Q74, Q84, Q99, Q108, Q111 and Q143 too, whose lines below keep their lists, merged at his word S488. As first filed: Five more summaries written by Claude from app pages, not by the apps: Teacher-Forced SWMM S79, Control Section Lab S80, Bellinge S81, Mirab Test Bench S82, People as Pollutants S83. Nothing was rerun to write them. As with Q49, Bob to read each, then embed it in the app or replace it. The note on the corpus name S89 was also typed in by Claude from Bob's message and waits for his read. Bellinge's version 2.4 ships its own summary, written by Claude with the app S389.",
    "idle": 38,
    "stale": true,
    "score": 128
@@ -1475,20 +1050,20 @@
    "list": "unsorted",
    "area": "Open questions: Gaps to decide",
    "added": "2026-11-15",
-   "updated": "2026-11-15",
+   "updated": "2026-12-23",
    "waiting_on": "bob",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "raw/apps/PyBME-issue-drafts.md was left queued on purpose. It is not an app summary: it holds fourteen draft GitHub issues about another person's library, pybme, with reproducers written by Claude in October 2026. Bob to say whether the issues were filed, and whether drafts about someone else's code belong in this public wiki before or only after they are.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
+   "body": "raw/apps/PyBME-issue-drafts.md was left queued on purpose. It is not an app summary: it holds fourteen draft GitHub issues about another person's library, pybme, with reproducers written by Claude in October 2026. Bob to say whether the issues were filed, and whether drafts about someone else's code belong in this public wiki before or only after they are. Added 23 December 2026: Bob chose to keep the file for now S488.",
+   "idle": 0,
+   "stale": false,
+   "score": 90
   },
   {
    "id": "Q60",
    "kind": "question",
-   "title": "Q60: The raw file of the EPA hydraulics manual is missing pages.",
+   "title": "Q60: Pages are missing from the raw file of the EPA hydraulics manual, in Chapters 4, 5 and 6.",
    "list": "unsorted",
    "area": "Open questions: Gaps to decide",
    "added": "2026-11-15",
@@ -1497,41 +1072,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "The raw file of the EPA hydraulics manual is missing pages. raw/manuals/EPASWMMVOLUMEIIHYDRAULICS.md runs from page 63 to page 67 in Chapter 4 and from page 121 to page 123 in Chapter 6. Lost: the end of section 4.1, all of section 4.2 (the kinematic wave solution method, Figures 4-1 and 4-2), section 6.3.6, and steps 3 to 6 of the weir summary in 6.3.8 S60. The conversion dropped them; the PDF in SWMMEnablement/SWMMMDDocuments has them. Bob to add a corrected file beside the raw one (raw files are never edited), or to say the gaps stand. Chapters 5 and 7 have not been checked for the same loss.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q67",
-   "kind": "question",
-   "title": "Q67: Eighteen app summaries, S96 to S113, were written by Replit Agent inside each app's Replit project on 15 November 2026 and none has been read by Bob.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Eighteen app summaries, S96 to S113, were written by Replit Agent inside each app's Replit project on 15 November 2026 and none has been read by Bob. Each says so in its last lines. Until he has read one, its source page and its app page are an agent's reading of the code. Two more Replit projects, EPANET SWMM Experts and SWMM Explorer, have no summary yet. Sources: S96, S113; the list is on Replit apps and the summaries Replit Agent wrote. Added 2026-11-15, later the same day: both of those projects now have summaries, S115 and S116; the seventeen later files are Q74.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
-  },
-  {
-   "id": "Q68",
-   "kind": "question",
-   "title": "Q68: Dates and versions in the Replit summaries that are not release facts.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Dates and versions in the Replit summaries that are not release facts. Eight give the day the summary was written as date:: S96, S97, S99, S102, S104, S107, S108, S113. One is version 0.0.0 for an app its change list shows as published S99; one uses the SWMM version, 5.2, as the app version S101; one is 2.4.1b S113. Bob to give the real version and date of each where he knows it.",
+   "body": "Pages are missing from the raw file of the EPA hydraulics manual, in Chapters 4, 5 and 6. This now stands for Q92 too, whose line keeps the Chapter 5 list, merged at Bob's word S488. As first filed: The raw file of the EPA hydraulics manual is missing pages. raw/manuals/EPASWMMVOLUMEIIHYDRAULICS.md runs from page 63 to page 67 in Chapter 4 and from page 121 to page 123 in Chapter 6. Lost: the end of section 4.1, all of section 4.2 (the kinematic wave solution method, Figures 4-1 and 4-2), section 6.3.6, and steps 3 to 6 of the weir summary in 6.3.8 S60. The conversion dropped them; the PDF in SWMMEnablement/SWMMMDDocuments has them. Bob to add a corrected file beside the raw one (raw files are never edited), or to say the gaps stand. Chapters 5 and 7 have not been checked for the same loss.",
    "idle": 38,
    "stale": true,
    "score": 128
@@ -1539,24 +1080,7 @@
   {
    "id": "Q69",
    "kind": "question",
-   "title": "Q69: Faults Replit Agent reported in the apps it summarized.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Faults Replit Agent reported in the apps it summarized. None was rerun by the agent or by anyone else, so each is unconfirmed. The Green-Ampt calculator: the unit selector does not convert Green-Ampt and Horton inputs, the Modified Green-Ampt series may lag one timestep, and the Curve Number branch does not accumulate rainfall S107. TypeScript checks fail with 19 diagnostics S97 and 30 errors S98. A published API answers 404 S109. A table request answers 404 and the README describes a reader with no upload where the server accepts uploads S103. Change notes say features were removed that the source still holds S105. A README counts nine calculators where the registry holds 30 S101. A footer says 53 pages where the data holds 54 S110. A month with no data averages to zero S112.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
-  },
-  {
-   "id": "Q70",
-   "kind": "question",
-   "title": "Q70: Names.",
+   "title": "Q69: Faults that Replit Agent reported in the Replit apps, none rerun.",
    "list": "unsorted",
    "area": "Open questions: Gaps to decide",
    "added": "2026-11-15",
@@ -1565,24 +1089,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "Names. Most Replit apps have three: the name on the page, the Replit project and the site. The widest gaps: CamelSWMM, project Swmm5AppEngine, site swmm-pilot-robertdickinson S100; SWMM5 Network Miner, project SWMM Filebase S97; SWMM5 Runoff and Infiltration App, site horton-model S108. Two different things are called SWMM Manual Search: the search app S101 and the landing page in the project Video Search S102. Is the \"SWMM Pilot\" that the Legacy Model Reader can hand a model to S103 the app at swmm-pilot-robertdickinson S100? Bob to say which name each app should go by here.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q71",
-   "kind": "question",
-   "title": "Q71: Which AI built each Replit app.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Which AI built each Replit app. Twelve of the eighteen summaries say the project records do not identify an AI tool used to build the app; six name Replit Agent (S96, S97, S98, S100, S105, S113). Bob to say, so each app page can state it.",
+   "body": "Faults that Replit Agent reported in the Replit apps, none rerun. This now stands for Q76 too, whose line keeps the second list, merged at Bob's word S488. As first filed: Faults Replit Agent reported in the apps it summarized. None was rerun by the agent or by anyone else, so each is unconfirmed. The Green-Ampt calculator: the unit selector does not convert Green-Ampt and Horton inputs, the Modified Green-Ampt series may lag one timestep, and the Curve Number branch does not accumulate rainfall S107. TypeScript checks fail with 19 diagnostics S97 and 30 errors S98. A published API answers 404 S109. A table request answers 404 and the README describes a reader with no upload where the server accepts uploads S103. Change notes say features were removed that the source still holds S105. A README counts nine calculators where the registry holds 30 S101. A footer says 53 pages where the data holds 54 S110. A month with no data averages to zero S112.",
    "idle": 38,
    "stale": true,
    "score": 128
@@ -1622,74 +1129,6 @@
    "score": 88
   },
   {
-   "id": "Q74",
-   "kind": "question",
-   "title": "Q74: Seventeen more app summaries, S114 to S130, were written by Replit Agent inside each app's Replit project on 15 November 2026 and none has been read…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Seventeen more app summaries, S114 to S130, were written by Replit Agent inside each app's Replit project on 15 November 2026 and none has been read by Bob. Each says so in its last lines. Until he has read one, its source page and its app page are an agent's reading of the code. With Q67 that is thirty-five. Sources: S114, S130; the list is on Replit apps: the second seventeen summaries. Added 2026-11-15, later the same day: an eighteenth, S131, the SWMM5 Control Rule Editor, which makes thirty-six. Its date: is the day of the summary and its source names no AI tool, so it also belongs under Q75 and Q80. And a nineteenth, S132, the SWMM5 & EPANET INP Explorer, which makes thirty-seven; its date: is also the day of the summary (Q75). And a twentieth, S133, the SWMM5 .inp File Interactive Viewer, which makes thirty-eight; its date: is also the day of the summary (Q75). And a twenty-first, S136, the SWMM5 Topo Network Wizard, which makes thirty-nine; its date: is also the day of the summary (Q75). Added 2026-11-15, in the evening: six more, S137 to S142, the SWMM Documents Explorer, the SWMM5 Quizzer, SWMMCRAFT, SWMM5Wiki, BobSWMM Writer and the ICM PRN File Reader, which makes forty-five; they are listed on Replit apps: six more summaries. And six more, S145 to S150, the ICM Ruby to Nano Banana Prompt, InfoSewer to InfoWorks ICM, a second SWMManywhere Explorer, the OpenSWMM Engine app, the EPANET Quizzer and the InfoWorks ICM Ruby Script Runner, which makes fifty-one; they are listed on Replit apps: a fourth set of six summaries. And the alpha.2 summary of the OpenSWMM Engine app, S153, which makes fifty-two.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
-  },
-  {
-   "id": "Q75",
-   "kind": "question",
-   "title": "Q75: Dates and versions in the seventeen that are not release facts.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Dates and versions in the seventeen that are not release facts. Five give the day the summary was written as date:: S119, S120, S123, S125, S129. Two give the first appearance of a package version in Git, 29 August 2025 S126 and 22 November 2025 S121. Two are version 0.0.0 for apps their change lists show as published S123 S124. One uses the day of the summary as its version, 2026.11.15, where its README says 1.0 (2025) S125. One is the bare number 2 S114. One shows 1.0 in its footer, 1.0.0 in its configuration and 0.0.0 in its package S115; one shows 1.0 where pyproject.toml says 0.1.0 S120. Bob to give the real version and date of each where he knows it. Added 2026-11-15, in the evening, for the six: one gives the day of the summary as date: S138. Four give the newest commit date: 11 February 2026 S137 S141, 25 December 2025 S139 and 28 August 2025 S140. One gives the first Git record of its version, 5 August 2025, though all ten listed changes are from 22 July 2026 S142. One app shows version 2.1.0 on its screens and 1.0.0 in its package S141. For S145 to S150: three give the day of the summary as date: S147 S148 S149. One gives the newest commit date, 12 February 2026 S146. Two give the first Git record of their version, 19 November 2025 S145 and 7 November 2025 S150. The alpha.2 summary of the OpenSWMM Engine app also gives the day of the summary S153.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q76",
-   "kind": "question",
-   "title": "Q76: Faults Replit Agent reported in the seventeen.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Faults Replit Agent reported in the seventeen. None was rerun by the agent or by anyone else, so each is unconfirmed. EPANET for SWMM5 Experts: cToNswmm(130, 2.0) returned 0.00846 where its own check expects about 0.0109, and an SI display multiplies a dimensionless ratio by a length conversion S115. SWMM5 Explorer: the browser engine is a no-op stub, four engine version labels disagree, and /code fails with a Tooltip error S116. BatchSWMM56: 1 of 550 tests fails, in the Hydra worker test S117. Code Rosetta Stone: the published /api/engines answers 404 S119. SWMM5 Modeler: a sample described as 22 subcatchments holds 58, CMS input sits under CFS labels, and both type checks fail S123. Kinematic Wave Router: the test runner passes zero of eight because the assertions never run, and the loop solver did not converge in 20 iterations S125. TypeScript checks fail in five apps: S114, S123, S124, S127, S129. SWMM Ecosystem's Source page returns mock file text S126. Hindsight Prophet's stats endpoint returns zero when storage fails S121. Added 2026-11-15, in the evening, for the six, none rerun: SWMMCRAFT's loop processes one rainfall increment too many, so a 1-hour storm at 1 inch/hour gave 1.5 inches of rain, and its Horton code has no equivalent time S139. The SWMM5 Quizzer's category routes do not filter, its timed mode sets no deadline, its Simulation Quiz says a SWMM simulation runs and uses stored data, and two stale totals (220 and 125) stand against 250 questions S138. SWMM5Wiki does not grade its storage-node challenge against the stored solution S140. BobSWMM Writer sends a request for Gemini to Claude and stores fixed capture records instead of video frames S141. The ICM PRN File Reader returns uploaded files without authentication, and its parser and dashboard grade continuity and capacity at different thresholds S142. The SWMM Documents Explorer shows 30+ documents and 6 folders against 29 document entries and 4 subfolders S137. TypeScript checks fail in three S139 S140 S141. Bob wrote at 17:27 the same day that he had fixed \"the prn problem\" in the ICM PRN File Reader S143; asked which, he answered at 17:28 \"the file that anyone can read\" S144. The open file list is fixed on Bob's word; the differing thresholds stay as reported; no summary of the fixed version has come in. For S145 to S150, none rerun: TypeScript checks fail with 34 diagnostics S145, 1 S147 and 2 S149; the ICM Ruby to Nano Banana Prompt keeps SWMM5 workflow wording in its page title and names reference files that are not there S145; the InfoSewer guide shows an Invalid hook call warning S146; the OpenSWMM Engine app ran one of its six samples S148. The InfoWorks ICM Ruby Script Runner ran visitors' Ruby on the server behind a filter that is not a sandbox S150; Bob deleted it S152.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q77",
-   "kind": "question",
-   "title": "Q77: Names in the seventeen.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Names in the seventeen. Three apps carry Rosetta Stone in their names: SWMM5 Rosetta Stone, which this wiki has called Code Rosetta Stone S47 S119; EPANET for SWMM5 Experts - The Rosetta Stone S115; and the St. Venant Solver Rosetta Stone S75. Site names that do not say what the app is: mirofish-swmm for SWMM5 Modeler S123, historical-mystery for Historical Water Inventions S129, icm-new-view for an app named ICM InfoWorks S127, swmm-history for SWMM Ecosystem S126. An app at version 4.6 is named EPANET 2.3 Generator and also generates SWMM models S128. Bob to say which name each app should go by here. Added 2026-11-15, later the same day: two apps are INP viewers by name. The SWMM5 .inp File Viewer has the file name swmm-5-inp-reader S105; the SWMM5 & EPANET INP Explorer has the file name swmm-inp-viewer and the address swmm5epanetinpviewer.com S132. A third is the SWMM5 .inp File Interactive Viewer, with the file name social-network-analyzer, the Replit project SWMM5NetworkAnalyzer and the address swmm5filestats.com S133. Added 2026-11-15, in the evening: SWMMCRAFT is an infiltration calculator in the Replit project SWMM-Infiltration S139; SWMM5Wiki has the file name gator-swmm and the address gatorbeaverswmm.com S140; BobSWMM Writer has the file name snagit-video-article S141; the SWMM5 Quizzer has the file name quiz-master S138. Three apps compute infiltration in their own code: S107, S108 and S139. Two apps are named SWMManywhere Explorer, with the file names swmmanywhere-explorer S122 and swm-explorer S147. ICM Ruby to Nano Banana Prompt has the file name icm-flow-visualizer and the address swmm5toicmswmmworkflow.com S145. InfoSewer to InfoWorks ICM has the file name data-sewer S146.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
    "id": "Q78",
    "kind": "question",
    "title": "Q78: The SWMM and ICM St.",
@@ -1722,74 +1161,6 @@
    "idle": 38,
    "stale": false,
    "score": 88
-  },
-  {
-   "id": "Q80",
-   "kind": "question",
-   "title": "Q80: Which AI built each of the seventeen.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Which AI built each of the seventeen. Five summaries say Git names Replit Agent: S118, S119, S121, S126, S127. Three find an agent label that names no tool: S116, S123, S125. Nine say the records do not identify a tool: S114, S115, S117, S120, S122, S124, S128, S129, S130. Bob to say, as for Q71. Added 2026-11-15, in the evening, for the six: Git names Replit Agent in one S142; one finds an agent label that names no tool S139; four say the records do not identify a tool S137 S138 S140 S141, and of those BobSWMM Writer calls Claude and Gemini when it runs S141. For S145 to S150: Git labels agent-authored commits Agent in one S150; four say the records do not identify a tool S146 S147 S148 S149; one names no builder S145. Two call a model when they run: Gemini S145 and gpt-5 S150.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q81",
-   "kind": "question",
-   "title": "Q81: Bob's better received LinkedIn posts.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Bob's better received LinkedIn posts. Two are recorded, with counts read from one screenshot of 15 November 2026: 168 reactions, 8 comments, 9 reposts and 16,607 impressions for a post on OpenSWMM 6 and HydroCouple, and 165, 29, 1 and 8,476 for a personal post S134. Missing: the link and date of each; whether the personal post is the post of 14 November 2026 S94; whether the lower strip of the screenshot is that post's, which is only the agent's reading; and what a usual post of his gets, without which \"better received\" has no baseline. Bob to give the two links, and, if he wants more posts tracked, an export of his LinkedIn post analytics for raw/linkedin/. Added 2026-11-15, later the same day: the list of 50 posts S135 settles two parts. The personal post is the post of 14 November 2026, and the lower strip is its. Still open: the links and dates (the list gives ages; \"2d\" for that post on the afternoon of 15 November does not sit easily with \"from yesterday\" in S91); the reposts, 9 and 1 on the screenshot and none shown on the list; which LinkedIn page and period the list is; and what a usual post gets, since the list stops at 6,587 impressions.",
-   "idle": 38,
-   "stale": true,
-   "score": 128
-  },
-  {
-   "id": "Q82",
-   "kind": "question",
-   "title": "Q82: A difference that may not be one.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-15",
-   "updated": "2026-11-15",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "A difference that may not be one. The SWMMCRAFT summary reports that the Curve Number reference page shows Q = (P - Ia)^2 / (P - Ia + S) while the server uses the denominator P + 0.8 S, and calls the two different S139. The same file says the server sets Ia = 0.2 S. With that, P - Ia + S = P - 0.2 S + S = P + 0.8 S (our algebra), so the two formulas give the same value. The finding is an AI-written passage, not checked against the code; the algebra says the reference page and the server agree in value and differ in form. Settle by a run of both or by Bob.",
-   "idle": 38,
-   "stale": false,
-   "score": 88
-  },
-  {
-   "id": "Q84",
-   "kind": "question",
-   "title": "Q84: Three more summaries written by Claude from app pages, at Bob's request of 16 November 2026: modpods, for a SWMM person S155, the Evidence Atlas…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-16",
-   "updated": "2026-11-16",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Three more summaries written by Claude from app pages, at Bob's request of 16 November 2026: modpods, for a SWMM person S155, the Evidence Atlas S156 and LSTM + SWMM5 S157. Nothing was rerun to write them. Bob to read each, then embed it in the app or replace it. Three gaps the pages themselves show: the modpods explainer and the Atlas carry no AI-use note, no version and no author's name; none of the three has a Doc tab or a technical summary file; and the LSTM page does not credit Amin Talei, whose name the Netlify site carries S157. The explainer's Netlify site name spells the method \"modmods\".",
-   "idle": 37,
-   "stale": true,
-   "score": 127
   },
   {
    "id": "Q88",
@@ -1826,23 +1197,6 @@
    "score": 126
   },
   {
-   "id": "Q92",
-   "kind": "question",
-   "title": "Q92: Chapter 5 of the EPA hydraulics manual has the same loss as Q60.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-16",
-   "updated": "2026-11-16",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Chapter 5 of the EPA hydraulics manual has the same loss as Q60. raw/manuals/EPASWMMVOLUMEIIHYDRAULICS.md runs from page 79 to page 81 and from page 101 to page 103. Lost: page 80 (Figures 5-2 and 5-3, the graphs of the circular-shape tables), and page 102 (when interval enumeration takes fewer iterations than Ridder's method, the end of section 5.5.1, and the start of 5.5.2 with Equation 5-33 for normal depth). Equation 5-26, the trapezoidal-rule volume of a tabular storage curve, was an image and is not in the text S60. Bob to decide, as for Q60.",
-   "idle": 37,
-   "stale": true,
-   "score": 127
-  },
-  {
    "id": "Q98",
    "kind": "question",
    "title": "Q98: Should the wiki tie its network objects to the Flow Systems Ontology?",
@@ -1860,23 +1214,6 @@
    "score": 87
   },
   {
-   "id": "Q99",
-   "kind": "question",
-   "title": "Q99: Eight more summaries written by Claude from app pages, on 16 November 2026 at Bob's request, which he then uploaded: SWMM 3 Runoff & Transport S193,…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-17",
-   "updated": "2026-11-17",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Eight more summaries written by Claude from app pages, on 16 November 2026 at Bob's request, which he then uploaded: SWMM 3 Runoff & Transport S193, SWMM 4 Twin Engines S194, swmm5-kw S195, SWMM5 RASPIPE S196, Two Engines, One Town S198, Seven SWMM Engines S199, One SWMM S200 and One Model, Three Engines S202. Nothing was rerun to write them. Bob to read each, then embed it in the app or replace it. The other three of the batch ship with their apps: S192, S197 and S201.",
-   "idle": 36,
-   "stale": true,
-   "score": 126
-  },
-  {
    "id": "Q104",
    "kind": "question",
    "title": "Q104: Keeping the working assets available without Bob.",
@@ -1889,23 +1226,6 @@
     "wiki/open-questions.md"
    ],
    "body": "Keeping the working assets available without Bob. Which repositories, apps, domains and model collections matter; who can maintain them; where verified copies are kept; how to restore one. Of the 94 ingested app summaries, 29 name a GitHub repository or a live Netlify address, 16 name only a Claude artifact and 49 name neither (counted on Start here). With Bob's say, Claude can read the live addresses from his Netlify account, read-only, and file them as a note. Accounts and who holds them belong outside this public repository. Raised by ChatGPT's review of 17 November 2026. Bob to decide. On 17 November 2026 Bob deployed the 62 apps uploaded that day to Netlify, and their addresses were read from his account, read-only, and filed as a note S205. After that ingest, 91 of the 156 ingested app summaries can be reached (Start here).",
-   "idle": 36,
-   "stale": true,
-   "score": 126
-  },
-  {
-   "id": "Q105",
-   "kind": "question",
-   "title": "Q105: Review by someone other than Bob.",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-17",
-   "updated": "2026-11-17",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Review by someone other than Bob. reviewed: records only Bob's reading. The review's proposal: keep it as his, and add fields for another reviewer's name, the date, what was checked and the evidence, so that another person's review never reads as his approval. A schema change, so Bob to decide.",
    "idle": 36,
    "stale": true,
    "score": 126
@@ -1943,40 +1263,6 @@
    "idle": 36,
    "stale": true,
    "score": 126
-  },
-  {
-   "id": "Q108",
-   "kind": "question",
-   "title": "Q108: Fifty-six more summaries written by Claude from app pages on 17 November 2026, at Bob's request, which he uploaded that day with six that ship with…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-17",
-   "updated": "2026-11-19",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Fifty-six more summaries written by Claude from app pages on 17 November 2026, at Bob's request, which he uploaded that day with six that ship with their apps. Nothing was rerun to write them. Bob to read each, then embed it in the app or replace it. Ingested so far: The Runoff Block S206, Visual SWMM S207, SWMM Canon S208, The Rigid Column Test S209, SWMM5 Implicit Box Solver Test Bench S210, SWMM5 Self-Regeneration S211, SWMM5 Residual Walk S212, Low-Spot Census S213, Lead Pump Pointer S214, SWMM Trouble Graph S215, SWMM Rhythm Detector S216, SWMM Run Supervisor S217, SWMM Claim Frontier S218, SWMM Clean Repro S219, swmm5-rs Side by Side S220, swmm5-rust in RustGIS S221, SWMM5+ Bench S222, SWMM5+ Branch Atlas S223; and, from the second batch, Four Ways to K S225, Hedron Walk S226, Kleinian SWMM S227, Logic-Based Generative SWMM5 S228, Rule 110 in SWMM5 S229, SWMM Rooms S232, SWMM Hydraulic Library S233, SWMM Inlet Library S234, SWMM PDF Wizard S235, Water on the Road S236, Quantile Mapping to SWMM5 / SWMM6 S237, Hard Meters, Soft Models S239, Non-Prismatic Channel Lab S240, Quasi-2D Mesh Maker for SWMM5 S241, Walk the Mesh S242. Four of the second batch ship with their apps and are not part of this question; and, from the third batch, ICM 2D Table Atlas S243, ICM Exchange 2026 S244, ICM + InfoDrainage KCS Catalog S245, ICM Sediment Field Guide S246, Meshing Field Guide S247, Network Design Glass Box S248, SRTC Radio for ICM S249, Thirty-One Rubies S250, Understand Anything for SWMM and ICM S251, CHM Reader 2026 S252, Rain-on-Grid Workbench S253, Network Lift S254, IFS Analysis Explorer S255; and, from the fourth batch, OpenSWMM Code S257, Inside hydrocouple.platform S259, Sandbox Companion S260, SWMM6 Hands-On Watershed S261, SWMM5 · SWMM6 Curve Sections S262, SWMM Engine Map S263, Socratic Engine Chat S264, Selective Fidelity S265, Six Tools Workbench S266, BobSWMM App Catalog S267. Two of the fourth batch ship with their apps and are not part of this question. Fifty-six in all. Three of them have new versions, each the same text with Claude's patch notes added on 19 November 2026: Visual SWMM S384, SWMM6 Hands-On Watershed S385 and Four Ways to K S386.",
-   "idle": 34,
-   "stale": true,
-   "score": 124
-  },
-  {
-   "id": "Q111",
-   "kind": "question",
-   "title": "Q111: Twenty-seven summaries written by Claude from app pages on 17 and 18 November 2026, at Bob's request, which he uploaded on 18 November with five…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-11-18",
-   "updated": "2026-11-18",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Twenty-seven summaries written by Claude from app pages on 17 and 18 November 2026, at Bob's request, which he uploaded on 18 November with five that ship with their apps (S268, S272, S289, S290, S291). Nothing was rerun to write them. Bob to read each, then embed it in the app or replace it: S269, S270, S271, S273, S274, S275, S276, S277, S278, S279, S280, S281, S282, S283, S284, S285, S286, S287, S288, S292, S293, S294, S295, S296, S297, S298, S299.",
-   "idle": 35,
-   "stale": true,
-   "score": 125
   },
   {
    "id": "Q119",
@@ -2047,23 +1333,6 @@
    "score": 72
   },
   {
-   "id": "Q135",
-   "kind": "question",
-   "title": "Q135: What comes next for the Lean work, if anything?",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-12-05",
-   "updated": "2026-12-12",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "What comes next for the Lean work, if anything? The README names the next rung, a theorem that lookup is monotone on [0,1] S425; the Claude answer names table interpolation, Preissmann slot width and node continuity S427. Neither is started. Bob to say. Added 9 December 2026: the corpus census note suggests xsectsetParams's accept set as a target (AI-written passage) S434. Added 12 December 2026: four sources now show what came next, each saying in its AI-use section that Bob chose the target: RTK S445, OpenSWMM 6 lookups S447, dynamic wave and runoff S448, SWMM5+ S449. Left open for Bob to tick or restate.",
-   "idle": 11,
-   "stale": true,
-   "score": 101
-  },
-  {
    "id": "Q136",
    "kind": "question",
    "title": "Q136: Where do the three short links in Corinne Wiesner-Friedman's openswmm-mentor post lead (https://lnkd.in/dq3KzWEc after \"mentor\" plugin,…",
@@ -2093,23 +1362,6 @@
     "wiki/open-questions.md"
    ],
    "body": "Two counts in Quiet Failure 1.2.0 disagree with its own tables. user4 is called \"the 209-conduit network\" while every table scores 204 links, and user5 under roughness × 1.25 has 185 of 257 links at flow NSE 0.9 or better in one table and \"73 of 258 links fall below 0.9\" in another. Were five user4 links left out under the 1 L/s floor, and is user5 257 links or 258? Sources: S431.",
-   "idle": 15,
-   "stale": false,
-   "score": 65
-  },
-  {
-   "id": "Q138",
-   "kind": "question",
-   "title": "Q138: On EXTRAN Example 1, conduit 8060 peaks at 67.6 cfs in the rebuilt EXTRAN 4.4H, against 44.2 cfs in the 1988 manual's Table 3-2 (an OCR reading the…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-12-08",
-   "updated": "2026-12-08",
-   "waiting_on": "agent",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "On EXTRAN Example 1, conduit 8060 peaks at 67.6 cfs in the rebuilt EXTRAN 4.4H, against 44.2 cfs in the 1988 manual's Table 3-2 (an OCR reading the source marks as doubtful) and 43.7 cfs from EPA SWMM 5.2.4. Is the 4.4H figure a spike in the rebuild, or is the manual reading wrong? A check of the scanned page would settle the manual's number. Sources: S431.",
    "idle": 15,
    "stale": false,
    "score": 65
@@ -2166,23 +1418,6 @@
    "score": 94
   },
   {
-   "id": "Q143",
-   "kind": "question",
-   "title": "Q143: Three app summaries written by Claude from the published page under app rule 6, with nothing rerun: Streets to SWMM 0.9.4, How SWMM6 Works and…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Three app summaries written by Claude from the published page under app rule 6, with nothing rerun: Streets to SWMM 0.9.4, How SWMM6 Works and Master SWMM PDF. Bob to read them. Sources: S442, S443, S444.",
-   "idle": 13,
-   "stale": true,
-   "score": 103
-  },
-  {
    "id": "Q144",
    "kind": "question",
    "title": "Q144: How many SwmmDynwave theorems and findings are there?",
@@ -2200,23 +1435,6 @@
    "score": 61
   },
   {
-   "id": "Q145",
-   "kind": "question",
-   "title": "Q145: The Lean READMEs are AI-drafted, and every engine run in them is Claude's: 22 findings in EPA SWMM 5.2.4 plus R1 to R3 S445 S448 and 22 in SWMM5+…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-12-12",
-   "updated": "2026-12-12",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "The Lean READMEs are AI-drafted, and every engine run in them is Claude's: 22 findings in EPA SWMM 5.2.4 plus R1 to R3 S445 S448 and 22 in SWMM5+ S449. Bob to say which of them he has rerun or read, and which should get register IDs. Finding 19 of SWMM5+ already agrees with S-1 and S-2 of the Mirab Test Bench S82.",
-   "idle": 11,
-   "stale": true,
-   "score": 101
-  },
-  {
    "id": "Q146",
    "kind": "question",
    "title": "Q146: Bob to decide whether source pages that rest on a repository carry sourcerepo: and sourcecommit: in their front matter.",
@@ -2229,23 +1447,6 @@
     "wiki/open-questions.md"
    ],
    "body": "Bob to decide whether source pages that rest on a repository carry sourcerepo: and sourcecommit: in their front matter. On 19 December 2026 tools/drift.py found 93 commits recorded in the text of 74 source pages; it could not tie 31 of them to a repository, because the page names the program but not OWNER/REPO. The two fields would let it check every one. Adding them is a change to the page rules in CLAUDE.md. Sources: none; a tooling question.",
-   "idle": 4,
-   "stale": false,
-   "score": 94
-  },
-  {
-   "id": "Q150",
-   "kind": "question",
-   "title": "Q150: Bob to say whether the six SWMM 1 listing findings in the build notes (DPSI 67, the DNORM table, TSTC 45, KFLAG at TRTD566 and STRD402, 28.3 at…",
-   "list": "unsorted",
-   "area": "Open questions: Gaps to decide",
-   "added": "2026-12-19",
-   "updated": "2026-12-19",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/open-questions.md"
-   ],
-   "body": "Bob to say whether the six SWMM 1 listing findings in the build notes (DPSI 67, the DNORM table, TSTC 45, KFLAG at TRTD566 and STRD402, 28.3 at TREA776, the pi values) get F numbers in the findings register, as F-0015 to F-0028 did at his word. Sources: S453.",
    "idle": 4,
    "stale": false,
    "score": 94
@@ -2319,23 +1520,6 @@
    "score": 258
   },
   {
-   "id": "R:byte-for-byte-gate",
-   "kind": "review",
-   "title": "Read what changed on \"Byte-for-byte gate\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/byte-for-byte-gate.md"
-   ],
-   "body": "2026-12-04 (lint): S01 added to the sources list; the page already cites it",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:calibration-validation-uncertainty",
    "kind": "review",
    "title": "Read what changed on \"Calibration, validation and uncertainty\"",
@@ -2404,23 +1588,6 @@
    "score": 244
   },
   {
-   "id": "R:dynamic-wave-measured",
-   "kind": "review",
-   "title": "Read what changed on \"Dynamic wave in SWMM 5.2.4, measured\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/dynamic-wave-measured.md"
-   ],
-   "body": "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph keeps its Residual Walk half and lost its opening, Two apps test the iteration; its closing sentence, Both summaries Claude wrote from the pages (Q108), became Claude wrote its summary from the page (Q108). The 18 November paragraph keeps its GRAVITY sentence and lost its opening sentence. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
    "id": "R:dynamic-wave-other-schemes",
    "kind": "review",
    "title": "Read what changed on \"Other schemes inside SWMM 5's dynamic wave\"",
@@ -2436,40 +1603,6 @@
    "idle": 4,
    "stale": false,
    "score": 244
-  },
-  {
-   "id": "R:dynamic-wave-routing",
-   "kind": "review",
-   "title": "Read what changed on \"Dynamic wave routing\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/dynamic-wave-routing.md"
-   ],
-   "body": "2026-12-01 (split): the stability devices, the measurements and the other schemes moved word for word to three new pages. New here: the paragraph pointing to them. The Compared with ICM line now follows Settled. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:dynamic-wave-stability-devices",
-   "kind": "review",
-   "title": "Read what changed on \"Dynamic wave stability: devices, defaults and planned fixes\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/dynamic-wave-stability-devices.md"
-   ],
-   "body": "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph lost its opening, Two more sources on the solver, and its second bullet (RASPIPE, now on Other schemes inside SWMM 5's dynamic wave). Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
   },
   {
    "id": "R:engine-speed-1988-2024",
@@ -2676,23 +1809,6 @@
    "score": 240
   },
   {
-   "id": "R:reading-swmm-output",
-   "kind": "review",
-   "title": "Read what changed on \"Reading SWMM output\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/reading-swmm-output.md"
-   ],
-   "body": "2026-12-04 (lint): S200 taken off the sources list, since no sentence here rests on it",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:shape-curves-transects-storage-curves",
    "kind": "review",
    "title": "Read what changed on \"Shape curves, transects and storage curves\"",
@@ -2727,57 +1843,6 @@
    "score": 262
   },
   {
-   "id": "R:swmm-versions-apps",
-   "kind": "review",
-   "title": "Read what changed on \"Apps that hold or run SWMM's versions\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/swmm-versions-apps.md"
-   ],
-   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. In the SWMM Ecosystem paragraph, nothing from it is used above became nothing from it is used in the timeline on SWMM version history, 1969 to 2026. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:swmm-versions-disagreements",
-   "kind": "review",
-   "title": "Read what changed on \"SWMM versions: where the sources disagree\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/swmm-versions-disagreements.md"
-   ],
-   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:swmm-versions-epa-documents",
-   "kind": "review",
-   "title": "Read what changed on \"SWMM versions in EPA's documents and manuals\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/swmm-versions-epa-documents.md"
-   ],
-   "body": "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
    "id": "R:swmm5-to-icm-conversion-checks",
    "kind": "review",
    "title": "Read what changed on \"Checking a SWMM5 model's conversion into ICM\"",
@@ -2793,23 +1858,6 @@
    "idle": 4,
    "stale": false,
    "score": 244
-  },
-  {
-   "id": "R:swmm5-versus-icm-infoworks",
-   "kind": "review",
-   "title": "Read what changed on \"SWMM 5 versus ICM InfoWorks\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/swmm5-versus-icm-infoworks.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes",
-   "idle": 19,
-   "stale": true,
-   "score": 259
   },
   {
    "id": "R:the-missing-specification",
@@ -2880,23 +1928,6 @@
    "score": 253
   },
   {
-   "id": "R:where-languages-part-from-c",
-   "kind": "review",
-   "title": "Read what changed on \"Where languages part from C\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/concepts/where-languages-part-from-c.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S38, the Python README, added to the sentence on x86 NaNs printing -nan",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:agreement-is-the-null",
    "kind": "review",
    "title": "Read what changed on \"Agreement Is the Null (app)\"",
@@ -2931,40 +1962,6 @@
    "score": 255
   },
   {
-   "id": "R:bobs-github-repositories",
-   "kind": "review",
-   "title": "Read what changed on \"Bob's GitHub repositories (where the rest of the material lives)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/bobs-github-repositories.md"
-   ],
-   "body": "2026-12-04 (lint): S60 added to the sources list; the page already cites it",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
-   "id": "R:control-section-lab",
-   "kind": "review",
-   "title": "Read what changed on \"Control Section Lab (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/control-section-lab.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S80 added to the sentence on F6",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:corpus-1729",
    "kind": "review",
    "title": "Read what changed on \"1729-SWMM5-Models-2030 (the corpus)\"",
@@ -2980,23 +1977,6 @@
    "idle": 4,
    "stale": false,
    "score": 244
-  },
-  {
-   "id": "R:cost-allocation-explorer",
-   "kind": "review",
-   "title": "Read what changed on \"Cost Allocation Game Theory Explorer (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/cost-allocation-explorer.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
   },
   {
    "id": "R:epanet",
@@ -3033,23 +2013,6 @@
    "score": 244
   },
   {
-   "id": "R:extran",
-   "kind": "review",
-   "title": "Read what changed on \"EXTRAN\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/extran.md"
-   ],
-   "body": "2026-12-04 (lint): citations to S181, S182 and S183 added to the 16 November sentence on Bob's four April 2025 articles; S08 taken off the sources list, since no sentence here rests on it",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:hec-ras",
    "kind": "review",
    "title": "Read what changed on \"HEC-RAS\"",
@@ -3082,23 +2045,6 @@
    "idle": 4,
    "stale": false,
    "score": 244
-  },
-  {
-   "id": "R:inside-the-network-cfd",
-   "kind": "review",
-   "title": "Read what changed on \"Inside the Network (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/inside-the-network-cfd.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S76 added to the 479 against 480 records finding",
-   "idle": 19,
-   "stale": true,
-   "score": 259
   },
   {
    "id": "R:kleinian-swmm",
@@ -3135,23 +2081,6 @@
    "score": 244
   },
   {
-   "id": "R:lstm-swmm5-app",
-   "kind": "review",
-   "title": "Read what changed on \"LSTM + SWMM5 (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/lstm-swmm5-app.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S157 added to the Calibration paragraph",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:master-swmm-pdf",
    "kind": "review",
    "title": "Read what changed on \"Master SWMM PDF (app)\"",
@@ -3184,23 +2113,6 @@
    "idle": 13,
    "stale": true,
    "score": 253
-  },
-  {
-   "id": "R:mirab-test-bench",
-   "kind": "review",
-   "title": "Read what changed on \"Mirab Test Bench (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/mirab-test-bench.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S82 added to Result 2, the 449-file census",
-   "idle": 19,
-   "stale": true,
-   "score": 259
   },
   {
    "id": "R:ommatidia-flyover",
@@ -3237,23 +2149,6 @@
    "score": 240
   },
   {
-   "id": "R:openswmm-forum",
-   "kind": "review",
-   "title": "Read what changed on \"OpenSWMM.org (the forum)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/openswmm-forum.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S10, the top 25 tally, added to the What was asked line; 2026-12-04 (lint): a citation to S09 added to the 20 MB export",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
    "id": "R:quiet-failure",
    "kind": "review",
    "title": "Read what changed on \"Quiet Failure (app)\"",
@@ -3269,23 +2164,6 @@
    "idle": 11,
    "stale": true,
    "score": 251
-  },
-  {
-   "id": "R:robert-dickinson-career-notes",
-   "kind": "review",
-   "title": "Read what changed on \"Robert (Bob) Dickinson: career notes from the sources\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/robert-dickinson-career-notes.md"
-   ],
-   "body": "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Two references now name the main page: in the table above became in the table on Robert (Bob) Dickinson, and The table row above became The table row on Robert (Bob) Dickinson. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
   },
   {
    "id": "R:robert-dickinson-positions",
@@ -3305,23 +2183,6 @@
    "score": 262
   },
   {
-   "id": "R:robert-dickinson-record",
-   "kind": "review",
-   "title": "Read what changed on \"Robert (Bob) Dickinson: his record, counted\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/robert-dickinson-record.md"
-   ],
-   "body": "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Everything else is as Bob read it.",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
    "id": "R:robert-dickinson",
    "kind": "review",
    "title": "Read what changed on \"Robert (Bob) Dickinson\"",
@@ -3334,23 +2195,6 @@
     "wiki/entities/robert-dickinson.md"
    ],
    "body": "2026-12-01 (split): the career notes, positions and disagreements, and the counted record moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S403 ingest): a paragraph added after the table, headed Added 1 December 2026 (S403)",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:rules-for-responsible-modeling-app",
-   "kind": "review",
-   "title": "Read what changed on \"Rules for Responsible Modeling (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/rules-for-responsible-modeling-app.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
    "idle": 22,
    "stale": true,
    "score": 262
@@ -3577,57 +2421,6 @@
    "score": 255
   },
   {
-   "id": "R:teacher-forced-swmm",
-   "kind": "review",
-   "title": "Read what changed on \"Teacher-Forced SWMM (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/teacher-forced-swmm.md"
-   ],
-   "body": "2026-12-04 (lint): a citation to S79 added to the sentence on the exposure ratio and the 5-minute window",
-   "idle": 19,
-   "stale": true,
-   "score": 259
-  },
-  {
-   "id": "R:under-load",
-   "kind": "review",
-   "title": "Read what changed on \"Under Load (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/under-load.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:world-rainfall-pattern-painter",
-   "kind": "review",
-   "title": "Read what changed on \"World Rainfall Pattern Painter (app)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/entities/world-rainfall-pattern-painter.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
    "id": "R:open-questions",
    "kind": "review",
    "title": "Read what changed on \"Open questions\"",
@@ -3639,7 +2432,7 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added; 2026-12-19 (S450 to S453 ingest): Q147 to Q150 added; 2026-12-19 (S454 to S464 ingest): Q151 to Q155 added; 2026-12-19 (S471 to S485 ingest): Q152 and Q154 ticked, settled by sources; Q139, Q140, Q141 and Q148 extended; Q156 to Q158 added; 2026-12-23 (S486 ingest): Q124, Q142, Q156 and Q158 extended with what the OpenSWMM source shows; none ticked",
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added; 2026-12-19 (S450 to S453 ingest): Q147 to Q150 added; 2026-12-19 (S454 to S464 ingest): Q151 to Q155 added; 2026-12-19 (S471 to S485 ingest): Q152 and Q154 ticked, settled by sources; Q139, Q140, Q141 and Q148 extended; Q156 to Q158 added; 2026-12-23 (S486 ingest): Q124, Q142, Q156 and Q158 extended with what the OpenSWMM source shows; none ticked; 2026-12-23 (S488 ingest): at Bob's word 14 ticked, 22 dropped, 17 merged into Q33, Q52, Q60 and Q69; Q159 split from Q61; Q56 extended with his choice",
    "idle": 0,
    "stale": false,
    "score": 240
@@ -3781,74 +2574,6 @@
    "score": 262
   },
   {
-   "id": "R:S61-cost-allocation-explorer-app-md",
-   "kind": "review",
-   "title": "Read what changed on \"S61: Cost Allocation Game Theory Explorer, technical summary (app .md, v1.0.1)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/sources/S61-cost-allocation-explorer-app-md.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:S62-rules-for-responsible-modeling-app-md",
-   "kind": "review",
-   "title": "Read what changed on \"S62: Rules for Responsible Modeling, technical summary (app .md, v2026.1.2)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/sources/S62-rules-for-responsible-modeling-app-md.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:S65-world-rainfall-pattern-painter-app-md",
-   "kind": "review",
-   "title": "Read what changed on \"S65: World Rainfall Pattern Painter, technical summary (app .md, v3.2.0)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/sources/S65-world-rainfall-pattern-painter-app-md.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
-   "id": "R:S77-under-load-app-md",
-   "kind": "review",
-   "title": "Read what changed on \"S77: Under Load, technical summary (app .md, v1.4.0)\"",
-   "list": "should",
-   "area": "Review",
-   "added": "2026-12-01",
-   "updated": "2026-12-01",
-   "waiting_on": "bob",
-   "links": [
-    "wiki/sources/S77-under-load-app-md.md"
-   ],
-   "body": "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so",
-   "idle": 22,
-   "stale": true,
-   "score": 262
-  },
-  {
    "id": "R:start-here",
    "kind": "review",
    "title": "Read what changed on \"Start here\"",
@@ -3868,7 +2593,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 124 wiki pages you have never reviewed",
+   "title": "Read the 125 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -3888,7 +2613,7 @@
     "wiki/concepts/swmm-in-lean-set.md",
     "wiki/concepts/swmm1-listing-faults.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm-in-lean-set.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/epanet23-lean.md, wiki/entities/extran3-lean.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/hecras1d-lean.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm1-lean.md, wiki/entities/swmm4-lean.md, wiki/entities/swmm5-diffwave.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-raspipe-lean.md, wiki/entities/swmm5-transport-lean.md, wiki/entities/swmm5-transport.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5-xsect-rattle.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmm6-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md, wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md, wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md, wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md, wiki/sources/S453-note-swmm1-engine-build-notes.md, wiki/sources/S454-swmm1-lean-readme.md, wiki/sources/S455-extran3-lean-readme.md, wiki/sources/S456-swmm4-lean-readme.md, wiki/sources/S457-swmm5-transport-readme.md, wiki/sources/S458-swmm5-transport-lean-readme.md, wiki/sources/S459-swmm5-diffwave-readme.md, wiki/sources/S460-swmm5-xsect-rattle-readme.md, wiki/sources/S461-swmm5-raspipe-lean-readme.md, wiki/sources/S462-hecras1d-lean-readme.md, wiki/sources/S463-epanet23-lean-readme.md, wiki/sources/S464-swmm6-lean-readme.md, wiki/sources/S465-swmm6-perl-readme.md, wiki/sources/S466-swmm6-php-readme.md, wiki/sources/S467-swmm6-zig-readme.md, wiki/sources/S468-swmm6-pascal-readme.md, wiki/sources/S469-swmm6-lua-readme.md, wiki/sources/S470-swmm6-mojo-readme.md, wiki/sources/S471-swmm5-xsect-lean-readme-2026-12-14.md, wiki/sources/S472-swmm5-xsect-lean-upstream-check.md, wiki/sources/S473-swmm5-xsect-lean-patch-series.md, wiki/sources/S474-swmm5-xsect-lean-wider-corpus.md, wiki/sources/S475-swmm5-xsect-lean-wasm.md, wiki/sources/S476-swmm5-xsect-lean-swmm6-check.md, wiki/sources/S477-swmm5-xsect-lean-upstream-ranking.md, wiki/sources/S478-swmm5-xsect-lean-windows-build.md, wiki/sources/S479-swmm5-kw-readme-2026-12-15.md, wiki/sources/S480-swmm5-kw-findings.md, wiki/sources/S481-swmm5-kw-app-md-v1-3-0.md, wiki/sources/S482-swmm5-raspipe-readme.md, wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md, wiki/sources/S484-corpus-1729-readme-2026-12-12.md, wiki/sources/S485-corpus-1729-census-fixes.md, wiki/sources/S486-note-openswmm-engine-lean-fixes.md, wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm-in-lean-set.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/epanet23-lean.md, wiki/entities/extran3-lean.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/hecras1d-lean.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm1-lean.md, wiki/entities/swmm4-lean.md, wiki/entities/swmm5-diffwave.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-raspipe-lean.md, wiki/entities/swmm5-transport-lean.md, wiki/entities/swmm5-transport.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5-xsect-rattle.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmm6-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md, wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md, wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md, wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md, wiki/sources/S453-note-swmm1-engine-build-notes.md, wiki/sources/S454-swmm1-lean-readme.md, wiki/sources/S455-extran3-lean-readme.md, wiki/sources/S456-swmm4-lean-readme.md, wiki/sources/S457-swmm5-transport-readme.md, wiki/sources/S458-swmm5-transport-lean-readme.md, wiki/sources/S459-swmm5-diffwave-readme.md, wiki/sources/S460-swmm5-xsect-rattle-readme.md, wiki/sources/S461-swmm5-raspipe-lean-readme.md, wiki/sources/S462-hecras1d-lean-readme.md, wiki/sources/S463-epanet23-lean-readme.md, wiki/sources/S464-swmm6-lean-readme.md, wiki/sources/S465-swmm6-perl-readme.md, wiki/sources/S466-swmm6-php-readme.md, wiki/sources/S467-swmm6-zig-readme.md, wiki/sources/S468-swmm6-pascal-readme.md, wiki/sources/S469-swmm6-lua-readme.md, wiki/sources/S470-swmm6-mojo-readme.md, wiki/sources/S471-swmm5-xsect-lean-readme-2026-12-14.md, wiki/sources/S472-swmm5-xsect-lean-upstream-check.md, wiki/sources/S473-swmm5-xsect-lean-patch-series.md, wiki/sources/S474-swmm5-xsect-lean-wider-corpus.md, wiki/sources/S475-swmm5-xsect-lean-wasm.md, wiki/sources/S476-swmm5-xsect-lean-swmm6-check.md, wiki/sources/S477-swmm5-xsect-lean-upstream-ranking.md, wiki/sources/S478-swmm5-xsect-lean-windows-build.md, wiki/sources/S479-swmm5-kw-readme-2026-12-15.md, wiki/sources/S480-swmm5-kw-findings.md, wiki/sources/S481-swmm5-kw-app-md-v1-3-0.md, wiki/sources/S482-swmm5-raspipe-readme.md, wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md, wiki/sources/S484-corpus-1729-readme-2026-12-12.md, wiki/sources/S485-corpus-1729-census-fixes.md, wiki/sources/S486-note-openswmm-engine-lean-fixes.md, wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md, wiki/sources/S488-note-pile-card-choices.md",
    "idle": null,
    "stale": false,
    "score": 140

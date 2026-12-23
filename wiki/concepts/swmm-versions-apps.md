@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S126, S206, S207, S257]
 tags: [swmm-history, timeline]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. In the SWMM Ecosystem paragraph, nothing from it is used above became nothing from it is used in the timeline on SWMM version history, 1969 to 2026. Everything else is as Bob read it."
 ---
 Apps that catalog, hold or run SWMM's versions side by side. Part of [SWMM version history, 1969 to 2026](swmm-version-history.md).
 

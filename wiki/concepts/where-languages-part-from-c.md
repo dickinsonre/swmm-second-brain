@@ -5,7 +5,6 @@ updated: 2026-12-04
 sources: [S38, S39, S40, S43, S44, S45, S46, S47, S48, S49, S50, S51, S53, S54, S70, S270]
 tags: [translation, numerics]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S38, the Python README, added to the sentence on x86 NaNs printing -nan"
 ---
 The traps the SWMM5 translations met: places where a language computes something other than what EPA's C computes on x86-64. Each README lists its own; these are the ones with numbers or a found case.
 

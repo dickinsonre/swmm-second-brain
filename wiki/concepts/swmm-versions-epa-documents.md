@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S60, S86, S185, S193, S194, S199]
 tags: [swmm-history, timeline]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it."
 ---
 What EPA's own documents say about SWMM's versions: the hydraulics manual's table, the user's manuals, the 2006 quality assurance report, Version III and the SWMM 4.4 releases. Part of [SWMM version history, 1969 to 2026](swmm-version-history.md).
 

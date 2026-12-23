@@ -9,7 +9,6 @@ ingested: 2026-11-14
 tags: [apps, calibration, uncertainty, swmm5, wasm, verification, lovable]
 drafted_by: Lovable (an AI app builder)
 reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the line that quoted them now says so"
 ---
 **What it is.** The technical summary that ships with Rules for Responsible Modeling, version 2026.1.2, a Lovable app at https://rulesforresponsiblemodeling.lovable.app. The app holds chapter lessons, micro-apps, a browser SWMM Playground, a browser-local Model Library and a fictional worked case. Raw file: [raw/apps/Rules for Responsible Modeling lessons and browser drainage experiments.md](../../raw/apps/Rules%20for%20Responsible%20Modeling%20lessons%20and%20browser%20drainage%20experiments.md).
 

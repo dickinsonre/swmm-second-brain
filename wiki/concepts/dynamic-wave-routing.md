@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S17, S20, S08, S60]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): the stability devices, the measurements and the other schemes moved word for word to three new pages. New here: the paragraph pointing to them. The Compared with ICM line now follows Settled. Everything else is as Bob read it."
 ---
 Dynamic wave routing solves the full one-dimensional St. Venant equations: continuity and momentum in the conduits and a volume balance at the nodes [S17](../sources/S17-li-routing-options.md). It is the only SWMM5 routing method that handles backwater, entrance and exit losses, flow reversal, pressurized flow, loops and multiple downstream diversions [S17](../sources/S17-li-routing-options.md).
 

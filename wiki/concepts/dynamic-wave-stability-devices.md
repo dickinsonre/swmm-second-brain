@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S60, S62, S22, S10, S55, S185, S186, S192]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph lost its opening, Two more sources on the solver, and its second bullet (RASPIPE, now on Other schemes inside SWMM 5's dynamic wave). Everything else is as Bob read it."
 ---
 How SWMM 5's dynamic wave is kept stable: the devices, their defaults, how they came about, and the fixes Bob has planned. Part of [Dynamic wave routing](dynamic-wave-routing.md).
 

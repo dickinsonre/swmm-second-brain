@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S65, S66, S404]
 tags: [apps, rainfall, design-storms, lovable, verification]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's design-storm generator, built with Lovable and served at https://rain-canvas-studio.lovable.app, with a public API [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). Version 3.2.0 of 2 November 2026; summary rewritten 14 November 2026; MIT license [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). Its site name and `file:` identifier are `rain-canvas-studio` [S65](../sources/S65-world-rainfall-pattern-painter-app-md.md). The method is on [Design storms and temporal patterns](../concepts/design-storm-patterns.md).
 

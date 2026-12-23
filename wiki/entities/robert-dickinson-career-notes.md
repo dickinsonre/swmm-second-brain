@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S90, S91, S93, S94, S185, S187, S190, S189, S188, S11]
 tags: [people]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Two references now name the main page: in the table above became in the table on Robert (Bob) Dickinson, and The table row above became The table row on Robert (Bob) Dickinson. Everything else is as Bob read it."
 ---
 Career facts from the sources that add to the dated table on [Robert (Bob) Dickinson](robert-dickinson.md): comments, a QA report, a press release and a webinar. Part of [Robert (Bob) Dickinson](robert-dickinson.md).
 

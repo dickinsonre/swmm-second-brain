@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S18, S75, S77, S80, S79, S212, S308]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. The 17 November paragraph keeps its Residual Walk half and lost its opening, Two apps test the iteration; its closing sentence, Both summaries Claude wrote from the pages (Q108), became Claude wrote its summary from the page (Q108). The 18 November paragraph keeps its GRAVITY sentence and lost its opening sentence. Everything else is as Bob read it."
 ---
 SWMM 5.2.4's dynamic wave as the apps and a poster measured it: the inertial terms, the relaxation factor, control sections, restarts, the trials and gravity. Part of [Dynamic wave routing](dynamic-wave-routing.md).
 

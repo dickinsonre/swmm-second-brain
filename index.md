@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->124 open and 34 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->76 open and 83 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -857,6 +857,7 @@ App summaries
 - [S485](wiki/sources/S485-corpus-1729-census-fixes.md) (2026-12-09): census fixes, 177 decks changed; two more EPA 5.2.4 faults (SI snowmelt, transect sum).
 - [S486](wiki/sources/S486-note-openswmm-engine-lean-fixes.md) (2026-12-23): OpenSWMM 6 commit messages that name Bob's Lean findings; 22 findings and seven S6 findings changed.
 - [S487](wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md) (2026-12-19): Ommatidia Flyover v1.4.2, app .md; replaces S359.
+- [S488](wiki/sources/S488-note-pile-card-choices.md) (2026-12-23): note, Bob's card choices on the waiting pile; 14 questions ticked, 22 dropped, 17 merged into 4, 28 review flags cleared.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

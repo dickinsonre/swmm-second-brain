@@ -1326,3 +1326,12 @@ Bob: "Refresh the brain from the repos that changed, and list what needs me."
 - Q124, Q142, Q156 and Q158 extended with evidence; none ticked.
 - Numbering: OpenSWMM commit 44e67e80 calls the groundwater booking finding 30; here it is finding 11.
 - Left out: gpt-cmdr/floodproofs (another author's repository; Bob to say), the private repositories, and the storytold/pdfcraft, innovyze/Open-Source-Support and hydrocouple.gui.python changes, which touch no finding here.
+
+## [2026-12-23] review | Bob's choices on the waiting pile: 53 questions closed or merged, 28 review flags cleared (S488)
+Bob asked: "Clear my pile. Run tools/board.py and look at everything waiting on me." He answered by tapping decision cards; the choices are in S488.
+- Ticked, answered by a source: Q01, Q13, Q25, Q28, Q31, Q32, Q42, Q48, Q61, Q82, Q110, Q124, Q135, Q138. Each tick names its source. The Python runs behind Q28 are still to do (T0009).
+- Dropped, not answered: Q36, Q37, Q46, Q54, Q68, Q70, Q71, Q75, Q77, Q80, Q81, Q101, Q105, Q109, Q113, Q114, Q118, Q120, Q121, Q122, Q126, Q149.
+- Merged: Q67, Q74, Q84, Q99, Q108, Q111 and Q143 into Q52; Q47, Q87, Q145 and Q150 into Q33; Q92 into Q60; Q76 into Q69.
+- New: Q159, the kinematic wave time step, split from Q61 because no source here settles it.
+- Q56 extended: Bob chose to keep the PyBME issue drafts for now.
+- The `changed_after_review` line came off 28 pages at his word: 8 with text moved word for word, 12 with citation fixes, 8 with grades removed. Their `reviewed:` dates are unchanged. The text was not compared line by line.

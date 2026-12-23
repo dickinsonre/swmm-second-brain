@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S62, S63, S404]
 tags: [apps, calibration, uncertainty, swmm5, wasm, lovable]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S404 ingest): the review grades with no reviewer on record are dropped at Bob's word (Q38); the sentence that quoted them now says so"
 ---
 Bob's interactive edition of the 2005 book by [William (Bill) James](william-james.md), built with Lovable and served at https://rulesforresponsiblemodeling.lovable.app [S63](../sources/S63-li-edition-53-measure-of-honest-numbers.md). Version 2026.1.2, 14 November 2026, MIT license [S62](../sources/S62-rules-for-responsible-modeling-app-md.md). Its subject is on [Calibration, validation and uncertainty](../concepts/calibration-validation-uncertainty.md).
 

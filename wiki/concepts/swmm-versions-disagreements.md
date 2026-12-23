@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S60, S21, S20, S55, S19, S07, S11]
 tags: [swmm-history, timeline]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from SWMM version history, 1969 to 2026, text moved word for word. New: the opening sentence. Everything else is as Bob read it."
 ---
 Where the sources disagree on SWMM's versions, and which disagreements a primary document has settled. Part of [SWMM version history, 1969 to 2026](swmm-version-history.md).
 

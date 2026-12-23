@@ -5,7 +5,6 @@ updated: 2026-12-01
 sources: [S84, S85, S134, S346, S343, S358, S394]
 tags: [people]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Everything else is as Bob read it."
 ---
 Bob's published work as his apps count it, and how his posts are received. Part of [Robert (Bob) Dickinson](robert-dickinson.md).
 

@@ -5,7 +5,6 @@ updated: 2026-12-04
 sources: [S76, S268]
 tags: [apps, cfd, hydraulics, swmm5, extran]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S76 added to the 479 against 480 records finding"
 ---
 Bob's app that runs two models of one sewer in the browser and shows where they differ: a free-surface CFD solver that moves particles of water through chambers and box conduits, and EPA SWMM 5.2.4. Version 1.1.0, 12 November 2026. "It is a demonstration, not a design tool" [S76](../sources/S76-inside-the-network-cfd-app-md.md).
 

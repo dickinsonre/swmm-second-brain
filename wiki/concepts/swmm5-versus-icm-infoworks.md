@@ -5,7 +5,6 @@ updated: 2026-12-04
 sources: [S13, S14, S17, S20, S80, S165, S166, S179, S184, S188, S210]
 tags: [comparison, swmm5, icm]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes"
 ---
 Where the two engines differ, from the four comparison sources ingested so far. ICM also contains a SWMM network type ("ICM SWMM") that runs the SWMM5 dynamic wave [S17](../sources/S17-li-routing-options.md); this page compares SWMM 5 with the InfoWorks engine.
 

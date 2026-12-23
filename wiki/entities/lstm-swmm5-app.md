@@ -5,7 +5,6 @@ updated: 2026-12-04
 sources: [S157]
 tags: [apps, swmm5, lstm, modpods, surrogates, calibration, wasm, netlify]
 reviewed: 11/16/2026
-changed_after_review: "2026-12-04 (lint): a citation to S157 added to the Calibration paragraph"
 ---
 Bob's app that runs EPA SWMM 5.2.4 in the page as WebAssembly and asks two questions: can an LSTM read the rainfall and runoff of a SWMM model, and can it then calibrate one. Version 2.0, 18 October 2026, on Netlify at lstm-swmm5-amin-talei.netlify.app; the page saves itself as `swmm5-lstm-calibration.html` [S157](../sources/S157-lstm-swmm5-summary.md).
 
