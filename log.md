@@ -1315,3 +1315,14 @@ Bob: "Refresh them". These four repositories had moved on since they were ingest
   - New: Q156 (finding 1 in OpenSWMM 6: carried or gone), Q157 (three small mismatches), Q158 (Lean finding 28 and swmm5-kw F1).
 - Disagreement recorded: S476 calls finding 1 carried into OpenSWMM 6; S447 and S464 say gone.
 - Not ingested: the SWMM5 Lean findings document (raw/notes/swmm5-lean-findings-docx-2026-12-12.md, 16,897 words) stays queued as a long document. Two corpus branches are not in master: greenville-ellipse-size-codes and merge-greenville-ellipse-codes.
+
+## [2026-12-23] ingest | What changed since 19 December: OpenSWMM 6 fixes and Ommatidia Flyover 1.4.2 (S486, S487)
+Bob: "Refresh the brain from the repos that changed, and list what needs me."
+- Checked: `tools/drift.py`; the README in each language-port repository against `raw/ports/` (all identical); the head of each December repository against the commit its source page records (all at that commit).
+- Changed since the last refresh: HydroCouple/openswmm.engine only, among the repositories the wiki rests on for its findings.
+- S486: 32 commit messages from openswmm.engine `swmm6_rel` (fd15b3a5), copied unchanged below Claude's reading of them. 22 numbered Lean findings and seven S6 findings changed. The project's numbers; nothing was rerun.
+- S487: Ommatidia Flyover v1.4.2, taken from the branch ommatidia-flyover-v1.4.2, which was never merged. Supersedes S359.
+- Pages changed: Lean findings in EPA SWMM 5.2.4, swmm6-lean, openswmm-6-and-hydrocouple, preissmann-slot-and-surcharge, kinematic-wave-and-steady-flow, rdii-unit-hydrographs, ommatidia-flyover, overview, open questions.
+- Q124, Q142, Q156 and Q158 extended with evidence; none ticked.
+- Numbering: OpenSWMM commit 44e67e80 calls the groundwater booking finding 30; here it is finding 11.
+- Left out: gpt-cmdr/floodproofs (another author's repository; Bob to say), the private repositories, and the storytold/pdfcraft, innovyze/Open-Source-Support and hydrocouple.gui.python changes, which touch no finding here.

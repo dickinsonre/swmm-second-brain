@@ -1,8 +1,8 @@
 ---
 title: "Lean findings in EPA SWMM 5.2.4"
 type: concept
-updated: 2026-12-19
-sources: [S425, S426, S445, S447, S448, S471, S472, S473, S474, S476, S477, S478]
+updated: 2026-12-23
+sources: [S425, S426, S445, S447, S448, S471, S472, S473, S474, S476, S477, S478, S486]
 tags: [lean, formal-proofs, swmm5, findings, verification]
 reviewed: no
 ---
@@ -63,5 +63,11 @@ One list of the defects that Bob's Lean work reports in EPA SWMM 5.2.4, by numbe
 **Later findings.** By 14 December 2026 the list had 40 findings, kept in the repository's findings document [S471](../sources/S471-swmm5-xsect-lean-readme-2026-12-14.md). The titles above for 23 to 40 come from the patch series and the OpenSWMM 6 check, not from that document, which is still queued (Q144, Q153).
 
 **Upstream.** On 14 December, 39 of the 40 were in every branch of the USEPA repository; only 35 (#144) was fixed, on unreleased branches [S471](../sources/S471-swmm5-xsect-lean-readme-2026-12-14.md). On 17 December four issues were filed, #249 (a washoff regression on `bug_fixes`), #250 (37), #251 (6, pump caps) and #252 (38), and 39 was added as a comment on #235 [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md). Patches for 22 findings, IO-34, #140 and #242 make a fixed 5.2.4, also built for Windows [S478](../sources/S478-swmm5-xsect-lean-windows-build.md).
+
+**Fixed in OpenSWMM 6 (23 December 2026).** Between 14 and 17 December the OpenSWMM project changed `swmm6_rel` for 22 of these findings: 2, 3, 6, 8, 10, 11, 12, 14 to 20, 22, 23, 24 and 27 to 31 [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). Most of the changes are in its bundled legacy engine too [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). They come after commit 5ba6b2f, where the 17 December check called most findings carried [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md). The messages are the project's own; nothing was rerun here.
+- 21 of the 28 messages say the change departs from EPA SWMM 5.2.4, so the two engines now differ on decks that meet these conditions [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- For 9 the project corrected a metric storage bottom area, not the Newton test order [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- The search found no message naming 1, 4, 5, 7, 13, 21, 25, 26 or 32 to 40 [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- The changes are unreleased; the Python tag py-v6.0.0a4.dev5 holds them [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
 
 See [The SWMM findings register](findings-register.md), [Formal proofs for SWMM](formal-proofs-for-swmm.md), [Swmm5Plus Lean](../entities/swmm5plus-lean.md) for the SWMM5+ list.

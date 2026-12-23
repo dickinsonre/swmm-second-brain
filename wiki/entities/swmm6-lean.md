@@ -1,8 +1,8 @@
 ---
 title: "swmm6-lean (OpenSWMM 6 in Lean 4)"
 type: entity
-updated: 2026-12-19
-sources: [S464, S476]
+updated: 2026-12-23
+sources: [S464, S476, S486]
 tags: [lean, formal-proofs, swmm6, surcharge, continuity, repositories]
 reviewed: no
 ---
@@ -17,6 +17,11 @@ SWMMBobSWMM6/Swmm6-lean proves properties of OpenSWMM 6.0.0-alpha.4 (`swmm6_rel`
   - S6-10: under SLOT a junction above its crown rises on the MIN_SURFAREA floor but only the slot books the water. Small_Pump_FM loses 45.854 % in SWMM6 and 44.091 % in 5.2.4. A Newton-step candidate brings the three force mains to 0.305 %, 0.383 % and −1.452 %.
   - S6-12/13: the dynamic slot's end credit.
   - S6-9: an unwritable hot-start path.
+
+**Since then: S6-10 and the other open ones are changed upstream (23 December 2026).** The list above stops at 598b907f. Later commits on `swmm6_rel` name S6-7, S6-9, S6-10, S6-11, S6-12, S6-13 and S6-17 and credit Bob [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- S6-10: Small_Pump_FM goes from 45.854 to 0.000 % under SLOT with EXPLICIT node continuity [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). The project left out the under-relaxation the proposed patch had [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- A side effect, then a second fix: extran3-rtc failed to converge in 47.57 % of steps after the first change and 0.69 % after the joint solve of 21 December [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
+- The project's numbers; nothing was rerun here.
 
 **On the corpus.** 397 dynamic wave decks run five ways, 259 with a result every way: median routing continuity 0.143 % in 5.2.4 and 0.130 % in SWMM6; SWMM6 within 0.05 points of 5.2.4 on 228 [S464](../sources/S464-swmm6-lean-readme.md).
 

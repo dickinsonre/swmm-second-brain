@@ -1,11 +1,11 @@
 ---
 title: Kinematic wave and steady flow routing
 type: concept
-updated: 2026-12-19
-sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458, S480, S473]
+updated: 2026-12-23
+sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458, S480, S473, S486]
 tags: [hydraulics, swmm5, routing]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back); 2026-12-19 (S480 and S473 ingest): a second paragraph headed Added 19 December 2026 (stock findings F1 to F4, S480)"
+changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back); 2026-12-19 (S480 and S473 ingest): a second paragraph headed Added 19 December 2026 (stock findings F1 to F4, S480); 2026-12-23 (S486 ingest): Added paragraph: finding 28 changed in OpenSWMM 6"
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 
@@ -53,3 +53,5 @@ SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.m
 - F4: a storage unit with a small plan area loses water, +25.04 % for one 43.56 ft² unit at 50 cfs. [swmm5-transport-lean](../entities/swmm5-transport-lean.md) traced it to the cubic foot [S458](../sources/S458-swmm5-transport-lean-readme.md).
 
 An opt-in option, STRICT_KW, closes F1 and F3 to 0.000 %. The cost is timing: on a 20,000 ft pipe the outflow reaches half the inflow at 230 minutes, against 145 under stock kinematic wave and 160 under dynamic wave [S480](../sources/S480-swmm5-kw-findings.md). The Lean list's finding 28, "kinematic wave capacity counted twice", is also in `kinwave.c` [S473](../sources/S473-swmm5-xsect-lean-patch-series.md). Whether it is F1 under another name, no source says (Q158).
+
+**Added 23 December 2026: OpenSWMM 6 caps the inflow first.** For Lean finding 28 the project now limits a kinematic wave conduit's inflow to full flow before the solve, in its 6.0 and legacy engines [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). Its account of the cause is that the equation "was solved with the uncapped inflow" and the inflow "was capped only afterward" [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). That is how swmm5-kw describes F1 [S480](../sources/S480-swmm5-kw-findings.md) (Q158, still open). Of 1,327 distinct decks, 252 change [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).

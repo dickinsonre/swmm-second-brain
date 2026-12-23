@@ -1,11 +1,11 @@
 ---
 title: OpenSWMM 6 and HydroCouple
 type: entity
-updated: 2026-12-19
-sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443, S445, S446, S447, S464, S460, S476]
+updated: 2026-12-23
+sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443, S445, S446, S447, S464, S460, S476, S486]
 tags: [swmm6, engine, hydrocouple]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443); 2026-12-12 (S445 to S447 ingest): Added paragraph: RDII, fast lookup and tables (S445 to S447); 2026-12-19 (S464 and S460 ingest): Added paragraph: swmm6-lean and an unchecked cast (S464, S460); 2026-12-19 (S476 ingest): Added paragraph: the 5.2.4 faults in alpha.4 (S476)"
+changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443); 2026-12-12 (S445 to S447 ingest): Added paragraph: RDII, fast lookup and tables (S445 to S447); 2026-12-19 (S464 and S460 ingest): Added paragraph: swmm6-lean and an unchecked cast (S464, S460); 2026-12-19 (S476 ingest): Added paragraph: the 5.2.4 faults in alpha.4 (S476); 2026-12-23 (S486 ingest): Added paragraph: fixes that name the Lean findings"
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 
@@ -88,3 +88,5 @@ Separately, OpenSWMM 6 guards its own cross-section `lookup()` against the CRASH
 - Finding 34, the hotstart groundwater: SWMM6's own checkpoint restores both ends of the step, but its legacy `.hsf` reader loses the same water as 5.2.4.
 
 The check calls Lean finding 1 carried, which disagrees with the 9 December lookup proofs (Q156).
+
+**Added 23 December 2026: fixes that name Bob's findings.** Twenty-eight commits on `swmm6_rel`, 14 to 17 December, answer the Lean work: 22 numbered SWMM5 findings and seven S6 findings [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). This overtakes the two 19 December paragraphs above on S6-10 (now 0.000 % on Small_Pump_FM) and on what alpha.4 carries (the on-sag inlet decks now close to within 0.2 %) [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). 21 of the messages say the change departs from EPA SWMM 5.2.4 [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). No engine release tag holds them yet; the Python tag py-v6.0.0a4.dev5 does [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). See [Lean findings in EPA SWMM 5.2.4](../concepts/lean-findings-swmm524.md).

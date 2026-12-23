@@ -1,10 +1,11 @@
 ---
 title: "Ommatidia Flyover (app)"
 type: entity
-updated: 2026-11-18
-sources: [S359]
+updated: 2026-12-23
+sources: [S359, S487]
 tags: [apps, swmm5, out-reader, 3d]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-23 (S487 ingest): Added paragraph: version 1.4.2"
 ---
 Bob's app Ommatidia Flyover: a compound-eye organism that flies over a SWMM model to where flow is peaking. Version 1.4.1, 2026-11 [S359](../sources/S359-ommatidia-flyover-summary.md). Its `links:` line names no live Netlify address [S359](../sources/S359-ommatidia-flyover-summary.md).
 
@@ -23,3 +24,5 @@ Bob's app Ommatidia Flyover: a compound-eye organism that flies over a SWMM mode
 **What it does not show.** As the page lists it: no depth on the ground from a bright lens; the track is a pointer, not a path; lens numbers belong to the node and pipe nearest the +, which can sit just outside the patch a lens shows; ID tags skip any that would overlap, so one pass does not show every ID; between saved reports the app interpolates, and SWMM computed nothing there. [S359](../sources/S359-ommatidia-flyover-summary.md)
 
 See [Apps summarized on 18 November 2026: papers, AI and films about the work](../concepts/apps-from-pages-papers-ai-and-films.md), [SWMM Results Kit](swmm-results-kit.md), [Bellinge (app)](bellinge-app.md).
+
+**Added 23 December 2026: version 1.4.2.** The app now ships its own summary and has a live address, https://ommatidia-flyover.netlify.app [S487](../sources/S487-ommatidia-flyover-app-md-v1-4-2.md). Its synthetic demo town, run in EPA SWMM 5.2.4 with 2.7 in of rain, floods 46 nodes when the storm walks to the outfall and 147 when the rain falls at once (1.2 against 14.5 ac-ft) [S487](../sources/S487-ommatidia-flyover-app-md-v1-4-2.md). The engine and `ommatidia.js` are those of 1.4.1 [S487](../sources/S487-ommatidia-flyover-app-md-v1-4-2.md).

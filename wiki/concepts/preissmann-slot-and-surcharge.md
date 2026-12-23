@@ -1,11 +1,11 @@
 ---
 title: Preissmann slot and surcharge
 type: concept
-updated: 2026-12-19
-sources: [S01, S04, S05, S08, S20, S21, S22, S55, S60, S75, S79, S188, S209, S280, S281, S282, S377, S378, S379, S448, S455, S461, S462, S464]
+updated: 2026-12-23
+sources: [S01, S04, S05, S08, S20, S21, S22, S55, S60, S75, S79, S188, S209, S280, S281, S282, S377, S378, S379, S448, S455, S461, S462, S464, S486]
 tags: [hydraulics, swmm5, icm, surcharge]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: SLOT area finding (S448); 2026-12-19 (S455 and S461 and S462 and S464 ingest): Added paragraph: storage above the crown in four engines (S455, S461, S462, S464)"
+changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: SLOT area finding (S448); 2026-12-19 (S455 and S461 and S462 and S464 ingest): Added paragraph: storage above the crown in four engines (S455, S461, S462, S464); 2026-12-23 (S486 ingest): Added paragraph: the MIN_SURFAREA floor replaced in OpenSWMM 6"
 ---
 When a closed pipe fills, the free-surface equations stop applying. The Preissmann slot keeps them valid by putting a narrow virtual slot above the crown: the water level rises into the slot, and the slot width sets the wave speed. A narrower slot gives a faster wave, closer to real pressurized behavior, and needs a smaller time step [S20](../sources/S20-li-edition-54-two-solvers.md).
 
@@ -51,3 +51,5 @@ When a closed pipe fills, the free-surface equations stop applying. The Preissma
 - EXTRAN III and SWMM 5.2.4. A trial 12.566 ft² manhole at surcharged junctions settles EXAM59 at every step and trial limit tried. The README says a release "would need the manhole as its own option, not MIN_SURFAREA" [S455](../sources/S455-extran3-lean-readme.md).
 - HEC-RAS 7.0.2. The mass balance implies 12.57 ft² per full cell per ft of head above the crown on EXTRAN 1, "close to 4π ft² (12.566 ft²)", but nothing shows RAS sets it that way [S462](../sources/S462-hecras1d-lean-readme.md).
 - RASPIPE. `RASPIPE_PRESSURE_AREA 12.566` was the test value for a ponding fault that is now fixed [S461](../sources/S461-swmm5-raspipe-lean-readme.md).
+
+**Added 23 December 2026: the floor replaced in OpenSWMM 6.** A plain junction that stays above its crown under SLOT or DYNAMIC_SLOT now takes a Newton step on the slot's own area [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). Small_Pump_FM goes from 45.854 to 0.000 % under SLOT and from 49.742 to 0.836 % under DYNAMIC_SLOT, both with EXPLICIT node continuity [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). Junctions with an orifice, weir or outlet keep the old rule [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). EPA 5.2.4 has the old lines (`dynwave.c` 669-698) [S486](../sources/S486-note-openswmm-engine-lean-fixes.md). The project's numbers, not rerun here.

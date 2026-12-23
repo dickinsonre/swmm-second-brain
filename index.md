@@ -134,7 +134,7 @@ Vocabulary
 - [Flow Systems Ontology (FSO)](wiki/concepts/flow-systems-ontology.md): a published vocabulary for flow-system topology, from building HVAC; a proposed alignment of SWMM 5 objects waits in ONTOLOGY.md (Q98).
 - [What the AI raised that Bob did not have in mind](wiki/concepts/ai-raised-findings.md): five of six findings that turned up while building his apps were new to Bob; ideas came from him, surprises from runs.
 - [Formal proofs for SWMM](wiki/concepts/formal-proofs-for-swmm.md): six ideas from a Claude answer (AI-written) on stating engine properties once and having a checker confirm them, each with what backs it here; three limits.
-- [Lean findings in EPA SWMM 5.2.4](wiki/concepts/lean-findings-swmm524.md): one list of the 22 numbered findings plus R1 to R3 from the Lean work, by file and line; mostly Claude runs, not rerun.
+- [Lean findings in EPA SWMM 5.2.4](wiki/concepts/lean-findings-swmm524.md): one list of findings 1 to 40 plus R1 to R3 from the Lean work, by file and line; 22 now changed in OpenSWMM 6; mostly Claude runs, not rerun.
 - [The SWMM-in-Lean set](wiki/concepts/swmm-in-lean-set.md): eleven proof projects, SWMM 1 to EPANET 2.3, with theorem counts, how each ties to its program, and what reached the engines' owners.
 - [The 1729 corpus census against EPA SWMM 5.2.4's reader](wiki/concepts/corpus-census-against-epa-reader.md): 4,540 decks read by EPA's own rules and checked on 619 in EPA; 618,462 references to nowhere, 15,503 refused cross-section lines, 16 SI twins with US numbers.
 - [AI agents that drive SWMM (published work, 2026)](wiki/concepts/ai-agents-that-drive-swmm.md): SWMM-Agentic (59 of 60 Astlingen tasks for the best model), SWMM-MCP, Agentic SWMM and a multi-agent calibration paper; they score the agent, not the engine.
@@ -335,7 +335,7 @@ Apps
 - [swmm5-raspipe-lean](wiki/entities/swmm5-raspipe-lean.md): 174 theorems on RASPIPE's C; continuity line is a booking term; two faults fixed and merged.
 - [hecras1d-lean](wiki/entities/hecras1d-lean.md): 128 theorems on HEC's published pipe method; HEC-RAS 7.0.2 keeps 12.57 ft² per full cell per ft above the crown.
 - [epanet23-lean](wiki/entities/epanet23-lean.md): 170 theorems on EPANET 2.3; seven findings, three new and still in dev.
-- [swmm6-lean](wiki/entities/swmm6-lean.md): 172 theorems on OpenSWMM 6.0.0-alpha.4; S6-3 and S6-7 fixed upstream, S6-10 open.
+- [swmm6-lean](wiki/entities/swmm6-lean.md): 172 theorems on OpenSWMM 6.0.0-alpha.4; S6-10 and six others changed upstream in December 2026.
 - [swmm5-xsect-rattle](wiki/entities/swmm5-xsect-rattle.md): SWMM 5.2.4's lookup in Rattle; AnTT spec matches EPA's doubles bit for bit; port not yet compiled; CRASH-07.
 - [Tri-Pyramid (app)](wiki/entities/tri-pyramid.md): Nodes and links binned like a population pyramid; the report step caught 31% of one link's peak.
 - [Des Moines Sewer to SWMM5 (app)](wiki/entities/des-moines-sewer-swmm5.md): A city's open sewer GIS to SWMM5; as published the sanitary sample's continuity is 6.184%.
@@ -855,6 +855,8 @@ App summaries
 - [S483](wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md) (2026-12-15): SWMM5 RASPIPE summary v1.4.1 with the HEC-RAS 7.0.2 comparison; replaces S196.
 - [S484](wiki/sources/S484-corpus-1729-readme-2026-12-12.md) (2026-12-12): corpus readme; one folder renamed (SWMM4_january); replaces S87.
 - [S485](wiki/sources/S485-corpus-1729-census-fixes.md) (2026-12-09): census fixes, 177 decks changed; two more EPA 5.2.4 faults (SI snowmelt, transect sum).
+- [S486](wiki/sources/S486-note-openswmm-engine-lean-fixes.md) (2026-12-23): OpenSWMM 6 commit messages that name Bob's Lean findings; 22 findings and seven S6 findings changed.
+- [S487](wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md) (2026-12-19): Ommatidia Flyover v1.4.2, app .md; replaces S359.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

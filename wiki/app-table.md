@@ -1,12 +1,12 @@
 ---
 title: App table
 type: synthesis
-updated: 2026-12-19
+updated: 2026-12-23
 reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 285 apps; 22 have more than one summary (versions). Live address: 196, of which 44 from the summary's own `links:` line and 152 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 285 apps; 23 have more than one summary (versions). Live address: 196, of which 45 from the summary's own `links:` line and 151 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 
@@ -134,7 +134,7 @@ Every app that has a technical summary in `raw/apps/`, one row each, at its newe
 | Network Mentor AI | 1.1.0 | 2026-11-19 | [network-mentor-ai.netlify.app](https://network-mentor-ai.netlify.app) | [S393](sources/S393-network-mentor-ai-app-md-v1-1-0.md) |
 | Non-Prismatic Channel Lab | 1.0 | 2026-11-02 | [non-prismatic-channel-lab.netlify.app](https://non-prismatic-channel-lab.netlify.app) (name match) | [S240](sources/S240-non-prismatic-channel-lab-summary.md) |
 | O2 Tesseract | 3.3 | 2026-10-20 | [o2-tesseract.netlify.app](https://o2-tesseract.netlify.app) | [S299](sources/S299-o2-tesseract-summary.md) |
-| Ommatidia Flyover | 1.4.1 | 2026-11 | [ommatidia-flyover.netlify.app](https://ommatidia-flyover.netlify.app) (name match) | [S359](sources/S359-ommatidia-flyover-summary.md) |
+| Ommatidia Flyover | 1.4.2 | 2026-12-19 | [ommatidia-flyover.netlify.app](https://ommatidia-flyover.netlify.app) | [S487](sources/S487-ommatidia-flyover-app-md-v1-4-2.md) |
 | One Model, Three Engines | 1.1 | 2026-11-02 | [one-model-three-engines.netlify.app](https://one-model-three-engines.netlify.app) (name match) | [S202](sources/S202-one-model-three-engines-summary.md) |
 | One SWMM | 0.2.0 | 2026-11-09 |  | [S200](sources/S200-one-swmm-summary.md) |
 | Online Library Mograph | 1.0 | 2026-11-16 | [online-library-mograph.netlify.app](https://online-library-mograph.netlify.app) (name match) | [S354](sources/S354-online-library-mograph-app-md.md) |
