@@ -2,7 +2,7 @@
 title: "swmm6-lean (OpenSWMM 6 in Lean 4)"
 type: entity
 updated: 2026-12-23
-sources: [S464, S476, S486]
+sources: [S464, S476, S486, S491]
 tags: [lean, formal-proofs, swmm6, surcharge, continuity, repositories]
 reviewed: no
 ---
@@ -25,6 +25,8 @@ SWMMBobSWMM6/Swmm6-lean proves properties of OpenSWMM 6.0.0-alpha.4 (`swmm6_rel`
 
 **On the corpus.** 397 dynamic wave decks run five ways, 259 with a result every way: median routing continuity 0.143 % in 5.2.4 and 0.130 % in SWMM6; SWMM6 within 0.05 points of 5.2.4 on 228 [S464](../sources/S464-swmm6-lean-readme.md).
 
-**A SWMM5 finding removed.** OpenSWMM 6's rebuilt egg table (27 November 2026) removes finding 1 of [swmm5-xsect-lean](swmm5-xsect-lean.md), proved both ways (`egg6_fixed`, `egg524_fails`) [S464](../sources/S464-swmm6-lean-readme.md). A check of 17 December reads the same lookup code in OpenSWMM 6 and calls finding 1 carried [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md); the two sources disagree (Q156).
+**A SWMM5 finding removed.** OpenSWMM 6's rebuilt egg table (27 November 2026) removes finding 1 of [swmm5-xsect-lean](swmm5-xsect-lean.md), proved both ways (`egg6_fixed`, `egg524_fails`) [S464](../sources/S464-swmm6-lean-readme.md). A check of 17 December reads the same lookup code in OpenSWMM 6 and calls finding 1 carried [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md). Both hold: the code is carried, and the rebuilt tables no longer trigger it [S491](../sources/S491-swmm6-lean-findings-document.md).
+
+**The findings document (15 December 2026)** [S491](../sources/S491-swmm6-lean-findings-document.md). It runs each SWMM5 finding's own deck on both engines at ec9f139f: 24 of the 30 that apply carry over, before the upstream changes above. Findings 1, 5 and 21 are fixed. Finding 19 is fixed only under SEMI_IMPLICIT, which also switches the orifice, weir and outlet laws. S6-1's variable-step fix came from William Katzenmeyer; see [floodproofs](floodproofs.md).
 
 See [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md), [Preissmann slot and surcharge](../concepts/preissmann-slot-and-surcharge.md), [The SWMM-in-Lean set](../concepts/swmm-in-lean-set.md).

@@ -1,11 +1,11 @@
 ---
 title: The SWMM findings register
 type: concept
-updated: 2026-12-19
-sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426, S445, S448, S449, S454, S455, S458, S461, S462, S463, S464, S477]
+updated: 2026-12-23
+sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426, S445, S448, S449, S454, S455, S458, S461, S462, S463, S464, S477, S489, S491]
 tags: [findings, verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426); 2026-12-12 (S445 to S449 ingest): Added paragraph: pointers to the Lean finding lists (S445, S448, S449); 2026-12-19 (S454 and S455 and S458 and S461 and S462 and S463 and S464 ingest): Added paragraph: pointers to seven more finding lists (S454 to S464); 2026-12-19 (S477 ingest): Added paragraph: first findings sent to EPA (S477)"
+changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426); 2026-12-12 (S445 to S449 ingest): Added paragraph: pointers to the Lean finding lists (S445, S448, S449); 2026-12-19 (S454 and S455 and S458 and S461 and S462 and S463 and S464 ingest): Added paragraph: pointers to seven more finding lists (S454 to S464); 2026-12-19 (S477 ingest): Added paragraph: first findings sent to EPA (S477); 2026-12-23 (S489 ingest): Added paragraph: Bob's decision that outside findings keep their own numbers"
 ---
 A numbered, dated record of what was checked and what came back, proposed in October 2026 because Bob's apps are safe on Netlify and GitHub while the findings exist only inside chat transcripts [S03](../sources/S03-findings-register-format.md).
 
@@ -90,3 +90,5 @@ None has register IDs. See [The SWMM-in-Lean set](swmm-in-lean-set.md) and Q153.
 - a comment on #235: finding 39, which is Caleb Buahin's NUM-09.
 
 The rest wait in a ranked list, as drafts. Finding 40 is held for a decision [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md).
+
+**Added 23 December 2026: findings outside the register keep their own numbers.** Bob decided that a finding from an app or a Lean repository keeps the number it has and is always written with the source name, such as "SWMM5 Lean 28" [S489](../sources/S489-note-pile-card-choices-round-two.md). The register does not renumber them. This closes Q33: "no register ID" in the paragraphs above is a description, no longer a task. The name matters because labels repeat: S6-1 is one finding in the 2D Flood Lab [S300](../sources/S300-swmm6-2d-flood-lab-summary.md) and another in swmm6-lean [S491](../sources/S491-swmm6-lean-findings-document.md).

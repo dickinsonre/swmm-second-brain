@@ -1335,3 +1335,12 @@ Bob asked: "Clear my pile. Run tools/board.py and look at everything waiting on 
 - New: Q159, the kinematic wave time step, split from Q61 because no source here settles it.
 - Q56 extended: Bob chose to keep the PyBME issue drafts for now.
 - The `changed_after_review` line came off 28 pages at his word: 8 with text moved word for word, 12 with citation fixes, 8 with grades removed. Their `reviewed:` dates are unchanged. The text was not compared line by line.
+
+## [2026-12-23] ingest | Bob's second round of card choices, two Lean findings documents, floodproofs (S489 to S493)
+Bob tapped four cards; the choices are in S489.
+- Q33, Q142, Q153 and Q156 ticked at his word. Q144 and Q155 extended. New: Q160, the parts of Q87 and Q145 that the numbering decision does not answer.
+- S490, the SWMM5 findings document (already in raw/), and S491, the SWMM6 one (converted from the .docx at swmm6-lean 6c6eba9). Both are over 15,000 words and marked `coverage: partial`; the finding tables are read, most of the detail is not.
+- S492 and S493: two READMEs by William M. Katzenmeyer, copied unchanged from gpt-cmdr/floodproofs 3011d12c, CC BY 4.0, credited in raw/papers/_SOURCE.md. New page: floodproofs.
+- Rule from Bob: a finding from an app or a Lean repository keeps its own number and is written with the source name.
+- Pages changed: findings-register, lean-findings-swmm524, swmm-in-lean-set, formal-proofs-for-swmm, swmm6-lean, swmm5-xsect-lean, openswmm-6-and-hydrocouple, apps-from-triage-2026-12-10, open questions.
+- Not brought in, by his choice: the other Lean findings documents. The SWMM5+ one was already in raw/ and stays queued.

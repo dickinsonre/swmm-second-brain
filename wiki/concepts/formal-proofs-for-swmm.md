@@ -1,8 +1,8 @@
 ---
 title: Formal proofs for SWMM
 type: concept
-updated: 2026-12-19
-sources: [S427, S425, S426, S424, S22, S434, S445, S447, S448, S449, S454, S460, S463, S464]
+updated: 2026-12-23
+sources: [S427, S425, S426, S424, S22, S434, S445, S447, S448, S449, S454, S460, S463, S464, S492, S493]
 tags: [verification, formal-proofs, swmm5, swmm6, ai]
 reviewed: no
 ---
@@ -37,3 +37,5 @@ See [Continuity is not validation](continuity-is-not-validation.md), [The byte-f
 **Added 12 December 2026: what came next.** The Lean work went on in four directions, each described in an AI-drafted README that says Bob chose the target. RTK: 68 theorems that the ordinates sum to R × S [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md). OpenSWMM 6's table lookups: 29 theorems that its fast lookup equals its exact one [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md). [SwmmDynwave](../entities/swmmdynwave-lean.md): routing, runoff and the rest of 5.2.4, transcribed and then run against the engine call by call, with findings 5 to 22 [S448](../sources/S448-swmmdynwave-lean-readme.md). [Swmm5Plus Lean](../entities/swmm5plus-lean.md): 206 theorems on SWMM5+'s kernels, 22 defects [S449](../sources/S449-swmm5plus-lean-readme.md). All of them keep the same trust base, Lean 4.24.0 core with three standard axioms, and all of them state that rationals are not doubles. The SwmmDynwave method adds a second leg: each Lean function is compared with the compiled engine on recorded calls, to 5.3e-16 relative for `momentum` [S448](../sources/S448-swmmdynwave-lean-readme.md). See [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md).
 
 **Added 19 December 2026.** The work spread to every engine Bob's apps run: SWMM 1, EXTRAN III, SWMM 4.4H, Transport in SWMM5, RASPIPE, OpenSWMM 6, the HEC-RAS pipe method and EPANET 2.3. The first step in Rattle also began, against EPA's doubles rather than rationals. The table of projects is on [The SWMM-in-Lean set](swmm-in-lean-set.md) [S454](../sources/S454-swmm1-lean-readme.md), [S460](../sources/S460-swmm5-xsect-rattle-readme.md), [S463](../sources/S463-epanet23-lean-readme.md), [S464](../sources/S464-swmm6-lean-readme.md).
+
+**Added 23 December 2026: a second author.** William Katzenmeyer's [floodproofs](../entities/floodproofs.md) has 29 SWMM theorems, on the side orifice at its crown and on the slot with a variable step [S493](../sources/S493-floodproofs-swmm-readme.md). It separates a proof about a model of the code (L1) from tests of the compiled engine (L2), and calls only the second "the code-verification evidence proper" [S492](../sources/S492-floodproofs-readme.md).

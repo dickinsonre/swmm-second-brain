@@ -2,7 +2,7 @@
 title: "Lean findings in EPA SWMM 5.2.4"
 type: concept
 updated: 2026-12-23
-sources: [S425, S426, S445, S447, S448, S471, S472, S473, S474, S476, S477, S478, S486]
+sources: [S425, S426, S445, S447, S448, S471, S472, S473, S474, S476, S477, S478, S486, S489, S490, S491]
 tags: [lean, formal-proofs, swmm5, findings, verification]
 reviewed: no
 ---
@@ -36,13 +36,13 @@ One list of the defects that Bob's Lean work reports in EPA SWMM 5.2.4, by numbe
 | 21 | `climate.c` 998 | Hargreaves NaN above the Arctic Circle | [S448](../sources/S448-swmmdynwave-lean-readme.md) |
 | 22 | `massbal.c` 888-892 | any imbalance under 1 ft³ prints as 0.000% (a 7.2% imbalance on a lab flume) | [S448](../sources/S448-swmmdynwave-lean-readme.md) |
 | 23 | `rdii.c` | RDII month of the rain period | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md), [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
-| 24 | not given | CLOCKTIME at midnight skipped | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
+| 24 | `controls.c` 511, 1273, 1405-1411 | CLOCKTIME at midnight skipped | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md), [S490](../sources/S490-swmm5-lean-findings-document.md) |
 | 25 | `rdii.c` | RTK ordinates do not sum to R | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
 | 26 | `rdii.c` | RTK tBase truncated | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
 | 27 | `rdii.c` | RTK accepts K ≤ 0 | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
 | 28 | `kinwave.c` | kinematic wave capacity counted twice, about −2 % once a conduit reaches capacity | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md), [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md) |
 | 29 | `snow.c` | plowed snow scaled by area fractions only | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md) |
-| 30 | not given | concentration treatment reapplied each step | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md) |
+| 30 | `treatmnt.c`, `qualrout.c` 137 | concentration treatment reapplied each step | [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md), [S490](../sources/S490-swmm5-lean-findings-document.md) |
 | 31 | `inlet.c` | on-sag inlet under dynamic wave captures water that is not there | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md), [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md) |
 | 32 | `link.c` | rising Type 3 pump curve gives a negative dq/dh; −220.034 % → −0.106 % on an OWA deck | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md), [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md) |
 | 33 | `lidproc.c` | swale outflow not tied to storage change | [S473](../sources/S473-swmm5-xsect-lean-patch-series.md) |
@@ -57,10 +57,10 @@ One list of the defects that Bob's Lean work reports in EPA SWMM 5.2.4, by numbe
 **Overlaps with other pages.**
 - Finding 9 is the defect already on [Green-Ampt Newton test order](green-ampt-newton-test-order.md), from a separate Claude run [S67](../sources/S67-note-green-ampt-newton-test-order.md); S448 adds storage seepage, which S67 had not tested [S448](../sources/S448-swmmdynwave-lean-readme.md).
 - Finding 10 and R1 are two views of one sampling scheme: S448 reproduces R1's midpoint-sum formula with its whole-loop model [S448](../sources/S448-swmmdynwave-lean-readme.md).
-- Finding 1 in OpenSWMM 6: all 41 of its tables pass the low-end slope test [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md), but the 17 December check calls it "Carried", the same code in `XSectLookup.hpp` 85-90 [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md). The two say different things (Q156).
+- Finding 1 in OpenSWMM 6: all 41 of its tables pass the low-end slope test [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md), but the 17 December check calls it "Carried", the same code in `XSectLookup.hpp` 85-90 [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md). Both hold: the code is there, and the tables rebuilt on 27 November no longer trigger it [S491](../sources/S491-swmm6-lean-findings-document.md), [S489](../sources/S489-note-pile-card-choices-round-two.md).
 - Findings 25, 26 and 27 carry the descriptions R1, R2 and R3 had [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md), [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md).
 
-**Later findings.** By 14 December 2026 the list had 40 findings, kept in the repository's findings document [S471](../sources/S471-swmm5-xsect-lean-readme-2026-12-14.md). The titles above for 23 to 40 come from the patch series and the OpenSWMM 6 check, not from that document, which is still queued (Q144, Q153).
+**Later findings.** By 14 December 2026 the list had 40 findings, kept in the repository's findings document [S471](../sources/S471-swmm5-xsect-lean-readme-2026-12-14.md). The titles above for 23 to 40 come from the patch series and the OpenSWMM 6 check, not from that document. Its 9 December text, findings 1 to 36, is now partly read [S490](../sources/S490-swmm5-lean-findings-document.md).
 
 **Upstream.** On 14 December, 39 of the 40 were in every branch of the USEPA repository; only 35 (#144) was fixed, on unreleased branches [S471](../sources/S471-swmm5-xsect-lean-readme-2026-12-14.md). On 17 December four issues were filed, #249 (a washoff regression on `bug_fixes`), #250 (37), #251 (6, pump caps) and #252 (38), and 39 was added as a comment on #235 [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md). Patches for 22 findings, IO-34, #140 and #242 make a fixed 5.2.4, also built for Windows [S478](../sources/S478-swmm5-xsect-lean-windows-build.md).
 

@@ -1,8 +1,8 @@
 ---
 title: "swmm5-xsect-lean (Lean 4 proofs about SWMM5 cross-sections, RTK and routing)"
 type: entity
-updated: 2026-12-19
-sources: [S425, S426, S427, S366, S434, S445, S447, S448, S460, S464, S471, S472, S473, S474, S475, S476, S477, S478]
+updated: 2026-12-23
+sources: [S425, S426, S427, S366, S434, S445, S447, S448, S460, S464, S471, S472, S473, S474, S475, S476, S477, S478, S491]
 tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
 reviewed: no
 ---
@@ -57,4 +57,4 @@ Neither branch is merged into main [S447](../sources/S447-swmm5-xsect-lean-v6-fa
 - an OpenSWMM 6 check: most findings carried, several USEPA issues fixed [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md);
 - four USEPA issues filed on 17 December, #249 to #252, and a comment on #235 [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md).
 
-On finding 1 in OpenSWMM 6 the sources now disagree: the 17 December check says carried, [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) and [S464](../sources/S464-swmm6-lean-readme.md) say gone (Q156). The list is on [Lean findings in EPA SWMM 5.2.4](../concepts/lean-findings-swmm524.md).
+On finding 1 in OpenSWMM 6 the sources now disagree: the 17 December check says carried, [S447](../sources/S447-swmm5-xsect-lean-v6-fast-lookup.md) and [S464](../sources/S464-swmm6-lean-readme.md) say gone. Both hold: the rebuilt tables no longer trigger the carried code [S491](../sources/S491-swmm6-lean-findings-document.md). The list is on [Lean findings in EPA SWMM 5.2.4](../concepts/lean-findings-swmm524.md).

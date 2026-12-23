@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->76 open and 83 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->73 open and 87 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -335,6 +335,7 @@ Apps
 - [swmm5-raspipe-lean](wiki/entities/swmm5-raspipe-lean.md): 174 theorems on RASPIPE's C; continuity line is a booking term; two faults fixed and merged.
 - [hecras1d-lean](wiki/entities/hecras1d-lean.md): 128 theorems on HEC's published pipe method; HEC-RAS 7.0.2 keeps 12.57 ft² per full cell per ft above the crown.
 - [epanet23-lean](wiki/entities/epanet23-lean.md): 170 theorems on EPANET 2.3; seven findings, three new and still in dev.
+- [floodproofs](wiki/entities/floodproofs.md): William Katzenmeyer's Lean proofs; 29 SWMM theorems on the side orifice and the slot's variable step.
 - [swmm6-lean](wiki/entities/swmm6-lean.md): 172 theorems on OpenSWMM 6.0.0-alpha.4; S6-10 and six others changed upstream in December 2026.
 - [swmm5-xsect-rattle](wiki/entities/swmm5-xsect-rattle.md): SWMM 5.2.4's lookup in Rattle; AnTT spec matches EPA's doubles bit for bit; port not yet compiled; CRASH-07.
 - [Tri-Pyramid (app)](wiki/entities/tri-pyramid.md): Nodes and links binned like a population pyramid; the report step caught 31% of one link's peak.
@@ -858,6 +859,11 @@ App summaries
 - [S486](wiki/sources/S486-note-openswmm-engine-lean-fixes.md) (2026-12-23): OpenSWMM 6 commit messages that name Bob's Lean findings; 22 findings and seven S6 findings changed.
 - [S487](wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md) (2026-12-19): Ommatidia Flyover v1.4.2, app .md; replaces S359.
 - [S488](wiki/sources/S488-note-pile-card-choices.md) (2026-12-23): note, Bob's card choices on the waiting pile; 14 questions ticked, 22 dropped, 17 merged into 4, 28 review flags cleared.
+- [S489](wiki/sources/S489-note-pile-card-choices-round-two.md) (2026-12-23): note, Bob's card choices, second round; Q33, Q142, Q153 and Q156 settled.
+- [S490](wiki/sources/S490-swmm5-lean-findings-document.md) (2026-12-12): SWMM5 Lean Findings, the document; findings 1 to 36, read in part.
+- [S491](wiki/sources/S491-swmm6-lean-findings-document.md) (2026-12-17): SWMM6 Lean Findings, the document; 24 of 30 SWMM5 findings carried at 9 December, S6-1 to S6-17, read in part.
+- [S492](wiki/sources/S492-floodproofs-readme.md) (2026-12-21): FloodProofs v2.2, main README, by William M. Katzenmeyer.
+- [S493](wiki/sources/S493-floodproofs-swmm-readme.md) (2026-12-21): FloodProofs, SWMM README; 29 theorems in two suites.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

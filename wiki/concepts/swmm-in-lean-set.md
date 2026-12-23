@@ -1,8 +1,8 @@
 ---
 title: The SWMM-in-Lean set
 type: concept
-updated: 2026-12-19
-sources: [S425, S448, S449, S454, S455, S456, S458, S460, S461, S462, S463, S464]
+updated: 2026-12-23
+sources: [S425, S448, S449, S454, S455, S456, S458, S460, S461, S462, S463, S464, S489, S490, S491, S493]
 tags: [lean, formal-proofs, verification, findings, repositories]
 reviewed: no
 ---
@@ -39,6 +39,6 @@ Two of the READMEs call it "the SWMM-in-Lean set": one Lean 4 project per engine
 
 See [Continuity is not validation](continuity-is-not-validation.md).
 
-**What none of them shows.** All of them except the Rattle spec work in exact rationals, not the engines' floating point. All of them read the code, or HEC's manual, to write each Lean function [S454](../sources/S454-swmm1-lean-readme.md), [S462](../sources/S462-hecras1d-lean-readme.md), [S464](../sources/S464-swmm6-lean-readme.md). Their findings documents are not in raw/ (Q153).
+**What none of them shows.** All of them except the Rattle spec work in exact rationals, not the engines' floating point. All of them read the code, or HEC's manual, to write each Lean function [S454](../sources/S454-swmm1-lean-readme.md), [S462](../sources/S462-hecras1d-lean-readme.md), [S464](../sources/S464-swmm6-lean-readme.md). Of their findings documents, the SWMM5 one [S490](../sources/S490-swmm5-lean-findings-document.md) and the SWMM6 one [S491](../sources/S491-swmm6-lean-findings-document.md) are held here, at Bob's choice [S489](../sources/S489-note-pile-card-choices-round-two.md); the SWMM5+ one is in raw/ and not read. William Katzenmeyer's [floodproofs](../entities/floodproofs.md) is separate work with 29 SWMM theorems [S493](../sources/S493-floodproofs-swmm-readme.md).
 
 See [Lean findings in EPA SWMM 5.2.4](lean-findings-swmm524.md), [The SWMM findings register](findings-register.md).

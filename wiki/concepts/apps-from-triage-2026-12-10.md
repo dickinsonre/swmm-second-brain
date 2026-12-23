@@ -1,8 +1,8 @@
 ---
 title: "Apps summarized on 10 December 2026: from the app triage"
 type: concept
-updated: 2026-12-10
-sources: [S435, S436, S437, S438, S439, S440, S441, S442, S443, S444]
+updated: 2026-12-23
+sources: [S435, S436, S437, S438, S439, S440, S441, S442, S443, S444, S486]
 tags: [apps, swmm5, swmm6, icm, meshing, verification]
 reviewed: no
 ---
@@ -26,4 +26,4 @@ Ten app summaries added on 10 December 2026, from Bob's sort of 520 apps built i
 - InfoWorks ICM Design Flow Calculator script: wrong preset units, a trace that loses people at split-and-rejoin, square boxes treated as circles [S436](../sources/S436-flow-calculator-guide-app-md-v1-0-0.md).
 - OpenSWMM 6: a mesh's units depend on a comment line; duplicated seams and cells pass without a warning [S441](../sources/S441-mesh-bridge-app-md-v1-1-0.md); the finite-volume chapter and CHANGELOG lag the code [S440](../sources/S440-openswmm-fv-explained-app-md-v2-0-0.md).
 
-**Sources that disagree.** S441 says the LICENSE file at develop 8dd7387 is MIT; S440 gives Apache-2.0 for the same commit (Q142).
+**Sources that disagree.** S441 says the LICENSE file at develop 8dd7387 is MIT; S440 gives Apache-2.0 for the same commit. S441 is right for 8dd7387; `swmm6_rel` is Apache 2.0 [S486](../sources/S486-note-openswmm-engine-lean-fixes.md).
