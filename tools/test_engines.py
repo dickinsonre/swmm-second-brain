@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Checks for tools/engines.py. Run: python3 tools/test_engines.py  (standard library only, no network)."""
-import csv, os, re, sys
+import base64, csv, gzip, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import engines
 from common import ROOT, read
 
 ROWS = list(csv.DictReader(open(os.path.join(ROOT, 'engines.csv'), encoding='utf-8')))
@@ -33,6 +34,13 @@ def test_both_pages_name_every_engine_they_should():
         assert '`%s`' % r['engine_id'] in page, r['engine_id']
         if r['files']:
             assert '`%s`' % r['engine_id'] in repos, r['engine_id']
+
+
+def test_engines_are_found_inside_a_page():
+    wasm = b'\0asm\1\0\0\0' + bytes(range(256)) * 20
+    noisy = wasm + os.urandom(5000)
+    page = b'"%s" "%s" "%s"' % tuple(map(base64.b64encode, (wasm, gzip.compress(noisy), os.urandom(5000))))
+    assert engines.packed(page) == [wasm, noisy]
 
 
 def test_checks_name_their_source():

@@ -866,6 +866,7 @@ App summaries
 - [S491](wiki/sources/S491-swmm6-lean-findings-document.md) (2026-12-17): SWMM6 Lean Findings, the document; 24 of 30 SWMM5 findings carried at 9 December, S6-1 to S6-17, read in part.
 - [S492](wiki/sources/S492-floodproofs-readme.md) (2026-12-21): FloodProofs v2.2, main README, by William M. Katzenmeyer.
 - [S493](wiki/sources/S493-floodproofs-swmm-readme.md) (2026-12-21): FloodProofs, SWMM README; 29 theorems in two suites.
+- [S494](wiki/sources/S494-swmm5-transport-readme-2026-12-24.md) (2026-12-24): swmm5-transport README on swmm5-kw 1.3.1; the engine file is dc4f5523.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.

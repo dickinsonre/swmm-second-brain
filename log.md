@@ -1354,3 +1354,10 @@ Bob said: "One of the most important aspects of my second brain is keeping track
 - `tools/apps.py`: repository and site links are no longer cut at 160 characters, and a repository written without https:// is read.
 - CLAUDE.md: the layout, ingest step 8, and rule 7 under App summaries.
 - Seen, not brought in: HydroCouple/openswmm.engine.wasm, another author's repository, is listed in the register but its README is not in `raw/`. Private repositories are left out of the register.
+
+## [2026-12-24] refresh | Engine register: swmm5-transport on 1.3.1, engines inside pages, 11 of 36 gaps closed (S494)
+Bob said: "keep going". No engine was run; files were downloaded and hashed.
+- `tools/engines.py --scan` now also opens the .html files in Bob's repositories and hashes the engines packed in them. It found 14 in 7 pages.
+- swmm5-transport moved to swmm5-kw 1.3.1 (402c268): `dc4f5523` replaces `ac9b2532`, and `7b2ef97a` replaces `24252951`. Its new README is S494; S457 is superseded.
+- Settled, with the evidence in `tools/engine_links.tsv`: Agent Relay, Seven Studies for SWMM, SWMM6 Shoebox, SWMM Run Supervisor, The Runoff Block, SWMM Engine Map, swmm5-cplus, FV Link Lab, SWMM5 Rain Cast. St. Venant Term Budget and How Many Languages run no engine in the page. SWMM5 RASPIPE gained its OpenSWMM file.
+- Still unknown: 25 apps. Most are published pages that sit in no repository.

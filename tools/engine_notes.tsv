@@ -4,8 +4,6 @@ engine_id	engine	family	commit	bytes	build	check	source
 4602e507				678177		75 of 78 corpus models identical to the stored native output	S68
 9714657c	EPA SWMM 5.2.4				wasm32-wasi	23 of 23 .out files byte-identical to native	S479
 7b2ef97a	swmm5-kw 1.3.1				wasm32-wasi	115 of 115 .out files byte-identical to native	S479
-24252951	swmm5-kw 1.3	SWMM 5 with changes					
-ac9b2532	swmm5-transport 0.1				clang 18	113 of 113 runs identical to native	S457
 c7e77ead	SWMM5 RASPIPE	SWMM 5 with changes			zig cc		
 74900d29	swmm524-perched	SWMM 5 with changes			zig cc		
 3c1d6f16	EPA SWMM 5.2.4 with the xsect-lean patches	SWMM 5 with changes					
@@ -45,3 +43,11 @@ da181e90	swmm5-rust
 a16d08e7	swmm5-cplus						
 53189574	OWA SWMM, 5.1 lineage	SWMM 5 with changes					
 aca71c11	Hydra 12.1.0	Other					
+dc4f5523	swmm5-transport 0.1 on swmm5-kw 1.3.1	SWMM 5 with changes			clang 18	292 of 292 runs identical to native	S494
+333b09c2	EPA SWMM 5.2.2 (npm @fileops/swmm-wasm-web 0.0.4)	EPA SWMM 5, no change named		462199		216,840 series values, largest difference from native 5.2.4: 0	S291
+099874a4	swmm5-cplus at be57fec	SWMM 5 in other languages					
+ce6fde67	EPA SWMM 5.2.4	EPA SWMM 5, no change named		455706	Emscripten 3.1.51	65 of 73 EPA models identical to native	S377
+a910812d	EPA SWMM 5.2.4 + swmm524-fvlink.patch	SWMM 5 with changes		477510	Emscripten 3.1.51	65 of 73 EPA models identical to native	S377
+c4414b53	OpenSWMM 6.0.0-alpha.4	OpenSWMM 6	3c30f1e6				
+280e2090	EPA SWMM 5.2.4	EPA SWMM 5, no change named		524517	zig 0.17.1	0 differing report lines of 1,372 on six storms	S437
+caa1a50a	EPA SWMM 5.2.4	EPA SWMM 5, no change named			Emscripten 3.1.51		

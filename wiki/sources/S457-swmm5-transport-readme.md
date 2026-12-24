@@ -9,6 +9,7 @@ ingested: 2026-12-19
 tags: [swmm5, swmm4, transport, kinematic-wave, routing, engines]
 drafted_by: Claude (Anthropic), per its AI-use section
 reviewed: no
+superseded_by: S494
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-transport, v0.1, commit cfe977b (15 December 2026). EPA SWMM 5.2.4 with a fourth routing method, `FLOW_ROUTING TRANSPORT`: the SWMM4 Transport block's conduit solution inside SWMM5, with SWMM5's objects around it. Raw file: [raw/notes/swmm5-transport-readme-2026-12-15.md](../../raw/notes/swmm5-transport-readme-2026-12-15.md).
 

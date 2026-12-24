@@ -12,19 +12,20 @@ Never edit those by hand. It reads:
   and how far HydroCouple/openswmm.engine has moved past the commits the apps name.
 - the `engines:` lines of the current app summaries (apps.csv; run tools/apps.py first).
 - tools/engine_links.tsv, kept by hand: an app that names its engine in words and not by hash. Every
-  row quotes the raw file, and the script stops if the quotation is not there.
+  row quotes the raw file, and the script stops if the quotation is not there. Where the quotation
+  gives only the engine's origin, the evidence column says what was hashed there.
 - tools/engine_notes.tsv, kept by hand: a name for a file no app names, and what a check found, with
   its source page.
 
 One row is one compiled file, known by the first eight characters of its SHA-256. Some apps record
 the hash of the script the engine is packed in and not of the .wasm; the row says which. Two rows
-may therefore hold the same engine. An engine packed in a page and named nowhere is not found.
+may therefore hold the same engine. --scan also opens the .html files in Bob's own accounts and hashes the engines packed inside them.
 
---scan needs git and an authenticated `gh`. It clones no file contents, keeps its copies in
+--scan needs git and an authenticated `gh`. It downloads only .wasm and .html files, keeps its copies in
 ~/.cache/swmm-second-brain/engines, and looks again only at repositories pushed since the last scan.
 Private repositories are never listed. Standard library only.
 """
-import concurrent.futures, csv, datetime, hashlib, json, os, re, subprocess, sys, urllib.request
+import base64, concurrent.futures, csv, datetime, gzip, hashlib, json, os, re, subprocess, sys, urllib.request, zlib
 from collections import defaultdict
 from urllib.parse import quote
 from common import ROOT, WIKI, read
@@ -41,6 +42,7 @@ UPSTREAM = 'HydroCouple/openswmm.engine'
 FIELDS = ['engine_id', 'sha256', 'hash_of', 'family', 'engine', 'commit', 'behind', 'bytes', 'build', 'files',
           'apps', 'check', 'check_source']
 # WebAssembly that is not an engine: packages, compiler leftovers, a database library, a mesh tool
+NOT_PAGES = ('HydroCouple', 'CIMM-ORG')      # their .html files are generated documentation
 NOT_ENGINE = re.compile(r'(^|/)(node_modules|target)/|sql-wasm|meshkit', re.I)
 ENGINE_REPO = re.compile(r'^(swmm\d|openswmm|open-swmm|extran|epanet|hecras|itm_|stormwater-management|swmm-?engine)', re.I)
 WASM = re.compile(r'wasm|webassembly|emscripten', re.I)
@@ -78,12 +80,34 @@ def list_repos():
     return out
 
 
+def packed(page):
+    """The .wasm files an HTML page carries as base64 text, plain or compressed, in page order."""
+    out = []
+    for m in re.finditer(rb'[A-Za-z0-9+/]{4000,}={0,2}', page):
+        text = m.group(0)
+        text = text[max(0, text.find(b'AGFzbQE')):]
+        try:
+            data = base64.b64decode(text[:len(text) // 4 * 4])
+        except ValueError:
+            continue
+        for unpack in (bytes, gzip.decompress, zlib.decompress, lambda x: zlib.decompress(x, -15)):
+            try:
+                wasm = unpack(data)
+            except (OSError, EOFError, zlib.error):
+                continue
+            if wasm[:4] == b'\0asm':
+                if wasm not in out:
+                    out.append(wasm)
+                break
+    return out
+
+
 def look(repo, pushed):
     """What one repository holds: head, build files, .wasm files. Cached until the next push."""
     keep = os.path.join(CACHE, repo.replace('/', '__') + '.json')
     if os.path.exists(keep):
         old = json.loads(read(keep))
-        if old['pushed'] == pushed:
+        if old['pushed'] == pushed and old.get('reads_pages'):
             return old
     d = os.path.join(CACHE, repo.replace('/', '__') + '.git')
     run('rm', '-rf', d)
@@ -91,7 +115,7 @@ def look(repo, pushed):
     if code:
         return {'pushed': pushed, 'error': 'could not clone'}
     code, head = run('git', 'rev-parse', '--verify', '-q', 'HEAD', cwd=d)
-    res = {'pushed': pushed, 'head': head if not code else '', 'files': [], 'builds_wasm': False}
+    res = {'pushed': pushed, 'head': head if not code else '', 'files': [], 'builds_wasm': False, 'reads_pages': True}
     if head and not code:
         for line in run('git', '-c', 'core.quotepath=off', 'ls-tree', '-r', 'HEAD', cwd=d)[1].split('\n'):
             meta, _, path = line.partition('\t')
@@ -99,17 +123,21 @@ def look(repo, pushed):
                 continue
             if re.search(r'wasm[^/]*\.(sh|py|yml|c)$|(^|/)wasm/.*\.(sh|py|c)$|emscripten', path, re.I):
                 res['builds_wasm'] = True
-            if path.lower().endswith('.wasm'):
+            page = path.lower().endswith('.html') and repo.split('/')[0] not in NOT_PAGES
+            if path.lower().endswith('.wasm') or page:
                 url = 'https://raw.githubusercontent.com/%s/%s/%s' % (repo, head, quote(path))
                 try:
                     data = urllib.request.urlopen(url, timeout=90).read()
                 except OSError as e:
                     return {'pushed': pushed, 'error': 'could not fetch %s: %s' % (path, e)}
-                text = data.decode('latin-1')
-                v = (re.search(r'\b6\.0\.0-(?:alpha|beta)\.\d+', text) or re.search(r'Build (5\.[0-3]\.\d+)', text))
-                res['files'].append({'path': path, 'blob': meta.split()[2], 'bytes': len(data),
-                                     'sha256': hashlib.sha256(data).hexdigest(),
-                                     'reports': v.group(v.lastindex or 0) if v else ''})
+                for wasm in packed(data) if page else [data]:
+                    text = wasm.decode('latin-1')
+                    v = (re.search(r'\b6\.0\.0-(?:alpha|beta)\.\d+', text) or re.search(r'Build (5\.[0-3]\.\d+)', text))
+                    if page and not v:       # some other module: a compression or a drawing library
+                        continue
+                    res['files'].append({'path': path, 'blob': meta.split()[2], 'bytes': len(wasm),
+                                         'sha256': hashlib.sha256(wasm).hexdigest(), 'in_page': page,
+                                         'reports': v.group(v.lastindex or 0) if v else ''})
     with open(keep, 'w', encoding='utf-8') as f:
         json.dump(res, f)
     return res
@@ -120,6 +148,8 @@ def older_copies(repos):
     byname = defaultdict(list)
     for repo, r in repos.items():
         for f in r['files']:
+            if f.get('in_page'):
+                continue
             byname[os.path.basename(f['path'])].append((repo, f))
     out = []
     for name, items in sorted(byname.items()):
@@ -178,9 +208,18 @@ def scan(commits):
            'repos': repos, 'older_copies': older_copies({n: r for n, r in repos.items() if r['files']}),
            'upstream': upstream(commits)}
     old = json.loads(read(SCAN)) if os.path.exists(SCAN) else {'repos': {}}
-    a = {(n, f['path']): f['sha256'] for n, r in old['repos'].items() for f in r['files']}
-    b = {(n, f['path']): f['sha256'] for n, r in repos.items() for f in r['files']}
-    print('scan: %d public repositories, %d WebAssembly files' % (len(found), len(b)))
+    def named(repos):
+        """A page can carry several engines, so each file is named by its path and its place on the page."""
+        out = {}
+        for n, r in repos.items():
+            for f in r['files']:
+                i = sum(k[:2] == (n, f['path']) for k in out)
+                out[n, f['path'], i] = f['sha256']
+        return out
+
+    a, b = named(old['repos']), named(repos)
+    print('scan: %d public repositories, %d WebAssembly files, %d of them inside a page'
+          % (len(found), len(b), sum(bool(f.get('in_page')) for r in repos.values() for f in r['files'])))
     for k in sorted(set(a) | set(b)):
         if a.get(k) != b.get(k):
             word = 'new' if k not in a else 'gone' if k not in b else 'replaced'
@@ -304,7 +343,8 @@ def build(apps, data):
             own[r['app_id']] = r['engine_id'][5:]
         elif r['engine_id'] != 'none':
             m = re.search(re.escape(r['engine_id']) + r'[0-9a-f]{56}\b', r['quote'])
-            get(m.group(0) if m else r['engine_id'], 'wasm' if '.wasm' in r['quote'] else 'script')['apps'].setdefault(r['app_id'], 'words')
+            get(m.group(0) if m else r['engine_id'], 'wasm' if r['evidence'] or '.wasm' in r['quote'] else 'script')['apps'].setdefault(
+                r['app_id'], 'evidence' if r['evidence'] else 'words')
 
     # an app whose own repository holds engine files, and that names none of them by hash
     matched = {a for e in eng.values() for a in e['apps']}
@@ -313,7 +353,7 @@ def build(apps, data):
         name = own.get(app) or (m.group(1) if m else '')
         if name and app not in matched:
             for e in eng.values():
-                if any(repo.lower() == name.lower() and 'backup' not in path for repo, _, path in e['files']):
+                if any(repo.lower() == name.lower() and 'backup' not in path and not path.endswith('.html') for repo, _, path in e['files']):
                     e['apps'][app] = 'repository'
                     e['own'][app] = name.lower()
 
@@ -385,7 +425,14 @@ def write(apps, data, eng):
     def app_link(a, how=''):
         r = apps[a]
         page = os.path.relpath(os.path.join(ROOT, r['source_page'] or r['current_summary']), WIKI).replace(os.sep, '/')
-        return '[%s](%s)%s' % (cell(r['app_name']), quote(page), ' (its repository)' if how == 'repository' else '')
+        return '[%s](%s)%s' % (cell(r['app_name']), quote(page), {'repository': ' (its repository)', 'evidence': ' (worked out)'}.get(how, ''))
+
+    def one_each(files):
+        """One file per repository: the .wasm before a page that carries it."""
+        out = {}
+        for f in sorted(files, key=lambda f: (f[2].endswith('.html'), f[2])):
+            out.setdefault(f[0], f)
+        return [out[k] for k in sorted(out, key=str.lower)]
 
     def file_link(repo, head, path):
         return '[%s](https://github.com/%s/blob/%s/%s)' % (repo, repo, head, quote(path))
@@ -408,7 +455,8 @@ def write(apps, data, eng):
         '**How to read it.** The fingerprint is the first eight characters of the SHA-256. "(script)" means the source gives '
         'the hash of the script the engine is packed in, not of the .wasm inside, so a (script) row and another row can be the '
         'same engine. "(its repository)" after an app means the file is in that app\'s repository but its summary does not name '
-        'the file. "Reports" is the version text found inside a file that no source names. "No change named" means the source names no change '
+        'the file. "(worked out)" means the summary says where the engine came from and the file there was hashed; the '
+        'evidence is in `tools/engine_links.tsv`. "Reports" is the version text found inside a file that no source names. "No change named" means the source names no change '
         'to EPA\'s solver; it is not a finding that there is none. A check is quoted from its source '
         'and was not rerun. What the checks mean: [WebAssembly builds against native builds](concepts/wasm-against-native-builds.md).', '']
     old = {}
@@ -435,7 +483,7 @@ def write(apps, data, eng):
             check = cell(e['check']) + (' [%s](%s)' % (e['check_source'], source_page(e['check_source'])) if e['check_source'] else '')
             L.append('| `%s`%s | %s | %s | %s | %s | %s |' % (
                 e['engine_id'], ' (script)' if e['hash_of'] == 'script' else '', cell(name), cell(e['build']),
-                ', '.join(dict.fromkeys(file_link(*f) for f in e['files'])),
+                ', '.join(file_link(*f) for f in one_each(e['files'])),
                 ', '.join(app_link(a, how) for a, how in sorted(e['apps'].items())), check))
         L.append('')
     L += ['## Apps that do not say which file they run', '',
@@ -457,7 +505,7 @@ def write(apps, data, eng):
         '**Counts.** %d public repositories were read on %s, default branch only, under %s. %d hold a WebAssembly engine; %d more '
         'are engine repositories by name.' % (data['repositories_read'], data['scanned'], ', '.join(OWNERS), len(byrepo),
                                               len(data['repos']) - len(byrepo)), '',
-        '**What it does not see.** Private repositories, other branches, and engines packed inside a page.', '',
+        '**What it does not see.** Private repositories, other branches, and pages that are published but not in a repository.', '',
         '## Repositories that hold a WebAssembly engine', '', '| Repository | Last push | Engine files | Apps that use them |', '|---|---|---|---|']
     for repo in sorted(byrepo, key=str.lower):
         items = sorted(byrepo[repo], key=lambda x: x[0])
