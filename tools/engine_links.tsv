@@ -1,0 +1,31 @@
+# Which engine an app runs, where its `engines:` lines give it in words and not by hash. Read by tools/engines.py.
+# engine_id: the first eight characters of the SHA-256 (a whole hash is taken from the quotation), or `none` for an app
+# that speaks of WebAssembly and runs no water engine of its own, or `repo:OWNER/NAME` when the quotation shows which
+# repository the app is built from but not which file it runs. quote: exact words of the raw file; the tool checks them.
+app_id	engine_id	file	quote
+bellinge	4602e507	raw/apps/bellinge-v2.0.md	4602e507bb5c372c5b80952e585eb13f61137251b87fdddf2ff56f2d2eb8a45f
+bellinge	ff5f687c	raw/apps/bellinge-v2.0.md	ff5f687c78303a4ba065b41ab9d96d895df1cadd762c49c86b992efe586e7534
+bellinge	6e78f5ca	raw/apps/bellinge-v2.0.md	6e78f5ca224c4f90c85fdbb1b52548e4a76ec98a637247d679b1d3a270a17c6c
+bellinge	61421f75	raw/apps/bellinge-v2.0.md	61421f751c86dfe8841d7c7a26052dd4adec386581ee5652e312614328898649
+bellinge	5ae19ddf	raw/apps/bellinge-v2.0.md	5ae19ddf4c12587206ebdef3ed3f623aabe887575ddec971fac7d2072fa2b8bf
+bellinge	7274315f	raw/apps/bellinge-v2.0.md	7274315fd0404db9063c0d38618202bddffbee78b56352ba9034e6eaaf276e2c
+collatz-wave-maker	4602e507	raw/apps/collatz-wave-maker-v2.0.md	678,177 bytes, SHA-256 pinned and checked in the page; the same build as Seven SWMM Engines
+cymatic-synapse-swmm5-swmm6	4602e507	raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md	WebAssembly build from Bob's Seven SWMM Engines app, reused byte for byte
+cymatic-synapse-swmm5-swmm6	5ae19ddf	raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md	the engine's own Emscripten build from the same app, 5,242,647 bytes
+forma-swmm6	4602e507	raw/apps/forma-swmm6-v1.2.md	both builds copied byte for byte from Seven SWMM Engines 1.2
+forma-swmm6	5ae19ddf	raw/apps/forma-swmm6-v1.2.md	both builds copied byte for byte from Seven SWMM Engines 1.2
+legacy-swmm-converter	4602e507	raw/apps/legacy-swmm-converter-v1.0.0.md	678,177 bytes, carried over byte for byte from Seven SWMM Engines
+legacy-swmm-converter	7274315f	raw/apps/legacy-swmm-converter-v1.0.0.md	from the SWMM 4.4H Workbench via Seven SWMM Engines; 2,085,703 bytes
+swmm-front-door	4602e507	raw/apps/swmm-front-door-v0.1.md	sha256 4602e507
+swmm5-code-house	4602e507	raw/apps/swmm5-code-house-v1.15.1.md	4602e507bb5c372c5b80952e585eb13f61137251b87fdddf2ff56f2d2eb8a45f
+swmm5-code-house	e371a849	raw/apps/swmm5-code-house-v1.15.1.md	ext2/swmm524.wasm` (SHA-256 `e371a84962a38b760a5ef76eebe993bd961fe9a97537a04e89db2e277239efa7
+seven-swmm-engines	4602e507	raw/apps/four-ways-to-k-v1.0.1.md	from Seven SWMM Engines 1.2 unchanged
+seven-swmm-engines	5ae19ddf	raw/apps/swmm-inlet-library-v1.0.md	carried over byte for byte from Bob's Seven SWMM Engines app
+icm-exchange-2026	none	raw/apps/icm-exchange-2026-v2026.2.md	Ruby checks ran on Ruby
+swmm-claim-frontier	none	raw/apps/swmm-claim-frontier-v1.0.md	none in the page
+swmm5plus-branch-atlas	none	raw/apps/swmm5plus-branch-atlas-v2026-10-26.md	no WebAssembly engine has been built yet
+swmm-pdf-wizard	none	raw/apps/swmm-pdf-wizard-v1.1.0.md	pdfcraft-cli
+thirty-one-rubies	none	raw/apps/thirty-one-rubies-v1.0.md	CRuby
+visual-swmm	none	raw/apps/visual-swmm-v0.1.1.md	none (reader only)
+batch-swmm-runner-robertdickinson	repo:dickinsonre/BatchSWMMRunner	raw/apps/batch-swmm-runner-robertdickinson-v1.1.0.md	source: neeraip/hydra, commit: 2a75372531b981c3a8f6668cbb846a0366cf062d
+swmm-lego-model	repo:SWMMEnablement/SWMM-Lego-Model	raw/apps/swmm-lego-model-v0.0.0.md	artifacts/swmm5-lego/src/lib/hydraulics.js

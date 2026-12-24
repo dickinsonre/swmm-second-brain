@@ -1,0 +1,978 @@
+{
+ "empty": [
+  "SWMMBobSWMM6/swmm5-scala",
+  "SWMMBobSWMM6/swmm5plus-native",
+  "SWMMBobSWMM6/swmm6-r"
+ ],
+ "older_copies": [
+  {
+   "current_in": "SWMMEnablement/SWMM-Lego-Model",
+   "path": "artifacts/epanet-swmm-generator/public/js.wasm",
+   "replaced": "2026-03-17",
+   "repo": "dickinsonre/EPANET-SWMM5-Generate"
+  },
+  {
+   "current_in": "SWMMEnablement/SWMM-Lego-Model",
+   "path": "client/public/swmm/js.wasm",
+   "replaced": "2026-03-17",
+   "repo": "dickinsonre/SWMM-Filebase"
+  },
+  {
+   "current_in": "SWMMEnablement/SWMM-Lego-Model",
+   "path": "emscripten/src/js.wasm",
+   "replaced": "2026-03-17",
+   "repo": "dickinsonre/swmm-js"
+  },
+  {
+   "current_in": "SWMMEnablement/SWMM-Lego-Model",
+   "path": "js.wasm",
+   "replaced": "2026-03-17",
+   "repo": "dickinsonre/swmm-js"
+  },
+  {
+   "current_in": "SWMMEnablement/SWMM-Lego-Model",
+   "path": "src/js.wasm",
+   "replaced": "2026-03-17",
+   "repo": "dickinsonre/swmm-js"
+  },
+  {
+   "current_in": "SWMMBobSWMM6/swmm5-kw",
+   "path": "wasm/swmm524kw.wasm",
+   "replaced": "2026-12-15",
+   "repo": "SWMMBobSWMM6/swmm5-transport"
+  }
+ ],
+ "repos": {
+  "CIMM-ORG/SWMM5plus": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "afd44de9ea359ce298dff7aa63b0e77485ccb6b8",
+   "pushed": "2024-11-25T20:52:18Z"
+  },
+  "CIMM-ORG/SWMM5plus-1": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "afd44de9ea359ce298dff7aa63b0e77485ccb6b8",
+   "pushed": "2026-01-04T01:14:33Z"
+  },
+  "CIMM-ORG/openswmm.engine": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "75420b36d710e031899f6e9eb267771c057f1e78",
+   "pushed": "2026-03-29T23:47:20Z"
+  },
+  "HydroCouple/hydrocouple.github.io": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "1bf0a24a565222ad373b55b277a20fd2b9ed7c2c",
+     "bytes": 13410235,
+     "path": "openswmm/vendor/engine/openswmm_engine.wasm",
+     "reports": "6.0.0-alpha.4",
+     "sha256": "5010da9a76c3d50a6f95706a979e7b55dc50251b8010f39db5170e27a49ae3e2"
+    },
+    {
+     "blob": "ac8c1aaeda18e20780b95dd541fd20789316a5b6",
+     "bytes": 13531119,
+     "path": "openswmm/vendor/simd/openswmm_engine.wasm",
+     "reports": "6.0.0-alpha.4",
+     "sha256": "9b05b6616474d2d3ae3045167994d09e276e4160250b8a544bdbf03aa02194e2"
+    },
+    {
+     "blob": "21bc8b72489b9b0d737f09f919d481442d0bf667",
+     "bytes": 14134054,
+     "path": "openswmm/vendor/threads/openswmm_engine.wasm",
+     "reports": "6.0.0-alpha.4",
+     "sha256": "e03820d75e53cae82fb2b1c1ddcc2cfacce7106d3dcdd033b7d0d05623b541a0"
+    }
+   ],
+   "head": "cab8e0701ec04b50fef61a1699e654b34605f9a0",
+   "pushed": "2026-12-20T01:27:15Z"
+  },
+  "HydroCouple/openswmm.engine": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "3763f433571a70fa9e08a7b2b9175eb0771d12cb",
+   "pushed": "2026-12-23T23:00:07Z"
+  },
+  "HydroCouple/openswmm.engine.benchmarks": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6cbda79947b1d76a42effe69de522819a64aa2a6",
+   "pushed": "2026-12-23T17:19:09Z"
+  },
+  "HydroCouple/openswmm.engine.wasm": {
+   "builds_wasm": true,
+   "files": [],
+   "head": "988fb6a3dbbf2e16a4f394d544aa3ed3692026c5",
+   "pushed": "2026-12-23T00:02:22Z"
+  },
+  "HydroCouple/openswmm.gui": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "a23be1d973ba0386c4d6bbdf715ae45e52a65529",
+   "pushed": "2026-12-23T17:01:16Z"
+  },
+  "HydroCouple/openswmm.gymnasium": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "262fd6619c002bf608ea5fb008ca6862cb045274",
+   "pushed": "2026-12-23T00:02:27Z"
+  },
+  "HydroCouple/openswmm.lab": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d65a42acacf544b0f1065f2d0fd3912bab14f0d2",
+   "pushed": "2026-08-11T22:18:47Z"
+  },
+  "HydroCouple/openswmm.mcp": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "f208b3f6b63efea9f13794b99167ef204a18f448",
+   "pushed": "2026-12-23T00:02:25Z"
+  },
+  "SWMMBobSWMM6/ITM_SWMM": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "572609c39004146388a75b6842d341f74d879301",
+   "pushed": "2026-07-24T00:35:26Z"
+  },
+  "SWMMBobSWMM6/Stormwater-Management-Model": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "07c371f8a0d477da1d9d4e7c0d75719664f62fec",
+   "pushed": "2026-11-18T19:05:02Z"
+  },
+  "SWMMBobSWMM6/Swmm4-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "75095876b0826fe6d3a98075fba6796483651f40",
+   "pushed": "2026-12-14T05:46:50Z"
+  },
+  "SWMMBobSWMM6/Swmm6-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6c6eba90eee65f803a583a365d97d579f00484a1",
+   "pushed": "2026-12-17T06:18:32Z"
+  },
+  "SWMMBobSWMM6/epanet23-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "f6088ef27cb4728087fff3a3b7306ffd67de9b81",
+   "pushed": "2026-12-14T14:14:57Z"
+  },
+  "SWMMBobSWMM6/extran3-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "68087b4f57ae0b8902e5c4ce76f1396d20e67da5",
+   "pushed": "2026-12-14T07:13:38Z"
+  },
+  "SWMMBobSWMM6/hecras1d-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6216595f85414a928093e5a04efdf122a5e9f9e3",
+   "pushed": "2026-12-15T04:10:38Z"
+  },
+  "SWMMBobSWMM6/openswmm.engine": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "afb7b37978a8bef966220b3b6e4d16a67e73f2ba",
+   "pushed": "2026-12-17T06:03:03Z"
+  },
+  "SWMMBobSWMM6/openswmm.engine.benchmarks": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "3725238554579ec6cd85e732096156e66d78918d",
+   "pushed": "2026-08-15T23:55:21Z"
+  },
+  "SWMMBobSWMM6/openswmm.engine.wasm": {
+   "builds_wasm": true,
+   "files": [],
+   "head": "d21e39c417b52b0adaf71eb5d0302add6ee07932",
+   "pushed": "2026-10-29T10:33:59Z"
+  },
+  "SWMMBobSWMM6/openswmm.gui": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "2ea50daab31b2db62dfcac881a81e17b95dcb7eb",
+   "pushed": "2026-10-30T09:36:57Z"
+  },
+  "SWMMBobSWMM6/openswmm.gymnasium": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "262fd6619c002bf608ea5fb008ca6862cb045274",
+   "pushed": "2026-12-09T06:19:37Z"
+  },
+  "SWMMBobSWMM6/swmm1-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "b5e798e372b485a7d25ab4e2649730bea443173a",
+   "pushed": "2026-12-14T07:36:20Z"
+  },
+  "SWMMBobSWMM6/swmm5-cplus": {
+   "builds_wasm": true,
+   "files": [],
+   "head": "9121a53e31720a91d31ccceb0a2ceca91176ff56",
+   "pushed": "2026-11-12T23:07:40Z"
+  },
+  "SWMMBobSWMM6/swmm5-csharp": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "522a62c7cda1bfdcd160031b59affcb706e915f2",
+   "pushed": "2026-11-06T07:23:37Z"
+  },
+  "SWMMBobSWMM6/swmm5-diffwave": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "ef1da1b34570fc07b70201fdd9ea84247b1ce5de",
+   "pushed": "2026-11-20T04:04:11Z"
+  },
+  "SWMMBobSWMM6/swmm5-fortran": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "cda06e985c1186a3a123ee72f5fe6db78458c08c",
+   "pushed": "2026-11-06T07:23:40Z"
+  },
+  "SWMMBobSWMM6/swmm5-fsharp": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "37688c9e8f24c90a8b61256c0b69b798a5cf383c",
+   "pushed": "2026-11-09T13:55:38Z"
+  },
+  "SWMMBobSWMM6/swmm5-go": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "318c8ba588c58073fd5a4b648fa242b827f487c6",
+   "pushed": "2026-11-06T07:23:50Z"
+  },
+  "SWMMBobSWMM6/swmm5-groovy": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5be60824f272286c97014fbcdb8f5f09226edb7c",
+   "pushed": "2026-11-09T20:29:50Z"
+  },
+  "SWMMBobSWMM6/swmm5-hy": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d1474f776ee1c00352e48d5dc6e08418b95dc0c6",
+   "pushed": "2026-11-10T07:14:23Z"
+  },
+  "SWMMBobSWMM6/swmm5-infosewer": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "12492d69fc3f75c48a2fb9be6220b307e9eeb7e8",
+   "pushed": "2026-11-10T15:50:55Z"
+  },
+  "SWMMBobSWMM6/swmm5-java": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "1101e2fb3f703dc0c00fc754d1fd8845725a8c4a",
+   "pushed": "2026-11-06T07:23:48Z"
+  },
+  "SWMMBobSWMM6/swmm5-javascript": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "56d8eb2e8fc35b5ffc2b79bcd466c370d46c9d66",
+   "pushed": "2026-11-09T13:55:35Z"
+  },
+  "SWMMBobSWMM6/swmm5-kotlin": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "dbde139a3634474600d2eb70639c148c89002809",
+   "pushed": "2026-11-08T21:49:20Z"
+  },
+  "SWMMBobSWMM6/swmm5-kw": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "081e81a39bc95b0644b379cb2e44b683143e56bb",
+     "bytes": 840503,
+     "path": "wasm/swmm524.wasm",
+     "reports": "5.2.4",
+     "sha256": "9714657c0306f5673e287dbd1f71f371f8f3285fa8ad5542f0285db33f7f455f"
+    },
+    {
+     "blob": "68ad45a9fb297528b863d8117195b626b189ae22",
+     "bytes": 878388,
+     "path": "wasm/swmm524kw.wasm",
+     "reports": "5.2.4",
+     "sha256": "7b2ef97a5d2ffb4a17cfb9832532e94ac702f5d2e3109fe89d6e80b6eace8201"
+    }
+   ],
+   "head": "3af4437c9937c78c2e657667accdec528bf97c4d",
+   "pushed": "2026-12-15T15:45:00Z"
+  },
+  "SWMMBobSWMM6/swmm5-lua": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "8c756c3801c5207b6d798130ba307bb790af9a68",
+   "pushed": "2026-11-09T20:29:57Z"
+  },
+  "SWMMBobSWMM6/swmm5-mojo": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d941c4a69df3a11fb437c3a4ebc982319cfab0ad",
+   "pushed": "2026-11-10T05:14:17Z"
+  },
+  "SWMMBobSWMM6/swmm5-pascal": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "9f11c2f07388bf88dc0c3490617f870b05e2c3fa",
+   "pushed": "2026-11-08T21:49:18Z"
+  },
+  "SWMMBobSWMM6/swmm5-perl": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "c533e8f4aac2422467b8c397678a23646b74941d",
+   "pushed": "2026-11-09T14:53:11Z"
+  },
+  "SWMMBobSWMM6/swmm5-php": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6e3f3cd2ed40ad97d148fa3f99f427b8b9379119",
+   "pushed": "2026-11-09T13:55:33Z"
+  },
+  "SWMMBobSWMM6/swmm5-python": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "e49f9a0f6d63ba6e89129510c70d043339e56c79",
+   "pushed": "2026-11-06T07:23:43Z"
+  },
+  "SWMMBobSWMM6/swmm5-qaqc": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "10275f2ba9adaa1108f722b40078bb1d76ed8316",
+     "bytes": 476111,
+     "path": "wasm/swmm5-qaqc/swmm5-qaqc.wasm",
+     "reports": "5.2.4",
+     "sha256": "9fcbfd0f29e44c99e7afc36f1b197134dba43107bac38e18493daee08940870d"
+    },
+    {
+     "blob": "2828756f129d2e17d5719b64d2bf72205880008c",
+     "bytes": 4809433,
+     "path": "wasm/swmm6-qaqc/swmm6-qaqc.wasm",
+     "reports": "6.0.0-alpha.4",
+     "sha256": "3766ad155109d6f3dfdd48d869be68b5ee6b295a870ef3385f59f2a4ae38cdb8"
+    }
+   ],
+   "head": "0100014f1fb58ea16166b185342d2d5b8494db3e",
+   "pushed": "2026-11-20T02:52:31Z"
+  },
+  "SWMMBobSWMM6/swmm5-r": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "e439a30de3d5d488e5333205be2e8f1d60c5264d",
+   "pushed": "2026-11-12T11:12:24Z"
+  },
+  "SWMMBobSWMM6/swmm5-raspipe": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "a34849b7da07279002210288430d984e2981fc38",
+     "bytes": 589905,
+     "path": "wasm/swmm5_rp.wasm",
+     "reports": "5.2.4",
+     "sha256": "c7e77ead97a5284a77dc3de25cb71d580c403542af2530b5681bd13a887d1e63"
+    }
+   ],
+   "head": "8db890e6bc149b82ccc7f8c376f5cd8738b53f65",
+   "pushed": "2026-12-15T06:05:59Z"
+  },
+  "SWMMBobSWMM6/swmm5-raspipe-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "f2bc50dd157816f18d7743b1a232893caaf54945",
+   "pushed": "2026-12-15T06:06:21Z"
+  },
+  "SWMMBobSWMM6/swmm5-ruby": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "0c979068bfc729f827ff1f03e787618d87bfa819",
+   "pushed": "2026-11-09T01:54:42Z"
+  },
+  "SWMMBobSWMM6/swmm5-runoff-explorer": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6d0478255572e98e91ddd555034a4c3b0afa7b7e",
+   "pushed": "2026-07-23T14:43:35Z"
+  },
+  "SWMMBobSWMM6/swmm5-rust": {
+   "builds_wasm": true,
+   "files": [],
+   "head": "c2af2d321ad5c8c5b9ed714dbb97e4c94ce563fe",
+   "pushed": "2026-11-20T04:17:18Z"
+  },
+  "SWMMBobSWMM6/swmm5-transport": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "081e81a39bc95b0644b379cb2e44b683143e56bb",
+     "bytes": 840503,
+     "path": "wasm/swmm524.wasm",
+     "reports": "5.2.4",
+     "sha256": "9714657c0306f5673e287dbd1f71f371f8f3285fa8ad5542f0285db33f7f455f"
+    },
+    {
+     "blob": "d8862cf847c89741c5bcdbd1e44d52cd1f8b4585",
+     "bytes": 878141,
+     "path": "wasm/swmm524kw.wasm",
+     "reports": "5.2.4",
+     "sha256": "24252951470fd00d963e8ebf3723007c32c0d86c549861b0c15f213c1795ac9d"
+    },
+    {
+     "blob": "54567478b16b174b1200aaf42eb2ec2bcd035bad",
+     "bytes": 895759,
+     "path": "wasm/swmm524tr.wasm",
+     "reports": "5.2.4",
+     "sha256": "ac9b25327ec93280fb466e3a68eda08477c885755eb0f1dbb8cc3793646ee5eb"
+    }
+   ],
+   "head": "cfe977bbdaec704c96223d20954067963982c082",
+   "pushed": "2026-12-15T05:48:14Z"
+  },
+  "SWMMBobSWMM6/swmm5-transport-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "a4be746f0674ff7b3c144d943941b6b027c2a8be",
+   "pushed": "2026-12-15T14:26:56Z"
+  },
+  "SWMMBobSWMM6/swmm5-typescript": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5ccd409e1502d21756f56c53b954763b12930afa",
+   "pushed": "2026-11-06T07:23:45Z"
+  },
+  "SWMMBobSWMM6/swmm5-xsect-rattle": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "da87355c0a3e37dbc3d872da6f04acbbeb137958",
+   "pushed": "2026-12-19T12:31:32Z"
+  },
+  "SWMMBobSWMM6/swmm5-zig": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5d5c405654c8ff0f6b9568f176dd6058dca64572",
+   "pushed": "2026-11-08T21:49:16Z"
+  },
+  "SWMMBobSWMM6/swmm524-perched": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "6ac49e0ebbfa245c218bd1e04aa4f1a2ae6bf704",
+     "bytes": 528892,
+     "path": "wasm/swmm524-perched.wasm",
+     "reports": "5.2.4",
+     "sha256": "74900d2956dfe2d0fb5d45f8c9b0861b8ddf26b53eb6166d39a414ac5f95de66"
+    }
+   ],
+   "head": "f63365dec67ef6e13f8e119ca69c4f1c0dde92b6",
+   "pushed": "2026-12-01T10:03:57Z"
+  },
+  "SWMMBobSWMM6/swmm5plus-lean": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "c37ac7c5b2a4f01e7878192f45effffb68abf0c7",
+   "pushed": "2026-12-12T12:18:04Z"
+  },
+  "SWMMBobSWMM6/swmm6-csharp": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "4faf746a69ea895d6d6933864ac6a7b3e3bf23ab",
+   "pushed": "2026-12-01T10:55:56Z"
+  },
+  "SWMMBobSWMM6/swmm6-fortran": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "ab291136b15b3e81bc30290329a6187893c74f0f",
+   "pushed": "2026-12-01T10:55:58Z"
+  },
+  "SWMMBobSWMM6/swmm6-fsharp": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5330098a76052bc4390df67e31d7c2587cdabc6a",
+   "pushed": "2026-11-10T20:37:39Z"
+  },
+  "SWMMBobSWMM6/swmm6-go": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "0e24a529e53b50e507060aa49d2a0fb2c49fefee",
+   "pushed": "2026-11-04T20:51:49Z"
+  },
+  "SWMMBobSWMM6/swmm6-groovy": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "054f76d32fe31743adda78378154f02e860c68ad",
+   "pushed": "2026-11-10T15:14:05Z"
+  },
+  "SWMMBobSWMM6/swmm6-hy": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "a2b83618264e4c6127d88edd91951e65147bb8cd",
+   "pushed": "2026-11-10T23:03:14Z"
+  },
+  "SWMMBobSWMM6/swmm6-java": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "9cf974b80e9d4d1b89394764426c702b5d2d836a",
+   "pushed": "2026-11-04T20:51:53Z"
+  },
+  "SWMMBobSWMM6/swmm6-javascript": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "fa9658cd37bb23ee9171c31563fa831be1ee5ddc",
+   "pushed": "2026-11-10T15:14:13Z"
+  },
+  "SWMMBobSWMM6/swmm6-kotlin": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5687f4e176b8d5bb3e1cd8ba61a293600d5e6c18",
+   "pushed": "2026-11-10T15:14:02Z"
+  },
+  "SWMMBobSWMM6/swmm6-lua": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "3ca204ace2934b7012257f60f9d0e7540f1de745",
+   "pushed": "2026-11-20T13:40:10Z"
+  },
+  "SWMMBobSWMM6/swmm6-mojo": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "4fd298b156f756eb36da2c0dc61f51b5d2d0b1aa",
+   "pushed": "2026-11-20T13:13:20Z"
+  },
+  "SWMMBobSWMM6/swmm6-pascal": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "15f82d55395eea937fc086f7c7b3d76a13a7a302",
+   "pushed": "2026-11-19T05:03:56Z"
+  },
+  "SWMMBobSWMM6/swmm6-perl": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "b0418485cd97d128fa64cd7103bed27baa1fcbcc",
+   "pushed": "2026-11-16T01:54:16Z"
+  },
+  "SWMMBobSWMM6/swmm6-php": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "8744563fa33ec304a0a171f6e5fb98e722714be4",
+   "pushed": "2026-11-15T05:09:54Z"
+  },
+  "SWMMBobSWMM6/swmm6-python": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "bd1478460fe048857fce2c5635b8f67f4294f391",
+   "pushed": "2026-11-06T01:27:38Z"
+  },
+  "SWMMBobSWMM6/swmm6-ruby": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "4d8aeed9394024d35871227832c643105588e8d2",
+   "pushed": "2026-11-12T06:16:41Z"
+  },
+  "SWMMBobSWMM6/swmm6-rust": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "08970ea5db6f196e3b4d383544ac613cd612b4fd",
+   "pushed": "2026-11-12T23:51:52Z"
+  },
+  "SWMMBobSWMM6/swmm6-typescript": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "901b5edbd9108a7df564b61112d878e3e82acb17",
+   "pushed": "2026-11-05T00:13:23Z"
+  },
+  "SWMMBobSWMM6/swmm6-zig": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "9c9ba388ff22235937490dfaff4f61d223caeb41",
+   "pushed": "2026-11-19T03:44:56Z"
+  },
+  "SWMMEnablement/EPANET-SWMM-Experts": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "46cdf24ff9b4896bb79740ba50df2425be08b728",
+   "pushed": "2026-07-24T01:30:28Z"
+  },
+  "SWMMEnablement/SWMM-Engine": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "ea374b6fe142b41bc6de9ce88d2de0ee4b1fcb7d",
+     "bytes": 479652,
+     "path": "client/public/wasm/swmm5.wasm",
+     "reports": "5.2.4",
+     "sha256": "7973d813bae555f573238121b741d6c1371de3c6a14bd9e53b7a6fe5d9097f99"
+    }
+   ],
+   "head": "ca3e0e4e6d937b123cee81a225da831c4a713734",
+   "pushed": "2026-08-03T20:01:06Z"
+  },
+  "SWMMEnablement/SWMM-Lego-Model": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "9294733b573b56ee1fab321855e8a87e3be6c95a",
+     "bytes": 452188,
+     "path": "artifacts/swmm5-lego/public/swmm/js.wasm",
+     "reports": "5.2.4",
+     "sha256": "a6a6dc2494e1dd787aabeef5f108b2402ee9390bb29074cc313f6f0107427336"
+    }
+   ],
+   "head": "e0890864e69a3e07f68fad8fdb480f174019b750",
+   "pushed": "2026-07-24T01:33:43Z"
+  },
+  "SWMMEnablement/SWMM5InpReader": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "7e045e731444302e9cc917a21d1c6dd64f0a2cf2",
+   "pushed": "2026-05-29T20:01:02Z"
+  },
+  "SWMMEnablement/SWMM5QuizMaster": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "2d29a4a64d65ff8393a1c3ad163ab6051bd4d204",
+   "pushed": "2026-07-24T01:23:04Z"
+  },
+  "SWMMEnablement/SWMM5ReportReader": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "9692e86ce3108f9c731cf72d005082eebb8c5a17",
+   "pushed": "2026-05-29T20:08:06Z"
+  },
+  "SWMMEnablement/SWMM5plus": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "fb329fe2a720e52ed1176c2010c41120defde437",
+   "pushed": "2023-01-17T12:26:51Z"
+  },
+  "SWMMEnablement/Stormwater-Management-Model": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "f944d69c0c6ac6118bcfb05f12f054b92b7d9e4d",
+   "pushed": "2026-07-24T01:56:56Z"
+  },
+  "SWMMEnablement/Swmm5AppEngine": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "5d7451c67794507e1635afd78c7b926f0fc92c0c",
+   "pushed": "2026-07-24T01:42:45Z"
+  },
+  "SWMMEnablement/rulesforresponsiblemodeling": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "d1bf7fd15703c595daa45efd0a79a142ba75b1ef",
+     "bytes": 463993,
+     "path": "public/wasm/swmm5.wasm",
+     "reports": "5.2.4",
+     "sha256": "7a3ac7136a29a629187de122fd529cf690719591e1717471e389ed1113b1304a"
+    }
+   ],
+   "head": "0354c6a9a582e7589c7753b440bd0bd92405e30a",
+   "pushed": "2026-11-14T20:55:15Z"
+  },
+  "dickinsonre/BatchSWMMRunner": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "555ab632e29dc69544f739334ee993237286d0b4",
+     "bytes": 419881,
+     "path": "client/public/wasm-owa/swmm-owa.wasm",
+     "reports": "",
+     "sha256": "53189574f80e986b6c522ef2e3ef6c85b446ca60fcd204fe6e2dd14bbdad1f4b"
+    },
+    {
+     "blob": "32f70743572922864800775e02c7eb56195efd7b",
+     "bytes": 461799,
+     "path": "client/public/wasm/swmm5.wasm",
+     "reports": "5.2.4",
+     "sha256": "caa1a50a93941cf73987f5203fbd90d564efa568c5859712df8ebb6a4e5fbe50"
+    },
+    {
+     "blob": "17c88bd8f161be15e785f83cb81753c3e8232569",
+     "bytes": 2588164,
+     "path": "client/public/wasm6/openswmm6.wasm",
+     "reports": "6.0.0-alpha.4",
+     "sha256": "a857f2de88933edb7beb89704fa252e2bd13bf2fc8f35211ce29f161e3bbf463"
+    },
+    {
+     "blob": "1d7a8b993f5829750edbfbe5f6dfb75a8de09d87",
+     "bytes": 1745020,
+     "path": "client/public/wasm6dev/openswmm6dev.wasm",
+     "reports": "6.0.0-alpha.3",
+     "sha256": "c0a7d079773399847e65b4d8b0a768d599fc7a026872a12b7a7d815b55cae671"
+    },
+    {
+     "blob": "b781a154d4769cbdcaaa07ca3e7958cff7ffcfba",
+     "bytes": 1313584,
+     "path": "client/public/wasmhydra/hydra_bg.wasm",
+     "reports": "",
+     "sha256": "aca71c11ae71faf138702365db3a8cc09a4b34a1d65b114158a044d4c86acf65"
+    }
+   ],
+   "head": "b793404bfce8894e3fd05a4af6d6277f95baa387",
+   "pushed": "2026-09-29T11:58:20Z"
+  },
+  "dickinsonre/Code-Rosetta-Stone": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "0ff266d51b6e995c1c262130a484cba88dd5cff1",
+     "bytes": 139547,
+     "path": "src/engines/wasm/swmm5_rs_bg.wasm",
+     "reports": "",
+     "sha256": "8da45af31928f7b1d17278dd11dd0834042be14ffd6870f44c646125fec0f129"
+    }
+   ],
+   "head": "23ecf90aad74573f2da541a41f3cb96b08deb053",
+   "pushed": "2026-10-30T00:49:07Z"
+  },
+  "dickinsonre/EPANET": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "c33c3091a8a4f874adc883f4718a9571919b2ad2",
+   "pushed": "2026-06-06T20:20:50Z"
+  },
+  "dickinsonre/EPANET-SWMM5-Generate": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "257a55252ecd769c0ec33cd90c7b9e2127effd3b",
+     "bytes": 430336,
+     "path": "artifacts/epanet-swmm-generator/public/js.wasm",
+     "reports": "5.1.015",
+     "sha256": "b0b48b33dca534cd41cd07de3a02957b040c99949ff67e63a08558cbf8f80292"
+    }
+   ],
+   "head": "b47833d922b158f0af84b9604a1310a1915039d3",
+   "pushed": "2026-10-28T17:21:58Z"
+  },
+  "dickinsonre/EPANET-UI": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d6b552230d886e72e69573cef866b8a5f927da25",
+   "pushed": "2026-08-08T23:12:31Z"
+  },
+  "dickinsonre/EPANET-legacy-user-interface": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "9840242a98b3b4762dceb4d8ae97ca44d2d5c2dd",
+   "pushed": "2026-06-06T00:46:08Z"
+  },
+  "dickinsonre/LocalSWMM": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "6e02f2861ecc807ba16fc5d1e9b7d107b5074261",
+     "bytes": 4643350,
+     "path": "public/openswmm2d.wasm",
+     "reports": "6.0.0-alpha.2",
+     "sha256": "9d107dd301c62c5c58e609d74eeba225b66ac316ff8ab5f00297ae68bb22f018"
+    },
+    {
+     "blob": "7cdfd1a970b868241e7e95b992b321a66feef639",
+     "bytes": 1123958,
+     "path": "public/swmm6wasm.wasm",
+     "reports": "6.0.0-alpha.2",
+     "sha256": "d0a8eaddb41f9abb0fe96aaaf307d35804dc64e8eb60a9236962fa97612be796"
+    }
+   ],
+   "head": "164beb8ddd12bd346424825e807b9ae59fe12717",
+   "pushed": "2026-07-29T02:24:38Z"
+  },
+  "dickinsonre/Open-SWMM-Core": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "4e2ea7836b24d474c6392e5995fb683efb6950c6",
+     "bytes": 458004,
+     "path": "artifacts/openswmm-engine/public/wasm/swmm5.wasm",
+     "reports": "5.2.4",
+     "sha256": "5f2e3f13e7440a0bbbfb843a386fcbe8859eed7b45010e7e9fe630bec671ab66"
+    }
+   ],
+   "head": "0b7c23f4d41d65d4a31e65a8e9e7268467e2c9fd",
+   "pushed": "2026-07-23T21:28:35Z"
+  },
+  "dickinsonre/SWMM-Filebase": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "257a55252ecd769c0ec33cd90c7b9e2127effd3b",
+     "bytes": 430336,
+     "path": "client/public/swmm/js.wasm",
+     "reports": "5.1.015",
+     "sha256": "b0b48b33dca534cd41cd07de3a02957b040c99949ff67e63a08558cbf8f80292"
+    }
+   ],
+   "head": "2573d6a46faaf8e95e20771e5e9d7b5db8269b3e",
+   "pushed": "2026-06-09T00:15:09Z"
+  },
+  "dickinsonre/SWMM5NetworkAnalyzer": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d5ff4543fb6ffe9c3b90e674db95b6b627824a1a",
+   "pushed": "2026-06-09T00:17:35Z"
+  },
+  "dickinsonre/SWMM5plus": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "d16e689d4cb44887e87476dd2dc348b6fe7e0d22",
+   "pushed": "2026-06-07T21:13:55Z"
+  },
+  "dickinsonre/Stormwater-Management-Model": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "6ad07e354b7a47fa4df739eab2de90039b0ad347",
+   "pushed": "2026-06-07T13:29:07Z"
+  },
+  "dickinsonre/Swmm5-UI-Engine": {
+   "builds_wasm": false,
+   "files": [
+    {
+     "blob": "e172865113799ed080e5aafa50489fdafb5c8cc7",
+     "bytes": 463363,
+     "path": "client/public/swmm_engine.wasm",
+     "reports": "5.2.4",
+     "sha256": "65fe3773ab2db840e345af94152aec9eff245e2d58915442041c34e8efe655a7"
+    },
+    {
+     "blob": "4fd1508133357ce5695243e0564f7a515022fd90",
+     "bytes": 1747540,
+     "path": "client/public/wasm6/openswmm6.wasm",
+     "reports": "6.0.0-alpha.3",
+     "sha256": "8701d183e11da242a8df6e8af5d89c4818263c4bf36220378b869fa12178ac80"
+    },
+    {
+     "blob": "c98616ecdf4a3fabca205a7ca8e55b769adec1db",
+     "bytes": 1749424,
+     "path": "client/public/wasm6dev/openswmm6dev.wasm",
+     "reports": "6.0.0-alpha.3",
+     "sha256": "94e1d73c907f35dc5cec009ee27dc9f58addd6c1e815d249db44e4b2b3f2a893"
+    },
+    {
+     "blob": "9bece0a81508fc60dbb9169590e8ca9154dc0a8d",
+     "bytes": 455330,
+     "path": "swmm-engine/backup/swmm_engine.wasm",
+     "reports": "5.2.4",
+     "sha256": "8b60c6701d5cdb3e4e0b35d8afb6f016bc45678ae483c1b1af15e47d525368b5"
+    }
+   ],
+   "head": "5ff266be21ec1b3681659d80543ead74db87f6af",
+   "pushed": "2026-09-19T10:04:34Z"
+  },
+  "dickinsonre/swmm-js": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "257a55252ecd769c0ec33cd90c7b9e2127effd3b",
+     "bytes": 430336,
+     "path": "emscripten/src/js.wasm",
+     "reports": "5.1.015",
+     "sha256": "b0b48b33dca534cd41cd07de3a02957b040c99949ff67e63a08558cbf8f80292"
+    },
+    {
+     "blob": "257a55252ecd769c0ec33cd90c7b9e2127effd3b",
+     "bytes": 430336,
+     "path": "js.wasm",
+     "reports": "5.1.015",
+     "sha256": "b0b48b33dca534cd41cd07de3a02957b040c99949ff67e63a08558cbf8f80292"
+    },
+    {
+     "blob": "ebf4b984497352b824c706db7c4576bac223890f",
+     "bytes": 389771,
+     "path": "js/js.wasm",
+     "reports": "5.1.013",
+     "sha256": "923f79bfdf555933549c5eb7d03c7fcac1bf762f8adaa6b5602c299fec226556"
+    },
+    {
+     "blob": "eb82d2b93de4f3bb4283e18f5b7d441c1a3f9181",
+     "bytes": 390395,
+     "path": "src/js.wasm",
+     "reports": "5.1.015",
+     "sha256": "aa10416d3d6350be2f41c83e0f9b43056a77396d5f0c27c84e58cd0ce4563204"
+    },
+    {
+     "blob": "ebf4b984497352b824c706db7c4576bac223890f",
+     "bytes": 389771,
+     "path": "src/js/js.wasm",
+     "reports": "5.1.013",
+     "sha256": "923f79bfdf555933549c5eb7d03c7fcac1bf762f8adaa6b5602c299fec226556"
+    }
+   ],
+   "head": "9967460e998fc244eed7fb011295db1f72dad5d3",
+   "pushed": "2026-03-17T10:37:45Z"
+  },
+  "dickinsonre/swmm5-dickinson": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "7d1f007442a57a28ca1abb47a28758a74dfdbd77",
+   "pushed": "2026-03-01T01:43:17Z"
+  },
+  "dickinsonre/swmm5-ea": {
+   "builds_wasm": false,
+   "files": [],
+   "head": "fb7122c54e695e3366d1ae1606dc787b76be40f3",
+   "pushed": "2026-06-07T13:25:49Z"
+  },
+  "dickinsonre/swmm5-xsect-lean": {
+   "builds_wasm": true,
+   "files": [
+    {
+     "blob": "5aea362bd11ef04c2970d0edfaf49c0e11d93f4a",
+     "bytes": 662600,
+     "path": "wasm/swmm524_fixed.wasm",
+     "reports": "5.2.4",
+     "sha256": "3c1d6f16383ae0385860bc6257be26f0ead4eaa4170de3aa43c5ba697aac8d56"
+    },
+    {
+     "blob": "40eaec6bb39252d1ad0544570b938979147e5094",
+     "bytes": 660675,
+     "path": "wasm/swmm524_stock.wasm",
+     "reports": "5.2.4",
+     "sha256": "b1dbb26305bf7e7f2574eec2a7b611c16884189164c5afb820a86baad2f29332"
+    }
+   ],
+   "head": "31ff1e9325e9579e675086906594caccc0cd2a5a",
+   "pushed": "2026-12-17T07:36:30Z"
+  }
+ },
+ "repositories_read": 312,
+ "scanned": "2026-12-23",
+ "upstream": {
+  "behind": {
+   "054f76d3": "not on the release branch now",
+   "0df29948": 2213,
+   "0e24a529": "not on the release branch now",
+   "13746831": 1133,
+   "137e65e4": "not on the release branch now",
+   "16105163": "not on the release branch now",
+   "19a1bc42": "not on the release branch now",
+   "3c30f1e": 1409,
+   "3c30f1e6": 1409,
+   "4faf746a": "not on the release branch now",
+   "5687f4e1": "not on the release branch now",
+   "64d517f1": 1421,
+   "74ef6e27": 2421,
+   "79bb4e1": 1092,
+   "86c28a88": 2029,
+   "88329d6": 1123,
+   "8dd7387": 2028,
+   "8dd7387c": 2028,
+   "901b5edb": "not on the release branch now",
+   "9648837f": 1137,
+   "9976efc8": "not on the release branch now",
+   "9cf974b8": "not on the release branch now",
+   "a7327ca5": "not on the release branch now",
+   "ab291136": "not on the release branch now",
+   "bd147846": "not on the release branch now",
+   "c23ecd53": "not on the release branch now",
+   "f297e9b0": 921,
+   "fa9658cd": "not on the release branch now"
+  },
+  "date": "2026-12-23",
+  "head": "fd15b3a"
+ }
+}

@@ -7,6 +7,8 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
 - [Open questions](wiki/open-questions.md): <!-- state:oq -->73 open and 87 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
+- [WASM engine register](wiki/engine-register.md): every WebAssembly engine file, one row each, with its fingerprint, repository, apps and check on record; written by tools/engines.py, with full hashes in engines.csv.
+- [Engine repositories](wiki/engine-repositories.md): every public repository connected to an engine, with its engine files and the apps that use them; written by tools/engines.py.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
 ## Concepts

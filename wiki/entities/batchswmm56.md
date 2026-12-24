@@ -1,10 +1,11 @@
 ---
 title: BatchSWMM56 (app)
 type: entity
-updated: 2026-11-15
-sources: [S23, S117, S119]
+updated: 2026-12-23
+sources: [S23, S117, S119, S385]
 tags: [apps, replit, swmm5, swmm6, engines, wasm, comparison]
 reviewed: 11/16/2026
+changed_after_review: "2026-12-23: a paragraph added at the end, headed Added 23 December 2026"
 ---
 Bob's Replit app BatchSWMM56: an app that runs SWMM input models singly or in batches through several engines and compares status, continuity, flooding, flows, timing and time series. Version 1.1.0, at `batch-swmm-runner-robertdickinson.replit.app` [S117](../sources/S117-batchswmm56-replit-summary.md).
 
@@ -27,3 +28,5 @@ Bob's Replit app BatchSWMM56: an app that runs SWMM input models singly or in ba
 **Noted at ingest.** The EPA base commit `7952ca837988b1c32f791812eccc9fd64547e093` is the same one [S119](../sources/S119-code-rosetta-stone-replit-summary.md) pins as its EPA reference. The SWMM6 stable commit here is not the `88329d6` that the swmm6 translations start from [S23](../sources/S23-swmm6-csharp-readme.md); both are called 6.0.0-alpha.4 (Q79).
 
 See [Replit apps: the second seventeen summaries](../concepts/replit-app-summaries-second-batch.md), [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md), [EPA SWMM 5](swmm-5.md), [Kinematic wave and steady flow routing](../concepts/kinematic-wave-and-steady-flow.md), [WebAssembly builds against native builds](../concepts/wasm-against-native-builds.md).
+
+**Added 23 December 2026: two commits for one engine file.** The summary gives the SWMM6 stable engine's commit as `9976efc8` [S117](../sources/S117-batchswmm56-replit-summary.md). The SWMM6 file in the app's public repository, `client/public/wasm6/openswmm6.wasm`, has SHA-256 `a857f2de`. SWMM6 Hands-On Watershed carries the same file, and the front matter of its summary gives commit `137e65e4` [S385](../sources/S385-swmm6-hands-on-watershed-summary-v1-1-1.md). Which commit the file was built from is not settled here (Q79). Its row: [WASM engine register](../engine-register.md).

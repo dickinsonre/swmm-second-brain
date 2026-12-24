@@ -18,17 +18,17 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 65,
+  "should": 67,
   "nice": 7,
   "unsorted": 74,
   "done": 3,
-  "ranked": 148,
-  "waiting_bob": 91,
-  "stale": 56,
+  "ranked": 150,
+  "waiting_bob": 93,
+  "stale": 55,
   "by_kind": {
    "task": 6,
    "question": 72,
-   "review": 65,
+   "review": 67,
    "ingest": 5
   },
   "manifest": {
@@ -1849,15 +1849,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-10",
-   "updated": "2026-12-10",
+   "updated": "2026-12-23",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/wasm-against-native-builds.md"
    ],
-   "body": "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437)",
-   "idle": 13,
-   "stale": true,
-   "score": 253
+   "body": "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437); 2026-12-23: a correction added at the end, headed Added 23 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:weirs-and-outlets",
@@ -1894,6 +1894,23 @@
    "score": 257
   },
   {
+   "id": "R:batchswmm56",
+   "kind": "review",
+   "title": "Read what changed on \"BatchSWMM56 (app)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-23",
+   "updated": "2026-12-23",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/batchswmm56.md"
+   ],
+   "body": "2026-12-23: a paragraph added at the end, headed Added 23 December 2026",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:bellinge-app",
    "kind": "review",
    "title": "Read what changed on \"Bellinge (app)\"",
@@ -1909,6 +1926,23 @@
    "idle": 15,
    "stale": true,
    "score": 255
+  },
+  {
+   "id": "R:bobs-github-repositories",
+   "kind": "review",
+   "title": "Read what changed on \"Bob's GitHub repositories (where the rest of the material lives)\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-23",
+   "updated": "2026-12-23",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/bobs-github-repositories.md"
+   ],
+   "body": "2026-12-23: one paragraph added at the end, a pointer to the engine repositories page",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:corpus-1729",
@@ -2542,7 +2576,7 @@
   {
    "id": "R:unread",
    "kind": "review",
-   "title": "Read the 131 wiki pages you have never reviewed",
+   "title": "Read the 133 wiki pages you have never reviewed",
    "list": "nice",
    "area": "Review",
    "added": "",
@@ -2562,7 +2596,7 @@
     "wiki/concepts/swmm-in-lean-set.md",
     "wiki/concepts/swmm1-listing-faults.md"
    ],
-   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm-in-lean-set.md, wiki/concepts/swmm1-listing-faults.md, wiki/entities/epanet23-lean.md, wiki/entities/extran3-lean.md, wiki/entities/floodproofs.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/hecras1d-lean.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm1-lean.md, wiki/entities/swmm4-lean.md, wiki/entities/swmm5-diffwave.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-raspipe-lean.md, wiki/entities/swmm5-transport-lean.md, wiki/entities/swmm5-transport.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5-xsect-rattle.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmm6-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md, wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md, wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md, wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md, wiki/sources/S453-note-swmm1-engine-build-notes.md, wiki/sources/S454-swmm1-lean-readme.md, wiki/sources/S455-extran3-lean-readme.md, wiki/sources/S456-swmm4-lean-readme.md, wiki/sources/S457-swmm5-transport-readme.md, wiki/sources/S458-swmm5-transport-lean-readme.md, wiki/sources/S459-swmm5-diffwave-readme.md, wiki/sources/S460-swmm5-xsect-rattle-readme.md, wiki/sources/S461-swmm5-raspipe-lean-readme.md, wiki/sources/S462-hecras1d-lean-readme.md, wiki/sources/S463-epanet23-lean-readme.md, wiki/sources/S464-swmm6-lean-readme.md, wiki/sources/S465-swmm6-perl-readme.md, wiki/sources/S466-swmm6-php-readme.md, wiki/sources/S467-swmm6-zig-readme.md, wiki/sources/S468-swmm6-pascal-readme.md, wiki/sources/S469-swmm6-lua-readme.md, wiki/sources/S470-swmm6-mojo-readme.md, wiki/sources/S471-swmm5-xsect-lean-readme-2026-12-14.md, wiki/sources/S472-swmm5-xsect-lean-upstream-check.md, wiki/sources/S473-swmm5-xsect-lean-patch-series.md, wiki/sources/S474-swmm5-xsect-lean-wider-corpus.md, wiki/sources/S475-swmm5-xsect-lean-wasm.md, wiki/sources/S476-swmm5-xsect-lean-swmm6-check.md, wiki/sources/S477-swmm5-xsect-lean-upstream-ranking.md, wiki/sources/S478-swmm5-xsect-lean-windows-build.md, wiki/sources/S479-swmm5-kw-readme-2026-12-15.md, wiki/sources/S480-swmm5-kw-findings.md, wiki/sources/S481-swmm5-kw-app-md-v1-3-0.md, wiki/sources/S482-swmm5-raspipe-readme.md, wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md, wiki/sources/S484-corpus-1729-readme-2026-12-12.md, wiki/sources/S485-corpus-1729-census-fixes.md, wiki/sources/S486-note-openswmm-engine-lean-fixes.md, wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md, wiki/sources/S488-note-pile-card-choices.md, wiki/sources/S489-note-pile-card-choices-round-two.md, wiki/sources/S490-swmm5-lean-findings-document.md, wiki/sources/S491-swmm6-lean-findings-document.md, wiki/sources/S492-floodproofs-readme.md, wiki/sources/S493-floodproofs-swmm-readme.md",
+   "body": "Pages with reviewed: no. wiki/app-table.md, wiki/concepts/ai-agents-that-drive-swmm.md, wiki/concepts/apps-from-triage-2026-12-10.md, wiki/concepts/comparing-models-assumptions.md, wiki/concepts/corpus-census-against-epa-reader.md, wiki/concepts/epa-524-silent-readings.md, wiki/concepts/flow-is-the-forgiving-variable.md, wiki/concepts/formal-proofs-for-swmm.md, wiki/concepts/lean-findings-swmm524.md, wiki/concepts/routing-methods-how-far-each-gets-you.md, wiki/concepts/swmm-in-lean-set.md, wiki/concepts/swmm1-listing-faults.md, wiki/engine-register.md, wiki/engine-repositories.md, wiki/entities/epanet23-lean.md, wiki/entities/extran3-lean.md, wiki/entities/floodproofs.md, wiki/entities/flow-calculator-guide.md, wiki/entities/gaussian-splat-mesh.md, wiki/entities/hecras1d-lean.md, wiki/entities/how-swmm6-works.md, wiki/entities/mesh-bridge.md, wiki/entities/openswmm-fv-explained.md, wiki/entities/openswmm-mentor.md, wiki/entities/streets-to-swmm.md, wiki/entities/swmm1-lean.md, wiki/entities/swmm4-lean.md, wiki/entities/swmm5-diffwave.md, wiki/entities/swmm5-qaqc-explorer.md, wiki/entities/swmm5-rain-cast.md, wiki/entities/swmm5-raspipe-lean.md, wiki/entities/swmm5-transport-lean.md, wiki/entities/swmm5-transport.md, wiki/entities/swmm5-xsect-lean.md, wiki/entities/swmm5-xsect-rattle.md, wiki/entities/swmm5plus-lean.md, wiki/entities/swmm6-lean.md, wiki/entities/swmmdynwave-lean.md, wiki/entities/swmmvis-automation-explorer.md, wiki/entities/weirs-and-transects.md, wiki/sources/S401-note-q20-common-test-models.md, wiki/sources/S402-note-q22-python-port-unrun-models.md, wiki/sources/S403-note-q06-start-dates.md, wiki/sources/S404-note-q38-drop-unattributed-grades.md, wiki/sources/S405-note-q18-swmm1-listing-fault-ids.md, wiki/sources/S406-note-q40-model-never-the-problem.md, wiki/sources/S407-note-q26-q28-redo-skipped-gate-runs.md, wiki/sources/S408-note-q49-embed-swmm-engines-summary.md, wiki/sources/S409-note-q34-mit-license-perched.md, wiki/sources/S410-note-q36-okay-for-now.md, wiki/sources/S411-swmm-engines-app-md-v2026-12-01.md, wiki/sources/S412-note-swmm-engines-netlify-perched-license.md, wiki/sources/S413-note-gate-records-q21-q24.md, wiki/sources/S414-note-q03-wiki-notes-arithmetic.md, wiki/sources/S415-note-q04-ibm-pc-at.md, wiki/sources/S416-note-q07-subarea-routing-both.md, wiki/sources/S417-note-q08-hydra-two-reviews.md, wiki/sources/S418-note-q09-swmm1-engine-all-blocks.md, wiki/sources/S419-note-q15-releases-universities.md, wiki/sources/S420-note-q19-not-remembered.md, wiki/sources/S421-note-q23-glibc-line-readmes.md, wiki/sources/S422-note-q10-q11-leave-as-noted.md, wiki/sources/S423-note-t0008-fast-ports-only.md, wiki/sources/S424-note-gate38-fast-ports.md, wiki/sources/S425-swmm5-xsect-lean-readme.md, wiki/sources/S426-note-formal-proofs-citations-checked.md, wiki/sources/S427-note-formal-proofs-claude-answer.md, wiki/sources/S428-note-comparing-models-assumptions.md, wiki/sources/S429-press-openswmm-mentor-post.md, wiki/sources/S430-note-openswmm-mentor-links.md, wiki/sources/S431-quiet-failure-app-md-v1-2-0.md, wiki/sources/S432-swmm-icm-knowledge-library-app-md-v101.md, wiki/sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md, wiki/sources/S434-note-corpus-1729-census-epa524.md, wiki/sources/S435-weirs-and-transects-app-md-v1-0-0.md, wiki/sources/S436-flow-calculator-guide-app-md-v1-0-0.md, wiki/sources/S437-swmm5-rain-cast-app-md-v1-0-0.md, wiki/sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md, wiki/sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md, wiki/sources/S440-openswmm-fv-explained-app-md-v2-0-0.md, wiki/sources/S441-mesh-bridge-app-md-v1-1-0.md, wiki/sources/S442-streets-to-swmm-summary.md, wiki/sources/S443-how-swmm6-works-summary.md, wiki/sources/S444-master-swmm-pdf-summary.md, wiki/sources/S445-swmm5-xsect-lean-rdii-readme.md, wiki/sources/S446-swmm5-xsect-lean-rdii-swmm6-option.md, wiki/sources/S447-swmm5-xsect-lean-v6-fast-lookup.md, wiki/sources/S448-swmmdynwave-lean-readme.md, wiki/sources/S449-swmm5plus-lean-readme.md, wiki/sources/S450-kleinian-swmm-app-md-v1-7-0.md, wiki/sources/S451-li-ruby-icm-network-statistics-qaqc.md, wiki/sources/S452-li-edition-26-sql-icm-results-and-inputs.md, wiki/sources/S453-note-swmm1-engine-build-notes.md, wiki/sources/S454-swmm1-lean-readme.md, wiki/sources/S455-extran3-lean-readme.md, wiki/sources/S456-swmm4-lean-readme.md, wiki/sources/S457-swmm5-transport-readme.md, wiki/sources/S458-swmm5-transport-lean-readme.md, wiki/sources/S459-swmm5-diffwave-readme.md, wiki/sources/S460-swmm5-xsect-rattle-readme.md, wiki/sources/S461-swmm5-raspipe-lean-readme.md, wiki/sources/S462-hecras1d-lean-readme.md, wiki/sources/S463-epanet23-lean-readme.md, wiki/sources/S464-swmm6-lean-readme.md, wiki/sources/S465-swmm6-perl-readme.md, wiki/sources/S466-swmm6-php-readme.md, wiki/sources/S467-swmm6-zig-readme.md, wiki/sources/S468-swmm6-pascal-readme.md, wiki/sources/S469-swmm6-lua-readme.md, wiki/sources/S470-swmm6-mojo-readme.md, wiki/sources/S471-swmm5-xsect-lean-readme-2026-12-14.md, wiki/sources/S472-swmm5-xsect-lean-upstream-check.md, wiki/sources/S473-swmm5-xsect-lean-patch-series.md, wiki/sources/S474-swmm5-xsect-lean-wider-corpus.md, wiki/sources/S475-swmm5-xsect-lean-wasm.md, wiki/sources/S476-swmm5-xsect-lean-swmm6-check.md, wiki/sources/S477-swmm5-xsect-lean-upstream-ranking.md, wiki/sources/S478-swmm5-xsect-lean-windows-build.md, wiki/sources/S479-swmm5-kw-readme-2026-12-15.md, wiki/sources/S480-swmm5-kw-findings.md, wiki/sources/S481-swmm5-kw-app-md-v1-3-0.md, wiki/sources/S482-swmm5-raspipe-readme.md, wiki/sources/S483-swmm5-raspipe-app-md-v1-4-1.md, wiki/sources/S484-corpus-1729-readme-2026-12-12.md, wiki/sources/S485-corpus-1729-census-fixes.md, wiki/sources/S486-note-openswmm-engine-lean-fixes.md, wiki/sources/S487-ommatidia-flyover-app-md-v1-4-2.md, wiki/sources/S488-note-pile-card-choices.md, wiki/sources/S489-note-pile-card-choices-round-two.md, wiki/sources/S490-swmm5-lean-findings-document.md, wiki/sources/S491-swmm6-lean-findings-document.md, wiki/sources/S492-floodproofs-readme.md, wiki/sources/S493-floodproofs-swmm-readme.md",
    "idle": null,
    "stale": false,
    "score": 140

@@ -9,7 +9,7 @@ It is not a search index. Each source is read once and compiled into pages; a qu
 | Path | What |
 |---|---|
 | `raw/` | Sources. <!-- state:raw_files -->739 files, about 1,833,000 words<!-- /state:raw_files -->. Never edited. `raw/MANIFEST.csv` has a hash, a word count and a status for each |
-| `wiki/` | <!-- state:wiki_pages -->933 pages, about 454,000 words: 493 sources, 111 concepts, 325 entities and 4 synthesis pages (the overview, the open-questions list, the start-here guide and the app table)<!-- /state:wiki_pages --> |
+| `wiki/` | <!-- state:wiki_pages -->935 pages, about 457,000 words: 493 sources, 111 concepts, 325 entities and 6 synthesis pages (the overview, the open-questions list, the start-here guide and the app table)<!-- /state:wiki_pages --> |
 | `wiki/start-here.md` | For a new reader: how to read a claim, and four first tasks that end in something done |
 | `index.md` | Catalog of every page |
 | `log.md` | What was done and when |
@@ -42,7 +42,7 @@ Counted by `tools/state.py` on <!-- state:date -->2026-12-23<!-- /state:date -->
 
 - <!-- state:ingested -->493 of 739 raw files ingested, 5 of them in part; 238 queued; 8 superseded or duplicate<!-- /state:ingested -->. The queue is in `index.md`.
 - <!-- state:oq -->73 open and 87 settled<!-- /state:oq --> open questions in `wiki/open-questions.md`. Several are contradictions between Bob's own articles.
-- Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->131 pages say `reviewed: no` and 64 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
+- Bob reviewed every page on 11/16/2026. Since then, <!-- state:review -->133 pages say `reviewed: no` and 66 carry `changed_after_review:`<!-- /state:review -->; `python3 tools/lint.py --review` lists them in reading order.
 - The ontology draft has Relations tables on 3 pages: 89 statements, each filed under the source it cites, with conditions and a `verification` status on the rows that need them. `ontology/queries/5-comparable-fields.txt` answers "which fields can I compare across InfoWorks and ICM SWMM networks, under what conditions, and on what evidence?" for the fields the wiki has so far.
 
 ## What is not here

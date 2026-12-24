@@ -6,7 +6,7 @@ reviewed: no
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 
-**Counts.** 285 apps; 23 have more than one summary (versions). Live address: 196, of which 45 from the summary's own `links:` line and 151 by an exact name match in Bob's Netlify site list. Repository named: 27. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
+**Counts.** 285 apps; 23 have more than one summary (versions). Live address: 196, of which 45 from the summary's own `links:` line and 151 by an exact name match in Bob's Netlify site list. Repository named: 36. Back end or framework named on a `stack:` line: 50. A Checks section: 272. A "What this does not show" section: 285. Left out, for want of a `name:` or `file:` line (READMEs and notes filed under `raw/apps/`): 4.
 
 **How to read it.** A live address from the Netlify list was matched on the exact site name and not checked by opening the site. An app with no live address may be deployed under another name, on Replit or Lovable, or not at all. "Source" is the wiki page of the newest ingested summary; where the newest is still queued, the raw file is linked instead.
 

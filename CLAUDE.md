@@ -36,13 +36,16 @@ wiki/
   overview.md       the current synthesis, by Bob's six publishing themes
   open-questions.md contradictions, doubtful numbers and gaps, as a checklist
   app-table.md      every app with a summary in raw/apps/, one row each; written by tools/apps.py, never by hand
+  engine-register.md, engine-repositories.md
+                    every WebAssembly engine file and every engine repository; written by tools/engines.py, never by hand
 tasks/         one markdown file per task, T####-slug.md (copy tasks/_TEMPLATE.md); see Tasks and the board
 board.json     what the Brain Board shows; written by tools/board.py, never by hand
 apps.csv       the app table with all its columns; written by tools/apps.py, never by hand
+engines.csv    the engine register with full hashes; written by tools/engines.py, never by hand
 index.md       catalog of every wiki page, one line each. Read this first.
 BUILD.md       Bob's build rules for his apps, for any AI rebuilding one; tools/pack.py <app> writes a rebuild pack to build/packs/
 log.md         append-only record of every ingest, query and lint
-tools/         manifest.py, apps.py, pack.py, lint.py, search.py (with aliases.tsv), triage.py, drift.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
+tools/         manifest.py, apps.py, engines.py (with engine_links.tsv, engine_notes.tsv, engine_scan.json), pack.py, lint.py, search.py (with aliases.tsv), triage.py, drift.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
                build_app.py and build_app_docx.js build the reader app into build/ (markdown package; docx and rsvg-convert)
                ontology.py builds the Relations tables into ontology/ (standard library; --check needs rdflib)
 ONTOLOGY.md    the vocabulary of typed relations (draft); ontology/ holds what ontology.py builds
@@ -89,6 +92,7 @@ Every app Bob builds ships with a technical summary, `APPNAME.md`. That file is 
 4. `tools/manifest.py` groups summaries by the `file:` line of their front matter and orders them by `date:` and `version:`. The newest is the current one. The `file:` line is the app's own identifier: the name of its .html file, or for a Lovable or Replit app (where every page is `index.html`) the project's own site name. Two summaries that share a `file:` line but differ in `name:` are treated as two apps, and the tool prints a note. An older one that was never ingested gets status `superseded` and is not ingested. A file byte-identical to another gets status `duplicate` and is skipped.
 5. **When a newer version of an already ingested app arrives:** write a new source page for it; add `superseded_by: S<nn>` to the old source page's front matter and leave the rest of that page alone; update the app's entity page and every page that cites a number the new version changed, citing the new source.
 6. **When an app ships no summary** and Bob asks for one, the agent may write it from the app's published page. Such a file carries `written_from:` in its front matter, says in its body that nothing was rerun, and its source page opens "How it was written" with that fact. It stays an open question until Bob has read it.
+7. **Engine files.** An app that runs a WebAssembly engine names it on its `engines:` line with `wasm_sha256:` and the engine's home repository. `tools/engines.py` ties app, engine and repository by that hash. When a summary gives the hash only in words, add a line with the exact quotation to `tools/engine_links.tsv`; a better name or a check goes in `tools/engine_notes.tsv` with its source page. On a refresh run `python3 tools/engines.py --scan`: it reads GitHub again and prints new, changed and removed engine files. Private repositories are never listed. `python3 tools/test_engines.py` must pass.
 
 ## Long documents (`raw/manuals/` and anything over about 15,000 words)
 
@@ -113,7 +117,7 @@ Bob says "ingest" with a file, a folder, or "the next batch".
 5. Where the new source contradicts a page, apply page rule 3.
 6. Update `wiki/overview.md` if the synthesis moved.
 7. Update `index.md`. Append to `log.md`.
-8. Run `python3 tools/manifest.py`, `python3 tools/apps.py` (it rewrites the app table), `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app. Last, run `python3 tools/board.py` so the Brain Board shows the new state.
+8. Run `python3 tools/manifest.py`, `python3 tools/apps.py` (it rewrites the app table), `python3 tools/engines.py` (it rewrites the engine register), `python3 tools/state.py` (it rewrites the counts in `README.md` and `index.md`) and `python3 tools/lint.py`. Fix every error before stopping. Then run `python3 tools/ontology.py`, then `python3 tools/build_app.py` (and `node tools/build_app_docx.js`) and republish the reader app. Last, run `python3 tools/board.py` so the Brain Board shows the new state.
 9. Tell Bob in a few lines: what was ingested, pages created and changed, and any contradiction found.
 
 ### Query

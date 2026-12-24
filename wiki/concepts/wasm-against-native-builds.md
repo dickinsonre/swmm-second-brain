@@ -1,11 +1,11 @@
 ---
 title: WebAssembly builds against native builds
 type: concept
-updated: 2026-12-10
+updated: 2026-12-23
 sources: [S68, S73, S74, S76, S77, S78, S79, S80, S81, S82, S83, S157, S193, S194, S195, S196, S197, S199, S206, S210, S211, S212, S214, S222, S224, S229, S228, S242, S231, S227, S270, S274, S275, S283, S291, S285, S271, S377, S397, S435, S437]
 tags: [wasm, verification, swmm5, math-library, apps]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437)"
+changed_after_review: "2026-12-10 (S435 to S437 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435, S437); 2026-12-23: a correction added at the end, headed Added 23 December 2026"
 ---
 Most of Bob's engine apps run EPA SWMM 5.2.4 compiled to WebAssembly inside the page. Does that build give the same answers as a native build of the same C? Several apps tested it, and they do not all report the same thing. One of them found the cause [S82](../sources/S82-mirab-test-bench-summary.md).
 
@@ -78,3 +78,5 @@ Two more builds: Engine Race's stock and fast builds, Emscripten 3.1.51, wasm SH
 **Added 1 December 2026: an eleventh build, and a large difference.** A browser build of 5.2.4 made with Emscripten 3.1.6 (`swmm5.wasm` 458,824 bytes, SHA-256 `05a08940`) gave `.out` files byte-identical to a native gcc build on three models and different on the fourth, `Hydraulics_380_nodes.inp` (380 junctions, 382 warnings): flow routing continuity -0.516 percent in the browser against -0.078 native, and 280 of 382 links differing by more than 10 percent of their own peak at some instant [S397](../sources/S397-note-wasm-vs-native-380-nodes.md). Native `-O0` and Release builds agree exactly there, so the difference comes with the WebAssembly build [S397](../sources/S397-note-wasm-vs-native-380-nodes.md). No native build linked against musl was made, so whether this is the Mirab bench's math-library effect is untested (Q129).
 
 **Added 10 December 2026 (S435, S437).** Two more apps compared their WebAssembly engine with a native build of the same EPA 5.2.4 source. Weirs & Transects: largest difference 5.00e-7 ft over 26 weir and transect cases [S435](../sources/S435-weirs-and-transects-app-md-v1-0-0.md). SWMM5 Rain Cast, built with Zig as a wasm32-wasi reactor: 0 differing report lines of 1,372 on six storms, clock-time lines excluded [S437](../sources/S437-swmm5-rain-cast-app-md-v1-0-0.md). Both are single small models, not the EPA test suite.
+
+**Added 23 December 2026: the build table counts one build twice.** The Code House and Bellinge rows are one engine. The Code House summary names two files for its engine, the script `engine.js` (`4602e507`) and `swmm524.wasm` (`e371a849`) [S68](../sources/S68-swmm5-code-house-app-md.md); Bellinge runs that same script, `4602e507` [S81](../sources/S81-bellinge-summary.md). The sentence that the two "carry different hashes" compared a .wasm file with a script. So the table's ten rows cover nine separate builds, plus Under Load's unpatched one. Every engine file found so far, with the apps that share it, is in the [WASM engine register](../engine-register.md).

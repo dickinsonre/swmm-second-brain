@@ -1344,3 +1344,13 @@ Bob tapped four cards; the choices are in S489.
 - Rule from Bob: a finding from an app or a Lean repository keeps its own number and is written with the source name.
 - Pages changed: findings-register, lean-findings-swmm524, swmm-in-lean-set, formal-proofs-for-swmm, swmm6-lean, swmm5-xsect-lean, openswmm-6-and-hydrocouple, apps-from-triage-2026-12-10, open questions.
 - Not brought in, by his choice: the other Lean findings documents. The SWMM5+ one was already in raw/ and stays queued.
+
+## [2026-12-23] schema | A generated register of WebAssembly engines and their repositories
+Bob said: "One of the most important aspects of my second brain is keeping track of all wasm engines and connected repos / can I improve this aspect". Shown a sample, he chose "Build the generated register" on a decision card.
+- New: `tools/engines.py`, `engines.csv`, `wiki/engine-register.md`, `wiki/engine-repositories.md`. The script reads the public repositories of six GitHub accounts, takes the SHA-256 of every .wasm file on the default branch, and joins them to the apps by hash.
+- `tools/engine_links.tsv` holds the ties a summary gives only in words, each with its exact quotation; `tools/engine_notes.tsv` holds names and checks with their source page. No engine was run.
+- Pages changed: wasm-against-native-builds (its build table counted one engine twice: Code House and Bellinge ship the same script), batchswmm56 (two commits on record for one SWMM6 file; Q79 stays open), bobs-github-repositories and start-here (pointers).
+- S457 and S479: one claim added to each, the WebAssembly against native counts from their READMEs.
+- `tools/apps.py`: repository and site links are no longer cut at 160 characters, and a repository written without https:// is read.
+- CLAUDE.md: the layout, ingest step 8, and rule 7 under App summaries.
+- Seen, not brought in: HydroCouple/openswmm.engine.wasm, another author's repository, is listed in the register but its README is not in `raw/`. Private repositories are left out of the register.

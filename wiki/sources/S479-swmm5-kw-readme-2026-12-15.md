@@ -15,6 +15,7 @@ reviewed: no
 **How it was written.** Its AI-use section gives the history: Claude designed the C changes on 29 September 2026, rebuilt and gated everything on 29 October (Opus 5.5), made v1.1 after an outside review on 31 October, v1.2 and v1.3 on 4 December, and v1.3.1 on 15 December. "No person has yet reviewed the C changes line by line or rerun the gates on another machine." Nothing was rerun for this wiki.
 
 **Claims worth keeping** (copied from the file)
+- WebAssembly against a native musl build: `swmm524kw.wasm` (SHA-256 `7b2ef97a`) 115 of 115 `.out` files byte-identical, `swmm524.wasm` (stock) 23 of 23.
 - Every feature is off by default, "and with them off the engine is stock 5.2.4 byte for byte, refusals included".
 - Versions: v1.1 (31 October, two allocation defects fixed); v1.2 (4 December, weirs, orifices and outlets may leave a junction; opt-in reversal of adverse conduits); v1.2.1 (Bob's AREA fix, 11 December); v1.3 (4 December, eleven opt-in options and the `;;KW_OPTIONS` comment line); v1.3.1 (15 December, ENVELOPE's inlet area on the rising limb).
 - v1.3.1 shows the code as it was: with ENVELOPE on, `xsect_getAofS` returned the full area, or one past the peak, for a section factor between full and maximum. On the chain with 33.5 cfs held, v1.3's ENVELOPE "sent **35.69 cfs** out of the outfall, 6.5% more than ever went in"; v1.3.1 gives 33.56 cfs. The fix came after swmm5-transport-lean's finding F-T1, and "Bob asked for ENVELOPE to be fixed first". ENVELOPE off: 800 runs on 40 networks, 0 `.out` differences.

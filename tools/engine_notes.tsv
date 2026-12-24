@@ -1,0 +1,47 @@
+# Names and checks for tools/engines.py, by engine_id. Leave a field empty to use what the scan or the app summary gives.
+# family is one of the headings of wiki/engine-register.md. check restates what the source page says, nothing more.
+engine_id	engine	family	commit	bytes	build	check	source
+4602e507				678177		75 of 78 corpus models identical to the stored native output	S68
+9714657c	EPA SWMM 5.2.4				wasm32-wasi	23 of 23 .out files byte-identical to native	S479
+7b2ef97a	swmm5-kw 1.3.1				wasm32-wasi	115 of 115 .out files byte-identical to native	S479
+24252951	swmm5-kw 1.3	SWMM 5 with changes					
+ac9b2532	swmm5-transport 0.1				clang 18	113 of 113 runs identical to native	S457
+c7e77ead	SWMM5 RASPIPE	SWMM 5 with changes			zig cc		
+74900d29	swmm524-perched	SWMM 5 with changes			zig cc		
+3c1d6f16	EPA SWMM 5.2.4 with the xsect-lean patches	SWMM 5 with changes					
+b1dbb263	EPA SWMM 5.2.4 (stock, for the patched one beside it)	EPA SWMM 5, no change named					
+65fe3773	EPA SWMM 5.2.4 with local LID changes	SWMM 5 with changes					
+2eeb51fd	EPA SWMM 5.2.4 with four patches	SWMM 5 with changes				15 of 15 runs equal to native	S79
+661fc2b6	EPA SWMM 5.2.4, patched	SWMM 5 with changes				63 of 72 models identical to native	S77
+034bc710	EPA SWMM 5.2.4 + MaxInfil fix						
+50346aae						.out files of its test models byte-identical to native	S80
+e62aa569						Identical to native on 3 twin models and 4 EXTRAN examples	S76
+fbbfb0a2					Emscripten 3.1.51	Not byte-identical to native: a different libm pow	S197
+35767fbb					Emscripten 3.1.51		
+624c7d2b						One 319,329-byte .out byte-identical to native	S274
+cd3f7b8b						Byte-identical for fixed-step surges; variable step within 0.0007 ft	S242
+ff21e656						3 of 3 default designs byte-identical to native	S228
+5e50cc3e						6 of 6 probe models identical; calibration demo differs in 56 of 4,032 periods	S157
+6a647df1						26 cases, largest difference 5.00e-7 ft	S435
+846b5d17						Byte-identical to native on both demo models	S328
+5673fede						13 of 13 identical to native	S231
+9fcbfd0f	swmm5-qaqc, on EPA SWMM 5.2.4					113 of 113 identical to stock WebAssembly with its output off	S438
+ff5f687c	OpenSWMM 6.0.0-alpha.1		74ef6e27	1523690	Emscripten 3.1.51		
+6e78f5ca	OpenSWMM 6.0.0-alpha.2		0df29948	1823837	Emscripten 3.1.51		
+61421f75	OpenSWMM 6.0.0-alpha.3		86c28a88	2060673	Emscripten 3.1.51		
+5ae19ddf				5242647	Emscripten 3.1.51		
+7274315f	SWMM 4.4H, corrected build	Older SWMM		2085703	Emscripten 3.1.6		
+e371a849	EPA SWMM 5.2.4	EPA SWMM 5, no change named			Emscripten 3.1.51	Shipped beside the script 4602e507 in the same app	S68
+d0a8eadd	OpenSWMM 6.0.0-alpha.2						
+9d107dd3	OpenSWMM 6.0.0-alpha.2 with 2D						
+5010da9a	OpenSWMM 6.0.0-alpha.4, HydroCouple build						
+9b05b661	OpenSWMM 6.0.0-alpha.4, HydroCouple build (SIMD)						
+e03820d7	OpenSWMM 6.0.0-alpha.4, HydroCouple build (threads)						
+c0a7d079	OpenSWMM 6.0.0-alpha.3, develop						
+8701d183	OpenSWMM 6.0.0-alpha.3, release branch						
+94e1d73c	OpenSWMM 6.0.0-alpha.3, develop						
+8da45af3	swmm5-rs, a Rust engine	SWMM 5 in other languages					
+da181e90	swmm5-rust						
+a16d08e7	swmm5-cplus						
+53189574	OWA SWMM, 5.1 lineage	SWMM 5 with changes					
+aca71c11	Hydra 12.1.0	Other					
