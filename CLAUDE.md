@@ -18,7 +18,7 @@ The pattern is Andrej Karpathy's LLM wiki (https://gist.github.com/karpathy/442a
 raw/
   apps/        the .md that ships with each app (see the app-md skill)
   linkedin/    published LinkedIn articles, converted by tools/li2md.py
-  openswmm/    exports and tallies from openswmm.org
+  openswmm/    exports and tallies from openswmm.org; the full-text export is held outside, with a stub here (see openswmm/_SOURCE.md)
   swmm5org/    swmm5.org pages and fact sheets
   notes/       build notes, registers, Bob's own words as Template A notes (copy notes/_TEMPLATE_A.md)
   swmm-brain/  the six files of the earlier dickinsonre/swmm-brain repository, as of its last commit
@@ -42,7 +42,7 @@ apps.csv       the app table with all its columns; written by tools/apps.py, nev
 index.md       catalog of every wiki page, one line each. Read this first.
 BUILD.md       Bob's build rules for his apps, for any AI rebuilding one; tools/pack.py <app> writes a rebuild pack to build/packs/
 log.md         append-only record of every ingest, query and lint
-tools/         manifest.py, apps.py, pack.py, lint.py, search.py (with aliases.tsv), triage.py, drift.py, state.py, li2md.py (standard library, bs4 and pandoc for li2md);
+tools/         manifest.py, apps.py, pack.py, lint.py, search.py (with aliases.tsv), triage.py, drift.py, state.py, openswmm.py (reads the held-out forum export), li2md.py (standard library, bs4 and pandoc for li2md);
                build_app.py and build_app_docx.js build the reader app into build/ (markdown package; docx and rsvg-convert)
                ontology.py builds the Relations tables into ontology/ (standard library; --check needs rdflib)
 ONTOLOGY.md    the vocabulary of typed relations (draft); ontology/ holds what ontology.py builds
@@ -99,6 +99,15 @@ A manual is read and ingested a chapter at a time, not in one sitting.
 3. These are primary documents. Where one contradicts an article or a recollection, say so, cite both, and tick the open question with the manual named as what settled it.
 4. The markdown in `raw/manuals/` lost most of its equations in conversion. Do not copy an equation from it into the wiki without checking the PDF; describe the equation in words and cite the section.
 5. Third-party books, theses and vendor documentation do not go into `raw/` without Bob's say, even when a copy sits in another repository of his.
+
+## Sources held outside the repository (`*.held-out.md`)
+
+Some sources hold other people's text in bulk, and Bob keeps them off this public repository. The first is the OpenSWMM full-text export (Bob, 23 December 2026, S494).
+
+1. What stands in `raw/` is a stub, `<name>.held-out.md`, with the real file's name, size, SHA-256 and counts, and who holds it. The stub is what `raw:` names and what the manifest hashes.
+2. The source page follows the long-document rules: `coverage: partial` and `read: [...]`, here the forum thread ids read in full. Claims come only from threads in `read:`, and each carries the thread's link.
+3. Other people's posts are digested, never copied: the poster's name, the thread's date and link, and at most a few of their own words. Addresses, telephone numbers and e-mail addresses in a post never go into the wiki. Bob's own posts may be quoted. A post filed under Bob's account but signed by someone else is credited to the signer.
+4. `python3 tools/openswmm.py --file PATH` reads the export (`stats`, `list --unread`, `show ID`, `grep`), checks it against the stub's SHA-256 and writes nothing. An agent without the file ingests nothing from it and says so.
 
 ## The three operations
 

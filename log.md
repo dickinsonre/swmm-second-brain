@@ -1344,3 +1344,13 @@ Bob tapped four cards; the choices are in S489.
 - Rule from Bob: a finding from an app or a Lean repository keeps its own number and is written with the source name.
 - Pages changed: findings-register, lean-findings-swmm524, swmm-in-lean-set, formal-proofs-for-swmm, swmm6-lean, swmm5-xsect-lean, openswmm-6-and-hydrocouple, apps-from-triage-2026-12-10, open questions.
 - Not brought in, by his choice: the other Lean findings documents. The SWMM5+ one was already in raw/ and stays queued.
+
+## [2026-12-23] ingest | The OpenSWMM full-text export, held outside the repository: first 18 threads (S494, S495)
+Bob attached the 20 MB export and chose digests only: the CSV stays off this public repository because 8,429 of its 12,443 posts are other people's (S494).
+- New in raw/: a stub with the file's size, SHA-256 and counts (`raw/openswmm/full-text-export-2026-11-05.held-out.md`), `raw/openswmm/_SOURCE.md`, and the note of Bob's choice. The CSV itself is not here.
+- New tool: `tools/openswmm.py` reads the export from a path outside the repository (`stats`, `list --unread`, `show`, `grep`) and writes nothing.
+- Schema: a section "Sources held outside the repository" added to `CLAUDE.md`.
+- S495, `coverage: partial`: the 18 threads dated 1995 to 1997 read in full (70 posts, 52,868 characters). 2,861 threads are not yet read. The file's counts match S09.
+- Pages changed, each with a paragraph headed Added 23 December 2026: openswmm-forum, continuity-is-not-validation, weirs-and-outlets, extran-solvers-xroute-yroute-zroute, preissmann-slot-and-surcharge, swmm-version-history, block-architecture. Overview: one line. All seven were pages Bob had read.
+- New: Q161 (a 1995 post puts Bob in Canberra; his own dates are 1991 to 1992) and Q162 (2 of 22 posts filed under his name are signed Tony Kuch).
+- Nothing was rerun. Every claim is a forum post, linked to its thread.

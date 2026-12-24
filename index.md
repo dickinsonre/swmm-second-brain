@@ -5,7 +5,7 @@ Every page in the wiki, one line each. An agent reads this first. Updated on eve
 ## Start here
 - [Overview: what this wiki holds so far](wiki/overview.md): what the wiki holds so far, by Bob's six themes, and what is missing.
 - [Start here](wiki/start-here.md): for a new reader; how to read a claim, and four first tasks (modeler, developer, ICM user, maintainer) that each end in something done.
-- [Open questions](wiki/open-questions.md): <!-- state:oq -->73 open and 87 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
+- [Open questions](wiki/open-questions.md): <!-- state:oq -->75 open and 87 settled<!-- /state:oq -->: contradictions, doubtful numbers and gaps waiting for a source or for Bob.
 - [App table](wiki/app-table.md): every app with a technical summary, one row each at its newest version, with its live address and source page; written by tools/apps.py, with more columns in apps.csv.
 - [Schema](CLAUDE.md): how the wiki is kept. [Build rules](BUILD.md): how Bob's apps are built, for any AI rebuilding one. [Log](log.md): what was done and when.
 
@@ -864,6 +864,8 @@ App summaries
 - [S491](wiki/sources/S491-swmm6-lean-findings-document.md) (2026-12-17): SWMM6 Lean Findings, the document; 24 of 30 SWMM5 findings carried at 9 December, S6-1 to S6-17, read in part.
 - [S492](wiki/sources/S492-floodproofs-readme.md) (2026-12-21): FloodProofs v2.2, main README, by William M. Katzenmeyer.
 - [S493](wiki/sources/S493-floodproofs-swmm-readme.md) (2026-12-21): FloodProofs, SWMM README; 29 theorems in two suites.
+- [S494](wiki/sources/S494-note-openswmm-export-digests-only.md) (2026-12-23): note, Bob's choice to keep the OpenSWMM full-text export off the repository; digests only, by branch and pull request.
+- [S495](wiki/sources/S495-openswmm-full-text-export.md) (2026-11-05): OpenSWMM threads, full text, held outside the repository; 18 of 2,879 threads read (1995 to 1997): EXTRAN instability, surcharged weirs, XP-SWMM beside EPA SWMM 4.4.
 
 Manuals and reports (primary documents)
 - [S185](wiki/sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md) (2006-09): SWMM Quality Assurance Report, Dynamic Wave Flow Routing, by L. A. Rossman: SWMM 4.4h against SWMM 5.0.006 on twenty examples. Read in part: Chapters 1 to 4 and 7.
