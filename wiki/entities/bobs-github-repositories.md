@@ -1,10 +1,11 @@
 ---
 title: Bob's GitHub repositories (where the rest of the material lives)
 type: entity
-updated: 2026-12-04
+updated: 2026-12-23
 sources: [S07, S08, S55, S57, S60, S96, S97, S101, S103, S115, S119, S124, S126, S128, S129, S130, S137]
 tags: [repositories]
 reviewed: 11/16/2026
+changed_after_review: "2026-12-23: one paragraph added at the end, a pointer to the engine repositories page"
 ---
 Every repository named in an ingested source, with the description the source gives. None of their contents is in `raw/` yet. This page is the map for future ingests.
 
@@ -67,3 +68,5 @@ Every repository named in an ingested source, with the description the source gi
 **Added 15 November 2026: seven more repositories named by Replit apps.** `SWMMEnablement/EPANET-SWMM-Experts` [S115](../sources/S115-epanet-for-swmm5-experts-replit-summary.md), `dickinsonre/Code-Rosetta-Stone` [S119](../sources/S119-code-rosetta-stone-replit-summary.md), `SWMMBobSWMM6/BobSWMM-Auto-Research` [S124](../sources/S124-bobswmm-auto-research-replit-summary.md), `dickinsonre/SwmmHistory` [S126](../sources/S126-swmm-ecosystem-replit-summary.md), `dickinsonre/EPANET-SWMM5-Generate` [S128](../sources/S128-epanet-23-generator-replit-summary.md), `dickinsonre/HistoricalWaterInventions` [S129](../sources/S129-historical-water-inventions-replit-summary.md) and `SWMMEnablement/pyswmm`, which the PySWMM Explorer links to [S130](../sources/S130-pyswmm-explorer-replit-summary.md). The Code Rosetta Stone summary also gives an exact commit for each of 30 translation repositories under SWMMBobSWMM6 [S119](../sources/S119-code-rosetta-stone-replit-summary.md). See [Replit apps: the second seventeen summaries](../concepts/replit-app-summaries-second-batch.md).
 
 **Added 15 November 2026: one more repository named by a Replit app.** `SWMMEnablement/SWMM_MD_Documents` is the archive the [SWMM Documents Explorer (app)](swmm-documents-explorer.md) guides [S137](../sources/S137-swmm-documents-explorer-replit-summary.md). The markdown of the EPA hydraulics manual here is a conversion of a PDF kept in it [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
+
+**Added 23 December 2026.** The repositories that hold or build a SWMM or EPANET engine, each with its engine files and the apps that use them, are on [Engine repositories](../engine-repositories.md), written by `tools/engines.py` from GitHub.

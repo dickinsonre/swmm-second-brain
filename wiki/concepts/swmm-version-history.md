@@ -2,10 +2,10 @@
 title: SWMM version history, 1969 to 2026
 type: concept
 updated: 2026-12-23
-sources: [S07, S01, S21, S19, S63, S55, S12, S11, S22, S20, S401, S495]
+sources: [S07, S01, S21, S19, S63, S55, S12, S11, S22, S20, S401, S496]
 tags: [swmm-history, timeline]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): EPA's table, the manuals, the disagreements and the apps moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S401 ingest): a paragraph added after After SWMM 5, headed Added 1 December 2026 (S401); 2026-12-23 (S495 ingest): a paragraph added at the end, headed Added 23 December 2026 (S495): SWMM 4.04, 4.05, 4.4 and the planned 4.5 as described on the list in 1997"
+changed_after_review: "2026-12-01 (split): EPA's table, the manuals, the disagreements and the apps moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S401 ingest): a paragraph added after After SWMM 5, headed Added 1 December 2026 (S401); 2026-12-23 (S496 ingest): a paragraph added at the end, headed Added 23 December 2026 (S496): SWMM 4.04, 4.05, 4.4 and the planned 4.5 as described on the list in 1997"
 ---
 The timeline as the ingested sources give it. Where two sources differ, both are shown.
 
@@ -49,4 +49,4 @@ Three more pages: [SWMM versions in EPA's documents and manuals](swmm-versions-e
 
 Pages for the versions: [SWMM 1 (1971)](../entities/swmm-1.md), [EXTRAN](../entities/extran.md), [EPA SWMM 5](../entities/swmm-5.md), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md). Cited once here: [S20](../sources/S20-li-edition-54-two-solvers.md).
 
-**Added 23 December 2026 (S495): SWMM 4 versions as the list knew them in 1997.** Bob wrote in December 1997: "I have copies of versions 4.04 and 4.05 from 1989 and 1990"; he kept no copy of 4.0, which he remembers as "somewhat transitory" [S495](../sources/S495-openswmm-full-text-export.md). SWMM 4.4 items named on the list by Charles Moore that year: a new coefficient for surcharged weirs, pump type 4 (a depth against flow rating curve) and variable orifices that open or close on the head at any node [S495](../sources/S495-openswmm-full-text-export.md). Items Bob said he would give Wayne Huber for a SWMM 4.5: a stage-discharge outfall, pump control from a remote node, and entrance and exit losses inside the momentum equation [S495](../sources/S495-openswmm-full-text-export.md). Forum posts; no EPA release note was checked against them.
+**Added 23 December 2026 (S496): SWMM 4 versions as the list knew them in 1997.** Bob wrote in December 1997: "I have copies of versions 4.04 and 4.05 from 1989 and 1990"; he kept no copy of 4.0, which he remembers as "somewhat transitory" [S496](../sources/S496-openswmm-full-text-export.md). SWMM 4.4 items named on the list by Charles Moore that year: a new coefficient for surcharged weirs, pump type 4 (a depth against flow rating curve) and variable orifices that open or close on the head at any node [S496](../sources/S496-openswmm-full-text-export.md). Items Bob said he would give Wayne Huber for a SWMM 4.5: a stage-discharge outfall, pump control from a remote node, and entrance and exit losses inside the momentum equation [S496](../sources/S496-openswmm-full-text-export.md). Forum posts; no EPA release note was checked against them.

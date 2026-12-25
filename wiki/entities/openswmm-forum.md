@@ -2,10 +2,10 @@
 title: OpenSWMM.org (the forum)
 type: entity
 updated: 2026-12-23
-sources: [S09, S10, S22, S59, S85, S494, S495]
+sources: [S09, S10, S22, S59, S85, S495, S496]
 tags: [openswmm, forum]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-23 (S494 and S495 ingest): a paragraph added at the end, headed Added 23 December 2026 (S494, S495), and the paragraph "Not in raw yet" marked as of 14 November 2026"
+changed_after_review: "2026-12-23 (S495 and S496 ingest): a paragraph added at the end, headed Added 23 December 2026 (S495, S496), and the paragraph "Not in raw yet" marked as of 14 November 2026"
 ---
 The SWMM users' forum at openswmm.org. Bob has posted there since 1995 [S09](../sources/S09-openswmm-thread-list.md).
 
@@ -42,4 +42,4 @@ Busiest years: 2019 with 291 threads, 2018 with 220, 2020 with 212 [S09](../sour
 
 **Counted again elsewhere.** The [Bob Usefulness Index (app)](bob-usefulness-index.md) quotes 2,744 threads answered and 135 started, which sum to the 2,879 above, and scores "Unblock a modeler" 4 of 5 on them. Its caution: "2,744 forum answers is not a count of problems solved"; the thread list holds dates, titles and names, not whether a fix worked [S85](../sources/S85-bob-usefulness-index-app-md.md).
 
-**Added 23 December 2026 (S494, S495): the full text.** Bob supplied the 20 MB export on 23 December 2026 and chose to keep it out of this public repository, because 8,429 of its 12,443 posts are other people's [S494](../sources/S494-note-openswmm-export-digests-only.md). A stub in `raw/openswmm/` records its size and SHA-256, and the wiki carries digests that link to each thread [S495](../sources/S495-openswmm-full-text-export.md). Read in full so far: the 18 threads dated 1995 to 1997, 70 posts [S495](../sources/S495-openswmm-full-text-export.md). Two things the first reading showed. Two of the 22 posts filed under Bob's name end with Tony Kuch's signature, so the 4,014 in the table counts posts under his account, not posts he signed (Q162). And the export has a second thread dated 15 February 1995, "Extran", started by Mingchuan Ruan, with a lower topic number than "Interface files" (Q161) [S495](../sources/S495-openswmm-full-text-export.md).
+**Added 23 December 2026 (S495, S496): the full text.** Bob supplied the 20 MB export on 23 December 2026 and chose to keep it out of this public repository, because 8,429 of its 12,443 posts are other people's [S495](../sources/S495-note-openswmm-export-digests-only.md). A stub in `raw/openswmm/` records its size and SHA-256, and the wiki carries digests that link to each thread [S496](../sources/S496-openswmm-full-text-export.md). Read in full so far: the 18 threads dated 1995 to 1997, 70 posts [S496](../sources/S496-openswmm-full-text-export.md). Two things the first reading showed. Two of the 22 posts filed under Bob's name end with Tony Kuch's signature, so the 4,014 in the table counts posts under his account, not posts he signed (Q162). And the export has a second thread dated 15 February 1995, "Extran", started by Mingchuan Ruan, with a lower topic number than "Interface files" (Q161) [S496](../sources/S496-openswmm-full-text-export.md).

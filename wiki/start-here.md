@@ -44,6 +44,8 @@ The apps were the weak link. On 17 November 2026 Bob deployed 62 apps to Netlify
 
 **Added 6 December 2026.** The apps themselves, one row each with version, live address and source page: [App table](app-table.md), written by `tools/apps.py` from the summaries in `raw/apps/`.
 
+**Added 23 December 2026.** Which engine file each app runs, and which repository holds it: [WASM engine register](engine-register.md) and [Engine repositories](engine-repositories.md), written by `tools/engines.py`.
+
 ## What Bob has not written down yet
 
 Which findings he trusts most and why; which results are promising but unsettled; what he checks first when a model looks wrong; which project or version to start from; and a failure that taught him something the final result hides (Q106). Three pages say what they lack: [subcatchment width](concepts/subcatchment-width.md) a worked sensitivity and Bob's proposed alternative, [RDII](concepts/rdii-unit-hydrographs.md) how InfoSWMM and ICM treat it, and [calibration](concepts/calibration-validation-uncertainty.md) a calibration of a real catchment.

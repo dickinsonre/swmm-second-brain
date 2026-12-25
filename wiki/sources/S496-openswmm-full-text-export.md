@@ -1,5 +1,5 @@
 ---
-title: "S495: OpenSWMM threads with Robert Dickinson, full text, 1995 to 2026 (held outside the repository)"
+title: "S496: OpenSWMM threads with Robert Dickinson, full text, 1995 to 2026 (held outside the repository)"
 type: source
 raw: raw/openswmm/full-text-export-2026-11-05.held-out.md
 kind: data
@@ -11,7 +11,7 @@ read: [87, 89, 689, 737, 808, 812, 837, 839, 840, 841, 842, 844, 859, 862, 865, 
 tags: [openswmm, forum, swmm4, extran, xp-swmm, swmm-history, held-out]
 reviewed: no
 ---
-**What it is.** Every post in the 2,879 openswmm.org threads Bob posted in: 12,443 posts, 4,014 filed under his name and 8,429 by other people, 20,001,359 bytes. The file is not in this repository. Bob keeps it out because it holds other people's posts ([S494](S494-note-openswmm-export-digests-only.md)). What stands in `raw/` is a stub with the file's size, SHA-256 and counts: [raw/openswmm/full-text-export-2026-11-05.held-out.md](../../raw/openswmm/full-text-export-2026-11-05.held-out.md). Each claim below links to its thread on openswmm.org, where the post can be read in full.
+**What it is.** Every post in the 2,879 openswmm.org threads Bob posted in: 12,443 posts, 4,014 filed under his name and 8,429 by other people, 20,001,359 bytes. The file is not in this repository. Bob keeps it out because it holds other people's posts ([S495](S495-note-openswmm-export-digests-only.md)). What stands in `raw/` is a stub with the file's size, SHA-256 and counts: [raw/openswmm/full-text-export-2026-11-05.held-out.md](../../raw/openswmm/full-text-export-2026-11-05.held-out.md). Each claim below links to its thread on openswmm.org, where the post can be read in full.
 
 **How it was written.** Forum posts, each by the person named. The counts match the thread list in [S09](S09-openswmm-thread-list.md): 2,879 threads, 4,014 posts under Bob's name, 12,443 posts in all, 135 threads he started. A post has no date of its own; every post carries its thread's start date.
 

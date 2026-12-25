@@ -1,0 +1,50 @@
+# Which engine an app runs, where its `engines:` lines give it in words and not by hash. Read by tools/engines.py.
+# engine_id: the first eight characters of the SHA-256 (a whole hash is taken from the quotation), or `none` for an app
+# that speaks of WebAssembly and runs no water engine of its own, or `repo:OWNER/NAME` when the quotation shows which
+# repository the app is built from but not which file it runs. quote: exact words of the raw file; the tool checks them.
+# evidence: filled in only where the quotation gives the origin and not the hash; what was hashed, where and when.
+app_id	engine_id	file	quote	evidence
+bellinge	4602e507	raw/apps/bellinge-v2.0.md	4602e507bb5c372c5b80952e585eb13f61137251b87fdddf2ff56f2d2eb8a45f
+bellinge	ff5f687c	raw/apps/bellinge-v2.0.md	ff5f687c78303a4ba065b41ab9d96d895df1cadd762c49c86b992efe586e7534
+bellinge	6e78f5ca	raw/apps/bellinge-v2.0.md	6e78f5ca224c4f90c85fdbb1b52548e4a76ec98a637247d679b1d3a270a17c6c
+bellinge	61421f75	raw/apps/bellinge-v2.0.md	61421f751c86dfe8841d7c7a26052dd4adec386581ee5652e312614328898649
+bellinge	5ae19ddf	raw/apps/bellinge-v2.0.md	5ae19ddf4c12587206ebdef3ed3f623aabe887575ddec971fac7d2072fa2b8bf
+bellinge	7274315f	raw/apps/bellinge-v2.0.md	7274315fd0404db9063c0d38618202bddffbee78b56352ba9034e6eaaf276e2c
+collatz-wave-maker	4602e507	raw/apps/collatz-wave-maker-v2.0.md	678,177 bytes, SHA-256 pinned and checked in the page; the same build as Seven SWMM Engines
+cymatic-synapse-swmm5-swmm6	4602e507	raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md	WebAssembly build from Bob's Seven SWMM Engines app, reused byte for byte
+cymatic-synapse-swmm5-swmm6	5ae19ddf	raw/apps/cymatic-synapse-swmm5-swmm6-v1.15.md	the engine's own Emscripten build from the same app, 5,242,647 bytes
+forma-swmm6	4602e507	raw/apps/forma-swmm6-v1.2.md	both builds copied byte for byte from Seven SWMM Engines 1.2
+forma-swmm6	5ae19ddf	raw/apps/forma-swmm6-v1.2.md	both builds copied byte for byte from Seven SWMM Engines 1.2
+legacy-swmm-converter	4602e507	raw/apps/legacy-swmm-converter-v1.0.0.md	678,177 bytes, carried over byte for byte from Seven SWMM Engines
+legacy-swmm-converter	7274315f	raw/apps/legacy-swmm-converter-v1.0.0.md	from the SWMM 4.4H Workbench via Seven SWMM Engines; 2,085,703 bytes
+swmm-front-door	4602e507	raw/apps/swmm-front-door-v0.1.md	sha256 4602e507
+swmm5-code-house	4602e507	raw/apps/swmm5-code-house-v1.15.1.md	4602e507bb5c372c5b80952e585eb13f61137251b87fdddf2ff56f2d2eb8a45f
+swmm5-code-house	e371a849	raw/apps/swmm5-code-house-v1.15.1.md	ext2/swmm524.wasm` (SHA-256 `e371a84962a38b760a5ef76eebe993bd961fe9a97537a04e89db2e277239efa7
+seven-swmm-engines	4602e507	raw/apps/four-ways-to-k-v1.0.1.md	from Seven SWMM Engines 1.2 unchanged
+seven-swmm-engines	5ae19ddf	raw/apps/swmm-inlet-library-v1.0.md	carried over byte for byte from Bob's Seven SWMM Engines app
+icm-exchange-2026	none	raw/apps/icm-exchange-2026-v2026.2.md	Ruby checks ran on Ruby
+swmm-claim-frontier	none	raw/apps/swmm-claim-frontier-v1.0.md	none in the page
+swmm5plus-branch-atlas	none	raw/apps/swmm5plus-branch-atlas-v2026-10-26.md	no WebAssembly engine has been built yet
+swmm-pdf-wizard	none	raw/apps/swmm-pdf-wizard-v1.1.0.md	pdfcraft-cli
+thirty-one-rubies	none	raw/apps/thirty-one-rubies-v1.0.md	CRuby
+visual-swmm	none	raw/apps/visual-swmm-v0.1.1.md	none (reader only)
+batch-swmm-runner-robertdickinson	repo:dickinsonre/BatchSWMMRunner	raw/apps/batch-swmm-runner-robertdickinson-v1.1.0.md	source: neeraip/hydra, commit: 2a75372531b981c3a8f6668cbb846a0366cf062d
+swmm-lego-model	repo:SWMMEnablement/SWMM-Lego-Model	raw/apps/swmm-lego-model-v0.0.0.md	artifacts/swmm5-lego/src/lib/hydraulics.js
+agent-relay	333b09c25af0c84ba27ef93c28bcddcdd65ae0a9632e937da3fcffd949cce5e2	raw/apps/agent-relay-v1.0.0.md	npm @fileops/swmm-wasm-web 0.0.4	the .wasm inside swmmwasm.js of npm package @fileops/swmm-wasm-web 0.0.4, hashed 2026-12-24
+seven-studies-swmm	333b09c25af0c84ba27ef93c28bcddcdd65ae0a9632e937da3fcffd949cce5e2	raw/apps/seven-studies-swmm-v1.0.0.md	npm @fileops/swmm-wasm-web 0.0.4	the .wasm inside swmmwasm.js of npm package @fileops/swmm-wasm-web 0.0.4, hashed 2026-12-24
+swmm6-shoebox	a857f2de88933edb7beb89704fa252e2bd13bf2fc8f35211ce29f161e3bbf463	raw/apps/swmm6-shoebox-v1.1.md	WebAssembly build from dickinsonre/BatchSWMMRunner, Emscripten 3.1.51; pinned by SHA-256	client/public/wasm6/openswmm6.wasm in dickinsonre/BatchSWMMRunner, unchanged there since 2026-09-12, hashed 2026-12-24
+swmm6-shoebox	caa1a50a93941cf73987f5203fbd90d564efa568c5859712df8ebb6a4e5fbe50	raw/apps/swmm6-shoebox-v1.1.md	WebAssembly build from the same repository; pinned by SHA-256	client/public/wasm/swmm5.wasm in dickinsonre/BatchSWMMRunner, unchanged there since 2026-09-12, hashed 2026-12-24
+swmm-run-supervisor	caa1a50a93941cf73987f5203fbd90d564efa568c5859712df8ebb6a4e5fbe50	raw/apps/swmm-run-supervisor-v2026-10-24.md	Emscripten 3.1.51 build from dickinsonre/BatchSWMMRunner, hash-checked in the page	client/public/wasm/swmm5.wasm in dickinsonre/BatchSWMMRunner, unchanged there since 2026-09-12, hashed 2026-12-24
+runoff-block	74900d2956dfe2d0fb5d45f8c9b0861b8ddf26b53eb6166d39a414ac5f95de66	raw/apps/runoff-block-v1.1.md	WebAssembly build from swmm524-perched	wasm/swmm524-perched.wasm in SWMMBobSWMM6/swmm524-perched, the only version since 2026-10-29, hashed 2026-12-24
+swmm-engine-map	56d9191b3f906691c58f3663e41eabf99e3ca8853691e33bdbb6f9e42e192eae	raw/apps/swmm-engine-map-v2026-10-29.md	extracted the three WebAssembly engines from the swmm5-rust app and checked their SHA-256 against that repository's manifest	carried by dist/swmm5-rust.html of SWMMBobSWMM6/swmm5-rust and in results/binaries.sha256 there on 2026-10-29
+swmm-engine-map	a16d08e75b9c3febeeaee8791cb4a93f33a71ad33ba239aa1c5cf165da18a82d	raw/apps/swmm-engine-map-v2026-10-29.md	extracted the three WebAssembly engines from the swmm5-rust app and checked their SHA-256 against that repository's manifest	carried by dist/swmm5-rust.html of SWMMBobSWMM6/swmm5-rust and in results/binaries.sha256 there on 2026-10-29
+swmm-engine-map	da181e90221d6359681dfe857620096d55d0b20feccb482d643771428e5595dd	raw/apps/swmm-engine-map-v2026-10-29.md	extracted the three WebAssembly engines from the swmm5-rust app and checked their SHA-256 against that repository's manifest	carried by dist/swmm5-rust.html of SWMMBobSWMM6/swmm5-rust and in results/binaries.sha256 there on 2026-10-29
+swmm5-cplus	099874a4eecb124c21c51b0e9c96e089ccb940d4d0f759a920898f38470085f1	raw/apps/swmm5-cplus-v2026.11.21.md	in this app's WebAssembly	carried by dist/swmm5-cplus.html of SWMMBobSWMM6/swmm5-cplus (app version 2026.11.12; 2026.11.21 changed colors only), hashed 2026-12-24
+swmm5-cplus	56d9191b3f906691c58f3663e41eabf99e3ca8853691e33bdbb6f9e42e192eae	raw/apps/swmm5-cplus-v2026.11.21.md	The app runs EPA 5.2.4 and swmm5-cplus side by side in the browser	carried by dist/swmm5-cplus.html of SWMMBobSWMM6/swmm5-cplus (app version 2026.11.12; 2026.11.21 changed colors only), hashed 2026-12-24
+fv-link-lab	ce6fde67b242e8b5c48a767ec94cb4777e7a191b63322af72e358bf00e01b85a	raw/apps/fv-link-lab.md	version: 5.2.4, source: tag v5.2.4, commit: 7952ca8	page element eng-stock of fvlink/app/index.html (1.1.0) on branch swmm524-fvlink, hashed 2026-12-24
+fv-link-lab	a910812d408d15dcf8bdb4c09dae8b3afa8855177cc5dc0560b0adabc0e79001	raw/apps/fv-link-lab.md	version: 5.2.4 + swmm524-fvlink.patch, branch: swmm524-fvlink	page element eng-fv of fvlink/app/index.html (1.1.0) on branch swmm524-fvlink, hashed 2026-12-24
+swmm5-raspipe	c4414b538cdfe5958104203bd12342083488d4a10923fbc5224c6562925952ba	raw/apps/swmm5-raspipe-v1.4.1.md	version: 6.0.0-alpha.4, branch: swmm6_rel, commit: 3c30f1e	carried by app/dist/SWMM5-RASPIPE.html of SWMMBobSWMM6/swmm5-raspipe (build of 1.4.1), hashed 2026-12-24
+swmm5-raspipe	c7e77ead97a5284a77dc3de25cb71d580c403542af2530b5681bd13a887d1e63	raw/apps/swmm5-raspipe-v1.4.1.md	name: RASPIPE, version: 1.3.1	the same page, and wasm/swmm5_rp.wasm there
+swmm5 rain cast	280e2090	raw/apps/swmm5-rain-cast-v1.0.0.md	swmm5.wasm 524,517 bytes, sha256: 280e2090f58e722ddcad1926321070e14b0565cec3d4b49695d47c0b1a7bd200
+st-venant-term-budget	none	raw/apps/st-venant-term-budget-v1.0.md	no engine runs in the page
+how-many-languages-swmm5	none	raw/apps/how-many-languages-swmm5-v2026-10-28.md	its one tab exported as HTML

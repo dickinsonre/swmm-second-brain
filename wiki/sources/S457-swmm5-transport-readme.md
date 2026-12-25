@@ -9,12 +9,14 @@ ingested: 2026-12-19
 tags: [swmm5, swmm4, transport, kinematic-wave, routing, engines]
 drafted_by: Claude (Anthropic), per its AI-use section
 reviewed: no
+superseded_by: S494
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-transport, v0.1, commit cfe977b (15 December 2026). EPA SWMM 5.2.4 with a fourth routing method, `FLOW_ROUTING TRANSPORT`: the SWMM4 Transport block's conduit solution inside SWMM5, with SWMM5's objects around it. Raw file: [raw/notes/swmm5-transport-readme-2026-12-15.md](../../raw/notes/swmm5-transport-readme-2026-12-15.md).
 
 **How it was written.** Its AI-use section: built with Claude in December 2026 at Bob's request. He chose the problem and supplied the SWMM 4.4H source and the swmm5-kw engine. Claude read the Transport Fortran, wrote `tranrout.c` and its hooks, the SWMM4 build, the harness, networks and scripts, ran them and wrote the README. "No person has yet reviewed the C changes line by line. Bob is responsible for what is published." Nothing was rerun for this wiki.
 
 **Claims worth keeping** (copied from the file)
+- WebAssembly: `wasm/swmm524tr.wasm`, SHA-256 `ac9b2532`, built with clang 18 for wasm32-wasi, gives `.out` bytes identical to a native musl build in 113 of 113 runs.
 - What it restores: SWMM5's KINWAVE kept Transport's continuity equation (weights 0.6 and 0.6) and dropped three things: a full flow corrected every step by the slope of the total head, a conduit that runs to its maximum normal flow and then surcharges, and surcharged water held at the upstream manhole until the pipe can take it.
 - Base: swmm5-kw v1.3 (main 8bdb3c0). Change: one new file, `src/solver/tranrout.c`, and hooks in ten others, 12 files, 736 lines added, 2 removed. The KW/SF extension is on by default under TRANSPORT.
 - Switch: `FLOW_ROUTING TRANSPORT` (stock EPA stops with ERROR 205), or `;;KW_OPTIONS ROUTING=TRANSPORT` in a KINWAVE file, or `swmm_setTransport(1)` / `KWTRANSPORT=1`.

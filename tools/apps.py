@@ -43,8 +43,8 @@ def fm_block(text):
 
 
 def link(links, key):
-    m = re.search(r'\b' + key + r':\s*"?(https?://[^\s,}"\']+)', links)
-    return m.group(1).rstrip('/') if m else ''
+    m = re.search(r'\b' + key + r':\s*"?(https?://[^\s,}"\']+|github\.com/[^\s,}"\']+)', links)
+    return re.sub(r'^github', 'https://github', m.group(1)).rstrip('/') if m else ''
 
 
 def val(s, key):
@@ -75,9 +75,9 @@ def engines(block):
     return '; '.join(dict.fromkeys(out))
 
 
-def one_line(block, key):
+def one_line(block, key, most=160):
     m = re.search(r'^' + key + r':[ \t]*(.+)$', block, re.M)
-    return m.group(1).strip().strip('"\'')[:160] if m else ''
+    return m.group(1).strip().strip('"\'')[:most] if m else ''
 
 
 def main():
@@ -110,7 +110,7 @@ def main():
             skipped.append(cur['path'])        # a README or note filed under raw/apps, not an app summary
             continue
         fm, body = front_matter(text.lstrip())
-        links = one_line(block, 'links')
+        links = one_line(block, 'links', None)
         live, live_from = link(links, 'netlify'), 'summary' if link(links, 'netlify') else ''
         stem = re.sub(r'[^a-z0-9-]+', '-', app).strip('-')
         if not live and sites.get(stem):

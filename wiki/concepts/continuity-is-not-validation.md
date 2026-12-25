@@ -2,10 +2,10 @@
 title: Continuity is not validation
 type: concept
 updated: 2026-12-23
-sources: [S04, S60, S05, S59, S62, S273, S295, S428, S458, S461, S495]
+sources: [S04, S60, S05, S59, S62, S273, S295, S428, S458, S461, S496]
 tags: [verification, method]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026; 2026-12-19 (S458 and S461 ingest): a paragraph headed Added 19 December 2026 (printed error not the solver's); 2026-12-23 (S495 ingest): a paragraph added at the end, headed Added 23 December 2026 (S495): a 1997 list post on continuity errors that offset"
+changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026; 2026-12-19 (S458 and S461 ingest): a paragraph headed Added 19 December 2026 (printed error not the solver's); 2026-12-23 (S496 ingest): a paragraph added at the end, headed Added 23 December 2026 (S496): a 1997 list post on continuity errors that offset"
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 
@@ -29,4 +29,4 @@ See also [Verification against printed runs](verification-against-printed-runs.m
 
 **Added 19 December 2026.** The reverse case also happens: a printed continuity error that is not the solver's error. For a RASPIPE run the error is a booking term between SWMM's books and the solver's, proved and matched on 39 decks [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Under TRANSPORT it is the water made or lost by the no-root rules [S458](../sources/S458-swmm5-transport-lean-readme.md).
 
-**Added 23 December 2026 (S495): the same warning on the list in 1997.** In April 1997 Reinhard Sprenger wrote on the SWMM-USERS list that Runoff and Extran lose water on the rising limb of a hydrograph and make water on the falling limb, so the two errors offset and the printed continuity error comes out too small. His check: run until flows fall to near zero, note the time of peak, then run again and stop at that time. The error at the peak is larger, and it is the one that bears on a design peak [S495](../sources/S495-openswmm-full-text-export.md). This is a forum post about SWMM 4; no run of it is recorded here.
+**Added 23 December 2026 (S496): the same warning on the list in 1997.** In April 1997 Reinhard Sprenger wrote on the SWMM-USERS list that Runoff and Extran lose water on the rising limb of a hydrograph and make water on the falling limb, so the two errors offset and the printed continuity error comes out too small. His check: run until flows fall to near zero, note the time of peak, then run again and stop at that time. The error at the peak is larger, and it is the one that bears on a design peak [S496](../sources/S496-openswmm-full-text-export.md). This is a forum post about SWMM 4; no run of it is recorded here.

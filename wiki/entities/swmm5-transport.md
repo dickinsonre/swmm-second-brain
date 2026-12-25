@@ -1,8 +1,8 @@
 ---
 title: "swmm5-transport (FLOW_ROUTING TRANSPORT in SWMM 5.2.4)"
 type: entity
-updated: 2026-12-19
-sources: [S457, S458]
+updated: 2026-12-24
+sources: [S457, S458, S494]
 tags: [swmm5, swmm4, transport, kinematic-wave, routing, engines, repositories]
 reviewed: no
 ---
@@ -24,3 +24,5 @@ SWMMBobSWMM6/swmm5-transport is EPA SWMM 5.2.4 with a fourth routing method, `FL
 **Limits it states.** No water level: normal-flow depth stands in where SWMM5 needs a depth. No backwards or pressure flow. Nothing floods, because a surcharged junction keeps its water without limit. "Never where backwater or pressure decides the answer" [S457](../sources/S457-swmm5-transport-readme.md).
 
 See [Kinematic wave and steady flow routing](../concepts/kinematic-wave-and-steady-flow.md), [SWMM 4 Twin Engines (app)](swmm4-twin-engines.md).
+
+**Added 24 December 2026: the base is now swmm5-kw v1.3.1.** The new version changes one opt-in option, ENVELOPE. Under TRANSPORT, 0 of 146 `.out` files differ between the old engine and the new, so the results above stand [S494](../sources/S494-swmm5-transport-readme-2026-12-24.md). The corpus runs were not repeated [S494](../sources/S494-swmm5-transport-readme-2026-12-24.md). The WebAssembly file is `dc4f5523`; it matches a native musl build in 292 of 292 runs [S494](../sources/S494-swmm5-transport-readme-2026-12-24.md).
