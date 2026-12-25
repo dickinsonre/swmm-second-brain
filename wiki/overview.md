@@ -110,7 +110,7 @@ The state of the wiki after 62 more app summaries and a note of their Netlify ad
 
 ## What is missing from raw
 - The contents of Bob's repositories. [Bob's GitHub repositories (where the rest of the material lives)](entities/bobs-github-repositories.md) lists 30 of them from [S57](sources/S57-swmm-brain-setup-script.md) and the topic pages; the six his earlier [swmm-brain](entities/swmm-brain-repo.md) cloned by default are the place to start.
-- The text of the OpenSWMM posts is held outside this repository at Bob's word [S495](sources/S495-note-openswmm-export-digests-only.md). Digests are in [S496](sources/S496-openswmm-full-text-export.md): 18 of 2,879 threads read so far (see [OpenSWMM.org (the forum)](entities/openswmm-forum.md)).
+- The text of the OpenSWMM posts is held outside this repository at Bob's word [S495](sources/S495-note-openswmm-export-digests-only.md). Digests are in [S496](sources/S496-openswmm-full-text-export.md): 38 of 2,879 threads read so far (see [OpenSWMM.org (the forum)](entities/openswmm-forum.md)).
 - The swmm5.org and swmmfive.com posts.
 - The .md of most apps. A hundred ninety-six app summaries are ingested. A hundred were written by Claude from the app's page because the app ships none (Q99, Q108, Q111, Q143), and fifty-two by Replit Agent inside the app's Replit project (Q67, Q74). Apps built before November 2026 mostly have none.
 - The 440 or more Ruby scripts and their READMEs.

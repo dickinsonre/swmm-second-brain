@@ -1,11 +1,11 @@
 ---
 title: The missing specification
 type: concept
-updated: 2026-12-05
-sources: [S04, S10, S11, S22, S427, S425]
+updated: 2026-12-25
+sources: [S04, S10, S11, S22, S427, S425, S496]
 tags: [documentation, swmm5, swmm6]
 reviewed: 2026-11-15
-changed_after_review: "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026"
+changed_after_review: "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026; 2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): a 1998 list thread on approved test files, and how SWMM 4.4 detected data set versions"
 ---
 Four of the ten problems in [S22](../sources/S22-li-ten-problems.md) are one problem: there has never been a written, testable statement of what the engine does and how to read what it prints [S22](../sources/S22-li-ten-problems.md).
 
@@ -29,3 +29,5 @@ Four of the ten problems in [S22](../sources/S22-li-ten-problems.md) are one pro
 See [The top 25 problems in 31 years of forum threads](forum-problems-top-25.md), [Lewis A. (Lew) Rossman](../entities/lew-rossman.md), [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md).
 
 **Added 5 December 2026.** A Claude answer Bob filed proposes the smallest unit of such a specification: a one-page claim with five fields, function, input domain, property, tolerance and evidence, written from hydraulics rather than from the code, with recurring forum failures as the raw material (AI-written passage) [S427](../sources/S427-note-formal-proofs-claude-answer.md). One part of the engine now has properties written down and machine-checked: the cross-section tables [S425](../sources/S425-swmm5-xsect-lean-readme.md). See [Formal proofs for SWMM](formal-proofs-for-swmm.md).
+
+**Added 25 December 2026 (S496): the same gap, stated in 1998.** In March 1998 Rob James asked the SWMM-USERS list whether approved pairs of input and output files existed for checking a SWMM installation. Wayne Huber answered that he did not routinely check a new release against anything but the example .doc files and a few other data files, and that the printouts in the EXTRAN manual were "out of date in many ways" [S496](../sources/S496-openswmm-full-text-export.md). Sam Shamsi wrote that he often could not reproduce an old output with a new release and kept several versions installed for that reason [S496](../sources/S496-openswmm-full-text-export.md). Bob's answer: "we test each new release but the total number of possible intercomparisons are enormous", with a version stamp in the data set as his remedy [S496](../sources/S496-openswmm-full-text-export.md). A month earlier Charles Moore had described how SWMM 4.4 told old data sets from new ones: read the most values a line could hold, and on an error back up and read fewer [S496](../sources/S496-openswmm-full-text-export.md). Forum posts, each linked from the source page.

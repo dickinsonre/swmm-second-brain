@@ -18,17 +18,17 @@
  ],
  "counts": {
   "critical": 2,
-  "should": 70,
+  "should": 73,
   "nice": 7,
-  "unsorted": 76,
+  "unsorted": 77,
   "done": 3,
-  "ranked": 155,
-  "waiting_bob": 98,
-  "stale": 53,
+  "ranked": 159,
+  "waiting_bob": 101,
+  "stale": 51,
   "by_kind": {
    "task": 6,
-   "question": 74,
-   "review": 70,
+   "question": 75,
+   "review": 73,
    "ingest": 5
   },
   "manifest": {
@@ -647,10 +647,27 @@
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "How many of the 4,014 posts filed under Bob's name on openswmm.org did he write? In the 18 threads of 1995 to 1997 read so far, 2 of the 22 end with the signature \"Tony Kuch, Software Applications Engineer\" (threads 808 and 812), and one only repeats the question (thread 865) S496. The count of 4,014 is in S09, S22 and the forum page. A search of the export finds the name Tony or Anthony Kuch inside posts filed under Bob in 9 threads, 1997 to 2014; only the two above were read and confirmed as signatures. Bob to say whether an XP Software address was shared in 1997 and 1998. Until then the wiki says \"filed under his name\". Sources: S496, S09, S22.",
+   "body": "How many of the 4,014 posts filed under Bob's name on openswmm.org did he write? In the 38 threads read so far (1995 to 11 March 1998), 4 of the 45 end with the signature \"Tony Kuch, Software Applications Engineer\" (threads 808, 812, 905 and 921), and one only repeats the question (thread 865). In thread 906 Bob refers to what \"Tony Kuch discussed in his email\", which is the post in thread 905 filed under Bob's name S496. The count of 4,014 is in S09, S22 and the forum page. A search of the export finds the name Tony or Anthony Kuch inside posts filed under Bob in 9 threads, 1997 to 2014; the four above were read and confirmed as signatures. Bob to say whether an XP Software address was shared in 1997 and 1998. Until then the wiki says \"filed under his name\". Sources: S496, S09, S22.",
    "idle": 2,
    "stale": false,
    "score": 92
+  },
+  {
+   "id": "Q163",
+   "kind": "question",
+   "title": "Q163: Storage extrapolation in SWMM 4 Extran.",
+   "list": "unsorted",
+   "area": "Open questions: Arithmetic and wording to check",
+   "added": "2026-12-25",
+   "updated": "2026-12-25",
+   "waiting_on": "agent",
+   "links": [
+    "wiki/open-questions.md"
+   ],
+   "body": "Storage extrapolation in SWMM 4 Extran. In thread 887 (January 1998) Bob gives a stage-area table of 0 ft, 0 acres; 1 ft, 1 acre; 2 ft, 2 acres, and writes \"area = 2 ac + (4ft - 1ft)/(2ft - 1ft)(2ac - 1ac) = 5 acres\" for a depth of 4 ft S496. A straight line through that table gives 4 acres. Is the 5 a slip in the post, or does the SWMM 4 code measure the depth from the second-to-last point while starting from the last area? The SWMM 4.4H Fortran in Bob's engine repositories would settle it; it was not read for this ingest. Sources: S496.",
+   "idle": 0,
+   "stale": false,
+   "score": 50
   },
   {
    "id": "Q16",
@@ -1798,15 +1815,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-12",
-   "updated": "2026-12-19",
+   "updated": "2026-12-25",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/pumps-and-pump-curves.md"
    ],
-   "body": "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448); 2026-12-19 (S474 and S477 ingest): a paragraph headed Added 19 December 2026 (two pump faults filed with EPA)",
-   "idle": 6,
+   "body": "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448); 2026-12-19 (S474 and S477 ingest): a paragraph headed Added 19 December 2026 (two pump faults filed with EPA); 2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): SWMM 4 type 2 and type 3 pumps and the Seattle hydrobrakes, from 1998 list posts",
+   "idle": 0,
    "stale": false,
-   "score": 246
+   "score": 240
   },
   {
    "id": "R:rdii-unit-hydrographs",
@@ -1832,15 +1849,32 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-10",
-   "updated": "2026-12-10",
+   "updated": "2026-12-25",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/shape-curves-transects-storage-curves.md"
    ],
-   "body": "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)",
-   "idle": 15,
-   "stale": true,
-   "score": 255
+   "body": "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435); 2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): SWMM 4 Extran: 25 vertical parts per irregular section, and straight-line extrapolation of storage tables",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
+   "id": "R:subcatchment-width",
+   "kind": "review",
+   "title": "Read what changed on \"Subcatchment width\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-25",
+   "updated": "2026-12-25",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/concepts/subcatchment-width.md"
+   ],
+   "body": "2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): width from 50 ft and 100 ft flow lengths in CDM's Detroit work, and Bob's response-surface proposal",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:swmm-version-history",
@@ -1883,15 +1917,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-25",
    "waiting_on": "bob",
    "links": [
     "wiki/concepts/the-missing-specification.md"
    ],
-   "body": "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026",
-   "idle": 20,
-   "stale": true,
-   "score": 260
+   "body": "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026; 2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): a 1998 list thread on approved test files, and how SWMM 4.4 detected data set versions",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:verification-against-printed-runs",
@@ -2206,15 +2240,15 @@
    "list": "should",
    "area": "Review",
    "added": "2026-11-14",
-   "updated": "2026-12-23",
+   "updated": "2026-12-25",
    "waiting_on": "bob",
    "links": [
     "wiki/entities/openswmm-forum.md"
    ],
-   "body": "2026-12-23 (S495 and S496 ingest): a paragraph added at the end, headed Added 23 December 2026 (S495, S496), and the paragraph \"Not in raw yet\" marked as of 14 November 2026",
-   "idle": 2,
+   "body": "2026-12-23 (S495 and S496 ingest): a paragraph added at the end, headed Added 23 and 25 December 2026 (S495, S496), and the paragraph \"Not in raw yet\" marked as of 14 November 2026",
+   "idle": 0,
    "stale": false,
-   "score": 242
+   "score": 240
   },
   {
    "id": "R:quiet-failure",
@@ -2232,6 +2266,23 @@
    "idle": 13,
    "stale": true,
    "score": 253
+  },
+  {
+   "id": "R:robert-dickinson-career-notes",
+   "kind": "review",
+   "title": "Read what changed on \"Robert (Bob) Dickinson: career notes from the sources\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-25",
+   "updated": "2026-12-25",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/robert-dickinson-career-notes.md"
+   ],
+   "body": "2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): Huber on the urban data base, and Bob's 1998 list posts",
+   "idle": 0,
+   "stale": false,
+   "score": 240
   },
   {
    "id": "R:robert-dickinson-positions",
@@ -2489,21 +2540,38 @@
    "score": 257
   },
   {
+   "id": "R:wayne-huber",
+   "kind": "review",
+   "title": "Read what changed on \"Wayne C. Huber\"",
+   "list": "should",
+   "area": "Review",
+   "added": "2026-12-25",
+   "updated": "2026-12-25",
+   "waiting_on": "bob",
+   "links": [
+    "wiki/entities/wayne-huber.md"
+   ],
+   "body": "2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): three list posts by Huber, 1997 and 1998",
+   "idle": 0,
+   "stale": false,
+   "score": 240
+  },
+  {
    "id": "R:open-questions",
    "kind": "review",
    "title": "Read what changed on \"Open questions\"",
    "list": "should",
    "area": "Review",
    "added": "2026-12-01",
-   "updated": "2026-12-23",
+   "updated": "2026-12-25",
    "waiting_on": "bob",
    "links": [
     "wiki/open-questions.md"
    ],
-   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added; 2026-12-19 (S450 to S453 ingest): Q147 to Q150 added; 2026-12-19 (S454 to S464 ingest): Q151 to Q155 added; 2026-12-19 (S471 to S485 ingest): Q152 and Q154 ticked, settled by sources; Q139, Q140, Q141 and Q148 extended; Q156 to Q158 added; 2026-12-23 (S486 ingest): Q124, Q142, Q156 and Q158 extended with what the OpenSWMM source shows; none ticked; 2026-12-23 (S488 ingest): at Bob's word 14 ticked, 22 dropped, 17 merged into Q33, Q52, Q60 and Q69; Q159 split from Q61; Q56 extended with his choice; 2026-12-23 (S489 to S493 ingest): Q33, Q142, Q153 and Q156 ticked at Bob's word; Q144 and Q155 extended; Q160 added; 2026-12-23 (S495 and S496 ingest): Q161 and Q162 added",
-   "idle": 2,
+   "body": "2026-12-01 (S401 to S407 ingest): Q06 extended with Bob's answer; Q18, Q20, Q22, Q38 and Q40 ticked as settled by Bob; Q59 ticked, the four pages split; 2026-12-01 (S408 to S411 ingest): Q34 and Q49 ticked as settled by Bob; Q36 extended with his word; 2026-12-01 (S413 to S416 ingest): Q03, Q04, Q07, Q08, Q09, Q21 and Q24 ticked; 2026-12-01 (S419 to S421 ingest): Q15, Q19 and Q23 ticked; Q132 added; 2026-12-01 (S422 ingest): Q10 and Q11 ticked, left as noted; 2026-12-01 (S423, S424 ingest): Q26 ticked, settled by the run; 2026-12-04 (lint): the sources list now holds S02, S03, S16, S17, S198, S200, S202, S396, S397 and S407, which the page cites, and no longer holds S256, which it does not; in Q90, S160, S164 and S172 became links; 2026-12-05 (S425 to S427 ingest): Q50 extended with the diff of 07c371f and the v5.2.4 tag; Q133, Q134 and Q135 added; 2026-12-08 (S429 to S431 ingests): Q136 added, then reworded to wait on Corinne Wiesner-Friedman; Q137 to Q139 added; 2026-12-09 (S434 ingest): Q135 and Q139 extended; Q140 and Q141 added; 2026-12-10 (S435 to S444 ingest): Q142 and Q143 added; 2026-12-12 (S445 to S449 ingest): Q134, Q135 and Q139 extended; Q144 and Q145 added; 2026-12-19 (tooling): Q146 added; 2026-12-19 (S450 to S453 ingest): Q147 to Q150 added; 2026-12-19 (S454 to S464 ingest): Q151 to Q155 added; 2026-12-19 (S471 to S485 ingest): Q152 and Q154 ticked, settled by sources; Q139, Q140, Q141 and Q148 extended; Q156 to Q158 added; 2026-12-23 (S486 ingest): Q124, Q142, Q156 and Q158 extended with what the OpenSWMM source shows; none ticked; 2026-12-23 (S488 ingest): at Bob's word 14 ticked, 22 dropped, 17 merged into Q33, Q52, Q60 and Q69; Q159 split from Q61; Q56 extended with his choice; 2026-12-23 (S489 to S493 ingest): Q33, Q142, Q153 and Q156 ticked at Bob's word; Q144 and Q155 extended; Q160 added; 2026-12-23 (S495 and S496 ingest): Q161 and Q162 added; 2026-12-25 (S496, second batch): Q162 extended, Q163 added",
+   "idle": 0,
    "stale": false,
-   "score": 242
+   "score": 240
   },
   {
    "id": "R:overview",

@@ -1371,3 +1371,11 @@ Bob said: "keep going". No engine was run; files were downloaded and hashed.
 - swmm5-transport moved to swmm5-kw 1.3.1 (402c268): `dc4f5523` replaces `ac9b2532`, and `7b2ef97a` replaces `24252951`. Its new README is S494; S457 is superseded.
 - Settled, with the evidence in `tools/engine_links.tsv`: Agent Relay, Seven Studies for SWMM, SWMM6 Shoebox, SWMM Run Supervisor, The Runoff Block, SWMM Engine Map, swmm5-cplus, FV Link Lab, SWMM5 Rain Cast. St. Venant Term Budget and How Many Languages run no engine in the page. SWMM5 RASPIPE gained its OpenSWMM file.
 - Still unknown: 25 apps. Most are published pages that sit in no repository.
+
+## [2026-12-25] ingest | OpenSWMM full text, second batch: the first 20 threads of 1998 (S496)
+Bob attached the export again (same SHA-256 as the stub) and said "ingest the next OpenSWMM batch".
+- Before the batch: main was merged into this branch. main had taken S494, so the note of Bob's choice became S495 and the export's page S496. Q161 and Q162 kept their numbers.
+- Read in full: threads 874 to 940, dated 2 January to 11 March 1998 (66 posts, 51,416 characters). `read:` on S496 now lists 38 threads; 2,841 are not yet read. Ten threads of 1998 remain.
+- Pages changed, each with a paragraph headed Added 25 December 2026: subcatchment-width, shape-curves-transects-storage-curves, pumps-and-pump-curves, the-missing-specification, wayne-huber, robert-dickinson-career-notes. openswmm-forum: its paragraph of 23 December brought up to date. Overview: one number.
+- Q162 extended: 4 of 45 posts filed under Bob's name are signed Tony Kuch. New: Q163, the arithmetic of the storage extrapolation example in thread 887 (the post says 5 acres; a straight line gives 4).
+- Nothing was rerun. Every claim is a forum post, linked to its thread. The CSV is not in the repository.

@@ -1,11 +1,11 @@
 ---
 title: Pumps and pump curves
 type: concept
-updated: 2026-12-19
-sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216, S448, S474, S477]
+updated: 2026-12-25
+sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216, S448, S474, S477, S496]
 tags: [hydraulics, swmm5, pumps, primary-document]
 reviewed: 12/1/2026
-changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448); 2026-12-19 (S474 and S477 ingest): a paragraph headed Added 19 December 2026 (two pump faults filed with EPA)"
+changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448); 2026-12-19 (S474 and S477 ingest): a paragraph headed Added 19 December 2026 (two pump faults filed with EPA); 2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): SWMM 4 type 2 and type 3 pumps and the Seattle hydrobrakes, from 1998 list posts"
 ---
 SWMM 5 treats a pump as a link whose flow comes from a user-supplied pump curve [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Everything on this page is from sections 2.1.6 and 6.1 of the EPA hydraulics manual unless another source is cited.
 
@@ -52,3 +52,5 @@ The manual does not say which rule holds when that inflow is larger than the hig
 **Added 12 December 2026: two pumps on one wet well.** For type 2, 3 and 4 pumps on a non-storage node, each pump sees the earlier pumps' flow in `Node[j].outflow`, and when the well would run dry each returns the node's whole inflow (`dynwave.c` 487-493) [S448](../sources/S448-swmmdynwave-lean-readme.md). In a 4-hour test with two pumps able to run at an empty well, flow routing continuity was -99.95% against -0.013% with one pump: the model pumped out twice what came in. Startup and shutoff depths brought it to -1.60%. A storage-unit wet well gave -55.7% in a one-off run [S448](../sources/S448-swmmdynwave-lean-readme.md). Engine runs by Claude (AI-written passage, not checked here).
 
 **Added 19 December 2026: two pump faults filed with EPA.** Lean finding 37: `node_getMaxOutflow` limits only nodes with a full volume, so a Type 1 pump on a junction with none is never limited. Two corpus decks pumped 6.463 MG out of a wet well that receives no water [S474](../sources/S474-swmm5-xsect-lean-wider-corpus.md). Finding 6's pump caps ignore water already leaving the wet well, so two pumps on one well pump twice the inflow [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md). Both were filed with EPA on 17 December 2026, as #250 and #251 [S477](../sources/S477-swmm5-xsect-lean-upstream-ranking.md).
+
+**Added 25 December 2026 (S496): SWMM 4 pump types on the list in 1998.** Bob's answer to a two-node levee model with a continuity error: in SWMM 4 Extran a type 2 pump ignores the downstream boundary condition, and a type 3 pump uses the water surface on both sides; a flap gate is not needed at the outfall, because flow does not reverse through a pump [S496](../sources/S496-openswmm-full-text-export.md). He also wrote that the City of Seattle had modeled hydrobrakes in EPA SWMM 4.05 with dynamic head pumps and a changed pump routine [S496](../sources/S496-openswmm-full-text-export.md). Forum posts; the model is not in `raw/`.
