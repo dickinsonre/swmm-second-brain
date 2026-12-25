@@ -1,10 +1,11 @@
 ---
 title: Block architecture and interface files
 type: concept
-updated: 2026-11-17
-sources: [S01, S09, S21, S22, S193, S194, S199]
+updated: 2026-12-23
+sources: [S01, S09, S21, S22, S193, S194, S199, S496]
 tags: [swmm-history, architecture]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-23 (S496 ingest): a paragraph added at the end, headed Added 23 December 2026 (S496): interface files differed by compiler, from 1995 and 1997 list posts"
 ---
 SWMM 1 to 4 ran as separate blocks joined by interface files. SWMM 5 is one engine reading one input file [S22](../sources/S22-li-ten-problems.md).
 
@@ -34,3 +35,5 @@ See [SWMM 1 (1971)](../entities/swmm-1.md), [SWMM version history, 1969 to 2026]
 - [SWMM 3 Runoff & Transport](../entities/swmm3-runoff-transport-app.md) passes the 1981 interface file from Runoff to Transport. It reads back with the record lengths the 1981 manual's Figure 2-3 implies, and a Transport file read by a second Transport run routes on [S193](../sources/S193-swmm3-runoff-transport-summary.md).
 - [SWMM 4 Twin Engines](../entities/swmm4-twin-engines.md): the Runoff interface file from the WebAssembly engine is byte-identical to the native build's [S194](../sources/S194-swmm4-twin-engines-summary.md).
 - [Seven SWMM Engines](../entities/seven-swmm-engines.md) runs SWMM 4.4H as Runoff feeding Extran through an interface file, and feeds EXTRAN III the 4.4H Runoff file as a SWMM III tape [S199](../sources/S199-seven-swmm-engines-summary.md).
+
+**Added 23 December 2026 (S496): interface files and compilers.** The interface file was binary, and its layout depended on the Fortran compiler that built the block. In February 1995 (the thread's date) Bill James asked the SWMM-USERS list how to read an interface file written by a Ryan-McFarland build of Runoff with a Watcom build of Transport; XP Software's answer was to convert through an ASCII file [S496](../sources/S496-openswmm-full-text-export.md). Bob wrote in 1997 that DOS xp-swmm wrote real*4 interface files and Windows xp-swmm32 real*8, so a DOS file did not run in the Windows program [S496](../sources/S496-openswmm-full-text-export.md).

@@ -1,10 +1,11 @@
 ---
 title: Wayne C. Huber
 type: entity
-updated: 2026-11-18
-sources: [S11, S12, S19, S21, S64, S86, S346]
+updated: 2026-12-25
+sources: [S11, S12, S19, S21, S64, S86, S346, S496]
 tags: [people, swmm-history, university-of-florida]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): three list posts by Huber, 1997 and 1998"
 ---
 Of the University of Florida; first author of the SWMM 3 and SWMM 4 user's manuals [S19](../sources/S19-li-edition-29-engine-speed.md).
 
@@ -21,3 +22,5 @@ Of the University of Florida; first author of the SWMM 3 and SWMM 4 user's manua
 **Added 18 November 2026.** Catching Huber grades Bob's record against Huber's: Huber's top-20 list in OpenAlex gives h = 13, equal to OpenAlex's stated 13, and no Google Scholar citations or h-index for Huber were found [S346](../sources/S346-catching-huber-app-md.md).
 
 See [SWMM version history, 1969 to 2026](../concepts/swmm-version-history.md), [Robert (Bob) Dickinson](robert-dickinson.md).
+
+**Added 25 December 2026 (S496): on the SWMM-USERS list, 1997 and 1998.** Huber wrote in February 1998 that his copy of the EPA Urban Rainfall-Runoff-Quality Data Base, on a 9-track tape, was lost when he moved from the University of Florida to Oregon State in 1991, and that Bob "constructed the original data set" [S496](../sources/S496-openswmm-full-text-export.md). In March 1998 he wrote that he kept SWMM releases back to about 4.2 and that "Bob Dickinson may be the ultimate source for 4.05 and earlier" [S496](../sources/S496-openswmm-full-text-export.md). In November 1997 he wrote that EPA CEAM would use Lahey Fortran 90 and that he would use what EPA, his sponsor, used [S496](../sources/S496-openswmm-full-text-export.md).

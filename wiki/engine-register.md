@@ -1,7 +1,7 @@
 ---
 title: WASM engine register
 type: synthesis
-updated: 2026-12-24
+updated: 2026-12-25
 reviewed: no
 ---
 Every WebAssembly engine this wiki or a public repository holds, one row per compiled file. Written by `tools/engines.py`; never edited by hand. The same rows, with the full hashes and file paths, are in [engines.csv](../engines.csv). The same engines by repository: [Engine repositories](engine-repositories.md).

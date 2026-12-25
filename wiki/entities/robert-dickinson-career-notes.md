@@ -1,10 +1,11 @@
 ---
 title: "Robert (Bob) Dickinson: career notes from the sources"
 type: entity
-updated: 2026-12-01
-sources: [S90, S91, S93, S94, S185, S187, S190, S189, S188, S11]
+updated: 2026-12-25
+sources: [S90, S91, S93, S94, S185, S187, S190, S189, S188, S11, S496]
 tags: [people]
 reviewed: 12/1/2026
+changed_after_review: "2026-12-25 (S496, second batch): a paragraph added at the end, headed Added 25 December 2026 (S496): Huber on the urban data base, and Bob's 1998 list posts"
 ---
 Career facts from the sources that add to the dated table on [Robert (Bob) Dickinson](robert-dickinson.md): comments, a QA report, a press release and a webinar. Part of [Robert (Bob) Dickinson](robert-dickinson.md).
 
@@ -13,3 +14,5 @@ Career facts from the sources that add to the dated table on [Robert (Bob) Dicki
 **Added 16 November 2026, from the EXTRAN and QA ingest.** Two professional facts from this batch. He compiled the five Challenge Test Cases of EPA's 2006 SWMM 5 quality assurance report while at CDM: circular conduits in series with flat slopes, pipe constrictions, steep drops, adverse slopes and inlet offsets [S185](../sources/S185-epa-swmm5-qa-report-dynamic-wave-2006.md). And in his words, he keeps this wiki "to make model comparisons and not be a writer", and he dogfoods his apps: "i do not just make a n app there is a lot of testing", with "50 years of past testing" behind it [S187](../sources/S187-note-model-comparison-purpose-and-dogfooding.md).
 
 **Added 16 November 2026: joining MWH Soft.** The press release of Friday, January 18, 2008 announces that he joined MWH Soft's Technical Directorate as Urban Drainage Technology Leader, coming from CDM, charged with the SWMM-based line InfoSWMM and H2OMAP SWMM [S190](../sources/S190-press-mwh-soft-dickinson-joins-2008.md). In his words, "I agreed to go work at Innovyze the week of christmas, took off a few weeks went to Los Angeles after the 2nd of Janualy" [S189](../sources/S189-note-innovyze-start-christmas-2007.md); in a 2021 webinar he says "since the end of 2007" [S188](../sources/S188-talk-water-talks-icm-sim-vs-icm-swmm-2021.md). The two fit: he agreed at the end of 2007 and started in January 2008 (the years are our reading of S189). The table row on [Robert (Bob) Dickinson](robert-dickinson.md), "Product Sector Leader" in January 2008, rests on the version of the announcement printed in [S11](../sources/S11-li-my-history-with-swmm.md), which differs from the release in five places (Q97). In the same webinar he gives "SWMM 5 from 2001 to 2006" [S188](../sources/S188-talk-water-talks-icm-sim-vs-icm-swmm-2021.md).
+
+**Added 25 December 2026 (S496): from the SWMM-USERS list, 1998.** Wayne Huber wrote in February 1998 that Bob "constructed the original data set" of the EPA Urban Rainfall-Runoff-Quality Data Base, and addressed him as "at XP-Software in Tampa" [S496](../sources/S496-openswmm-full-text-export.md). Bob found about 20 low-density floppies of Dade and Broward County data while looking for his SWMM 4.03 diskettes, and mailed the list the residential, transportation and Tampa USGS sets, "about 100 events and 80 events" in the first two [S496](../sources/S496-openswmm-full-text-export.md). In the same weeks he proposed a version line in the data set (`ST 4.40`) and a response surface for choosing width and infiltration [S496](../sources/S496-openswmm-full-text-export.md). Others' words about Bob are theirs; the dates are thread dates.

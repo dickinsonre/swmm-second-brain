@@ -1345,6 +1345,16 @@ Bob tapped four cards; the choices are in S489.
 - Pages changed: findings-register, lean-findings-swmm524, swmm-in-lean-set, formal-proofs-for-swmm, swmm6-lean, swmm5-xsect-lean, openswmm-6-and-hydrocouple, apps-from-triage-2026-12-10, open questions.
 - Not brought in, by his choice: the other Lean findings documents. The SWMM5+ one was already in raw/ and stays queued.
 
+## [2026-12-23] ingest | The OpenSWMM full-text export, held outside the repository: first 18 threads (S495, S496)
+Bob attached the 20 MB export and chose digests only: the CSV stays off this public repository because 8,429 of its 12,443 posts are other people's (S495).
+- New in raw/: a stub with the file's size, SHA-256 and counts (`raw/openswmm/full-text-export-2026-11-05.held-out.md`), `raw/openswmm/_SOURCE.md`, and the note of Bob's choice. The CSV itself is not here.
+- New tool: `tools/openswmm.py` reads the export from a path outside the repository (`stats`, `list --unread`, `show`, `grep`) and writes nothing.
+- Schema: a section "Sources held outside the repository" added to `CLAUDE.md`.
+- S496, `coverage: partial`: the 18 threads dated 1995 to 1997 read in full (70 posts, 52,868 characters). 2,861 threads are not yet read. The file's counts match S09.
+- Pages changed, each with a paragraph headed Added 23 December 2026: openswmm-forum, continuity-is-not-validation, weirs-and-outlets, extran-solvers-xroute-yroute-zroute, preissmann-slot-and-surcharge, swmm-version-history, block-architecture. Overview: one line. All seven were pages Bob had read.
+- New: Q161 (a 1995 post puts Bob in Canberra; his own dates are 1991 to 1992) and Q162 (2 of 22 posts filed under his name are signed Tony Kuch).
+- Nothing was rerun. Every claim is a forum post, linked to its thread.
+
 ## [2026-12-23] schema | A generated register of WebAssembly engines and their repositories
 Bob said: "One of the most important aspects of my second brain is keeping track of all wasm engines and connected repos / can I improve this aspect". Shown a sample, he chose "Build the generated register" on a decision card.
 - New: `tools/engines.py`, `engines.csv`, `wiki/engine-register.md`, `wiki/engine-repositories.md`. The script reads the public repositories of six GitHub accounts, takes the SHA-256 of every .wasm file on the default branch, and joins them to the apps by hash.
@@ -1361,3 +1371,11 @@ Bob said: "keep going". No engine was run; files were downloaded and hashed.
 - swmm5-transport moved to swmm5-kw 1.3.1 (402c268): `dc4f5523` replaces `ac9b2532`, and `7b2ef97a` replaces `24252951`. Its new README is S494; S457 is superseded.
 - Settled, with the evidence in `tools/engine_links.tsv`: Agent Relay, Seven Studies for SWMM, SWMM6 Shoebox, SWMM Run Supervisor, The Runoff Block, SWMM Engine Map, swmm5-cplus, FV Link Lab, SWMM5 Rain Cast. St. Venant Term Budget and How Many Languages run no engine in the page. SWMM5 RASPIPE gained its OpenSWMM file.
 - Still unknown: 25 apps. Most are published pages that sit in no repository.
+
+## [2026-12-25] ingest | OpenSWMM full text, second batch: the first 20 threads of 1998 (S496)
+Bob attached the export again (same SHA-256 as the stub) and said "ingest the next OpenSWMM batch".
+- Before the batch: main was merged into this branch. main had taken S494, so the note of Bob's choice became S495 and the export's page S496. Q161 and Q162 kept their numbers.
+- Read in full: threads 874 to 940, dated 2 January to 11 March 1998 (66 posts, 51,416 characters). `read:` on S496 now lists 38 threads; 2,841 are not yet read. Ten threads of 1998 remain.
+- Pages changed, each with a paragraph headed Added 25 December 2026: subcatchment-width, shape-curves-transects-storage-curves, pumps-and-pump-curves, the-missing-specification, wayne-huber, robert-dickinson-career-notes. openswmm-forum: its paragraph of 23 December brought up to date. Overview: one number.
+- Q162 extended: 4 of 45 posts filed under Bob's name are signed Tony Kuch. New: Q163, the arithmetic of the storage extrapolation example in thread 887 (the post says 5 acres; a straight line gives 4).
+- Nothing was rerun. Every claim is a forum post, linked to its thread. The CSV is not in the repository.
