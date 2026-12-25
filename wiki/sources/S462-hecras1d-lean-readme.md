@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, hec-ras, pipe-networks, surcharge, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/hecras1d-lean at commit 6216595 (14 December 2026). Lean 4 proofs about the HEC-RAS 1D pipe network solution as HEC publishes it: the semi-implicit finite-volume method with cell volume tables split into rising and falling parts, used by HEC-RAS 6.6 and 7.0. "Not SWMM5 RASPIPE ... and not HEC's code, which is closed." Raw file: [raw/notes/hecras1d-lean-readme-2026-12-14.md](../../raw/notes/hecras1d-lean-readme-2026-12-14.md).
 

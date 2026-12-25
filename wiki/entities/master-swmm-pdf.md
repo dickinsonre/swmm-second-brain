@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-10
 sources: [S19, S86, S444]
 tags: [apps, literature, citations, swmm-history]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-10 (S444 ingest): a paragraph added at the end, headed Added 10 December 2026 (S444)"
+reviewed: 2026-12-25
+
 ---
 Bob's cited library of SWMM and rainfall-runoff literature: a page where no PDF sits on the shelf without a complete citation. Made in one session on 25 October 2026 [S86](../sources/S86-master-swmm-pdf-page-text.md).
 

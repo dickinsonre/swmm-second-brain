@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-19
 sources: [S434, S485]
 tags: [corpus, verification, swmm5, lean, units]
-reviewed: no
+reviewed: 2026-12-25
 ---
 A census reads every input file the way the engine does, resolves every reference, and counts what points nowhere, what is defined twice and what lies outside the engine's accepted domain. The idea follows the Lean formalisation of Canadian federal law; here it was applied to the 4,540 decks of the [1729 corpus](../entities/corpus-1729.md), with EPA SWMM 5.2.4 as the judge [S434](../sources/S434-note-corpus-1729-census-epa524.md).
 

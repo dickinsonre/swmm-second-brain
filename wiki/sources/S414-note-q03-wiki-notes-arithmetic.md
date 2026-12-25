@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm-history, engine-speed]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q03: Edition 29 [S19](S19-li-edition-29-engine-speed.md) gives 1 January 1988 to 1 January 2024 as 324,360 hours and a speed ratio of 54,060, where the span is 315,576 hours and the ratio 52,596. Raw file: [raw/notes/q03-let-the-wiki-note-it-2026-12-01.md](../../raw/notes/q03-let-the-wiki-note-it-2026-12-01.md).
 

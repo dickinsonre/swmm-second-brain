@@ -8,7 +8,7 @@ published: 2026-12-07
 ingested: 2026-12-08
 tags: [apps, bob-record, search, linkedin, openswmm-org]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's SWMM & ICM Knowledge Library, artifact v101 of 7 December 2026: one searchable HTML file of his published SWMM and ICM work, about 9.1 megabytes. It replaces [S394](S394-swmm-icm-knowledge-library-app-md-v87.md) (artifact v87, 20 November 2026) as the current source for the app. Raw file: [raw/apps/swmm-icm-knowledge-library-v101.md](../../raw/apps/swmm-icm-knowledge-library-v101.md).
 

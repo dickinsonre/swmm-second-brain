@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [swmm5, wasm, patches, verification]
 drafted_by: Claude (Anthropic), per its AI-use line
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `wasm/README.md` in dickinsonre/swmm5-xsect-lean (14 December 2026): stock and patched EPA SWMM 5.2.4 built for WASI with zig 0.13, a loader, and a one-file side-by-side page. Raw file: [raw/notes/swmm5-xsect-lean-wasm-readme-2026-12-14.md](../../raw/notes/swmm5-xsect-lean-wasm-readme-2026-12-14.md).
 

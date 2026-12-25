@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-23
 sources: [S07, S08, S55, S57, S60, S96, S97, S101, S103, S115, S119, S124, S126, S128, S129, S130, S137]
 tags: [repositories]
-reviewed: 11/16/2026
-changed_after_review: "2026-12-23: one paragraph added at the end, a pointer to the engine repositories page"
+reviewed: 2026-12-25
+
 ---
 Every repository named in an ingested source, with the description the source gives. None of their contents is in `raw/` yet. This page is the map for future ingests.
 

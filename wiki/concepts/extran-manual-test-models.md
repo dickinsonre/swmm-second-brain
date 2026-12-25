@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-08
 sources: [S75, S180, S181, S182, S183, S185, S186, S192, S272, S273, S431]
 tags: [extran, test-models, verification, swmm4, swmm5, swmm6, icm]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S183 added to the Example 7 row of the table; 2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
+reviewed: 2026-12-25
+
 ---
 The example networks of the EXTRAN manual are the oldest test models still run against every new SWMM engine. Most are one small network, Example 1, with one device added, so a difference in results points at the device.
 

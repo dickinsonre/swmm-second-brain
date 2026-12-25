@@ -8,7 +8,7 @@ published: 2026-12-23
 ingested: 2026-12-23
 tags: [swmm6, openswmm, lean, findings, continuity]
 drafted_by: Claude (Anthropic), Part 1; Part 2 is the project's own commit messages
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The messages of 32 commits to HydroCouple/openswmm.engine, branch `swmm6_rel`, read at fd15b3a5 (23 December 2026). Twenty-eight answer findings from Bob's Lean work; four are follow-ups. Raw file: [raw/notes/openswmm-engine-lean-fixes-2026-12-23.md](../../raw/notes/openswmm-engine-lean-fixes-2026-12-23.md).
 

@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-19
 sources: [S405, S01, S73, S391, S04, S453]
 tags: [findings, swmm-history, swmm1, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 The faults found by running the October 1971 listing of [SWMM 1 (1971)](../entities/swmm-1.md), numbered in [The SWMM findings register](findings-register.md) at Bob's word: "q18 - give numbers" [S405](../sources/S405-note-q18-swmm1-listing-fault-ids.md). The seed's next free number was F-0015 [S04](../sources/S04-findings-register-seed.md).
 

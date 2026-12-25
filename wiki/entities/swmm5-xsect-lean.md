@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-23
 sources: [S425, S426, S427, S366, S434, S445, S447, S448, S460, S464, S471, S472, S473, S474, S475, S476, S477, S478, S491]
 tags: [swmm5, cross-sections, verification, formal-proofs, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's public repository dickinsonre/swmm5-xsect-lean: 78 machine-checked theorems in Lean 4 about EPA SWMM 5.2.4's [cross-section](../concepts/conduit-cross-sections.md) geometry, `xsect.c` and `xsect.dat`, with four findings in the engine [S425](../sources/S425-swmm5-xsect-lean-readme.md). The README describes the work as Claude's, end to end, on 25 November 2026, with Bob choosing the target and reviewing the findings: an AI-written text [S425](../sources/S425-swmm5-xsect-lean-readme.md).
 

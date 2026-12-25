@@ -8,7 +8,7 @@ published: 2026-11-19
 ingested: 2026-12-10
 tags: [apps, 2d-surface, meshing, optimization]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app Gaussian Splat Mesh, version 2.2.0 of 19 November 2026. The app treats 2D mesh density as a sum of differentiable Gaussians and fits it to a terrain-slope target by gradient descent; a quadtree then cuts the field into triangles. No SWMM engine runs. Raw file: [raw/apps/gaussian-splat-2d-mesh-v2.2.0.md](../../raw/apps/gaussian-splat-2d-mesh-v2.2.0.md).
 

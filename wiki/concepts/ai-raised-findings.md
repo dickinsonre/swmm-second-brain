@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-05
 sources: [S398, S203, S194, S75, S273, S192, S399, S425, S427]
 tags: [ai, verification, apps, findings]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-05 (S425, S427 ingest): a paragraph added at the end, headed Added 5 December 2026"
+reviewed: 2026-12-25
+
 ---
 A piece Bob pasted on 29 November 2026 closed with a question for anyone who builds with AI: did the model ever raise something you did not already have in mind? If the answer is "rarely, but sometimes", it called the fair verdict "skilled tool with occasional insight" [S398](../sources/S398-note-ai-findings-new-to-bob.md). Claude named six candidates from Bob's apps, and Bob answered.
 

@@ -10,7 +10,7 @@ coverage: partial
 read: ["Summary", "What the proofs cover, and what they do not", "Progress", "Findings at a glance", "Evidence for each finding", "How to reproduce the priority findings", "Findings in detail: 36 to 32"]
 tags: [lean, formal-proofs, swmm5, findings, verification]
 drafted_by: Claude (Anthropic); the READMEs of the same repository say Claude did the work, and this document's own AI-use section is not read yet
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The document in which the SWMM5 Lean repository keeps its numbered findings in EPA SWMM 5.2.4, converted from Word. It opens "Updated 9 December 2026". Findings 1 to 36. Raw file: [raw/notes/swmm5-lean-findings-docx-2026-12-12.md](../../raw/notes/swmm5-lean-findings-docx-2026-12-12.md), 16,897 words.
 

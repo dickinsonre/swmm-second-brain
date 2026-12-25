@@ -8,7 +8,7 @@ published: 2026-12-09
 ingested: 2026-12-09
 tags: [corpus, swmm5, verification, run, cross-sections, rainfall, units, lean]
 drafted_by: Claude (Anthropic), from runs it made at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The record of a census of all 4,540 `.inp` files in the [1729 corpus](../entities/corpus-1729.md) at commit eb6e08d, read by rules copied from the EPA SWMM 5.2.4 source and then checked against EPA 5.2.4 itself. Bob asked for it ("Go ahead") after an offer modelled on the Lean formalisation of Canadian federal law. Raw file: [raw/notes/corpus-1729-census-epa524-2026-12-09.md](../../raw/notes/corpus-1729-census-epa524-2026-12-09.md).
 

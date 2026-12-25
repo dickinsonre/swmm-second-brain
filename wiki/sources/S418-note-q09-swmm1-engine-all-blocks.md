@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm-history, swmm1, apps]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q09: the swmm5.org history page describes the SWMM 1 Engine as "the 1971 SWMM 1 Runoff engine" and links it on Netlify [S07](S07-swmm5org-topic-swmm-history.md), while the app has run all five blocks since version 2.0 and its first summary recorded `netlify: none` [S01](S01-swmm1-engine-app-md.md). Raw file: [raw/notes/q09-swmm1-engine-all-blocks-2026-12-01.md](../../raw/notes/q09-swmm1-engine-all-blocks-2026-12-01.md).
 

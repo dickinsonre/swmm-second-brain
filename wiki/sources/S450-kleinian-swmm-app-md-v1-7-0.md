@@ -8,7 +8,7 @@ published: 2026-12-04
 ingested: 2026-12-19
 tags: [apps, swmm5, generators, kinematic-wave, wasm]
 drafted_by: Claude (Anthropic), 4 December 2026, from the v1.7.0 page and its test runs
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Kleinian SWMM version 1.7.0, 4 December 2026. The app grows a storm sewer from a Kleinian (Schottky) group, or from a finite group read mod p, and runs it in the page on EPA SWMM 5.2.4 with the KW/SF extension, compiled to WebAssembly. Version 1.7.0 changes only the engine and the Your model checks: it carries swmm5-kw engine v1.2 in place of v1.1, and adds a switch, Conduits drawn uphill (Stock or Reverse). Raw file: [raw/apps/kleinian-swmm-v1.7.0.md](../../raw/apps/kleinian-swmm-v1.7.0.md). It follows [S227](S227-kleinian-swmm-summary.md), the summary of 1.6.1.
 

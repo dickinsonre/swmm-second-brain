@@ -8,7 +8,7 @@ published: 2026-12-09
 ingested: 2026-12-10
 tags: [apps, swmm5, wasm, farcaster, flooding]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app SWMM5 Rain Cast, version 1.0.0 of 9 December 2026: EPA SWMM 5.2.4, compiled to WebAssembly, inside a Farcaster mini app built from vrnvrn's farcaster-miniapp-starter. Netlify: https://swmm5-rain-cast.netlify.app. Raw file: [raw/apps/swmm5-rain-cast-v1.0.0.md](../../raw/apps/swmm5-rain-cast-v1.0.0.md). Its `file:` line names "index.html (Next.js static export of a Farcaster mini app) + engine/swmm5.wasm".
 

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-23
 sources: [S464, S476, S486, S491]
 tags: [lean, formal-proofs, swmm6, surcharge, continuity, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/Swmm6-lean proves properties of OpenSWMM 6.0.0-alpha.4 (`swmm6_rel` at `ec9f139f`, 9 December 2026) in Lean 4: 172 theorems on its dynamic wave options, its cross-section tables and the SWMM5 findings that carry into it [S464](../sources/S464-swmm6-lean-readme.md). The README says Claude (Opus 5.5) did the work after Bob asked for SWMM6 proofs like the SWMM5 ones, "and to keep going" [S464](../sources/S464-swmm6-lean-readme.md).
 

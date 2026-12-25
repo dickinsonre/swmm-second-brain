@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-01
 sources: [S41, S70, S71, S82, S408, S411, S412]
 tags: [apps, swmm5, swmm6, translation, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S408 to S411 ingest): a paragraph added before What the page stores, headed Added 1 December 2026 (S408, S411); 2026-12-01 (S412 ingest): a sentence added to the Added 1 December 2026 paragraph (S412)"
+reviewed: 2026-12-25
+
 ---
 Bob's results viewer for the engine translations: every stored verdict of the [Byte-for-byte gate](../concepts/byte-for-byte-gate.md) in one page. It lives in the swmm5-go repository as `app/swmm-engines.html`, with its essay as the Doc tab [S41](../sources/S41-swmm5-go-readme.md). It runs no engine and contains no engine code [S71](../sources/S71-swmm-engines-byte-for-byte-summary.md).
 

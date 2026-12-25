@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, swmm1, swmm-history, verification]
 drafted_by: Claude (Anthropic), the work, checks and findings per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm1-lean at commit b5e798e (14 December 2026). Theorems about EPA SWMM Version 1 (October 1971, report 11024 DOC 10/71, the Volume IV program listing), block by block, with the Fortran cards and the C translation of the [SWMM 1 Engine (app)](../entities/swmm-1-engine-app.md) run beside them. Raw file: [raw/notes/swmm1-lean-readme-2026-12-14.md](../../raw/notes/swmm1-lean-readme-2026-12-14.md).
 

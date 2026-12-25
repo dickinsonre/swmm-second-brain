@@ -8,7 +8,7 @@ published: 2026-12-06
 ingested: 2026-12-06
 tags: [model-comparison, verification, validation]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A Template A note: Bob's claim, in two chat messages, that people do not know how to compare models because they make too many assumptions and engage in wishful thinking; his ask that Claude make the argument; and his word to put it on the second brain "for now". Raw file: [raw/notes/comparing-models-assumptions-wishful-thinking-2026-12-06.md](../../raw/notes/comparing-models-assumptions-wishful-thinking-2026-12-06.md).
 

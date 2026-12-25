@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-23
 sources: [S02, S03, S04, S05, S21, S22, S23, S29, S59, S69, S72, S75, S80, S81, S87, S134, S135, S148, S151, S153, S154, S199, S224, S234, S232, S251, S253, S256, S261, S258, S259, S260, S285, S280, S286, S300, S306, S305, S304, S379, S396, S401, S429, S434, S440, S441, S443, S445, S446, S447, S464, S460, S476, S486, S491]
 tags: [swmm6, engine, hydrocouple]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S401 ingest): a sentence added to the first bullet, headed Added 1 December 2026 (S401); 2026-12-08 (S429 ingest): a paragraph added at the end, headed Added 8 December 2026 (S429); 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026 (S434); 2026-12-10 (S440 to S443 ingest): a paragraph added at the end, headed Added 10 December 2026 (S440, S441, S443); 2026-12-12 (S445 to S447 ingest): Added paragraph: RDII, fast lookup and tables (S445 to S447); 2026-12-19 (S464 and S460 ingest): Added paragraph: swmm6-lean and an unchecked cast (S464, S460); 2026-12-19 (S476 ingest): Added paragraph: the 5.2.4 faults in alpha.4 (S476); 2026-12-23 (S486 ingest): Added paragraph: fixes that name the Lean findings; 2026-12-23 (S489, S491 ingest): the license line and the finding 1 line now say how Q142 and Q156 were settled"
+reviewed: 2026-12-25
+
 ---
 OpenSWMM 6 is the SWMM line developed at HydroCouple [S22](../sources/S22-li-ten-problems.md). Caleb Buahin is the lead developer of the HydroCouple platform [S21](../sources/S21-li-edition-56-swmm-history.md).
 

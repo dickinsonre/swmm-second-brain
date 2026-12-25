@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-01
 sources: [S07, S01, S21, S19, S63, S55, S12, S11, S22, S20, S401]
 tags: [swmm-history, timeline]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): EPA's table, the manuals, the disagreements and the apps moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S401 ingest): a paragraph added after After SWMM 5, headed Added 1 December 2026 (S401)"
+reviewed: 2026-12-25
+
 ---
 The timeline as the ingested sources give it. Where two sources differ, both are shown.
 

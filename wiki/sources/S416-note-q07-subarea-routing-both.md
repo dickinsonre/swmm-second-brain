@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [subarea-routing, swmm5, icm]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q07: the subarea routing article [S14](S14-li-subarea-routing.md) captions section 5 "Impervious in SWMM, Impervious to Pervious in InfoWorks", while its section 1 defines IMPERV as pervious runoff draining to the impervious area; which pairing did the test networks use? Raw file: [raw/notes/q07-subarea-routing-both-2026-12-01.md](../../raw/notes/q07-subarea-routing-both-2026-12-01.md).
 

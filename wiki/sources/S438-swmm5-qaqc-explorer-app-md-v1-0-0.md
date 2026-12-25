@@ -8,7 +8,7 @@ published: 2026-11-20
 ingested: 2026-12-10
 tags: [apps, swmm5, swmm6, dynamic-wave, output, verification, wasm]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app SWMM5 QA/QC Explorer, version 1.0.0 of 20 November 2026. The page runs two WebAssembly engines from github.com/SWMMBobSWMM6/swmm5-qaqc that write the dynamic wave solver's own intermediate values into the binary output file. Raw file: [raw/apps/swmm5-qaqc-explorer-v1.0.0.md](../../raw/apps/swmm5-qaqc-explorer-v1.0.0.md).
 

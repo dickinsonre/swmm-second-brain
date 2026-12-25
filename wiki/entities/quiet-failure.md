@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-12
 sources: [S399, S398, S431, S448]
 tags: [apps, verification, continuity, rdii, swmm5]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026 on version 1.2.0; 2026-12-12 (S448 ingest): Added paragraph: RDII continuity test (S448)"
+reviewed: 2026-12-25
+
 ---
 Bob's app Quiet Failure puts a SWMM report file beside the binary output of the same model, for eight models of one synthetic sanitary system: one correct, five wrong on purpose, two null controls. Version 1.1.0, 1 December 2026; version 1.0.0 was built on 7 November 2026. No Netlify address yet [S399](../sources/S399-quiet-failure-app-md-v1-1-0.md).
 

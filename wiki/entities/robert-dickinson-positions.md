@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-01
 sources: [S22, S11, S63, S21, S55, S19, S406, S403]
 tags: [people]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Robert (Bob) Dickinson, text moved word for word. New: the opening sentence. Everything else is as Bob read it.; 2026-12-01 (S406 ingest): a sentence added to the first position, headed Added 1 December 2026 (S406); 2026-12-01 (S403 ingest): a paragraph added at the end, headed Added 1 December 2026 (S403)"
+reviewed: 2026-12-25
+
 ---
 What Bob has argued in public, and where his own articles disagree with each other. Part of [Robert (Bob) Dickinson](robert-dickinson.md).
 

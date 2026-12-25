@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-08
 sources: [S433, S429]
 tags: [apps, swmm6, hydrocouple, swmmvis, python, plugins]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app SWMMVis Automation Explorer explains SWMMVis Automation, Caleb Buahin's Python scripting plugin for SWMMVis, the desktop application of OpenSWMM 6, and generates a starter workspace for it. Version 1.0.0, 6 December 2026; a published artifact, no Netlify address yet [S433](../sources/S433-swmmvis-automation-explorer-app-md-v1-0-0.md).
 

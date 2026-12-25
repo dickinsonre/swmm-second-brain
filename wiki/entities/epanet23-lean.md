@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S463]
 tags: [lean, formal-proofs, epanet, findings, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/epanet23-lean proves properties of the hydraulic core of [EPANET](epanet.md) 2.3 (OpenWaterAnalytics/EPANET, tag v2.3) in Lean 4: 170 theorems and lemmas in 22 stages, 14 December 2026 [S463](../sources/S463-epanet23-lean-readme.md). The README calls it the first of Bob's Lean projects for the drinking-water engine and says Claude did the work at his direction; no person has checked the Lean against the C line by line [S463](../sources/S463-epanet23-lean-readme.md).
 

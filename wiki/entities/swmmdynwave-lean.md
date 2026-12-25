@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-12
 sources: [S448, S425]
 tags: [lean, formal-proofs, swmm5, dynamic-wave, runoff, verification, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SwmmDynwave is the second Lean library in Bob's repository dickinsonre/swmm5-xsect-lean, beside the cross-section work of [swmm5-xsect-lean](swmm5-xsect-lean.md). It sits on the branch `stage1-dynwave-order-independence` (commit f07d95f, 12 December 2026), which is not merged into main [S448](../sources/S448-swmmdynwave-lean-readme.md). The README describes the work as Claude's (Fable 5.2, then Opus 5.5), with Bob choosing the target: an AI-written text, and every engine run in it is Claude's, not rerun for this wiki [S448](../sources/S448-swmmdynwave-lean-readme.md).
 

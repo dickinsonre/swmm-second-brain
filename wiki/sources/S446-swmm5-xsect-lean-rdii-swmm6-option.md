@@ -8,7 +8,7 @@ published: 2026-12-08
 ingested: 2026-12-12
 tags: [lean, rdii, swmm6, openswmm, patch]
 drafted_by: Claude (Anthropic), Fable 5.2
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The short README beside `rdii-uh-method-conserving.patch` in dickinsonre/swmm5-xsect-lean (`rdii/swmm6-option/`, main, 8 December 2026). Raw file: [raw/notes/swmm5-xsect-lean-rdii-swmm6-option-readme-2026-12-08.md](../../raw/notes/swmm5-xsect-lean-rdii-swmm6-option-readme-2026-12-08.md).
 

@@ -8,8 +8,8 @@ published: 2026-11-08
 ingested: 2026-11-14
 tags: [swmm5, translation, verification]
 drafted_by: Claude (Anthropic), in Claude Code, at Bob's direction
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)"
+reviewed: 2026-12-25
+
 ---
 **What it is.** The README of the public repository SWMMBobSWMM6/swmm5-zig, as published on 2026-11-08: EPA SWMM 5.2.4 in Zig, "written by a translator that reads EPA's C, and judged against EPA itself". Raw file: [raw/ports/2026-11-08-swmm5-zig-README.md](../../raw/ports/2026-11-08-swmm5-zig-README.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-08
 ingested: 2026-12-08
 tags: [swmm6, hydrocouple, teaching, ai]
 drafted_by: unknown; posted under Corinne Wiesner-Friedman's name, and the post does not say how it was written
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A LinkedIn post by Corinne Wiesner-Friedman, Ph.D., shown under "Open-Source SWMM", posted at about 10:23 (UTC+05:00) on 8 December 2026. It announces openswmm-mentor, a "mentor" plugin for SWMMVis. Raw file: [raw/press/2026-12-08-openswmm-mentor-linkedin-post.md](../../raw/press/2026-12-08-openswmm-mentor-linkedin-post.md). Bob supplied it as a phone screenshot on 8 December 2026, asking for it to be added.
 

@@ -8,7 +8,7 @@ published: 2026-12-17
 ingested: 2026-12-19
 tags: [swmm5, patches, windows]
 drafted_by: Claude (Anthropic), per its AI-use line
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `windows/README.md` in dickinsonre/swmm5-xsect-lean (17 December 2026): `swmm5.dll` and `runswmm.exe`, EPA SWMM 5.2.4 with the 25 default patches, cross-compiled with zig 0.13.0 for Windows 10 or 11. Raw file: [raw/notes/swmm5-xsect-lean-windows-readme-2026-12-17.md](../../raw/notes/swmm5-xsect-lean-windows-readme-2026-12-17.md).
 

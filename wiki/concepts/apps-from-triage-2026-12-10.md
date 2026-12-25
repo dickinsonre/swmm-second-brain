@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-23
 sources: [S435, S436, S437, S438, S439, S440, S441, S442, S443, S444, S486]
 tags: [apps, swmm5, swmm6, icm, meshing, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Ten app summaries added on 10 December 2026, from Bob's sort of 520 apps built in chats that had no summary here. Seven are the apps' own technical summaries; three were written by Claude from the published page, with nothing rerun (Q143). All ten report mechanical checks only; none says a person has reviewed its numbers.
 

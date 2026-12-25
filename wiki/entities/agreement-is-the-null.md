@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-06
 sources: [S273, S398, S424, S425, S427, S428]
 tags: [apps, engine-comparison, verification, swmm5, extran, step-sensitivity]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-05 (S424, S425, S427 ingest): a paragraph added at the end, headed Added 5 December 2026; 2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026"
+reviewed: 2026-12-25
+
 ---
 Bob's app Agreement Is the Null: a rethink of engine comparison measured on 16 public test models (864 conduits, 328 runs of EPA SWMM 5.2.4), putting every option difference on one scale: the uniform change in Manning's n that moves the result as far. Version 1.1.0, 2026-10-04 [S273](../sources/S273-agreement-is-the-null-summary.md). Netlify address, from its `links:` line: https://engine-ageement-is-the-null.netlify.app [S273](../sources/S273-agreement-is-the-null-summary.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-17
 ingested: 2026-12-19
 tags: [swmm6, swmm5, findings, verification]
 drafted_by: Claude (Anthropic), per its AI-use line
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `engine/swmm6/README.md` in dickinsonre/swmm5-xsect-lean (17 December 2026): each Lean finding and several USEPA issues run on stock SWMM 5.2.4, patched 5.2.4 and OpenSWMM 6.0.0-alpha.4 (`swmm6_rel` at 5ba6b2f, 12 December 2026), or checked by reading the SWMM6 source. Raw file: [raw/notes/swmm5-xsect-lean-swmm6-check-2026-12-17.md](../../raw/notes/swmm5-xsect-lean-swmm6-check-2026-12-17.md).
 

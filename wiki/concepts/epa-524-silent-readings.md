@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-09
 sources: [S434]
 tags: [swmm5, input, cross-sections, rainfall, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 EPA SWMM 5.2.4 accepts some input lines and runs them as something other than what they say, with no error and no warning. The [1729 corpus census](corpus-census-against-epa-reader.md) found these readings in the 5.2.4 source and counted them in 4,540 decks; two were measured with runs [S434](../sources/S434-note-corpus-1729-census-epa524.md). Each is listed with the line of code that does it, as the source quotes it.
 

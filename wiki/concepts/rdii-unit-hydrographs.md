@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-23
 sources: [S16, S55, S155, S157, S332, S445, S448, S486]
 tags: [hydrology, rdii, swmm5]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-12 (S445 to S448 ingest): Added paragraph: RTK sum (S445, S446) and rain resampling (S448); 2026-12-23 (S486 ingest): Added paragraph: RDII changes in OpenSWMM 6"
+reviewed: 2026-12-25
+
 ---
 SWMM5 computes rainfall-dependent inflow and infiltration (RDII) from triangular unit hydrographs [S16](../sources/S16-li-rdii-in-swmm5.md).
 

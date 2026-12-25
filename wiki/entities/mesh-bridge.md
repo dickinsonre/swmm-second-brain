@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S441]
 tags: [apps, swmm6, 2d-surface, meshing, file-formats, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app Mesh Bridge converts meshes from other 2D models into OpenSWMM 6 2D input: ten formats in the browser, forty more through a Python script built on pyramids-mesh. Version 1.1.0, 18 November 2026 [S441](../sources/S441-mesh-bridge-app-md-v1-1-0.md).
 

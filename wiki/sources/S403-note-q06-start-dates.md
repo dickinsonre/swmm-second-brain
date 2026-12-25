@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [people, swmm-history]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to most of open question Q06, which collects the start dates his own articles give: 1974, 1977, 1978 and 1980. Raw file: [raw/notes/q06-start-dates-2026-12-01.md](../../raw/notes/q06-start-dates-2026-12-01.md).
 

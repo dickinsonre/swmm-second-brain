@@ -10,7 +10,7 @@ coverage: partial
 read: ["Summary", "What the proofs cover, and what they do not", "Lean files", "The SWMM5 findings in SWMM6", "Findings at a glance (SWMM6 only)", "Rechecked at OpenSWMM 598b907f", "Rechecked at OpenSWMM 94c5bb9e", "Findings in detail: S6-1 to S6-7"]
 tags: [lean, formal-proofs, swmm6, findings, surcharge, verification]
 drafted_by: Claude (Anthropic); the README of the same repository says so, and this document's own AI-use section is not read yet
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `docs/SWMM6 Lean Findings.docx` from SWMMBobSWMM6/swmm6-lean at commit 6c6eba9 (17 December 2026), converted from Word with pandoc. It opens "Updated 15 December 2026, with rechecks against OpenSWMM swmm6_rel 94c5bb9e and 598b907f". Raw file: [raw/notes/swmm6-lean-findings-docx-2026-12-17.md](../../raw/notes/swmm6-lean-findings-docx-2026-12-17.md), about 18,200 words.
 

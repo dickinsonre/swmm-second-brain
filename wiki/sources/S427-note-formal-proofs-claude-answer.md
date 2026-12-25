@@ -8,7 +8,7 @@ published: 2026-12-04
 ingested: 2026-12-05
 tags: [formal-proofs, verification, ai, swmm5, swmm6]
 drafted_by: Claude (Anthropic), in another chat; Bob's two messages typed in by Claude
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** An answer Claude wrote in another chat, started from an X post Bob said he will delete, on how formal proofs could help SWMM: six ideas and three limits. Bob pasted it twice on 4 December 2026, the second time with "EXPAND THIS FOR MY SECOND BRAIN,". The post is not filed. Raw file: [raw/notes/formal-proofs-for-swmm-claude-answer-2026-12-04.md](../../raw/notes/formal-proofs-for-swmm-claude-answer-2026-12-04.md).
 

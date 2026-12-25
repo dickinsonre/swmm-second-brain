@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [translation, verification, swmm5, swmm6]
 drafted_by: Claude (Anthropic), from the committed gate records, at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A check of two open questions against the records committed in Bob's port repositories, made at his word ("go"). Nothing was run; the files were read at named commits. Raw file: [raw/notes/gate-records-q21-q24-2026-12-01.md](../../raw/notes/gate-records-q21-q24-2026-12-01.md).
 

@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-19
 sources: [S288, S452]
 tags: [apps, icm, sql, results, link-variables]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-19 (S452 ingest): a paragraph headed Added 19 December 2026 (S452)"
+reviewed: 2026-12-25
+
 ---
 Bob's app ICM Link Results SQL: the 2026 edition, as an app, of Bob's article on the link variables of InfoWorks ICM SQL: the tsr. time-series fields for InfoWorks and SWMM networks, a builder that writes the aggregate query, and a synthetic sample run. Version 1.0, 2026-11-02 [S288](../sources/S288-icm-link-results-sql-summary.md). Its `links:` line names no live Netlify address [S288](../sources/S288-icm-link-results-sql-summary.md).
 

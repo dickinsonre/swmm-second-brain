@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [testing, swmm-history, swmm5, swmm6, extran]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q20, which asked whether the sentence in [S22](S22-li-ten-problems.md) that the four lines moving forward from SWMM 5 "share no common test models" needs a date or a note. Raw file: [raw/notes/q20-common-test-models-2026-12-01.md](../../raw/notes/q20-common-test-models-2026-12-01.md).
 

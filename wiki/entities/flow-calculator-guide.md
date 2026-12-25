@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S436]
 tags: [apps, icm, ruby, sanitary, peaking-factors, design-flow]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app Flow Calculator Guide teaches sanitary design flow from population peaking factors as the InfoWorks ICM Design Flow Calculator Ruby script computes it, and restores the published formulas. Version 1.0.0, 21 November 2026, a single-file edition of his Replit app FlowCalculatorGuide [S436](../sources/S436-flow-calculator-guide-app-md-v1-0-0.md).
 

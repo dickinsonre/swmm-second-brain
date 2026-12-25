@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, epanet, findings, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/epanet23-lean at commit f6088ef (14 December 2026). Lean 4 proofs about the hydraulic core of EPANET 2.3 (OpenWaterAnalytics/EPANET, tag `v2.3`), "the first one for the drinking-water engine" in the SWMM-in-Lean set. Raw file: [raw/notes/epanet23-lean-readme-2026-12-14.md](../../raw/notes/epanet23-lean-readme-2026-12-14.md).
 

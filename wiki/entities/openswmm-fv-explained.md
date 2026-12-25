@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S440]
 tags: [apps, swmm6, openswmm, finite-volume, numerics, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app How OpenSWMM Solves Finite Volume explains the finite-volume link solver that OpenSWMM 6 ships beside dynamic wave, and runs its kernels, ported to JavaScript line for line, on a reach in the browser. Version 2.0.0, 18 November 2026, pinned to the develop branch at commit 8dd7387c; first built in August on a commit later force-pushed away [S440](../sources/S440-openswmm-fv-explained-app-md-v2-0-0.md).
 

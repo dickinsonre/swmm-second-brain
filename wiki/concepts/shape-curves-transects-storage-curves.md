@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-10
 sources: [S60, S435]
 tags: [hydraulics, swmm5, primary-document, geometry]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-10 (S435 ingest): a paragraph added at the end, headed Added 10 December 2026 (S435)"
+reviewed: 2026-12-25
+
 ---
 Three kinds of geometry in SWMM 5 come from the user rather than from the catalog of [built-in conduit shapes](conduit-cross-sections.md). This page is sections 5.2 to 5.4 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md).
 

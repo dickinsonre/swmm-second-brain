@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S443]
 tags: [apps, swmm6, openswmm, source-code, film]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's page How SWMM6 Works is an eleven-scene film of how the OpenSWMM Engine runs a model, from input text to results, with each scene tied to the source lines behind it. Read from the swmm6_rel branch at commit 93421ef, 20 October 2026. Summary written from the page; Bob has not read it (Q143) [S443](../sources/S443-how-swmm6-works-summary.md).
 

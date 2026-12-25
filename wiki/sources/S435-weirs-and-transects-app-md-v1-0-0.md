@@ -8,7 +8,7 @@ published: 2026-11-21
 ingested: 2026-12-10
 tags: [apps, swmm5, weirs, transects, wasm, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app Weirs & Transects, version 1.0.0 of 21 November 2026. The app computes SWMM5 weir and transect hydraulics with JavaScript ported from EPA SWMM 5.2.4 and carries the engine itself, compiled to WebAssembly, to check them. It replaces the Replit app AIChatbotDeepseek. Artifact; Netlify address not yet given in the file. Raw file: [raw/apps/weirs-and-transects-v1.0.0.md](../../raw/apps/weirs-and-transects-v1.0.0.md).
 

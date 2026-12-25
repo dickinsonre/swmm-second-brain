@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, swmm5, swmm6, translation, verification, benchmarks]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of SWMM Engines, Byte for Byte as the app now ships it: embedded in the published artifact (https://claude.ai/artifact/W1Qz387qewJSpmAHkZtUMs) from build 2026-12-01 and linked from its About tab and page head. It replaces [S71](S71-swmm-engines-byte-for-byte-summary.md). Raw file: [raw/apps/swmm-engines-v2026-12-01.md](../../raw/apps/swmm-engines-v2026-12-01.md).
 

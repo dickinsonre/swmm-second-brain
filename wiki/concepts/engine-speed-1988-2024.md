@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-01
 sources: [S19, S196, S197, S414, S415]
 tags: [swmm-history, performance]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S414, S415 ingest): two sentences added after the arithmetic check, headed Added 1 December 2026 (S414, S415)"
+reviewed: 2026-12-25
+
 ---
 One test model, timed 36 years apart, on the hardware of each day [S19](../sources/S19-li-edition-29-engine-speed.md).
 

@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-12
 sources: [S04, S67, S75, S81, S196, S300, S399, S398, S431, S434, S448]
 tags: [verification, method, continuity]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026; 2026-12-12 (S448 ingest): Added paragraph: findings 9, 10, 12, 22 (S448)"
+reviewed: 2026-12-25
+
 ---
 Cases from the SWMM findings register and from runs of SWMM engines in which the mass balance closed and the answer was wrong. Part of [Continuity is not validation](continuity-is-not-validation.md).
 

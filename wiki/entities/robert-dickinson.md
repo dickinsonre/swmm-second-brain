@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-01
 sources: [S11, S07, S19, S55, S64, S63, S61, S18, S09, S41, S45, S23, S29, S403]
 tags: [people]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): the career notes, positions and disagreements, and the counted record moved word for word to three new pages. New here: the paragraph pointing to them. Everything else is as Bob read it.; 2026-12-01 (S403 ingest): a paragraph added after the table, headed Added 1 December 2026 (S403)"
+reviewed: 2026-12-25
+
 ---
 Author of every source in this wiki. Professional record only, as he has published it.
 

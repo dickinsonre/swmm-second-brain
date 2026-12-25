@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S455]
 tags: [lean, formal-proofs, extran, swmm-history, surcharge, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/extran3-lean proves properties of EXTRAN III, the Extended Transport block of SWMM Version III (Camp Dresser & McKee, 1981), from the printed listing as the [EXTRAN III Workbench (app)](extran-iii-workbench.md) transcribed it, and runs the compiled program beside the Lean [S455](../sources/S455-extran3-lean-readme.md). Version 0.9.1, stages 1 to 9, 14 December 2026: 173 theorems, 49 worked examples [S455](../sources/S455-extran3-lean-readme.md). The README says Claude did the work on 13 December 2026 at Bob's direction [S455](../sources/S455-extran3-lean-readme.md). An AI-written text; nothing in it was rerun for this wiki.
 

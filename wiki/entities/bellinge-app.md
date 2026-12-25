@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-08
 sources: [S74, S81, S197, S199, S389, S396, S431]
 tags: [apps, bellinge, swmm5, swmm6, swmm4, extran, engine-comparison]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
+reviewed: 2026-12-25
+
 ---
 Bob's app that runs one open Danish sewer model, with its rain record and a set of scenarios, through seven SWMM engines in the browser. Version 2.0, 18 October 2026 [S81](../sources/S81-bellinge-summary.md).
 

@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-23
 sources: [S01, S08, S10, S17, S60, S117, S125, S195, S431, S457, S458, S480, S473, S486]
 tags: [hydraulics, swmm5, routing]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026; 2026-12-19 (S457 and S458 ingest): a paragraph headed Added 19 December 2026 (Transport put back); 2026-12-19 (S480 and S473 ingest): a second paragraph headed Added 19 December 2026 (stock findings F1 to F4, S480); 2026-12-23 (S486 ingest): Added paragraph: finding 28 changed in OpenSWMM 6"
+reviewed: 2026-12-25
+
 ---
 SWMM5 has two routing methods simpler than [dynamic wave](dynamic-wave-routing.md) [S17](../sources/S17-li-routing-options.md).
 

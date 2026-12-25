@@ -8,7 +8,7 @@ published: 2026-12-24
 ingested: 2026-12-24
 tags: [swmm5, swmm4, transport, kinematic-wave, routing, engines, wasm]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-transport after its base engine moved from swmm5-kw v1.3 to v1.3.1, main at commit 402c268. It replaces the README of 15 December [S457](S457-swmm5-transport-readme.md). Raw file: [raw/notes/swmm5-transport-readme-2026-12-24.md](../../raw/notes/swmm5-transport-readme-2026-12-24.md).
 

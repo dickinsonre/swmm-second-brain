@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm-history]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q15: Edition 56 [S21](S21-li-edition-56-swmm-history.md) says SWMM "has evolved through eight significant releases" beside a table of seven dated SWMM 5 rows, and names "four universities" without naming them. Raw file: [raw/notes/q15-eight-releases-four-universities-2026-12-01.md](../../raw/notes/q15-eight-releases-four-universities-2026-12-01.md).
 

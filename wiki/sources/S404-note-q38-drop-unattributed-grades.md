@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, verification]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q38, which listed review grades in four app summaries whose reviewer is not on record: the Cost Allocation Explorer [S61](S61-cost-allocation-explorer-app-md.md), Rules for Responsible Modeling [S62](S62-rules-for-responsible-modeling-app-md.md), the World Rainfall Pattern Painter [S65](S65-world-rainfall-pattern-painter-app-md.md) and Under Load [S77](S77-under-load-app-md.md). Raw file: [raw/notes/q38-drop-unattributed-review-grades-2026-12-01.md](../../raw/notes/q38-drop-unattributed-review-grades-2026-12-01.md).
 

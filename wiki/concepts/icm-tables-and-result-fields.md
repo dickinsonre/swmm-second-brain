@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-19
 sources: [S162, S163, S17, S166, S178, S179, S243, S451, S452]
 tags: [icm, ruby, data-model, results, comparison]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S166, Bob's note that the ICM notes come from the GPT plugin for Autodesk, added beside S179 where the page says who drafted the notes; 2026-12-19 (S451 and S452 ingest): a paragraph headed Added 19 December 2026 (field names from S451 and S452)"
+reviewed: 2026-12-25
+
 ---
 InfoWorks ICM keeps its two network types in different tables and reports their results under different names. Two notes Bob supplied on 16 November 2026 map the first few. ChatGPT drafted them from Autodesk Help [S179](../sources/S179-note-icm-notes-drafted-by-chatgpt.md) [S166](../sources/S166-note-icm-notes-from-gpt-plugin.md), so they are AI-written; their Autodesk facts are reported from Autodesk's help and not checked here, and nothing in them has been run (Q90).
 

@@ -8,7 +8,7 @@ published: 2026-12-08
 ingested: 2026-12-08
 tags: [openswmm-mentor, swmmvis, ai-agents]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A Template A note: Bob's answer to Q136, in one chat message, about the three lnkd.in short links in Corinne Wiesner-Friedman's post on openswmm-mentor ([S429](S429-press-openswmm-mentor-post.md)). Raw file: [raw/notes/openswmm-mentor-links-do-not-work-2026-12-08.md](../../raw/notes/openswmm-mentor-links-do-not-work-2026-12-08.md).
 

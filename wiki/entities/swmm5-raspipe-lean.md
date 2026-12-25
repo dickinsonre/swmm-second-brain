@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S461]
 tags: [lean, formal-proofs, raspipe, continuity, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5-raspipe-lean models the C functions of [SWMM5 RASPIPE](swmm5-raspipe.md)'s semi-implicit pipe solver (engine 1.3, `raspipe.c`) loop by loop in Lean 4: 174 theorems and lemmas in ten stages, 15 December 2026 [S461](../sources/S461-swmm5-raspipe-lean-readme.md). Its companion [hecras1d-lean](hecras1d-lean.md) proves the method as HEC publishes it; this one proves the code [S461](../sources/S461-swmm5-raspipe-lean-readme.md).
 

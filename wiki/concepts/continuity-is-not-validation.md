@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-19
 sources: [S04, S60, S05, S59, S62, S273, S295, S428, S458, S461]
 tags: [verification, method]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-06 (S428 ingest): one line added at the end, headed Added 6 December 2026; 2026-12-19 (S458 and S461 ingest): a paragraph headed Added 19 December 2026 (printed error not the solver's)"
+reviewed: 2026-12-25
+
 ---
 A closed mass balance shows that water was not lost. It does not show that the answer is right.
 

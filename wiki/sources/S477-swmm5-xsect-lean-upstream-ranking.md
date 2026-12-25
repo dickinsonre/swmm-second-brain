@@ -8,7 +8,7 @@ published: 2026-12-17
 ingested: 2026-12-19
 tags: [swmm5, findings, usepa]
 drafted_by: Claude (Anthropic), per the file (drafts end with the AI-use line)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `docs/issues/RANKING.md` in dickinsonre/swmm5-xsect-lean (17 December 2026): the Lean findings ranked for sending to the USEPA repository, with what was filed. Raw file: [raw/notes/swmm5-xsect-lean-upstream-ranking-2026-12-17.md](../../raw/notes/swmm5-xsect-lean-upstream-ranking-2026-12-17.md). The drafts it points to are not in raw/; several were not posted.
 

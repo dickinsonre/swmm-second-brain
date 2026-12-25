@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-12-10
 tags: [apps, swmm6, 2d-surface, meshing, file-formats, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app Mesh Bridge, version 1.1.0 of 18 November 2026. It turns meshes from ten 2D-model formats (SMS 2DM, TELEMAC Selafin, ADCIRC, SCHISM, Gmsh, PLY, OBJ, OFF, SU2, SRH-2D) into the [2D_VERTICES], [2D_TRIANGLES] and [2D_QUADS] sections of OpenSWMM 6; a Python script does the same for forty more formats through pyramids-mesh. Raw file: [raw/apps/mesh-bridge-v1.1.0.md](../../raw/apps/mesh-bridge-v1.1.0.md).
 

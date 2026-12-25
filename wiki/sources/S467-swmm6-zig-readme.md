@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-12-19
 tags: [swmm6, translation, verification]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm6-zig, last commit 2026-11-18. A translation of the OpenSWMM 6 1D engine (HydroCouple/openswmm.engine, branch `swmm6_rel`, commit 88329d6), held to the same `.out` and `.rpt` as the C++ engine, apart from the three clock lines. "It is not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6." Like the other ports, it is translated from the gated C# engine through Roslyn, not from the C++. Raw file: [raw/ports/2026-11-18-swmm6-zig-README.md](../../raw/ports/2026-11-18-swmm6-zig-README.md).
 

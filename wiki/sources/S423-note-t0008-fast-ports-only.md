@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm5, translation, verification]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's scope for task T0008, the rerun he asked for in [S407](S407-note-q26-q28-redo-skipped-gate-runs.md): which SWMM5 translations should run the 38 models left out of the gate set. Raw file: [raw/notes/t0008-fast-ports-only-2026-12-01.md](../../raw/notes/t0008-fast-ports-only-2026-12-01.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-19
 ingested: 2026-12-19
 tags: [formal-proofs, rattle, swmm5, cross-sections, verification]
 drafted_by: Claude (Anthropic), Opus 5.5, per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-xsect-rattle at commit da87355 (19 December 2026). Step 1 of putting SWMM5 under Rattle: EPA SWMM 5.2.4's table `lookup()` in `src/solver/xsect.c`, the egg-shape slope routine `tabular_getdSdA()` and circular critical depth, ported to Rattle with a specification in AnTT checked against EPA's compiled C bit for bit. Raw file: [raw/notes/swmm5-xsect-rattle-readme-2026-12-19.md](../../raw/notes/swmm5-xsect-rattle-readme-2026-12-19.md).
 

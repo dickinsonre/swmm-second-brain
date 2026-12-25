@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S462]
 tags: [lean, formal-proofs, hec-ras, pipe-networks, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/hecras1d-lean proves properties of the HEC-RAS 1D pipe network solution as HEC publishes it, the semi-implicit finite-volume method with split cell volume tables used by [HEC-RAS](hec-ras.md) 6.6 and 7.0: 128 theorems and lemmas in nine stages, 14 December 2026 [S462](../sources/S462-hecras1d-lean-readme.md). HEC's code is closed, so the proofs are about the method in HEC's manuals and the papers they cite, not about HEC's program [S462](../sources/S462-hecras1d-lean-readme.md). The README says Claude read the manual pages but not the papers, and no person has checked the correspondence [S462](../sources/S462-hecras1d-lean-readme.md).
 

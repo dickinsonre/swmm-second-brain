@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S437]
 tags: [apps, swmm5, wasm, farcaster, flooding]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app SWMM5 Rain Cast runs EPA SWMM 5.2.4, compiled to WebAssembly, inside a Farcaster mini app: pick a rain depth, a duration and a shape, and a 10 ha (24.7 ac, ours) network shows when it floods; then cast the result with a link that reopens the storm. Version 1.0.0, 9 December 2026, at https://swmm5-rain-cast.netlify.app [S437](../sources/S437-swmm5-rain-cast-app-md-v1-0-0.md).
 

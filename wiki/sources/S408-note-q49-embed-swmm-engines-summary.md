@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, swmm5, translation]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q49, which asked him to read [S71](S71-swmm-engines-byte-for-byte-summary.md), the summary Claude wrote from the page of SWMM Engines, Byte for Byte, and either embed it in the app or replace it. Raw file: [raw/notes/q49-embed-swmm-engines-summary-2026-12-01.md](../../raw/notes/q49-embed-swmm-engines-summary-2026-12-01.md).
 

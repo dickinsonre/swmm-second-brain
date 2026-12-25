@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-08
 sources: [S426, S427, S429]
 tags: [ai, ai-agents, mcp, swmm5, calibration]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Four works published in 2026 put a language model in front of EPA SWMM. A Claude answer cited them to argue that Bob need not build this plain-English layer again (AI-written passage) [S427](../sources/S427-note-formal-proofs-claude-answer.md). What each source says was then read and checked [S426](../sources/S426-note-formal-proofs-citations-checked.md).
 

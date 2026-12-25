@@ -8,7 +8,7 @@ published: 2026-11-13
 ingested: 2026-12-19
 tags: [swmm-history, swmm1, verification, findings, wasm]
 drafted_by: Claude (Anthropic), its working notes while rebuilding SWMM 1 at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The state file Claude kept while typing in and running the whole October 1971 SWMM listing (Volume IV) for the [SWMM 1 Engine (app)](../entities/swmm-1-engine-app.md), from Bob's "do them all" of 11 November 2026 to version 3.6 on 13 November. It logs pages typed, tools, checks, findings and what was not done. Raw file: [raw/notes/swmm1-engine-build-notes.md](../../raw/notes/swmm1-engine-build-notes.md).
 

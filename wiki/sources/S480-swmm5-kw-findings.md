@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [swmm5, kinematic-wave, continuity, findings]
 drafted_by: Claude (Anthropic), per the repository's AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `docs/FINDINGS.md` of SWMMBobSWMM6/swmm5-kw (15 December 2026): four behaviours of unmodified EPA SWMM 5.2.4 kinematic wave found while building the extension, with the causes found on 4 December and the F4 trace of 15 December. Raw file: [raw/notes/swmm5-kw-findings-2026-12-15.md](../../raw/notes/swmm5-kw-findings-2026-12-15.md).
 

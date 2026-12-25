@@ -8,7 +8,7 @@ published: 2026-12-21
 ingested: 2026-12-23
 tags: [lean, formal-proofs, verification, method, repositories]
 drafted_by: unknown; the README names AI models as the default builder and referee but does not say who drafted its own text
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The main README of https://github.com/gpt-cmdr/floodproofs at commit 3011d12c (21 December 2026), by William M. Katzenmeyer, P.E., C.F.M., of CLB Engineering Corporation. Documentation licensed CC BY 4.0, code MIT. Copied unchanged with Bob's say [S489](S489-note-pile-card-choices-round-two.md). Raw file: [raw/papers/floodproofs-readme-2026-12-21.md](../../raw/papers/floodproofs-readme-2026-12-21.md).
 

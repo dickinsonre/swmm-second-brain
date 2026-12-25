@@ -8,7 +8,7 @@ published: 2024-04-20
 ingested: 2026-12-19
 tags: [icm, sql, results, data-model, lid]
 drafted_by: Robert Dickinson, with an opening summary and field lists that read as AI-written
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Edition 26 of Bob's LinkedIn newsletter: seven ICM SQL queries, each with its run dialog and grid, that put every result or input field of one object type in one grid. Four read results through TSR (links, nodes, subcatchments, 1D result points) and three read inputs (SUDS controls, runoff surfaces, land use). Raw file: [raw/linkedin/2024-04-20-edition-26-sql-all-icm-infoworks-results-nodes-links-suds-dickinson-d7oae.md](../../raw/linkedin/2024-04-20-edition-26-sql-all-icm-infoworks-results-nodes-links-suds-dickinson-d7oae.md). The screenshots, and so the SQL text itself, are not in the export.
 

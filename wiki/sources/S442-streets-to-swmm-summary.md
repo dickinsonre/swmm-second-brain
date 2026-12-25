@@ -8,7 +8,7 @@ published: 2026-12-05
 ingested: 2026-12-10
 tags: [apps, swmm5, generators, openstreetmap, si-units, wasm]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A technical summary of Bob's app Streets to SWMM, version 0.9.4 (generator 0.9.2), built 5 December 2026. The app lays a storm-drain network under the OpenStreetMap streets of a square window in a city, sizes it, writes an EPA SWMM5 input file and runs it on EPA SWMM 5.2.4 in WebAssembly. Units are SI. Raw file: [raw/apps/streets-to-swmm-v0.9.4.md](../../raw/apps/streets-to-swmm-v0.9.4.md).
 

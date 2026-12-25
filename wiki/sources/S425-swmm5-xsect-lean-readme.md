@@ -8,7 +8,7 @@ published: 2026-11-25
 ingested: 2026-12-05
 tags: [swmm5, cross-sections, verification, formal-proofs]
 drafted_by: Claude (Anthropic), Opus 5.5, which did the work end to end at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of Bob's public repository dickinsonre/swmm5-xsect-lean at commit ae9349a (2026-11-25 16:20:58 -0500): 78 machine-checked theorems in Lean 4 about EPA SWMM 5.2.4's cross-section geometry, `xsect.c` and `xsect.dat`. Filed at Bob's word "EXPAND THIS FOR MY SECOND BRAIN" [S427](S427-note-formal-proofs-claude-answer.md). Raw file: [raw/notes/swmm5-xsect-lean-readme-2026-11-25.md](../../raw/notes/swmm5-xsect-lean-readme-2026-11-25.md).
 

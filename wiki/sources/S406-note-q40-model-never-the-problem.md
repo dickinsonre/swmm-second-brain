@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [calibration, swmm5]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q40, which set a sentence of his February 2026 essay [S63](S63-li-edition-53-measure-of-honest-numbers.md), "The model is never the problem. SWMM 5 solves the Saint Venant equations correctly", beside the SWMM 5.2.4 engine defects the findings register [S04](S04-findings-register-seed.md) and the Topsoil Recovery Check [S59](S59-topsoil-recovery-check-app-md.md) record. Raw file: [raw/notes/q40-model-never-the-problem-stands-2026-12-01.md](../../raw/notes/q40-model-never-the-problem-stands-2026-12-01.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-03
 ingested: 2026-12-08
 tags: [apps, verification, continuity, goodness-of-fit, kinematic-wave, swmm6, extran, bellinge]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app Quiet Failure, version 1.2.0. The front matter dates it 3 December 2026; its sections run to the evening of 6 December. It replaces [S399](S399-quiet-failure-app-md-v1-1-0.md) (v1.1.0) as the current source for the app. The app now has a Netlify address, https://quiet-failure.netlify.app/. Raw file: [raw/apps/quiet-failure-v1.2.0.md](../../raw/apps/quiet-failure-v1.2.0.md).
 

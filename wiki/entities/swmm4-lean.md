@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S456]
 tags: [lean, formal-proofs, swmm4, swmm-history, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/Swmm4-lean writes SWMM 4.4H, [Wayne Huber](wayne-huber.md)'s 2004 code (SWMMEnablement/WCH_2004_SWMM44H), in Lean 4 piece by piece and runs every piece against the compiled Fortran [S456](../sources/S456-swmm4-lean-readme.md). The README says Claude (Opus 5.5) did the work and Bob chose the target [S456](../sources/S456-swmm4-lean-readme.md). An AI-written text; nothing in it was rerun for this wiki.
 

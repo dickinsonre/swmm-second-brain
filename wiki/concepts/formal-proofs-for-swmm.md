@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-23
 sources: [S427, S425, S426, S424, S22, S434, S445, S447, S448, S449, S454, S460, S463, S464, S492, S493]
 tags: [verification, formal-proofs, swmm5, swmm6, ai]
-reviewed: no
+reviewed: 2026-12-25
 ---
 A formal proof states a property of the engine code once and has a checker confirm it for every input, where a model run can only find counterexamples one at a time. In this wiki the idea comes from a Claude answer Bob filed, six ideas and three limits, all AI-written passages [S427](../sources/S427-note-formal-proofs-claude-answer.md), and it has one worked example: [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md), 78 Lean 4 theorems on SWMM 5.2.4's cross-sections [S425](../sources/S425-swmm5-xsect-lean-readme.md).
 

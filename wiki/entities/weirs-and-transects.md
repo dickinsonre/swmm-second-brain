@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S435]
 tags: [apps, swmm5, weirs, transects, wasm, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app Weirs & Transects computes SWMM5 weir and transect hydraulics with JavaScript ported from EPA SWMM 5.2.4 and checks itself against the engine, which it carries compiled to WebAssembly. Version 1.0.0, 21 November 2026; it replaces the Replit app AIChatbotDeepseek, whose name no longer matched what it did [S435](../sources/S435-weirs-and-transects-app-md-v1-0-0.md).
 

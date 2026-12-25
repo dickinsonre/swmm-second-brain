@@ -8,7 +8,7 @@ published: 2026-12-12
 ingested: 2026-12-19
 tags: [swmm5, findings, usepa, verification]
 drafted_by: Claude (Anthropic), not named in the file; the repository's AI-use section covers it
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `engine/upstream/README.md` in dickinsonre/swmm5-xsect-lean, last changed 12 December 2026: every branch of USEPA/Stormwater-Management-Model fetched, and each finding and confirmed USEPA issue checked against it by code and by behaviour. Raw file: [raw/notes/swmm5-xsect-lean-upstream-readme-2026-12-12.md](../../raw/notes/swmm5-xsect-lean-upstream-readme-2026-12-12.md).
 

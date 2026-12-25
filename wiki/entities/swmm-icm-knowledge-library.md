@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-08
 sources: [S09, S22, S84, S85, S354, S394, S432]
 tags: [apps, publishing, catalog, linkedin, openswmm]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-04 (lint): a citation to S84 added to the 163 articles and 66 editions; 2026-12-08 (S432 ingest): a paragraph headed Added 8 December 2026 on artifact v101"
+reviewed: 2026-12-25
+
 ---
 Bob's catalog of his own published work in one searchable HTML file: newsletter editions, LinkedIn articles, posts and reposts, apps, tools, GitHub repositories, gists, blog posts, papers, OpenSWMM.org threads and LinkedIn comments. It answers "has Robert written or built something on X, and where is it?" Artifact v70, 14 November 2026 [S84](../sources/S84-swmm-icm-knowledge-library-app-md.md).
 

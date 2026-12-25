@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-08
 sources: [S75, S80, S81, S186, S196, S198, S199, S209, S29, S280, S281, S282, S286, S300, S301, S307, S378, S379, S389, S431]
 tags: [swmm6, hydraulics, dynamic-wave, finite-volume, engine-comparison]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S431 ingest): a paragraph headed Added 8 December 2026"
+reviewed: 2026-12-25
+
 ---
 OpenSWMM 6 has two hydraulic solvers: a dynamic wave solver that extends SWMM 5's, and an explicit finite-volume solver (FV) [S75](../sources/S75-st-venant-rosetta-stone-app-md.md). Three of Bob's apps have run them beside EPA SWMM 5.2.4. This page collects what they measured. Every run is on an alpha build, and none is compared with a measurement. For the program see [OpenSWMM 6 and HydroCouple](../entities/openswmm-6-and-hydrocouple.md).
 

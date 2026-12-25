@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S459, S431]
 tags: [swmm5, dynamic-wave, routing, engines, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5-diffwave is EPA SWMM 5.2.4 with `DIFFWAVE` as a fourth flow routing keyword, beside STEADY, KINWAVE and DYNWAVE,, the diffusion wave form of the St. Venant equations [S459](../sources/S459-swmm5-diffwave-readme.md). The README dates from 18 November 2026 and says Claude wrote the code changes, the test model and the text under Bob's direction [S459](../sources/S459-swmm5-diffwave-readme.md).
 

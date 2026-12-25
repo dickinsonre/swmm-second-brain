@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-24
 sources: [S457, S458, S494]
 tags: [swmm5, swmm4, transport, kinematic-wave, routing, engines, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5-transport is EPA SWMM 5.2.4 with a fourth routing method, `FLOW_ROUTING TRANSPORT`: the SWMM4 Transport block's conduit solution, with SWMM5's storage, regulators, pumps, controls, quality, LID, RDII and groundwater around it [S457](../sources/S457-swmm5-transport-readme.md). Version 0.1, 15 December 2026, built on [swmm5-kw](swmm5-kw.md) v1.3 [S457](../sources/S457-swmm5-transport-readme.md). The README says Claude wrote `tranrout.c` and its hooks and no person has reviewed the C line by line [S457](../sources/S457-swmm5-transport-readme.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-21
 ingested: 2026-12-23
 tags: [lean, formal-proofs, swmm5, swmm6, orifice, surcharge]
 drafted_by: unknown; the README does not say who drafted its text
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `domains/swmm/README.md` of https://github.com/gpt-cmdr/floodproofs at commit 3011d12c (21 December 2026), by William M. Katzenmeyer. Copied unchanged with Bob's say [S489](S489-note-pile-card-choices-round-two.md); license as in [S492](S492-floodproofs-readme.md). Raw file: [raw/papers/floodproofs-swmm-readme-2026-12-21.md](../../raw/papers/floodproofs-swmm-readme-2026-12-21.md).
 

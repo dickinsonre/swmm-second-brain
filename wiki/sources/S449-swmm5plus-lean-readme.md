@@ -8,7 +8,7 @@ published: 2026-12-12
 ingested: 2026-12-12
 tags: [lean, formal-proofs, swmm5plus, findings, verification]
 drafted_by: Claude (Anthropic), Opus 5.5
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5plus-lean, main at commit c37ac7c (12 December 2026, six commits, through stage 10). It checks the kernels of [SWMM5+](../entities/swmm5plus.md) (CIMM-ORG/SWMM5plus-1, commit afd44de, 2024-11-25, the public-domain Beta) in Lean 4, and runs SWMM5+ itself after building it with gfortran. Raw file: [raw/notes/swmm5plus-lean-readme-2026-12-12.md](../../raw/notes/swmm5plus-lean-readme-2026-12-12.md).
 

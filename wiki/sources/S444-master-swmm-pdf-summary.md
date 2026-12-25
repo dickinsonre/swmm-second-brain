@@ -8,7 +8,7 @@ published: 2026-10-25
 ingested: 2026-12-10
 tags: [apps, literature, citations, swmm-history]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A technical summary of Bob's app Master SWMM PDF, a cited library of SWMM and rainfall-runoff documents made on 25 October 2026. The page shows no version number; the file uses the date. A second source for the app beside [S86](S86-master-swmm-pdf-page-text.md), the page text. Raw file: [raw/apps/master-swmm-pdf-v2026-10-25.md](../../raw/apps/master-swmm-pdf-v2026-10-25.md).
 

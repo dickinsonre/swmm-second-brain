@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, cost-allocation]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's word on open question Q36, which asks whether the Cost Allocation Explorer's stated largest difference against the 1982 paper, 0.00421052631579 $M over 47 comparisons, is too small, given a table row of 0.00428571428571 $M [S61](S61-cost-allocation-explorer-app-md.md). Raw file: [raw/notes/q36-okay-for-now-2026-12-01.md](../../raw/notes/q36-okay-for-now-2026-12-01.md).
 

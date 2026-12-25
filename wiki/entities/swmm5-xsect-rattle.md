@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S460]
 tags: [formal-proofs, rattle, swmm5, cross-sections, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5-xsect-rattle is step 1 of putting SWMM5 under Rattle, which its README describes as Anthropic's verified Rust-like language, released as a research preview on 17 December 2026 [S460](../sources/S460-swmm5-xsect-rattle-readme.md). It ports EPA SWMM 5.2.4's table `lookup()`, the egg-shape slope routine and circular critical depth, and writes a specification of each in AnTT, Rattle's proof language [S460](../sources/S460-swmm5-xsect-rattle-readme.md). The README says Claude (Opus 5.5) did most of the work at Bob's direction, and that every "checked" claim comes from a run of the tools [S460](../sources/S460-swmm5-xsect-rattle-readme.md).
 

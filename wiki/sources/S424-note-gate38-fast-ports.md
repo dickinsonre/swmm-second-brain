@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm5, translation, verification, run]
 drafted_by: Claude (Anthropic), from runs it made at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The record of a run: the 38 models an early timing survey left out of the SWMM5 gate set, put through the same gate on the five fast translations that build in the sandbox, at Bob's word ("q26 and q28 redo" [S407](S407-note-q26-q28-redo-skipped-gate-runs.md); "only fast ones" [S423](S423-note-t0008-fast-ports-only.md)). Raw file: [raw/notes/gate38-fast-ports-2026-12-01.md](../../raw/notes/gate38-fast-ports-2026-12-01.md).
 

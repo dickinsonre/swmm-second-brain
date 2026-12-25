@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-23
 sources: [S491, S492, S493, S490]
 tags: [lean, formal-proofs, swmm5, swmm6, verification, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 FloodProofs is William M. Katzenmeyer's repository of Lean 4 proofs and tests for flood software, https://github.com/gpt-cmdr/floodproofs [S492](../sources/S492-floodproofs-readme.md). Its SWMM part has 29 theorems [S493](../sources/S493-floodproofs-swmm-readme.md). It is separate work from Bob's [SWMM-in-Lean set](../concepts/swmm-in-lean-set.md), on some of the same code.
 

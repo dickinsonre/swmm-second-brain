@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [swmm5, kinematic-wave, steady-flow, engines, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-kw at main 3af4437 (15 December 2026), engine v1.3.1. The first time the repository README itself is in raw/; earlier pages rest on app summaries ([S195](S195-swmm5-kw-summary.md), [S450](S450-kleinian-swmm-app-md-v1-7-0.md)). Raw file: [raw/notes/swmm5-kw-readme-2026-12-15.md](../../raw/notes/swmm5-kw-readme-2026-12-15.md).
 

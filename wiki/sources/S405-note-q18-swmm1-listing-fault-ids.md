@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [findings, swmm-history, swmm1]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q18, which asked whether the faults found in the 1971 SWMM 1 listing [S01](S01-swmm1-engine-app-md.md) get findings-register IDs; the seed's next free number was F-0015 [S04](S04-findings-register-seed.md). Raw file: [raw/notes/q18-number-swmm1-listing-faults-2026-12-01.md](../../raw/notes/q18-number-swmm1-listing-faults-2026-12-01.md).
 

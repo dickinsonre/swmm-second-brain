@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-19
 sources: [S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S70, S71, S119, S402, S465, S466, S467, S468, S469, S470, S460]
 tags: [swmm6, translation, verification]
-reviewed: 11/16/2026
-changed_after_review: "2026-12-01 (S402 ingest): a sentence added after the Python shortfall, headed Added 1 December 2026 (S402); 2026-12-19 (S465 and S466 and S467 and S468 and S469 and S470 and S460 ingest): a paragraph headed Added 19 December 2026 (six more ports, S465 to S470, and S460)"
+reviewed: 2026-12-25
+
 ---
 Thirteen public repositories under SWMMBobSWMM6, each a translation of the OpenSWMM 6 1D engine (HydroCouple/openswmm.engine, branch `swmm6_rel`, commit 88329d6) into one language, held to the same `.out` and `.rpt` as the C++ engine [S23](../sources/S23-swmm6-csharp-readme.md). Each README says it is "not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6" [S23](../sources/S23-swmm6-csharp-readme.md). How a model passes is on [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 

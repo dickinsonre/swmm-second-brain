@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-19
 sources: [S60, S83, S131, S182, S183, S185, S186, S201, S214, S216, S448, S474, S477]
 tags: [hydraulics, swmm5, pumps, primary-document]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: shared wet well finding (S448); 2026-12-19 (S474 and S477 ingest): a paragraph headed Added 19 December 2026 (two pump faults filed with EPA)"
+reviewed: 2026-12-25
+
 ---
 SWMM 5 treats a pump as a link whose flow comes from a user-supplied pump curve [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Everything on this page is from sections 2.1.6 and 6.1 of the EPA hydraulics manual unless another source is cited.
 

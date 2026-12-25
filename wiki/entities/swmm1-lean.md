@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S454]
 tags: [lean, formal-proofs, swmm1, swmm-history, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm1-lean states theorems about EPA SWMM Version 1 (October 1971, the Volume IV program listing) in Lean 4: 476 theorems in thirty-five files, all compiling under Lean 4.24.0 on 14 December 2026, with no `sorry` and only the three standard axioms [S454](../sources/S454-swmm1-lean-readme.md). Its README says Claude did the work on 12 and 13 December 2026 at Bob's direction, from the engine source, the listing and the book he supplied [S454](../sources/S454-swmm1-lean-readme.md). An AI-written text; nothing in it was rerun for this wiki.
 

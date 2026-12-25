@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-08
 sources: [S284, S433]
 tags: [apps, swmm6, user-interface, design-storms, atlas-14, usgs]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-08 (S433 ingest): a one-line paragraph headed Added 8 December 2026"
+reviewed: 2026-12-25
+
 ---
 Bob's app SWMM6 UX Explorer: a single-file browser copy of the SWMMVis desktop workspace for OpenSWMM 6 alpha.4 around a small live model (59 junctions, 59 conduits, 58 subcatchments on 222 ac), with NOAA Atlas 14, USGS and 3DEP data tools and three candidate design storms; it also reads and writes a SWMM5 file. Version and date 2026-11-03 [S284](../sources/S284-swmm6-ux-explorer-summary.md). Netlify address, from its `links:` line: https://swmm6-ux-explorer.netlify.app [S284](../sources/S284-swmm6-ux-explorer-summary.md).
 

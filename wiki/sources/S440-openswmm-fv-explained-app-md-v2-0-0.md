@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-12-10
 tags: [apps, swmm6, openswmm, finite-volume, numerics, verification]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app How OpenSWMM Solves Finite Volume, version 2.0.0 of 18 November 2026. The page ports the kernels of OpenSWMM 6's finite-volume link solver (develop branch, commit 8dd7387c) to JavaScript line for line and runs them on a reach against closed-form dam-break solutions. First built 11 August 2026 on commit df8df28d, which was later force-pushed away. Raw file: [raw/apps/openswmm-finite-volume-explained-v2.0.0.md](../../raw/apps/openswmm-finite-volume-explained-v2.0.0.md).
 

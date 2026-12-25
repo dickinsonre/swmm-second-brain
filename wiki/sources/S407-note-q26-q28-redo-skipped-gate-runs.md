@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm5, translation, verification]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answers to open questions Q26 and Q28. Q26: 38 of the 518 distinct models in the six gate folders were left out of the SWMM5 gate set by an early 12-second timing survey "whose records were not kept" [S41](S41-swmm5-go-readme.md). Q28: the SWMM5 Python port ran a 14-model sample of its 29 slow models [S38](S38-swmm5-python-readme.md), where the Hy port ran all 480 [S52](S52-swmm5-hy-readme.md). Raw file: [raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md](../../raw/notes/q26-q28-redo-skipped-gate-runs-2026-12-01.md).
 

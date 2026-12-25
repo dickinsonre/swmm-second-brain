@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm5, engine, license]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q34: [S59](S59-topsoil-recovery-check-app-md.md) says the swmm524-perched repository states no license, while the EPA engine it changes is public domain. Raw file: [raw/notes/q34-mit-license-swmm524-perched-2026-12-01.md](../../raw/notes/q34-mit-license-swmm524-perched-2026-12-01.md).
 

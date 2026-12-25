@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-23
 sources: [S425, S448, S449, S454, S455, S456, S458, S460, S461, S462, S463, S464, S489, S490, S491, S493]
 tags: [lean, formal-proofs, verification, findings, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Two of the READMEs call it "the SWMM-in-Lean set": one Lean 4 project per engine, from SWMM 1 to EPANET 2.3 [S463](../sources/S463-epanet23-lean-readme.md), [S462](../sources/S462-hecras1d-lean-readme.md). By 19 December 2026 it had grown past the four SWMM5 and SWMM5+ projects on [Formal proofs for SWMM](formal-proofs-for-swmm.md). Every README in the set says Claude did the work at Bob's direction. Four say outright that no person has checked the Lean against the code line by line [S458](../sources/S458-swmm5-transport-lean-readme.md), [S461](../sources/S461-swmm5-raspipe-lean-readme.md), [S462](../sources/S462-hecras1d-lean-readme.md), [S463](../sources/S463-epanet23-lean-readme.md); none reports that a person has (Q145).
 

@@ -8,7 +8,7 @@ published: 2026-12-09
 ingested: 2026-12-19
 tags: [corpus, swmm5, input-format, findings]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `CENSUS_FIXES.md` of SWMMBobSWMM6/1729-SWMM5-Models-2030, written on branch `census-fixes-2026-12-09` and now in master (the branch is an ancestor of master 4792699; our check). It fixes decks the census ([S434](S434-note-corpus-1729-census-epa524.md)) found EPA reads differently from what they say, where there is one clear answer, and lists the rest. Raw file: [raw/notes/corpus-1729-census-fixes-2026-12-09.md](../../raw/notes/corpus-1729-census-fixes-2026-12-09.md).
 

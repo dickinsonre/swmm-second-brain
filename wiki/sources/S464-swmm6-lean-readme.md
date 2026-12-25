@@ -8,7 +8,7 @@ published: 2026-12-17
 ingested: 2026-12-19
 tags: [lean, formal-proofs, swmm6, surcharge, continuity, verification]
 drafted_by: Claude (Anthropic), Opus 5.5, per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/Swmm6-lean at commit 6c6eba9 (17 December 2026). 172 theorems about OpenSWMM 6.0.0-alpha.4 (HydroCouple/openswmm.engine, branch `swmm6_rel`, commit `ec9f139f`, 2026-12-09): its dynamic wave options, its cross-section tables and the SWMM5 findings that carry into it, each tied to the C++ line it transcribes and to runs beside EPA SWMM 5.2.4. Raw file: [raw/notes/swmm6-lean-readme-2026-12-17.md](../../raw/notes/swmm6-lean-readme-2026-12-17.md).
 

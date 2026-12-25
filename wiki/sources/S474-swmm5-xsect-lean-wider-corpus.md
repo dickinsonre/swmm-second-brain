@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [swmm5, findings, corpus, verification]
 drafted_by: Claude (Anthropic), per its AI-use line
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `engine/corpus/WIDER.md` in dickinsonre/swmm5-xsect-lean (14 December 2026): the patched EPA SWMM 5.2.4 run against stock on every corpus `.inp` under 200 KB not in the first 288-model run, and every regression traced, in six passes. Raw file: [raw/notes/swmm5-xsect-lean-wider-corpus-2026-12-14.md](../../raw/notes/swmm5-xsect-lean-wider-corpus-2026-12-14.md).
 

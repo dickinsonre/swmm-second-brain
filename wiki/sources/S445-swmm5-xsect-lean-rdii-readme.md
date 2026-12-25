@@ -8,7 +8,7 @@ published: 2026-12-08
 ingested: 2026-12-12
 tags: [lean, formal-proofs, rdii, swmm5, swmm6, openswmm, findings]
 drafted_by: Claude (Anthropic), Fable 5.2
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of the `rdii/` folder in Bob's repository dickinsonre/swmm5-xsect-lean, on main at commit 3d7bfa8 (8 December 2026). It asks whether the RTK unit hydrograph ordinates in EPA SWMM 5.2.4 (`rdii.c`) and OpenSWMM 6.0.0-alpha.4 (`RDII.cpp`) sum to R, answers in Lean 4.24 (core only), and checks the answer in both compiled engines. Raw file: [raw/notes/swmm5-xsect-lean-rdii-readme-2026-12-08.md](../../raw/notes/swmm5-xsect-lean-rdii-readme-2026-12-08.md).
 

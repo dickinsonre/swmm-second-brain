@@ -8,7 +8,7 @@ published: 2026-12-23
 ingested: 2026-12-23
 tags: [lint, open-questions, findings]
 drafted_by: Claude (Anthropic), recording Bob's taps on four decision cards
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's choices on four decision cards about this wiki. Raw file: [raw/notes/pile-card-choices-round-two-2026-12-23.md](../../raw/notes/pile-card-choices-round-two-2026-12-23.md).
 

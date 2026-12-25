@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [swmm5, raspipe, hec-ras, engines]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-raspipe at main 8db890e (15 December 2026, the merge of release 1.4.1). Raw file: [raw/notes/swmm5-raspipe-readme-2026-12-15.md](../../raw/notes/swmm5-raspipe-readme-2026-12-15.md).
 

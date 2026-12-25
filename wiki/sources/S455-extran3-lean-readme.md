@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, extran, swmm-history, surcharge, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/extran3-lean, stages 1 to 9, v0.9.1, commit 68087b4 (14 December 2026). Lean 4 proofs about EXTRAN III, the Extended Transport block of SWMM Version III (Camp Dresser & McKee, 1981), with the compiled program run beside them and EPA SWMM 5.2.4 as an outside reference. The Fortran is the 1981 printed listing as transcribed by the [EXTRAN III Workbench](../entities/extran-iii-workbench.md) project. Raw file: [raw/notes/extran3-lean-readme-2026-12-14.md](../../raw/notes/extran3-lean-readme-2026-12-14.md).
 

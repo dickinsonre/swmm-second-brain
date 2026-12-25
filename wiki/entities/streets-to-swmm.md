@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S442]
 tags: [apps, swmm5, generators, openstreetmap, si-units, wasm]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app Streets to SWMM lays a storm-drain network under the OpenStreetMap streets of any city by rule, sizes it, writes an EPA SWMM5 input file in SI units and runs it on EPA SWMM 5.2.4 in WebAssembly. Version 0.9.4, built 5 December 2026; an early build without a Doc tab. Summary written from the page; Bob has not read it (Q143) [S442](../sources/S442-streets-to-swmm-summary.md).
 

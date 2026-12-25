@@ -8,7 +8,7 @@ published: 2026-12-04
 ingested: 2026-12-19
 tags: [apps, swmm5, kinematic-wave, steady-flow, engines]
 drafted_by: Claude (Anthropic), Opus 5.5, from the v1.3 build and its test runs, updated for v1.3.1
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The app's own technical summary, shipped in the repository as `dist/swmm5-kw.md`; front matter version 1.3.0, date 2026-12-04, engine "v1.3.1". It runs a model three ways in the browser: stock EPA 5.2.4, swmm5-kw and stock dynamic wave. Raw file: [raw/apps/swmm5-kw-v1.3.0.md](../../raw/apps/swmm5-kw-v1.3.0.md).
 

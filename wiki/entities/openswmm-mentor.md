@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-08
 sources: [S429, S430, S284, S433]
 tags: [swmm6, hydrocouple, teaching, ai, gui]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Openswmm-mentor is a "mentor" plugin for Open-Source SWMM, announced by Corinne Wiesner-Friedman on LinkedIn on 8 December 2026 [S429](../sources/S429-press-openswmm-mentor-post.md). It sits in a panel inside SWMMVis, guides while the user works, and never changes the model [S429](../sources/S429-press-openswmm-mentor-post.md). SWMMVis is the desktop workspace of [OpenSWMM 6 and HydroCouple](openswmm-6-and-hydrocouple.md); Bob's [SWMM6 UX Explorer (app)](swmm6-ux-explorer.md) is a browser copy of it [S284](../sources/S284-swmm6-ux-explorer-summary.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-09
 ingested: 2026-12-12
 tags: [lean, formal-proofs, swmm6, openswmm, cross-sections, performance, findings]
 drafted_by: Claude (Anthropic), Fable 5.2
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `V6.md` on the branch `v6-fast-lookup` of dickinsonre/swmm5-xsect-lean (commit 609a8ce, 9 December 2026; the branch is not merged into main). It transcribes OpenSWMM 6's two geometry-table lookups into Lean and measures them compiled. Raw file: [raw/notes/swmm5-xsect-lean-v6-fast-lookup-2026-12-09.md](../../raw/notes/swmm5-xsect-lean-v6-fast-lookup-2026-12-09.md).
 

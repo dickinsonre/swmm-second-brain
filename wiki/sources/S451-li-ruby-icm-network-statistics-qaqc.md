@@ -8,7 +8,7 @@ published: 2023-04-08
 ingested: 2026-12-19
 tags: [icm, ruby, data-model, conversion, qaqc]
 drafted_by: Robert Dickinson, with code explanations that read as AI-written
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A LinkedIn article, blog number "Ruby 1729/1/2", that walks through a Ruby script for an ICM SWMM network: it counts nodes, conduits and subcatchments and prints the totals and averages of their fields, as a check on data imported into ICM. The code is published in the ICM-SWMM-Tools-and-Examples/ICM-SWMM-Ruby repository, folder "0064 - ICM SWMM Network Overview". Raw file: [raw/linkedin/2023-04-08-using-ruby-infoworks-icm-create-network-statistics-qaqc-dickinson.md](../../raw/linkedin/2023-04-08-using-ruby-infoworks-icm-create-network-statistics-qaqc-dickinson.md). The output screenshot is not in the export.
 

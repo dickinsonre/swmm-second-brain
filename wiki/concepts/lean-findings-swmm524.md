@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-23
 sources: [S425, S426, S445, S447, S448, S471, S472, S473, S474, S476, S477, S478, S486, S489, S490, S491]
 tags: [lean, formal-proofs, swmm5, findings, verification]
-reviewed: no
+reviewed: 2026-12-25
 ---
 One list of the defects that Bob's Lean work reports in EPA SWMM 5.2.4, by number. Findings 1 to 4 come from the cross-section work [S425](../sources/S425-swmm5-xsect-lean-readme.md), 5 to 22 from [SwmmDynwave](../entities/swmmdynwave-lean.md) [S448](../sources/S448-swmmdynwave-lean-readme.md), and R1 to R3 from the RTK work [S445](../sources/S445-swmm5-xsect-lean-rdii-readme.md); 23 to 40 are named in the December patch series and OpenSWMM 6 check [S473](../sources/S473-swmm5-xsect-lean-patch-series.md), [S476](../sources/S476-swmm5-xsect-lean-swmm6-check.md). Every item rests on Lean proofs and engine runs made by Claude and described in AI-drafted READMEs. Only findings 1 to 3 have been rerun on the v5.2.4 tag for this wiki [S426](../sources/S426-note-formal-proofs-citations-checked.md). Status for the rest: as the source states it, not confirmed here.
 

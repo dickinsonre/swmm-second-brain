@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [swmm5, findings, patches, verification]
 drafted_by: Claude (Anthropic), per the repository's AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** `patches/README.md` in dickinsonre/swmm5-xsect-lean (14 December 2026): each test fix as a unified diff against EPA SWMM 5.2.4 `src/solver`, applied in order. Raw file: [raw/notes/swmm5-xsect-lean-patches-readme-2026-12-14.md](../../raw/notes/swmm5-xsect-lean-patches-readme-2026-12-14.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-05
 ingested: 2026-12-05
 tags: [swmm5, cross-sections, verification, formal-proofs, ai, run]
 drafted_by: Claude (Anthropic), from files, runs and pages it read at Bob's request
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The record of a check of the Claude answer in [S427](S427-note-formal-proofs-claude-answer.md), made at Bob's word "EXPAND THIS FOR MY SECOND BRAIN": the Lean repository against the EPA source, the engine findings rerun, and each outside citation read. Raw file: [raw/notes/formal-proofs-citations-checked-2026-12-05.md](../../raw/notes/formal-proofs-citations-checked-2026-12-05.md).
 

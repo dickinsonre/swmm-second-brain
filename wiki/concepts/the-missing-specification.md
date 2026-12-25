@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-05
 sources: [S04, S10, S11, S22, S427, S425]
 tags: [documentation, swmm5, swmm6]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-05 (S427 ingest): a paragraph added at the end, headed Added 5 December 2026"
+reviewed: 2026-12-25
+
 ---
 Four of the ten problems in [S22](../sources/S22-li-ten-problems.md) are one problem: there has never been a written, testable statement of what the engine does and how to read what it prints [S22](../sources/S22-li-ten-problems.md).
 

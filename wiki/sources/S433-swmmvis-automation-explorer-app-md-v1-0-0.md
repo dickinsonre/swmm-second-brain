@@ -8,7 +8,7 @@ published: 2026-12-06
 ingested: 2026-12-08
 tags: [apps, swmm6, hydrocouple, swmmvis, python, plugins]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The technical summary of Bob's app SWMMVis Automation Explorer, version 1.0.0 of 6 December 2026. The app explains SWMMVis Automation, the Python scripting plugin for SWMMVis, and generates a starter workspace for it. Artifact only; no Netlify address yet. Raw file: [raw/apps/swmmvis-automation-explorer-v1.0.0.md](../../raw/apps/swmmvis-automation-explorer-v1.0.0.md).
 

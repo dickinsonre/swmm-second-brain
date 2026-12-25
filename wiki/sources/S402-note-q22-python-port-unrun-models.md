@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm6, translation, verification]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q22, which asked whether the 67 corpus models the SWMM6 Python port did not run should be run; the port ran 413 of 480 and stopped "by choice" [S28](S28-swmm6-python-readme.md). Raw file: [raw/notes/q22-python-port-unrun-models-2026-12-01.md](../../raw/notes/q22-python-port-unrun-models-2026-12-01.md).
 

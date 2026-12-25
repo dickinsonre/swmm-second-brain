@@ -8,8 +8,8 @@ published: 2026-11-12
 ingested: 2026-11-14
 tags: [swmm6, translation, verification]
 drafted_by: Claude (Anthropic), at Bob's direction
-reviewed: 2026-11-15
-changed_after_review: "2026-12-01 (S413 ingest): a sentence added, headed Added 1 December 2026 (S413)"
+reviewed: 2026-12-25
+
 ---
 **What it is.** The README of the public repository SWMMBobSWMM6/swmm6-ruby, as published on 2026-11-12: a translation of the OpenSWMM 6 1D engine into Ruby, "held to the same output as the C++ engine". It says of itself: "It is not SWMM6 and not a HydroCouple or EPA release; it is a translation checked against SWMM6." Raw file: [raw/ports/2026-11-12-swmm6-ruby-README.md](../../raw/ports/2026-11-12-swmm6-ruby-README.md).
 

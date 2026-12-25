@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, swmm5, findings, verification]
 drafted_by: Claude (Anthropic), Fable 5.2 and Opus 5.5, per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of dickinsonre/swmm5-xsect-lean as of 14 December 2026, the newest change to it at main 31ff1e9 (17 December). It is the 12 December README ingested as [S448](S448-swmmdynwave-lean-readme.md) with two changes: a new "Start here (December 2026)" section at the top, and a longer AI-use section. Everything else is word for word the same (our diff). Raw file: [raw/notes/swmm5-xsect-lean-readme-2026-12-14.md](../../raw/notes/swmm5-xsect-lean-readme-2026-12-14.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [swmm6, translation, glibc]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's answer to open question Q23: the swmm6-csharp [S23](S23-swmm6-csharp-readme.md) and swmm6-fortran [S27](S27-swmm6-fortran-readme.md) READMEs do not say how the port reaches glibc's math, where the other ports' READMEs do. Raw file: [raw/notes/q23-add-glibc-line-to-readmes-2026-12-01.md](../../raw/notes/q23-add-glibc-line-to-readmes-2026-12-01.md).
 

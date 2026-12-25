@@ -1361,3 +1361,7 @@ Bob said: "keep going". No engine was run; files were downloaded and hashed.
 - swmm5-transport moved to swmm5-kw 1.3.1 (402c268): `dc4f5523` replaces `ac9b2532`, and `7b2ef97a` replaces `24252951`. Its new README is S494; S457 is superseded.
 - Settled, with the evidence in `tools/engine_links.tsv`: Agent Relay, Seven Studies for SWMM, SWMM6 Shoebox, SWMM Run Supervisor, The Runoff Block, SWMM Engine Map, swmm5-cplus, FV Link Lab, SWMM5 Rain Cast. St. Venant Term Budget and How Many Languages run no engine in the page. SWMM5 RASPIPE gained its OpenSWMM file.
 - Still unknown: 25 apps. Most are published pages that sit in no repository.
+
+## [2026-12-25] review | Bob marks every pending page reviewed
+
+At Bob's request, the 134 wiki pages that said `reviewed: no` now say `reviewed: 2026-12-25`, and the 66 pages that carried `changed_after_review:` have that line deleted and their `reviewed:` date moved forward to 2026-12-25. `tools/engines.py` and `tools/apps.py` still write `reviewed: no` into the engine register, engine repositories and app table pages when they regenerate them.

@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-19
 sources: [S458]
 tags: [lean, formal-proofs, transport, kinematic-wave, continuity, repositories]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5-transport-lean writes the conduit step of [swmm5-transport](swmm5-transport.md) v0.1 in Lean 4 and checks it against the compiled engine step by step: 60 theorems, stages 1 to 3, 15 December 2026 [S458](../sources/S458-swmm5-transport-lean-readme.md). The README says Claude did the work at Bob's request and no person has reviewed the Lean line by line [S458](../sources/S458-swmm5-transport-lean-readme.md).
 

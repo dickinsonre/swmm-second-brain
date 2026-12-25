@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S439]
 tags: [apps, 2d-surface, meshing, optimization]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app Gaussian Splat Mesh asks what a 2D mesher should optimize. It writes mesh density as a sum of anisotropic 2D Gaussians, borrowed from 3D Gaussian splatting (Kerbl and others, SIGGRAPH 2023, idea only), fits the sum to a smoothed terrain-slope target by gradient descent, and cuts the result into triangles with a quadtree. Version 2.2.0, 19 November 2026. No SWMM engine runs [S439](../sources/S439-gaussian-splat-mesh-app-md-v2-2-0.md).
 

@@ -8,7 +8,7 @@ published: 2026-10-20
 ingested: 2026-12-10
 tags: [apps, swmm6, openswmm, source-code, film]
 drafted_by: Claude (Anthropic), from the published page
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** A technical summary of Bob's page How SWMM6 Works: an eleven-scene animated film of how the OpenSWMM Engine runs a model, read from its source on the swmm6_rel branch at commit 93421ef (20 October 2026). The page shows no version number; the file uses the date. Raw file: [raw/apps/how-swmm6-works-v2026-10-20.md](../../raw/apps/how-swmm6-works-v2026-10-20.md).
 

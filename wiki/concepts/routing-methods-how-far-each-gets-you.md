@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-19
 sources: [S431, S17, S195, S434, S457, S459]
 tags: [hydraulics, routing, kinematic-wave, dynamic-wave, swmm6, extran, model-comparison]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Five routing methods ran the same files in [Quiet Failure (app)](../entities/quiet-failure.md): steady flow and kinematic wave on [swmm5-kw](../entities/swmm5-kw.md), EPA diffusion wave, and OpenSWMM 6 dynamic wave and finite volume. Each was scored against EPA SWMM 5.2.4 dynamic wave on five decisions: conveyance, peak flow, peak timing, surcharge and flooding [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 

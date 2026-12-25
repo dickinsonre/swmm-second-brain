@@ -8,7 +8,7 @@ published: 2026-12-14
 ingested: 2026-12-19
 tags: [lean, formal-proofs, swmm4, swmm-history, verification]
 drafted_by: Claude (Anthropic), Opus 5.5, per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/Swmm4-lean at commit 7509587 (14 December 2026). SWMM 4.4H (Wayne Huber's 2004 code, SWMMEnablement/WCH_2004_SWMM44H) written down in Lean 4 piece by piece, with every piece run against the compiled Fortran. Companion to the SWMM 5.2.4 work in [swmm5-xsect-lean](../entities/swmm5-xsect-lean.md). Raw file: [raw/notes/swmm4-lean-readme-2026-12-14.md](../../raw/notes/swmm4-lean-readme-2026-12-14.md).
 

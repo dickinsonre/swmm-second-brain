@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [lean, formal-proofs, raspipe, hec-ras, continuity, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-raspipe-lean at commit f2bc50d (15 December 2026). Lean 4 proofs about the code of [SWMM5 RASPIPE](../entities/swmm5-raspipe.md) (engine 1.3, build `239a0d3a930f`): the semi-implicit pipe solver in `src/solver/raspipe.c`. The companion [hecras1d-lean](../entities/hecras1d-lean.md) proves the method as HEC publishes it; this one models the C functions loop by loop and checks the models against the compiled C. Raw file: [raw/notes/swmm5-raspipe-lean-readme-2026-12-15.md](../../raw/notes/swmm5-raspipe-lean-readme-2026-12-15.md).
 

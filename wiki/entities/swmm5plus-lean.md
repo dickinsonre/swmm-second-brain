@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-12
 sources: [S449, S82]
 tags: [lean, formal-proofs, swmm5plus, verification, repositories, findings]
-reviewed: no
+reviewed: 2026-12-25
 ---
 SWMMBobSWMM6/swmm5plus-lean checks the time-step kernels of [SWMM5+](swmm5plus.md) in Lean 4: 206 theorems at commit c37ac7c (12 December 2026), after ten stages from 9 to 12 December [S449](../sources/S449-swmm5plus-lean-readme.md). The README describes the work as Claude's (Opus 5.5) at Bob's request, including building SWMM5+ with gfortran; it says the readings of the Fortran "can be wrong in the usual ways" [S449](../sources/S449-swmm5plus-lean-readme.md). An AI-written text; nothing in it was rerun for this wiki.
 

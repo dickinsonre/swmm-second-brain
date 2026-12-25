@@ -2,7 +2,7 @@
 title: Engine repositories
 type: synthesis
 updated: 2026-12-24
-reviewed: no
+reviewed: 2026-12-25
 ---
 The public repositories connected to an engine: first those that hold a WebAssembly file, then those that hold engine source and no such file. Written by `tools/engines.py`; never edited by hand. The engines themselves: [WASM engine register](engine-register.md). Repositories of every other kind: [Bob's GitHub repositories](entities/bobs-github-repositories.md).
 

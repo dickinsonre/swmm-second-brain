@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-09
 sources: [S60, S262, S425, S426, S434]
 tags: [hydraulics, swmm5, primary-document, geometry]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026; 2026-12-09 (S434 ingest): a paragraph added at the end, headed Added 9 December 2026"
+reviewed: 2026-12-25
+
 ---
 Every routing method in SWMM 5 needs the geometry of a partly full conduit. This page is section 5.1 and section 5.5 of the EPA hydraulics manual, a primary document, in digest [S60](../sources/S60-epa-swmm5-reference-manual-vol2-hydraulics.md). Shapes the user draws are on [Shape curves, transects and storage curves](shape-curves-transects-storage-curves.md).
 

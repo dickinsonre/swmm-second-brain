@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-08
 sources: [S428, S424, S425, S426, S273, S399, S185, S192, S41, S431]
 tags: [model-comparison, verification, validation, swmm5, ai]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's claim, in paraphrase: people do not know how to compare models, because they make too many assumptions and engage in wishful thinking [S428](../sources/S428-note-comparing-models-assumptions.md). At his request Claude made the argument from this wiki's pages; the claim is his, the argument below is Claude's synthesis, and each case cites where it comes from. Seven habits, each with a case.
 

@@ -4,8 +4,8 @@ type: entity
 updated: 2026-12-01
 sources: [S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S70, S71, S119, S204, S220, S221, S270, S407, S423, S424]
 tags: [swmm5, translation, verification]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S407 ingest): a paragraph added after the shortfall paragraph, headed Added 1 December 2026 (S407); 2026-12-01 (S423, S424 ingest): a sentence added to the Added 1 December 2026 paragraph (S423, S424)"
+reviewed: 2026-12-25
+
 ---
 Nineteen public repositories under SWMMBobSWMM6, each EPA SWMM 5.2.4 "written by a translator that reads EPA's C, and judged against EPA itself" on 480 models [S41](../sources/S41-swmm5-go-readme.md). They are the languages of Bob's Code Rosetta Stone app [S47](../sources/S47-swmm5-php-readme.md). How a model passes is on [Byte-for-byte gate](../concepts/byte-for-byte-gate.md).
 

@@ -2,7 +2,7 @@
 title: App table
 type: synthesis
 updated: 2026-12-24
-reviewed: no
+reviewed: 2026-12-25
 ---
 Every app that has a technical summary in `raw/apps/`, one row each, at its newest version. Written by `tools/apps.py` from the summaries; never edited by hand. The same rows, with more columns (artifact, engines, stack, sections present), are in [apps.csv](../apps.csv).
 

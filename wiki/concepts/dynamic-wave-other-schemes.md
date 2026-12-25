@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-19
 sources: [S196, S210, S313, S377, S459]
 tags: [hydraulics, swmm5, routing]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (split): made from Dynamic wave routing, text moved word for word. New: the opening sentence. Its paragraphs are halves of three on the old page: the RASPIPE bullet of 17 November, the Implicit Box half of the other 17 November paragraph (without its opening, Two apps test the iteration, and with Claude wrote its summary from the page (Q108) for the shared closing sentence), and the Flow Solver Forge sentence of 18 November without its opening sentence. The 19 November paragraph moved whole. Everything else is as Bob read it.; 2026-12-19 (S459 ingest): a paragraph headed Added 19 December 2026 (DIFFWAVE)"
+reviewed: 2026-12-25
+
 ---
 Schemes other than SWMM 5's link-node iteration, run inside the same engine or set beside it. Part of [Dynamic wave routing](dynamic-wave-routing.md).
 

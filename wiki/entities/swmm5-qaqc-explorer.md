@@ -4,7 +4,7 @@ type: entity
 updated: 2026-12-10
 sources: [S438]
 tags: [apps, swmm5, swmm6, dynamic-wave, output, verification, wasm]
-reviewed: no
+reviewed: 2026-12-25
 ---
 Bob's app SWMM5 QA/QC Explorer runs two engines that write out what the dynamic wave solver computed: EPA SWMM 5.2.4 with 130 extra output variables and OpenSWMM 6.0.0-alpha.4 with 87 of the same list. Version 1.0.0, 20 November 2026; engines from github.com/SWMMBobSWMM6/swmm5-qaqc [S438](../sources/S438-swmm5-qaqc-explorer-app-md-v1-0-0.md).
 

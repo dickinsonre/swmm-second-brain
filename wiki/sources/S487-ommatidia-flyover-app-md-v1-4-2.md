@@ -8,7 +8,7 @@ published: 2026-12-19
 ingested: 2026-12-23
 tags: [apps, swmm5, out-reader, storms]
 drafted_by: Claude (Anthropic), with the app
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The app's own technical summary, version 1.4.2 of 19 December 2026. The Doc tab was rebuilt; `ommatidia.js` and the engine did not change from 1.4.1. Raw file: [raw/apps/ommatidia-flyover-v1.4.2.md](../../raw/apps/ommatidia-flyover-v1.4.2.md).
 

@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [lean, formal-proofs, transport, kinematic-wave, continuity, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-transport-lean at commit a4be746 (15 December 2026). The SWMM4 Transport conduit step in [swmm5-transport](../entities/swmm5-transport.md) v0.1 (`src/solver/tranrout.c`), written in Lean 4 and checked against the compiled engine step by step. Companion to [swmm4-lean](../entities/swmm4-lean.md). Raw file: [raw/notes/swmm5-transport-lean-readme-2026-12-15.md](../../raw/notes/swmm5-transport-lean-readme-2026-12-15.md).
 

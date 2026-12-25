@@ -4,7 +4,7 @@ type: concept
 updated: 2026-12-08
 sources: [S431]
 tags: [verification, goodness-of-fit, nse, kge, model-comparison]
-reviewed: no
+reviewed: 2026-12-25
 ---
 A Nash-Sutcliffe (NSE) or Kling-Gupta (KGE) score on conduit flow can pass a SWMM run that is wrong in depth, velocity and flooding. [Quiet Failure (app)](../entities/quiet-failure.md) measured this on its bench and on five OWA networks [S431](../sources/S431-quiet-failure-app-md-v1-2-0.md).
 

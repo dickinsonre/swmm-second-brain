@@ -8,7 +8,7 @@ published: 2026-12-01
 ingested: 2026-12-01
 tags: [apps, netlify, license]
 drafted_by: Robert Dickinson (his words, typed in by Claude)
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** Bob's messages of 1 December 2026 on two things that followed Q34 and Q49: he merged the license pull request on swmm524-perched, and deployed SWMM Engines, Byte for Byte with its summary to its Netlify address. Raw file: [raw/notes/swmm-engines-netlify-and-perched-license-2026-12-01.md](../../raw/notes/swmm-engines-netlify-and-perched-license-2026-12-01.md).
 

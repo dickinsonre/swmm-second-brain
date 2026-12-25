@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-12
 sources: [S59, S67, S448]
 tags: [swmm5, infiltration, green-ampt, findings, verification]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-12 (S448 ingest): Added paragraph: SwmmDynwave finding 9, storage seepage run (S448)"
+reviewed: 2026-12-25
+
 ---
 A candidate finding in [EPA SWMM 5](../entities/swmm-5.md) 5.2.4: the Green-Ampt solver checks whether its Newton correction is small before it applies the correction, so some wet steps infiltrate at the saturated conductivity alone [S67](../sources/S67-note-green-ampt-newton-test-order.md).
 

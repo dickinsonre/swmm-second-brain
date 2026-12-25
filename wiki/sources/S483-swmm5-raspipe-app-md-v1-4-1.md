@@ -8,7 +8,7 @@ published: 2026-12-15
 ingested: 2026-12-19
 tags: [apps, swmm5, raspipe, hec-ras, verification]
 drafted_by: Claude (Anthropic), per its AI-use section
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The app's own technical summary, `app/dist/SWMM5-RASPIPE.md` in SWMMBobSWMM6/swmm5-raspipe, version 1.4.1 (15 December 2026), engine 1.3.1, build f338daf59a52. Its `file:` line is `SWMM5-RASPIPE.html`; v1.3's summary said `swmm5-raspipe.html`. Raw file: [raw/apps/swmm5-raspipe-v1.4.1.md](../../raw/apps/swmm5-raspipe-v1.4.1.md).
 

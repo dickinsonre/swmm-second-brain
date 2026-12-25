@@ -8,7 +8,7 @@ published: 2026-11-18
 ingested: 2026-12-19
 tags: [swmm5, dynamic-wave, routing, engines]
 drafted_by: Claude (Anthropic), per its AI-use disclosure
-reviewed: no
+reviewed: 2026-12-25
 ---
 **What it is.** The README of SWMMBobSWMM6/swmm5-diffwave at commit ef1da1b (18 November 2026). A modified EPA SWMM 5.2.4 that adds `DIFFWAVE` as a flow routing option, the diffusion wave approximation of the St. Venant equations. Raw file: [raw/notes/swmm5-diffwave-readme-2026-11-18.md](../../raw/notes/swmm5-diffwave-readme-2026-11-18.md).
 

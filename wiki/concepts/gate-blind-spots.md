@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-19
 sources: [S39, S40, S41, S43, S44, S45, S47, S49, S50, S54, S87, S467]
 tags: [verification, method, translation]
-reviewed: 2026-11-15
-changed_after_review: "2026-12-19 (S467 ingest): a paragraph headed Added 19 December 2026 (what the extra decks caught)"
+reviewed: 2026-12-25
+
 ---
 A [Byte-for-byte gate](byte-for-byte-gate.md) passes or fails a whole model. The SWMM5 translation READMEs record what it misses and what was added to cover the gaps.
 

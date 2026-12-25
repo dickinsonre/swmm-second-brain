@@ -4,8 +4,8 @@ type: concept
 updated: 2026-12-23
 sources: [S03, S04, S05, S59, S67, S71, S72, S74, S75, S79, S80, S82, S83, S192, S193, S194, S195, S196, S197, S203, S216, S220, S209, S212, S240, S236, S229, S242, S255, S261, S262, S259, S285, S286, S282, S271, S287, S300, S301, S306, S315, S405, S417, S425, S426, S445, S448, S449, S454, S455, S458, S461, S462, S463, S464, S477, S489, S491]
 tags: [findings, verification, method]
-reviewed: 12/1/2026
-changed_after_review: "2026-12-01 (S405 ingest): a paragraph added before Linked pages, headed Added 1 December 2026 (S405); 2026-12-01 (S417 ingest): a sentence added to the Q08 line, headed Added 1 December 2026 (S417); 2026-12-05 (S425, S426 ingest): a paragraph added at the end, headed Added 5 December 2026 (S425, S426); 2026-12-12 (S445 to S449 ingest): Added paragraph: pointers to the Lean finding lists (S445, S448, S449); 2026-12-19 (S454 and S455 and S458 and S461 and S462 and S463 and S464 ingest): Added paragraph: pointers to seven more finding lists (S454 to S464); 2026-12-19 (S477 ingest): Added paragraph: first findings sent to EPA (S477); 2026-12-23 (S489 ingest): Added paragraph: Bob's decision that outside findings keep their own numbers"
+reviewed: 2026-12-25
+
 ---
 A numbered, dated record of what was checked and what came back, proposed in October 2026 because Bob's apps are safe on Netlify and GitHub while the findings exist only inside chat transcripts [S03](../sources/S03-findings-register-format.md).
 
